@@ -71,6 +71,12 @@ data/
 ├── raw/                    # Raw downloads from sources (if needed)
 └── normalized/             # Normalized JSON output from scrapers
 
+data-schema/                # Canonical JSON Schema definitions and sample data
+├── schema/                 # JSON Schema files for products, vendors, assessments, etc.
+├── *.json                  # Sample/seed data files
+├── validate.js             # Schema validation script
+└── README.md               # Schema documentation
+
 sovereignsky-site-data/     # Symbolic link to /Users/terje.christensen/learn/projects-2025/sovereignsky-site/data
                             # (Reference to sovereignsky.no website data for context)
 
@@ -109,6 +115,18 @@ The linked data directory contains several JSON files that define the sovereigns
 | `schemas/` | JSON Schema files validating the structure of products, vendors, laws, jurisdictions, frameworks, use areas, and datacenters |
 
 The scrapers in this repository should consume and augment this dataset with new product discoveries from online sources.
+
+## Data Schema & Validation
+
+The `data-schema/` folder contains the canonical JSON Schema definitions for the software catalog. Before pushing data to sovereignsky.no, validate all data files:
+
+```bash
+cd data-schema
+yarn install        # First time only
+npm run validate
+```
+
+See [data-schema/README.md](data-schema/README.md) for full schema documentation.
 
 ## Adding a New Scraper
 

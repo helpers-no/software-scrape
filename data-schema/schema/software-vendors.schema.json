@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Software Vendors",
+  "description": "Schema for software vendor definitions",
+  "type": "object",
+  "properties": {
+    "vendors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique vendor ID (kebab-case)"
+          },
+          "name": {
+            "type": "string",
+            "description": "Vendor name"
+          },
+          "country": {
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code"
+          },
+          "country_name": {
+            "type": "string",
+            "description": "Full country name"
+          },
+          "website": {
+            "type": "string",
+            "format": "uri",
+            "description": "Vendor website URL"
+          },
+          "description": {
+            "type": "string",
+            "description": "Short vendor description"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "description": "Date when this vendor record was last updated (YYYY-MM-DD)"
+          }
+        },
+        "required": ["id", "name", "country", "country_name", "website", "updated_at"]
+      }
+    }
+  },
+  "required": ["vendors"]
+}

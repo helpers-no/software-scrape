@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "windows", "name": "Windows", "description": "Microsoft Windows desktop and server operating systems", "updated_at": "2025-12-22" },
+    { "id": "online", "name": "Online", "description": "Web-based applications accessible via browser", "updated_at": "2025-12-22" },
+    { "id": "linux", "name": "Linux", "description": "Linux-based operating systems and distributions", "updated_at": "2025-12-22" },
+    { "id": "mac", "name": "Mac", "description": "Apple macOS desktop operating system", "updated_at": "2025-12-22" },
+    { "id": "android", "name": "Android", "description": "Google Android mobile operating system for phones", "updated_at": "2025-12-22" },
+    { "id": "iphone", "name": "iPhone", "description": "Apple iOS operating system for iPhone", "updated_at": "2025-12-22" },
+    { "id": "ipad", "name": "iPad", "description": "Apple iPadOS operating system for iPad tablets", "updated_at": "2025-12-22" },
+    { "id": "android-tablet", "name": "Android Tablet", "description": "Google Android operating system for tablets", "updated_at": "2025-12-22" },
+    { "id": "flathub", "name": "Flathub", "description": "Flatpak application distribution for Linux", "updated_at": "2025-12-22" },
+    { "id": "chrome", "name": "Google Chrome", "description": "Chrome browser extension or Chrome OS application", "updated_at": "2025-12-22" }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Software Assessments",
+    "description": "Schema for software risk and compliance assessments",
+    "type": "object",
+    "properties": {
+        "assessments": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "product_id": {
+                        "type": "string",
+                        "description": "Reference to product ID"
+                    },
+                    "framework": {
+                        "type": "string",
+                        "description": "Assessment framework identifier (e.g., ndsi, eu_csf, iso27001)"
+                    },
+                    "version": {
+                        "type": "string",
+                        "description": "Version of the framework used"
+                    },
+                    "date": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "Date of assessment (YYYY-MM-DD)"
+                    },
+                    "score": {
+                        "type": "number",
+                        "minimum": 0,
+                        "description": "Calculated weighted average score (scale defined by framework)"
+                    },
+                    "risk_level": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Risk level as integer (scale and labels defined by framework)"
+                    },
+                    "scores": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "object",
+                            "properties": {
+                                "score": {
+                                    "type": "integer",
+                                    "minimum": 0,
+                                    "description": "Dimension score (scale defined by framework)"
+                                },
+                                "rationale": {
+                                    "type": "string",
+                                    "description": "Brief explanation of the score"
+                                }
+                            },
+                            "required": ["score"]
+                        },
+                        "description": "Individual scores for each dimension in the framework"
+                    },
+                    "key_concerns": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "description": "Main sovereignty concerns identified"
+                    },
+                    "mitigations": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "title": {
+                                    "type": "string",
+                                    "description": "Short title for the mitigation"
+                                },
+                                "description": {
+                                    "type": "string",
+                                    "description": "What this mitigation involves"
+                                },
+                                "effort": {
+                                    "type": "string",
+                                    "enum": ["low", "medium", "high"],
+                                    "description": "Implementation effort required"
+                                },
+                                "impact": {
+                                    "type": "string",
+                                    "enum": ["low", "medium", "high"],
+                                    "description": "Impact on sovereignty risk"
+                                },
+                                "requires_license": {
+                                    "type": "string",
+                                    "description": "License tier required (if any)"
+                                },
+                                "url": {
+                                    "type": "string",
+                                    "format": "uri",
+                                    "description": "Link to documentation"
+                                }
+                            },
+                            "required": ["title", "description"]
+                        },
+                        "description": "Possible actions to reduce sovereignty risk"
+                    },
+                    "sources": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "format": "uri"
+                        },
+                        "description": "URLs used as sources for this assessment"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "Date when this assessment was last updated (YYYY-MM-DD)"
+                    }
+                },
+                "required": ["product_id", "framework", "version", "date", "score", "risk_level", "updated_at"]
+            }
+        }
+    },
+    "required": ["assessments"]
+}

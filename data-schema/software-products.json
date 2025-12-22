@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "id": "ms-teams",
+      "name": "Microsoft Teams",
+      "description": "Collaboration platform with chat, video and file sharing, part of Microsoft 365",
+      "vendor_id": "microsoft",
+      "taxonomies": {
+        "use_areas": ["communication", "collaboration"]
+      },
+      "open_source": false,
+      "self_hostable": false,
+      "data_portability": "partial",
+      "updated_at": "2025-12-22"
+    }
+  ]
+}

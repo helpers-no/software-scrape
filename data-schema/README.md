@@ -1,0 +1,134 @@
+# Data Schema
+
+JSON Schema definitions and sample data for the software catalog. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
+
+## Structure
+
+```
+data-schema/
+├── schema/                              # JSON Schema definitions
+│   ├── software-products.schema.json    # Product definitions
+│   ├── software-vendors.schema.json     # Vendor registry
+│   ├── software-assessments.schema.json # Risk/sovereignty assessments
+│   ├── software-taxonomy.schema.json    # Category taxonomies
+│   └── framework.schema.json            # Assessment frameworks (EU-CSF, NDSI)
+│
+├── software-products.json               # Sample product data
+├── software-vendors.json                # Vendor data
+├── software-assessments.json            # Assessment data
+├── software-taxonomy-business.json      # Business use categories
+├── software-taxonomy-technical.json     # Technical categories
+├── software-taxonomy-platforms.json     # Platform/OS categories
+│
+├── validate.js                          # Validation script
+├── package.json                         # Dependencies
+└── README.md                            # This file
+```
+
+## Validation
+
+Before pushing data to the website, validate all data files against their schemas:
+
+```bash
+cd data-schema
+yarn install        # First time only
+npm run validate
+```
+
+Expected output:
+```
+Validating data files against schemas...
+
+✓ software-products.json
+✓ software-vendors.json
+✓ software-assessments.json
+✓ software-taxonomy-business.json
+✓ software-taxonomy-technical.json
+✓ software-taxonomy-platforms.json
+
+──────────────────────────────────────────────────
+Results: 6 passed, 0 failed
+
+All validations passed!
+```
+
+The script exits with code 1 on failure, making it suitable for CI/CD pipelines.
+
+## Schema Overview
+
+### Products (`software-products.schema.json`)
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `id` | Yes | Unique identifier (kebab-case) |
+| `name` | Yes | Product name |
+| `description` | Yes | Short description |
+| `vendor_id` | Yes | Reference to vendor |
+| `open_source` | Yes | Boolean |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| `url` | No | Official product website |
+| `repository` | Required if open_source=true | Repository info (url, stars, etc.) |
+| `taxonomies` | No | Category assignments |
+| `self_hostable` | No | Can be self-hosted |
+| `data_portability` | No | none/partial/full |
+
+### Vendors (`software-vendors.schema.json`)
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `id` | Yes | Unique identifier |
+| `name` | Yes | Company name |
+| `country` | Yes | ISO country code |
+| `country_name` | Yes | Full country name |
+| `website` | Yes | Company website URL |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| `description` | No | Company description |
+
+### Assessments (`software-assessments.schema.json`)
+
+Flat list structure supporting multiple assessments per product and multiple frameworks.
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `product_id` | Yes | Reference to product |
+| `framework` | Yes | Framework ID (e.g., "ndsi", "eu-csf") |
+| `version` | Yes | Framework version used |
+| `date` | Yes | Assessment date |
+| `score` | Yes | Calculated weighted score |
+| `risk_level` | Yes | Integer risk level |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| `scores` | No | Individual dimension scores with rationales |
+| `key_concerns` | No | Main sovereignty concerns |
+| `mitigations` | No | Possible risk reduction actions |
+| `sources` | No | Source URLs for assessment |
+
+### Taxonomy (`software-taxonomy.schema.json`)
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `id` | Yes | Unique identifier (kebab-case) |
+| `name` | Yes | Display name |
+| `description` | Yes | Category description |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| `icon` | No | Icon identifier |
+
+### Framework (`framework.schema.json`)
+
+Defines assessment frameworks with scoring scales, risk levels, and weighted dimensions.
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `id` | Yes | Framework identifier |
+| `name` | Yes | Full name |
+| `version` | Yes | Version (e.g., "1.0", "1.2.1") |
+| `description` | Yes | Framework purpose |
+| `source` | Yes | Creating organization |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| `scoring` | Yes | Score scale and labels |
+| `levels` | Yes | Risk level definitions |
+| `dimensions` | Yes | Scored dimensions with weights |
+
+## Dependencies
+
+- [ajv](https://ajv.js.org/) - JSON Schema validator
+- [ajv-formats](https://github.com/ajv-validator/ajv-formats) - Format validation (date, uri, etc.)

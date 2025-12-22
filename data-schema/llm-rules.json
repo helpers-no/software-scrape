@@ -1,0 +1,22 @@
+{
+  "protected_paths": [
+    "sovereignsky-site-data/**"
+  ],
+  "actions_requiring_confirmation": [
+    "delete",
+    "move",
+    "rename",
+    "modify"
+  ],
+  "confirmation_phrase": "I AUTHORIZE MODIFY sovereignsky-site-data <reason>",
+  "preconditions": [
+    "create_todo_entry",
+    "create_backup_if_outside_workspace",
+    "write_log_entry"
+  ],
+  "backup_folder": "data-schema/backup/",
+  "log_file": "data-schema/llm-action-log.md",
+  "on_violation": "abort_and_notify",
+  "max_auto_edit_files": 3,
+  "max_auto_edit_lines": 200
+}

@@ -1,0 +1,120 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Software Products",
+    "description": "Schema for software product definitions",
+    "type": "object",
+    "properties": {
+        "products": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "description": "Unique identifier (kebab-case)"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Product name"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Short product description"
+                    },
+                    "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "description": "Official product website URL (if available)"
+                    },
+                    "repository": {
+                        "type": "object",
+                        "properties": {
+                            "url": {
+                                "type": "string",
+                                "format": "uri",
+                                "description": "Repository web URL"
+                            },
+                            "stars": {
+                                "type": "integer",
+                                "minimum": 0
+                            },
+                            "created_at": {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            "updated_at": {
+                                "type": "string",
+                                "format": "date-time"
+                            },
+                            "last_checked": {
+                                "type": "string",
+                                "format": "date-time",
+                                "description": "Timestamp of last data check"
+                            }
+                        },
+                        "required": ["url"]
+                    },
+                    "vendor_id": {
+                        "type": "string",
+                        "description": "Reference to vendor ID"
+                    },
+                    "taxonomies": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "description": "Taxonomy category assignments (any taxonomy type can be added)"
+                    },
+                    "open_source": {
+                        "type": "boolean",
+                        "description": "Whether the product is open source"
+                    },
+                    "data_portability": {
+                        "type": "string",
+                        "enum": [
+                            "none",
+                            "partial",
+                            "full"
+                        ],
+                        "description": "Level of data portability supported"
+                    },
+                    "self_hostable": {
+                        "type": "boolean",
+                        "description": "Whether the product can be self-hosted by the customer"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "Date when this product record was last updated (YYYY-MM-DD)"
+                    }
+                },
+                "required": [
+                    "id",
+                    "name",
+                    "description",
+                    "vendor_id",
+                    "open_source",
+                    "updated_at"
+                ],
+                "if": {
+                    "properties": {
+                        "open_source": {
+                            "const": true
+                        }
+                    }
+                },
+                "then": {
+                    "required": [
+                        "repository"
+                    ]
+                }
+            }
+        }
+    },
+    "required": [
+        "products"
+    ]
+}

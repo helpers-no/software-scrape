@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "id": "communication",
+      "name": "Communication",
+      "icon": "message-circle",
+      "description": "Email, chat, video and other communication tools",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration & Documentation",
+      "icon": "files",
+      "description": "Wiki, file sharing and collaboration tools",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "project",
+      "name": "Project Management",
+      "icon": "kanban",
+      "description": "Task and project management tools",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "office",
+      "name": "Office Suite",
+      "icon": "file-text",
+      "description": "Word processing, spreadsheets, presentations",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Accounting",
+      "icon": "calculator",
+      "description": "Invoicing, accounting, payroll",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "hr",
+      "name": "HR & People",
+      "icon": "users",
+      "description": "Employee data, absence, recruitment",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "sales",
+      "name": "Sales & CRM",
+      "icon": "handshake",
+      "description": "CRM and sales tools",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "dev",
+      "name": "Development & IT",
+      "icon": "code",
+      "description": "Code, deploy, monitoring",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "storage",
+      "name": "Storage & Security",
+      "icon": "shield",
+      "description": "Backup, access control, security",
+      "updated_at": "2025-12-22"
+    }
+  ]
+}

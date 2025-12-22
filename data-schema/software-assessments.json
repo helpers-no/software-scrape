@@ -1,0 +1,51 @@
+{
+  "assessments": [
+    {
+      "product_id": "ms-teams",
+      "framework": "ndsi",
+      "version": "1.0",
+      "date": "2025-12-01",
+      "score": 2.24,
+      "risk_level": 2,
+      "scores": {
+        "strategic": { "score": 3, "rationale": "US headquarters, publicly traded company with global dominance" },
+        "legal": { "score": 3, "rationale": "Subject to CLOUD Act. EU Data Boundary does not reduce legal exposure." },
+        "data": { "score": 2, "rationale": "Norway/EU data storage available. Customer Key possible." },
+        "operational": { "score": 2, "rationale": "Requires Microsoft infrastructure. No self-hosting." },
+        "supply_chain": { "score": 2, "rationale": "Dependent on Azure, complex supply chain" },
+        "technology": { "score": 3, "rationale": "Proprietary, strong lock-in to Microsoft 365" },
+        "security": { "score": 1, "rationale": "ISO 27001, SOC 2, strong security features" },
+        "environment": { "score": 1, "rationale": "Microsoft carbon-negative commitment" },
+        "national_security": { "score": 2, "rationale": "Widely used in Norwegian public sector, potential single point of failure" },
+        "local_presence": { "score": 1, "rationale": "Strong Norwegian partner network and local support" }
+      },
+      "key_concerns": [
+        "Subject to US CLOUD Act",
+        "Strong vendor dependency",
+        "Tight integration with Microsoft 365 ecosystem"
+      ],
+      "mitigations": [
+        {
+          "title": "Enable EU Data Boundary",
+          "description": "Ensure data is stored and processed within EU/EEA",
+          "effort": "low",
+          "impact": "medium",
+          "url": "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn"
+        },
+        {
+          "title": "Implement Customer Key",
+          "description": "Use your own encryption keys via Azure Key Vault",
+          "effort": "high",
+          "impact": "medium",
+          "requires_license": "Microsoft 365 E5",
+          "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
+        }
+      ],
+      "sources": [
+        "https://www.microsoft.com/en-us/trust-center",
+        "https://learn.microsoft.com/en-us/compliance/"
+      ],
+      "updated_at": "2025-12-22"
+    }
+  ]
+}

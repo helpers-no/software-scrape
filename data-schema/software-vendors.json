@@ -1,0 +1,260 @@
+{
+  "vendors": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft Corporation",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://microsoft.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://salesforce.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian Corporation",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://atlassian.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://gitlab.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "pexip",
+      "name": "Pexip Holding ASA",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://pexip.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "whereby",
+      "name": "Whereby AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://whereby.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "superoffice",
+      "name": "SuperOffice AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://superoffice.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "tripletex",
+      "name": "Tripletex AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://tripletex.no",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "element",
+      "name": "Element (New Vector Ltd)",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "website": "https://element.io",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "visma",
+      "name": "Visma AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://visma.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "poweroffice",
+      "name": "PowerOffice AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://poweroffice.no",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "simployer",
+      "name": "Simployer AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://simployer.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "zalaris",
+      "name": "Zalaris ASA",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://zalaris.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "google",
+      "name": "Google LLC (Alphabet Inc.)",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://google.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon Web Services, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://aws.amazon.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom Video Communications, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://zoom.us",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "sap",
+      "name": "SAP SE",
+      "country": "DE",
+      "country_name": "Germany",
+      "website": "https://sap.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "workday",
+      "name": "Workday, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://workday.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "jotta",
+      "name": "Jotta AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://jottacloud.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud GmbH",
+      "country": "DE",
+      "country_name": "Germany",
+      "website": "https://nextcloud.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "collabora",
+      "name": "Collabora Productivity Ltd",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "website": "https://collaboraoffice.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://dropbox.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "okta",
+      "name": "Okta, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://okta.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "servicenow",
+      "name": "ServiceNow, Inc.",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://servicenow.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "signicat",
+      "name": "Signicat AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://signicat.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "unit4",
+      "name": "Unit4 N.V.",
+      "country": "NL",
+      "country_name": "Netherlands",
+      "website": "https://unit4.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "citrix",
+      "name": "Cloud Software Group (Citrix)",
+      "country": "US",
+      "country_name": "USA",
+      "website": "https://citrix.com",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "sikri",
+      "name": "SIKRI AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://sikri.no",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "gecko",
+      "name": "Gecko Informasjonssystemer AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://gecko.no",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "dhis2",
+      "name": "HISP Centre (University of Oslo)",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://dhis2.org",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "vipps",
+      "name": "Vipps MobilePay AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://vipps.no",
+      "updated_at": "2025-12-22"
+    },
+    {
+      "id": "bankid",
+      "name": "BankID BankAxept AS",
+      "country": "NO",
+      "country_name": "Norway",
+      "website": "https://bankid.no",
+      "updated_at": "2025-12-22"
+    }
+  ]
+}
