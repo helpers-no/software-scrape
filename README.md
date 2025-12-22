@@ -40,6 +40,10 @@ software-scrape/
 
 Contributions are welcome! Please feel free to submit issues and pull requests.
 
-## License
+## todo
+I think that there are many sources of catalogs that we can scrape. And each catalog will require dedicated script for scraping. But there are also common code that can be used by the various scrapers.
+schema for the data we collect ( categories, sw, etc) must be defined.
+I’m not sure if the data we collect should be stored as json files or if we must use a SQLite .
+Suggest a structure for the repo
 
-*To be determined*
+
