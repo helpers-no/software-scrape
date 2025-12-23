@@ -1,0 +1,7 @@
+{
+  "_comment": "Maps euro-stack category slugs to our taxonomy IDs",
+  "backend-as-a-service-baas": "baas",
+  "content-delivery-network": "cdn",
+  "platform-as-a-service-paas": "paas",
+  "other": "other"
+}
