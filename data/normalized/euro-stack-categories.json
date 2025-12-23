@@ -1,0 +1,662 @@
+[
+  {
+    "id": "software-development-tool",
+    "name": "Software Development Tool",
+    "description": "Applications and systems for building and maintaining software.",
+    "solutionCount": 112,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/software-development-tool",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "description": "Varied software and hardware for specific purposes.",
+    "solutionCount": 57,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/other",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "devops",
+    "name": "DevOps",
+    "description": "Tools and technologies for automating software development and IT operations.",
+    "solutionCount": 56,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/devops",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "network-management",
+    "name": "Network Management",
+    "description": "Tools and technologies for monitoring, configuring, and troubleshooting network infrastructure.",
+    "solutionCount": 54,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/network-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "collaboration",
+    "name": "Collaboration",
+    "description": "Software and hardware for team communication and information sharing.",
+    "solutionCount": 47,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/collaboration",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "monitoring",
+    "name": "Monitoring",
+    "description": "Real-time tracking of system health, performance, and availability.",
+    "solutionCount": 45,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/monitoring",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "project-management",
+    "name": "Project Management",
+    "description": "Software and tools for planning and organizing projects.",
+    "solutionCount": 42,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/project-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "content-management-system",
+    "name": "Content Management System",
+    "description": "Software for creating, managing, and publishing digital content.",
+    "solutionCount": 41,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/content-management-system",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "infrastructure-as-a-service-iaas",
+    "name": "Infrastructure as a Service (IaaS)",
+    "description": "Virtualized computing resources available on demand.",
+    "solutionCount": 37,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/infrastructure-as-a-service-iaas",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "email-server",
+    "name": "Email Server",
+    "description": "Software or hardware for managing and delivering emails.",
+    "solutionCount": 34,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/email-server",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "web-analytics",
+    "name": "Web Analytics",
+    "description": "Digital tools for website traffic analysis and user behavior tracking.",
+    "solutionCount": 33,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/web-analytics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "identity-and-access-management",
+    "name": "Identity and Access Management",
+    "description": "Secure access control and user management for computer systems.",
+    "solutionCount": 29,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/identity-and-access-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "network-security",
+    "name": "Network Security",
+    "description": "Protecting digital assets and maintaining online privacy.",
+    "solutionCount": 25,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/network-security",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "description": "Protective software and hardware for digital assets.",
+    "solutionCount": 25,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/security",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "data-management-platform",
+    "name": "Data Management Platform",
+    "description": "Software and hardware for efficient data storage, processing, and analysis.",
+    "solutionCount": 24,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/data-management-platform",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "customer-relationship-management",
+    "name": "Customer Relationship Management",
+    "description": "Software for managing and analyzing customer interactions and data.",
+    "solutionCount": 24,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/customer-relationship-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "business-application",
+    "name": "Business Application",
+    "description": "Software and hardware for improved business operations and management.",
+    "solutionCount": 22,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/business-application",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "video-conferencing",
+    "name": "Video Conferencing",
+    "description": "Software and hardware for remote face-to-face communication.",
+    "solutionCount": 21,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/video-conferencing",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "database",
+    "name": "Database",
+    "description": "Organized, persistent storage and retrieval of structured data, powering applications.",
+    "solutionCount": 20,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/database",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "description": "Software and hardware enabling interconnected systems to communicate.",
+    "solutionCount": 19,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/networking",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "messaging",
+    "name": "Messaging",
+    "description": "Software enabling real-time communication and data exchange.",
+    "solutionCount": 18,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/messaging",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cloud-storage",
+    "name": "Cloud Storage",
+    "description": "Online data storage for accessibility and collaboration",
+    "solutionCount": 17,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/cloud-storage",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "database-management",
+    "name": "Database Management",
+    "description": "Tools for advanced administration, monitoring, and maintenance of DBMSs.",
+    "solutionCount": 16,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/database-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "container-management",
+    "name": "Container Management",
+    "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
+    "solutionCount": 16,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/container-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "remote-device-management",
+    "name": "Remote Device Management",
+    "description": "Software and hardware for managing and monitoring remote computers and devices",
+    "solutionCount": 16,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/remote-device-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "marketing-automation",
+    "name": "Marketing Automation",
+    "description": "Software and tools that automate repetitive marketing tasks to increase efficiency and effectiveness.",
+    "solutionCount": 16,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/marketing-automation",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "paas",
+    "name": "Platform as a Service (PaaS)",
+    "description": "Cloud-based environment for application development and deployment.",
+    "solutionCount": 16,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/platform-as-a-service-paas",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "document-management",
+    "name": "Document Management",
+    "description": "Software and hardware for managing digital documents.",
+    "solutionCount": 14,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/document-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "e-commerce",
+    "name": "E-commerce",
+    "description": "Software for online buying and selling of goods and services.",
+    "solutionCount": 14,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/e-commerce",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "business-intelligence",
+    "name": "Business Intelligence",
+    "description": "Software and hardware for insightful data analysis and reporting",
+    "solutionCount": 13,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/business-intelligence",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cdn",
+    "name": "Content Delivery Network",
+    "description": "A globally distributed network for fast content delivery.",
+    "solutionCount": 12,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/content-delivery-network",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "data-analytics",
+    "name": "Data Analytics",
+    "description": "Software and hardware for extracting meaningful insights from data.",
+    "solutionCount": 12,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/data-analytics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "time-tracking",
+    "name": "Time Tracking",
+    "description": "Software or hardware for monitoring time spent on tasks and projects.",
+    "solutionCount": 11,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/time-tracking",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "file-sharing",
+    "name": "File Sharing",
+    "description": "Software and hardware for exchanging digital files.",
+    "solutionCount": 9,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/file-sharing",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "server-control-panel",
+    "name": "Server Control Panel",
+    "description": "Software for simplifying and centralizing server administration.",
+    "solutionCount": 9,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/server-control-panel",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "e-signature",
+    "name": "E-Signature",
+    "description": "Software for creating and verifying legally-binding digital signatures.",
+    "solutionCount": 9,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/e-signature",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "low-code-platform",
+    "name": "Low-code Platform",
+    "description": "Visual development tools for rapid application creation.",
+    "solutionCount": 9,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/low-code-platform",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "accounting-and-erp",
+    "name": "Accounting and ERP",
+    "description": "Software and hardware for automating business processes and financial record-keeping.",
+    "solutionCount": 9,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/accounting-and-erp",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "workflow-automation",
+    "name": "Workflow Automation",
+    "description": "Software and systems for automating tasks and improving efficiency.",
+    "solutionCount": 8,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/workflow-automation",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "api-gateway",
+    "name": "API Gateway",
+    "description": "Centralized management and routing for client-backend interactions.",
+    "solutionCount": 7,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/api-gateway",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "backup",
+    "name": "Backup",
+    "description": "Data protection and recovery solutions for computers.",
+    "solutionCount": 7,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/backup",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "baas",
+    "name": "Backend as a Service (BaaS)",
+    "description": "Cloud-based infrastructure for simplified application development.",
+    "solutionCount": 6,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/backend-as-a-service-baas",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "file-management",
+    "name": "File Management",
+    "description": "Software for efficient digital file organization and manipulation",
+    "solutionCount": 6,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/file-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "network-testing",
+    "name": "Network Testing",
+    "description": "Software and hardware for assessing network performance and connectivity.",
+    "solutionCount": 6,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/network-testing",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "automation",
+    "name": "Automation",
+    "description": "Software and hardware for automating tasks and processes.",
+    "solutionCount": 6,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/automation",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "social-networking",
+    "name": "Social Networking",
+    "description": "Online spaces for connection, interaction, and community building.",
+    "solutionCount": 6,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/social-networking",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "media-server",
+    "name": "Media Server",
+    "description": "Software for managing and streaming personal media collections.",
+    "solutionCount": 5,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/media-server",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "wiki-software",
+    "name": "Wiki Software",
+    "description": "Software for collaborative, hyperlinked text editing and knowledge management.",
+    "solutionCount": 5,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/wiki-software",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "knowledge-management",
+    "name": "Knowledge Management",
+    "description": "Software and systems for creating, organizing, and sharing information and knowledge.",
+    "solutionCount": 5,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/knowledge-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "description": "Software and tools for managing money and investments.",
+    "solutionCount": 5,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/finance",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "network-monitoring",
+    "name": "Network Monitoring",
+    "description": "Software and hardware for observing and measuring network performance and reliability.",
+    "solutionCount": 4,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/network-monitoring",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "url-shortening",
+    "name": "URL Shortening",
+    "description": "Tools to create shortened and customized URLs for easier sharing.",
+    "solutionCount": 4,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/url-shortening",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cloud-database",
+    "name": "Cloud Database",
+    "description": "Remotely accessible data storage and management system using cloud infrastructure.",
+    "solutionCount": 4,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/cloud-database",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "media-management",
+    "name": "Media Management",
+    "description": "Software and hardware for managing and accessing digital media libraries.",
+    "solutionCount": 3,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/media-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "static-site-generator",
+    "name": "Static Site Generator",
+    "description": "Software that creates websites from templates and data.",
+    "solutionCount": 3,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/static-site-generator",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "edge-computing",
+    "name": "Edge Computing",
+    "description": "Software and hardware systems enabling local data processing.",
+    "solutionCount": 2,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/edge-computing",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "social-media-management",
+    "name": "Social Media Management",
+    "description": "Software and services for efficient social media content creation and scheduling.",
+    "solutionCount": 2,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/social-media-management",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "object-storage",
+    "name": "Object Storage",
+    "description": "Scalable storage for unstructured data using objects with metadata.",
+    "solutionCount": 2,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/object-storage",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "office-suite",
+    "name": "Office Suite",
+    "description": "Software suite for creating and editing documents, spreadsheets, and presentations.",
+    "solutionCount": 2,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/office-suite",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "live-video-streaming",
+    "name": "Live Video Streaming",
+    "description": "Real-time video broadcasting over the internet.",
+    "solutionCount": 2,
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/categories/live-video-streaming",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  }
+]

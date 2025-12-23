@@ -1,0 +1,3755 @@
+[
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "solutions": [
+      "agora",
+      "agorakit",
+      "bluemind",
+      "collabora-office",
+      "collabora-online",
+      "combell-email",
+      "cryptpad",
+      "docmost",
+      "documize",
+      "dovecot",
+      "exo-digital-workplace",
+      "exo-platform",
+      "fruux",
+      "hostpoint-e-mail",
+      "humhub",
+      "hymnoscribe",
+      "infomaniak-kmail",
+      "ip-brick",
+      "jamespot",
+      "kopano-groupware",
+      "libreoffice-collabora-online",
+      "libreoffice",
+      "logicaldoc-community",
+      "maarch-courrier",
+      "mailcow",
+      "migadu",
+      "netframe",
+      "nextcloud-hub",
+      "nuclino",
+      "omnipcx-enterprise-communication-server",
+      "onlyoffice",
+      "open-xchange",
+      "outline",
+      "owncloud-infinite-scale",
+      "ox-app-suite",
+      "ox-cloud",
+      "ox-dovecot-pro",
+      "postfix-admin",
+      "postfix",
+      "raidboxes-emails",
+      "scenarichain-server",
+      "seeweb-mail",
+      "sogo-open-source",
+      "sogo",
+      "sogomail",
+      "stackfield",
+      "stackspin",
+      "stalwart-mail-server",
+      "tracim",
+      "univention-corporate-server",
+      "w-sweet",
+      "whaller",
+      "z-push",
+      "zimbra-core"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-workspace",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "solutions": [
+      "additional-alerts",
+      "appsignal",
+      "argos",
+      "beszel",
+      "cadvisor",
+      "centreon",
+      "checkmk",
+      "dashdot",
+      "elasticsearch",
+      "facette",
+      "glances",
+      "glitchtip",
+      "grafana",
+      "graylog",
+      "hyperdx",
+      "hyperping",
+      "icinga",
+      "javamelody",
+      "librenms",
+      "logdy",
+      "logstash",
+      "loki",
+      "monibot",
+      "monitorix",
+      "nagios",
+      "netdata",
+      "node-exporter",
+      "oh-dear",
+      "omnivista",
+      "oneuptime",
+      "phare-uptime",
+      "php-server-monitor",
+      "phpsysinfo",
+      "pingping",
+      "prometheus",
+      "promotheus",
+      "quickwit",
+      "scrutiny",
+      "semonto",
+      "shinken-monitoring",
+      "signoz",
+      "smokeping",
+      "snclient",
+      "syslog-ng",
+      "testomato",
+      "updown-io",
+      "uptimia",
+      "vector",
+      "victoriametrics",
+      "zabbix"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/datadog",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "solutions": [
+      "abilian-sbe",
+      "agora",
+      "alfaview",
+      "apprise",
+      "calendar-online",
+      "citadel-team",
+      "clickmeeting",
+      "conferencing",
+      "digital-samba",
+      "element-call",
+      "exo-digital-workplace",
+      "fleep",
+      "galene",
+      "ginlo-business",
+      "hostpoint-meet",
+      "humhub",
+      "infomaniak-kchat",
+      "jamespot",
+      "jangouts",
+      "matterbridge",
+      "mattermost",
+      "mostlymatter",
+      "netframe",
+      "nextcloud-social",
+      "nuclino",
+      "omnipcx-enterprise-communication-server",
+      "opentalk",
+      "opentouch-enterprise-cloud",
+      "opentouch-message-center",
+      "private-discuss",
+      "prose",
+      "rainbow-business-communication",
+      "rainbow-office",
+      "relatedchat",
+      "rocket-chat",
+      "rocketchat",
+      "screego",
+      "sip-thor",
+      "spreed",
+      "stackfield",
+      "sylk-suite",
+      "threema-work",
+      "threemaeducation",
+      "threemaonprem",
+      "tracim",
+      "w-sweet",
+      "whaller",
+      "whereby",
+      "wire",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-teams",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "solutions": [
+      "aruba-cloud",
+      "big-data-hub-bdh",
+      "cleura",
+      "clouding-io",
+      "cloudist",
+      "cloudscale",
+      "combell-cloud",
+      "contabo",
+      "data-hub",
+      "elastisys",
+      "exoscale",
+      "fuga-cloud",
+      "gridscale",
+      "hetzner",
+      "hidora",
+      "hostinger-vps",
+      "infomaniak-public-cloud",
+      "ionos",
+      "open-telekom-cloud",
+      "opennebula-community-edition",
+      "opennebula",
+      "openstack",
+      "openvz",
+      "outscale-compute-vm",
+      "outscale-virtual-private-cloud",
+      "ovhcloud",
+      "rapid-space-vps",
+      "safespring",
+      "scaleway-bare-metal",
+      "scaleway-instances",
+      "scaleway",
+      "seeweb",
+      "stackit",
+      "symbiosis",
+      "threefold-tech",
+      "tilaa",
+      "timmehosting",
+      "upcloud",
+      "v-ps",
+      "virtua-cloud",
+      "virtuozzo-hybrid-infrastructure-iaas",
+      "virtuozzo-onapp",
+      "vpsbg"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-azure",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amazon-web-services-aws",
+    "name": "Amazon Web Services (AWS)",
+    "solutions": [
+      "aruba-cloud",
+      "big-data-hub-bdh",
+      "cleura",
+      "clouding-io",
+      "cloudscale",
+      "combell-cloud",
+      "contabo",
+      "data-hub",
+      "elastisys",
+      "exoscale",
+      "fuga-cloud",
+      "gridscale",
+      "hetzner",
+      "hostinger-vps",
+      "infomaniak-public-cloud",
+      "ionos",
+      "open-telekom-cloud",
+      "opennebula",
+      "openstack",
+      "outscale-compute-vm",
+      "outscale-virtual-private-cloud",
+      "ovhcloud",
+      "rapid-space-vps",
+      "safespring",
+      "scaleway-instances",
+      "scaleway",
+      "seeweb",
+      "stackit",
+      "threefold-tech",
+      "tilaa",
+      "upcloud",
+      "v-ps",
+      "virtua-cloud",
+      "virtuozzo-hybrid-infrastructure-iaas",
+      "virtuozzo-onapp",
+      "vpsbg"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amazon-web-services-aws",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-platform-gcp",
+    "name": "Google Cloud Platform (GCP)",
+    "solutions": [
+      "aruba-cloud",
+      "big-data-hub-bdh",
+      "cleura",
+      "clouding-io",
+      "cloudscale",
+      "combell-cloud",
+      "contabo",
+      "data-hub",
+      "elastisys",
+      "exoscale",
+      "fuga-cloud",
+      "gridscale",
+      "hetzner",
+      "hostinger-vps",
+      "infomaniak-public-cloud",
+      "ionos",
+      "open-telekom-cloud",
+      "opennebula",
+      "openstack",
+      "outscale-compute-vm",
+      "outscale-virtual-private-cloud",
+      "ovhcloud",
+      "rapid-space-vps",
+      "scaleway-instances",
+      "scaleway",
+      "seeweb",
+      "stackit",
+      "threefold-tech",
+      "tilaa",
+      "upcloud",
+      "v-ps",
+      "virtua-cloud",
+      "virtuozzo-hybrid-infrastructure-iaas",
+      "virtuozzo-onapp",
+      "vpsbg"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-platform-gcp",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "solutions": [
+      "abilian-sbe",
+      "agora",
+      "agorakit",
+      "apprise",
+      "citadel-team",
+      "conduit",
+      "exo-digital-workplace",
+      "fleep",
+      "ginlo-business",
+      "humhub",
+      "infomaniak-kchat",
+      "ip-brick",
+      "jamespot",
+      "matterbridge",
+      "mattermost",
+      "mostlymatter",
+      "netframe",
+      "nextcloud-social",
+      "nuclino",
+      "opentouch-message-center",
+      "prose",
+      "rainbow-business-communication",
+      "rainbow-office",
+      "relatedchat",
+      "rocketchat",
+      "stackfield",
+      "stackspin",
+      "threema-work",
+      "threemaeducation",
+      "threemaonprem",
+      "tracim",
+      "w-sweet",
+      "whaller",
+      "wire",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/slack",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "solutions": [
+      "agorakit",
+      "bluemind",
+      "collabora-office",
+      "collabora-online",
+      "combell-email",
+      "cryptpad",
+      "documize",
+      "dovecot",
+      "fruux",
+      "hostpoint-e-mail",
+      "infomaniak-kmail",
+      "ip-brick",
+      "libreoffice-collabora-online",
+      "libreoffice",
+      "maarch-courrier",
+      "mailcow",
+      "migadu",
+      "nextcloud-hub",
+      "onlyoffice",
+      "outline",
+      "owncloud-infinite-scale",
+      "ox-cloud",
+      "ox-dovecot-pro",
+      "postfix-admin",
+      "postfix",
+      "raidboxes-emails",
+      "scenarichain-server",
+      "seeweb-mail",
+      "sogo-open-source",
+      "sogo",
+      "stackspin",
+      "stalwart-mail-server",
+      "zimbra-core"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-365",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "okta",
+    "name": "Okta",
+    "solutions": [
+      "authelia",
+      "authentik",
+      "authman",
+      "bare-id",
+      "casdoor",
+      "cidaas",
+      "cloud-iam",
+      "dex",
+      "fusiondirectory-orchestrator",
+      "fusiondirectory",
+      "janssen",
+      "keycloak",
+      "ldap-synchronization-connector-project",
+      "lemonldap-ng",
+      "login-master",
+      "logto",
+      "lsc-project",
+      "ocm-organizational-credential-manager",
+      "openotp-security-suite",
+      "phpldapadmin",
+      "pocket-id",
+      "quasr",
+      "teleport",
+      "uniqkey",
+      "univention-corporate-server",
+      "vereign-seal",
+      "w-idaas",
+      "wallix-trustelem-idaas",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/okta",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-analytics",
+    "name": "Google Analytics",
+    "solutions": [
+      "alceris",
+      "analyzati",
+      "digistats",
+      "friendly-analytics",
+      "fusedeck",
+      "insights",
+      "jentis",
+      "matomo",
+      "nilly",
+      "offen",
+      "pirsch",
+      "piwik-pro",
+      "plausible",
+      "poeticmetric",
+      "posthog",
+      "prisme-analytics",
+      "publytics",
+      "seal-metrics",
+      "shynet",
+      "simple-analytics",
+      "sitesights",
+      "statcounter",
+      "stormly",
+      "swetrix",
+      "tianji",
+      "tirreno",
+      "vantevo",
+      "visitor-analytics",
+      "wide-angle-analytics"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-analytics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "solutions": [
+      "alfaview",
+      "business-phones",
+      "citadel-team",
+      "clickmeeting",
+      "conferencing",
+      "digital-samba",
+      "element-call",
+      "galene",
+      "ginlo-business",
+      "hostpoint-meet",
+      "ip-brick",
+      "jangouts",
+      "livestorm",
+      "omnipcx-enterprise-communication-server",
+      "opentalk",
+      "private-discuss",
+      "rainbow-business-communication",
+      "rainbow-office",
+      "screego",
+      "sip-thor",
+      "spreed",
+      "sylk-suite",
+      "w-sweet",
+      "whereby",
+      "wire"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zoom",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0",
+    "solutions": [
+      "authelia",
+      "authentik",
+      "authman",
+      "bare-id",
+      "casdoor",
+      "cidaas",
+      "cloud-iam",
+      "dex",
+      "janssen",
+      "keycloak",
+      "lemonldap-ng",
+      "login-master",
+      "logto",
+      "ocm-organizational-credential-manager",
+      "pocket-id",
+      "quasr",
+      "supertokens-core",
+      "teleport",
+      "uniqkey",
+      "vereign-seal",
+      "w-idaas",
+      "wallix-trustelem-idaas",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/auth0",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "solutions": [
+      "alphavps",
+      "clouding-io",
+      "combell-cloud",
+      "contabo",
+      "exoscale",
+      "gridscale",
+      "hetzner",
+      "hidora",
+      "hostinger-vps",
+      "ionos",
+      "leaseweb-vps",
+      "ovhcloud",
+      "rapid-space-vps",
+      "scaleway-bare-metal",
+      "scaleway-instances",
+      "seeweb",
+      "symbiosis",
+      "tilaa",
+      "upcloud",
+      "v-ps",
+      "virtua-cloud",
+      "virtuozzo-onapp",
+      "vpsbg"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/digitalocean",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "solutions": [
+      "acumbamail",
+      "aivie",
+      "brevo",
+      "carts-guru",
+      "clever-elements",
+      "emaillabs",
+      "encharge",
+      "friendly-automate",
+      "getresponse",
+      "keila",
+      "listmonk",
+      "mailbag",
+      "mailcoach",
+      "mailman3",
+      "mailup",
+      "mautic",
+      "omnisend",
+      "rapidmail",
+      "scaleway-tem",
+      "sympa",
+      "threema-broadcast",
+      "tipimail"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/mailchimp",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "mixpanel",
+    "name": "Mixpanel",
+    "solutions": [
+      "analyzati",
+      "digistats",
+      "friendly-analytics",
+      "fusedeck",
+      "insights",
+      "jentis",
+      "matomo",
+      "pirsch",
+      "plausible",
+      "posthog",
+      "seal-metrics",
+      "simple-analytics",
+      "sitesights",
+      "statcounter",
+      "stormly",
+      "telemetrydeck",
+      "tianji",
+      "tirreno",
+      "vantevo",
+      "visitor-analytics",
+      "wide-angle-analytics"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/mixpanel",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "surveymonkey",
+    "name": "SurveyMonkey",
+    "solutions": [
+      "aidaform",
+      "crowdtech",
+      "easyfeedback",
+      "edkimo",
+      "feedbase",
+      "formbricks",
+      "forms-app",
+      "framaforms",
+      "heyform",
+      "lamapoll",
+      "liberaforms",
+      "limesurvey",
+      "opnform",
+      "phpback",
+      "poll-for-all",
+      "questionstar",
+      "surveylegend",
+      "survio",
+      "survs",
+      "typeform",
+      "umfrageonline"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/surveymonkey",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "typeform",
+    "name": "Typeform",
+    "solutions": [
+      "aidaform",
+      "crowdtech",
+      "easyfeedback",
+      "edkimo",
+      "feedbase",
+      "formbricks",
+      "forms-app",
+      "framaforms",
+      "heyform",
+      "lamapoll",
+      "liberaforms",
+      "limesurvey",
+      "opnform",
+      "phpback",
+      "poll-for-all",
+      "questionstar",
+      "quizzes",
+      "surveylegend",
+      "survio",
+      "survs",
+      "umfrageonline"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/typeform",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "solutions": [
+      "abilian-crm",
+      "aivie",
+      "brevo",
+      "carts-guru",
+      "chatwoot",
+      "civicrm-on-drupal",
+      "crisp",
+      "dreamdata",
+      "encharge",
+      "espocrm",
+      "friendly-automate",
+      "getresponse",
+      "mautic",
+      "mixpost",
+      "postiz",
+      "sics-pc",
+      "sparklane",
+      "user-com",
+      "userlike",
+      "webmecanik-automation"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/hubspot",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "akamai",
+    "name": "Akamai",
+    "solutions": [
+      "blazingcdn",
+      "bunkerweb",
+      "bunny-cdn",
+      "bunny-stream",
+      "captchafox",
+      "crowdsec",
+      "friendly-captcha",
+      "jsdelivr",
+      "keycdn",
+      "leaseweb-cdn",
+      "link11-ddos-protection",
+      "myra-cdn",
+      "nea-cdn-delivery-products",
+      "ovhcloud-cdn",
+      "rapid-space-cdn",
+      "serverius-ddos-protection",
+      "squid",
+      "trustcaptcha",
+      "varnish"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/akamai",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "solutions": [
+      "anubis",
+      "blazingcdn",
+      "bunkerweb",
+      "bunny-cdn",
+      "bunny-stream",
+      "crowdsec",
+      "jsdelivr",
+      "keycdn",
+      "leaseweb-cdn",
+      "link11-ddos-protection",
+      "myra-cdn",
+      "nanelo",
+      "nginx",
+      "ovhcloud-cdn",
+      "rapid-space-cdn",
+      "restena",
+      "serverius-ddos-protection",
+      "squid",
+      "varnish"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cloudflare",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "adobe-analytics",
+    "name": "Adobe Analytics",
+    "solutions": [
+      "analyzati",
+      "digistats",
+      "dreamdata",
+      "friendly-analytics",
+      "fusedeck",
+      "insights",
+      "jentis",
+      "matomo",
+      "pirsch",
+      "piwik-pro",
+      "publytics",
+      "seal-metrics",
+      "simple-analytics",
+      "sitesights",
+      "statcounter",
+      "tirreno",
+      "vantevo",
+      "visitor-analytics",
+      "wide-angle-analytics"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/adobe-analytics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "solutions": [
+      "alfresco-content-app",
+      "archifiltre",
+      "bunny-storage",
+      "directory-lister",
+      "dumbdrop",
+      "exoscale-object-storage",
+      "logicaldoc-community",
+      "maarch-courrier",
+      "maarch-edissyum-master-mem-courrier",
+      "nextcloud-hub",
+      "onlyoffice",
+      "openkm",
+      "owncloud",
+      "plikshare",
+      "projectsend",
+      "pydio-cells",
+      "tresorit",
+      "truenas",
+      "turtl"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/dropbox",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "solutions": [
+      "agora",
+      "awork",
+      "bugzilla",
+      "clockodo",
+      "focalboard",
+      "ganttproject",
+      "mantis-bug-tracker",
+      "meistertask",
+      "openproject",
+      "paheko",
+      "plane",
+      "projeqtor",
+      "redmine",
+      "scrumblr",
+      "stackfield",
+      "taiga",
+      "timelineticket",
+      "timeular",
+      "zenkit-projects"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/asana",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "azure-active-directory",
+    "name": "Azure Active Directory",
+    "solutions": [
+      "authelia",
+      "authentik",
+      "authman",
+      "bare-id",
+      "casdoor",
+      "cloud-iam",
+      "dex",
+      "fusiondirectory-orchestrator",
+      "fusiondirectory",
+      "janssen",
+      "keycloak",
+      "lemonldap-ng",
+      "login-master",
+      "logto",
+      "phpldapadmin",
+      "w-idaas",
+      "wallix-trustelem-idaas",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/azure-active-directory",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "solutions": [
+      "alfaview",
+      "clickmeeting",
+      "conferencing",
+      "digital-samba",
+      "element-call",
+      "galene",
+      "ginlo-business",
+      "hostpoint-meet",
+      "jangouts",
+      "opentalk",
+      "private-discuss",
+      "rainbow-business-communication",
+      "rainbow-office",
+      "screego",
+      "sip-thor",
+      "spreed",
+      "sylk-suite",
+      "whereby"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-meet",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "splunk",
+    "name": "Splunk",
+    "solutions": [
+      "additional-alerts",
+      "appsignal",
+      "diskover",
+      "dozzle",
+      "elasticsearch",
+      "graylog",
+      "hyperdx",
+      "logdy",
+      "logstash",
+      "loki",
+      "nagios",
+      "opensearch",
+      "promotheus",
+      "quickwit",
+      "rsyslog",
+      "syslog-ng",
+      "vector",
+      "vulture-project"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/splunk",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "solutions": [
+      "awork",
+      "bugzilla",
+      "clockodo",
+      "mantis-bug-tracker",
+      "meistertask",
+      "openproject",
+      "peppermint",
+      "plane",
+      "projeqtor",
+      "redmine",
+      "scrumblr",
+      "taiga",
+      "testlink",
+      "timelineticket",
+      "toggl-track",
+      "tuleap",
+      "zenkit-projects"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/jira",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "trello",
+    "name": "Trello",
+    "solutions": [
+      "agora",
+      "awork",
+      "bugzilla",
+      "clockodo",
+      "focalboard",
+      "ganttproject",
+      "mantis-bug-tracker",
+      "meistertask",
+      "openproject",
+      "paheko",
+      "projeqtor",
+      "redmine",
+      "scrumblr",
+      "stackfield",
+      "taiga",
+      "timelineticket",
+      "zenkit-projects"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/trello",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "ping-identity",
+    "name": "Ping Identity",
+    "solutions": [
+      "authentik",
+      "bare-id",
+      "casdoor",
+      "cidaas",
+      "cloud-iam",
+      "dex",
+      "fusiondirectory-orchestrator",
+      "fusiondirectory",
+      "janssen",
+      "lemonldap-ng",
+      "login-master",
+      "lsc-project",
+      "ocm-organizational-credential-manager",
+      "openotp-security-suite",
+      "vereign-seal",
+      "wallix-trustelem-idaas"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/ping-identity",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-forms",
+    "name": "Google Forms",
+    "solutions": [
+      "aidaform",
+      "easyfeedback",
+      "forms-app",
+      "framaforms",
+      "heyform",
+      "lamapoll",
+      "liberaforms",
+      "limesurvey",
+      "opnform",
+      "poll-for-all",
+      "questionstar",
+      "quizzes",
+      "surveylegend",
+      "survio",
+      "survs",
+      "typeform"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-forms",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "solutions": [
+      "baserow",
+      "docmost",
+      "documize",
+      "dokuwiki",
+      "focalboard",
+      "moinmoin",
+      "nuclino",
+      "outline",
+      "paheko",
+      "scrumblr",
+      "stackspin",
+      "tiki",
+      "tracim",
+      "wiki-js",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/notion",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "monday-com",
+    "name": "Monday.com",
+    "solutions": [
+      "awork",
+      "clockodo",
+      "ganttproject",
+      "meistertask",
+      "openproject",
+      "projeqtor",
+      "redmine",
+      "scrumblr",
+      "taiga",
+      "timebuzzer",
+      "timelineticket",
+      "timeoff",
+      "timeular",
+      "toggl-track",
+      "zenkit-projects"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/monday-com",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-storage",
+    "name": "Google Cloud Storage",
+    "solutions": [
+      "armadietto",
+      "bunny-storage",
+      "ceph",
+      "clever-cloud-cellar",
+      "contabo-object-storage",
+      "exoscale-object-storage",
+      "fuga-cloud-object-store",
+      "intercolo",
+      "ionos-object-storage",
+      "minio",
+      "outscale-storage",
+      "ovhcloud-object-storage",
+      "scaleway-object-storage",
+      "tebi",
+      "upcloud-object-storage"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-storage",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amazon-s3",
+    "name": "Amazon S3",
+    "solutions": [
+      "armadietto",
+      "bunny-storage",
+      "bunny-stream",
+      "ceph",
+      "clever-cloud-cellar",
+      "contabo-object-storage",
+      "exoscale-object-storage",
+      "fuga-cloud-object-store",
+      "intercolo",
+      "ionos-object-storage",
+      "minio",
+      "outscale-storage",
+      "ovhcloud-object-storage",
+      "scaleway-object-storage",
+      "tebi"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amazon-s3",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "dynatrace",
+    "name": "Dynatrace",
+    "solutions": [
+      "appsignal",
+      "centreon",
+      "checkmk",
+      "grafana",
+      "hyperdx",
+      "javamelody",
+      "monibot",
+      "nagios",
+      "netdata",
+      "oneuptime",
+      "prometheus",
+      "promotheus",
+      "semonto",
+      "victoriametrics",
+      "zabbix"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/dynatrace",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "new-relic",
+    "name": "New Relic",
+    "solutions": [
+      "appsignal",
+      "cadvisor",
+      "glitchtip",
+      "grafana",
+      "hyperdx",
+      "javamelody",
+      "nagios",
+      "netdata",
+      "oneuptime",
+      "prometheus",
+      "promotheus",
+      "semonto",
+      "signoz",
+      "tianji",
+      "uptimia"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/new-relic",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zoho-mail",
+    "name": "Zoho Mail",
+    "solutions": [
+      "combell-email",
+      "dovecot",
+      "hostpoint-e-mail",
+      "infomaniak-kmail",
+      "kopano-groupware",
+      "mailcow",
+      "migadu",
+      "open-xchange",
+      "ox-app-suite",
+      "ox-cloud",
+      "postfix-admin",
+      "raidboxes-emails",
+      "seeweb-mail",
+      "stalwart-mail-server"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zoho-mail",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "azure-blob-storage",
+    "name": "Azure Blob Storage",
+    "solutions": [
+      "bunny-storage",
+      "ceph",
+      "clever-cloud-cellar",
+      "contabo-object-storage",
+      "exoscale-object-storage",
+      "fuga-cloud-object-store",
+      "intercolo",
+      "ionos-object-storage",
+      "minio",
+      "outscale-storage",
+      "ovhcloud-object-storage",
+      "scaleway-object-storage",
+      "tebi",
+      "upcloud-object-storage"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/azure-blob-storage",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "qualtrics",
+    "name": "Qualtrics",
+    "solutions": [
+      "crowdtech",
+      "easyfeedback",
+      "edkimo",
+      "formbricks",
+      "lamapoll",
+      "limesurvey",
+      "phpback",
+      "questionstar",
+      "surveylegend",
+      "survio",
+      "survs",
+      "typeform",
+      "umfrageonline"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/qualtrics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amazon-route-53",
+    "name": "Amazon Route 53",
+    "solutions": [
+      "aruba-domains",
+      "bunny-dns",
+      "cloudns",
+      "eurodns-dns",
+      "exoscale-dns",
+      "ionos-domains",
+      "nanelo",
+      "ovhcloud-domains",
+      "ox-powerdns-authoritative",
+      "ox-powerdns-cloudcontrol",
+      "powerdns-authoritative-server",
+      "rcodezero",
+      "restena"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amazon-route-53",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zendesk",
+    "name": "Zendesk",
+    "solutions": [
+      "apache-answer",
+      "chatwoot",
+      "crisp",
+      "escalation",
+      "freescout",
+      "glpi-network",
+      "glpi",
+      "helprealm",
+      "osticket",
+      "peppermint",
+      "survey-questionnaire",
+      "userlike",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zendesk",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "bluehost",
+    "name": "Bluehost",
+    "solutions": [
+      "aruba-domains",
+      "aruba-wordpress",
+      "combell-wordpress",
+      "hostinger-wordpress",
+      "hostpoint-wordpress-hosting",
+      "hostpress",
+      "infomaniak-wordpress-hosting",
+      "ionos-domains",
+      "ionos-wordpress-hosting",
+      "netim",
+      "simplenet",
+      "simply-com"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/bluehost",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "godaddy",
+    "name": "GoDaddy",
+    "solutions": [
+      "aruba-domains",
+      "combell-domains",
+      "hostpoint-domains",
+      "infomaniak-domains",
+      "inwx",
+      "ionos-domains",
+      "netim",
+      "openprovider",
+      "ovhcloud-domains",
+      "seerrbridge",
+      "threema-broadcast",
+      "united-domains"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/godaddy",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-dynamics-365",
+    "name": "Microsoft Dynamics 365",
+    "solutions": [
+      "abilian-crm",
+      "civicrm-on-drupal",
+      "dolibarr-erp-crm",
+      "dolibarr",
+      "erp5",
+      "espocrm",
+      "idurar-erp-crm",
+      "libreerp",
+      "odoo-software",
+      "ofbiz",
+      "sics-pc",
+      "suitecrm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-dynamics-365",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-chat",
+    "name": "Google Chat",
+    "solutions": [
+      "fleep",
+      "infomaniak-kchat",
+      "mattermost",
+      "mostlymatter",
+      "opentouch-message-center",
+      "prose",
+      "rocketchat",
+      "threema-work",
+      "threemaeducation",
+      "wire",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-chat",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-platform",
+    "name": "Google Cloud Platform",
+    "solutions": [
+      "clever-cloud",
+      "cloudist",
+      "hidora",
+      "opennebula-community-edition",
+      "rapid-space",
+      "safespring",
+      "slapos",
+      "symbiosis",
+      "timmehosting",
+      "w-opla",
+      "waldur"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-platform",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-dns",
+    "name": "Google Cloud DNS",
+    "solutions": [
+      "bunny-dns",
+      "cloudns",
+      "eurodns-dns",
+      "exoscale-dns",
+      "nanelo",
+      "ox-powerdns-authoritative",
+      "ox-powerdns-cloudcontrol",
+      "powerdns-authoritative-server",
+      "rcodezero",
+      "restena",
+      "scaleway-dns"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-dns",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "fastly",
+    "name": "Fastly",
+    "solutions": [
+      "blazingcdn",
+      "bunny-cdn",
+      "jsdelivr",
+      "keycdn",
+      "leaseweb-cdn",
+      "myra-cdn",
+      "nea-cdn-delivery-products",
+      "ovhcloud-cdn",
+      "rapid-space-cdn",
+      "squid",
+      "varnish"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/fastly",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "siteground",
+    "name": "SiteGround",
+    "solutions": [
+      "aruba-wordpress",
+      "combell-wordpress",
+      "hostinger-wordpress",
+      "hostpoint-wordpress-hosting",
+      "hostpress",
+      "infomaniak-wordpress-hosting",
+      "ionos-wordpress-hosting",
+      "servebolt",
+      "simplenet",
+      "simply-com",
+      "timmehosting"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/siteground",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "solutions": [
+      "apache-solr",
+      "diskover",
+      "graylog",
+      "logstash",
+      "loki",
+      "meilisearch",
+      "opensearch",
+      "sonic",
+      "tantivy",
+      "typesense",
+      "vector"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/elasticsearch",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "box",
+    "name": "Box",
+    "solutions": [
+      "alfresco-content-app",
+      "archifiltre",
+      "armadietto",
+      "filestash",
+      "maarch-courrier",
+      "owncloud-infinite-scale",
+      "owncloud",
+      "plikshare",
+      "pydio-cells",
+      "tresorit",
+      "turtl"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/box",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "solutions": [
+      "alfresco-content-app",
+      "archifiltre",
+      "directory-lister",
+      "dumbdrop",
+      "owncloud",
+      "plikshare",
+      "projectsend",
+      "pydio-cells",
+      "tresorit",
+      "truenas",
+      "turtl"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-drive",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "activecampaign",
+    "name": "ActiveCampaign",
+    "solutions": [
+      "aivie",
+      "brevo",
+      "carts-guru",
+      "encharge",
+      "friendly-automate",
+      "getresponse",
+      "mailcoach",
+      "mailup",
+      "mautic",
+      "omnisend",
+      "webmecanik-automation"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/activecampaign",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "solutions": [
+      "abilian-crm",
+      "apache-answer",
+      "civicrm-on-drupal",
+      "dolibarr-erp-crm",
+      "dolibarr",
+      "dreamdata",
+      "espocrm",
+      "idurar-erp-crm",
+      "odoo-software",
+      "sics-pc",
+      "suitecrm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/salesforce",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "bitbucket",
+    "name": "Bitbucket",
+    "solutions": [
+      "forgejo",
+      "gerrit",
+      "git",
+      "gitlab-community-edition",
+      "gitlab",
+      "gitlabhost",
+      "gitlist",
+      "onedev",
+      "pagure",
+      "review-board"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/bitbucket",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence",
+    "solutions": [
+      "docmost",
+      "documize",
+      "dokuwiki",
+      "moinmoin",
+      "nuclino",
+      "outline",
+      "tiki",
+      "tracim",
+      "wiki-js",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/confluence",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "clockify",
+    "name": "Clockify",
+    "solutions": [
+      "desktime",
+      "kimai",
+      "memtime",
+      "timebuzzer",
+      "timely",
+      "timeneye",
+      "timeular",
+      "timing",
+      "timr",
+      "toggl-track"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/clockify",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "vultr",
+    "name": "Vultr",
+    "solutions": [
+      "clouding-io",
+      "contabo",
+      "hetzner",
+      "hostinger-vps",
+      "leaseweb-vps",
+      "rapid-space-vps",
+      "scaleway-bare-metal",
+      "tilaa",
+      "virtuozzo-onapp",
+      "vpsbg"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/vultr",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "toggl-track",
+    "name": "Toggl Track",
+    "solutions": [
+      "clockodo",
+      "desktime",
+      "kimai",
+      "memtime",
+      "timebuzzer",
+      "timely",
+      "timeneye",
+      "timeular",
+      "timing",
+      "timr"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/toggl-track",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "solutions": [
+      "bunnyshell",
+      "forgejo",
+      "gerrit",
+      "git",
+      "gitlist",
+      "gitpod",
+      "onedev",
+      "pagure",
+      "review-board",
+      "vagrant"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/gitlab",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "circleci",
+    "name": "CircleCI",
+    "solutions": [
+      "buildbot",
+      "forgejo-runner",
+      "gitea-runner",
+      "gitlab-runner",
+      "jenkins",
+      "komodo",
+      "opentestfactory",
+      "packer",
+      "updatengine-ng",
+      "woodpecker"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/circleci",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "wp-engine",
+    "name": "WP Engine",
+    "solutions": [
+      "aruba-wordpress",
+      "combell-wordpress",
+      "hostinger-wordpress",
+      "hostpoint-wordpress-hosting",
+      "hostpress",
+      "infomaniak-wordpress-hosting",
+      "ionos-wordpress-hosting",
+      "servebolt",
+      "simplenet",
+      "simply-com"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/wp-engine",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-domains",
+    "name": "Google Domains",
+    "solutions": [
+      "aruba-domains",
+      "combell-domains",
+      "hostpoint-domains",
+      "infomaniak-domains",
+      "inwx",
+      "ionos-domains",
+      "netim",
+      "openprovider",
+      "ovhcloud-domains",
+      "united-domains"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-domains",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "namecheap",
+    "name": "Namecheap",
+    "solutions": [
+      "aruba-domains",
+      "combell-domains",
+      "hostpoint-domains",
+      "infomaniak-domains",
+      "inwx",
+      "ionos-domains",
+      "netim",
+      "openprovider",
+      "ovhcloud-domains",
+      "united-domains"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/namecheap",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "sharepoint",
+    "name": "SharePoint",
+    "solutions": [
+      "alfresco-content-app",
+      "filestash",
+      "logicaldoc-community",
+      "maarch-edissyum-master-mem-courrier",
+      "maarch-rm",
+      "mayan-edms",
+      "openkm",
+      "plikshare",
+      "pydio-cells",
+      "tiki"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/sharepoint",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "constant-contact",
+    "name": "Constant Contact",
+    "solutions": [
+      "acumbamail",
+      "clever-elements",
+      "getresponse",
+      "listmonk",
+      "mailbag",
+      "mailcoach",
+      "mailman3",
+      "mailup",
+      "rapidmail",
+      "sympa"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/constant-contact",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-sql",
+    "name": "Google Cloud SQL",
+    "solutions": [
+      "mariadb-server",
+      "mariadb-skysql",
+      "mariadb-xpand",
+      "mariadb",
+      "mongodb",
+      "mysql-workbench",
+      "postgresql",
+      "replication-manager",
+      "scaleway-managed-database"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-sql",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amazon-rds",
+    "name": "Amazon RDS",
+    "solutions": [
+      "mariadb-server",
+      "mariadb-skysql",
+      "mariadb-xpand",
+      "mariadb",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "replication-manager",
+      "scaleway-managed-database"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amazon-rds",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "pingdom",
+    "name": "Pingdom",
+    "solutions": [
+      "hyperping",
+      "oh-dear",
+      "phare-uptime",
+      "php-server-monitor",
+      "pingping",
+      "semonto",
+      "testomato",
+      "updown-io",
+      "uptimia"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/pingdom",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cyberark",
+    "name": "CyberArk",
+    "solutions": [
+      "fusiondirectory-orchestrator",
+      "fusiondirectory",
+      "login-master",
+      "ocm-organizational-credential-manager",
+      "shellhub",
+      "spankey-ssh-key-server-management",
+      "teleport",
+      "vereign-seal",
+      "wallix-bastion-pam"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cyberark",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "solutions": [
+      "forgejo",
+      "gerrit",
+      "git",
+      "gitlab-community-edition",
+      "gitlab",
+      "gitlist",
+      "onedev",
+      "pagure",
+      "review-board"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/github",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-identity",
+    "name": "Google Cloud Identity",
+    "solutions": [
+      "authelia",
+      "authentik",
+      "bare-id",
+      "casdoor",
+      "cidaas",
+      "keycloak",
+      "lemonldap-ng",
+      "w-idaas",
+      "wallix-trustelem-idaas"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-identity",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "adobe-sign",
+    "name": "Adobe Sign",
+    "solutions": [
+      "autenti",
+      "docuseal",
+      "esup-signature",
+      "iparapheur",
+      "sign-plus",
+      "skribble",
+      "sproof",
+      "xitrust-moxis",
+      "yousign"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/adobe-sign",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "docusign",
+    "name": "DocuSign",
+    "solutions": [
+      "autenti",
+      "docuseal",
+      "esup-signature",
+      "iparapheur",
+      "sign-plus",
+      "skribble",
+      "sproof",
+      "xitrust-moxis",
+      "yousign"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/docusign",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "hostgator",
+    "name": "HostGator",
+    "solutions": [
+      "aruba-wordpress",
+      "combell-wordpress",
+      "hostpress",
+      "infomaniak-wordpress-hosting",
+      "ionos-wordpress-hosting",
+      "netim",
+      "simplenet",
+      "simply-com",
+      "timmehosting"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/hostgator",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "solutions": [
+      "argos",
+      "beszel",
+      "dashdot",
+      "facette",
+      "glances",
+      "kibana",
+      "monibot",
+      "netdata",
+      "shinken-monitoring"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/grafana",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "solutions": [
+      "alphavps",
+      "clever-cloud",
+      "hidora",
+      "incus",
+      "opennebula-community-edition",
+      "point-of-delivery-pod",
+      "rapid-space",
+      "slapos",
+      "w-opla"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/aws",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "square",
+    "name": "Square",
+    "solutions": [
+      "adyen",
+      "clearhaus",
+      "mangopay",
+      "mollie",
+      "paylike",
+      "quickpay",
+      "stancer",
+      "unzer",
+      "viva-wallet"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/square",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "solutions": [
+      "adyen",
+      "clearhaus",
+      "mangopay",
+      "mollie",
+      "paylike",
+      "quickpay",
+      "stancer",
+      "unzer",
+      "viva-wallet"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/paypal",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "solutions": [
+      "adyen",
+      "clearhaus",
+      "mangopay",
+      "mollie",
+      "paylike",
+      "quickpay",
+      "stancer",
+      "unzer",
+      "viva-wallet"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/stripe",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku",
+    "solutions": [
+      "abilian-hop3",
+      "clever-cloud",
+      "coolify",
+      "dokploy",
+      "platform-sh",
+      "scalingo",
+      "service-lifecycle-automation",
+      "symbiosis",
+      "virtuozzo-application-platform-paas"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/heroku",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "mapbox",
+    "name": "Mapbox",
+    "solutions": [
+      "geoapify",
+      "geotrek",
+      "jawgmaps",
+      "lizmap",
+      "maptiler",
+      "mapy-cz",
+      "sdk-geoportail",
+      "terravisu"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/mapbox",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "mailgun",
+    "name": "Mailgun",
+    "solutions": [
+      "emaillabs",
+      "ox-dovecot-pro",
+      "postal",
+      "postfix",
+      "scaleway-tem",
+      "serenamail",
+      "stalwart-mail-server",
+      "tipimail"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/mailgun",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "harvest",
+    "name": "Harvest",
+    "solutions": [
+      "desktime",
+      "kimai",
+      "timebuzzer",
+      "timely",
+      "timeneye",
+      "timeular",
+      "timing",
+      "toggl-track"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/harvest",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "solutions": [
+      "concrete-cms",
+      "drupal-7",
+      "drupal",
+      "lektor",
+      "osuny",
+      "processwire",
+      "sitemagic-cms",
+      "typo3"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/wordpress",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "uptimerobot",
+    "name": "UptimeRobot",
+    "solutions": [
+      "cachet",
+      "hyperping",
+      "oh-dear",
+      "phare-uptime",
+      "pingping",
+      "testomato",
+      "updown-io",
+      "uptimia"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/uptimerobot",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cloudflare-dns",
+    "name": "Cloudflare DNS",
+    "solutions": [
+      "bunny-dns",
+      "cloudns",
+      "eurodns-dns",
+      "exoscale-dns",
+      "ox-powerdns-authoritative",
+      "powerdns-authoritative-server",
+      "rcodezero",
+      "scaleway-dns"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cloudflare-dns",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "azure-devops",
+    "name": "Azure DevOps",
+    "solutions": [
+      "buildbot",
+      "bunnyshell",
+      "gitlab-community-edition",
+      "gitlab",
+      "jenkins",
+      "onedev",
+      "tuleap",
+      "updatengine-ng"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/azure-devops",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amazon-cloudfront",
+    "name": "Amazon CloudFront",
+    "solutions": [
+      "blazingcdn",
+      "bunny-cdn",
+      "jsdelivr",
+      "keycdn",
+      "leaseweb-cdn",
+      "myra-cdn",
+      "ovhcloud-cdn",
+      "rapid-space-cdn"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amazon-cloudfront",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "power-bi",
+    "name": "Power BI",
+    "solutions": [
+      "apache-superset",
+      "art",
+      "cloudbeaver",
+      "kibana",
+      "metabase",
+      "pentaho-community-edition",
+      "reports-rapports",
+      "visidata"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/power-bi",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "solutions": [
+      "apache-superset",
+      "art",
+      "cloudbeaver",
+      "kibana",
+      "metabase",
+      "pentaho-community-edition",
+      "reports-rapports",
+      "visidata"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/tableau",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "teamviewer",
+    "name": "TeamViewer",
+    "solutions": [
+      "apache-guacamole",
+      "guacamole",
+      "meshcentral",
+      "mremoteng",
+      "nomachine-software",
+      "remote-visual-assistance",
+      "rustdesk",
+      "shell-in-a-box"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/teamviewer",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "freshbooks",
+    "name": "FreshBooks",
+    "solutions": [
+      "akaunting",
+      "bigcapital",
+      "crater",
+      "invoice-ninja",
+      "invoiceshelf",
+      "solidinvoice",
+      "timing",
+      "toggl-track"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/freshbooks",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "solutions": [
+      "forgejo-runner",
+      "gitea-runner",
+      "gitlab-runner",
+      "jenkins",
+      "komodo",
+      "updatengine-ng",
+      "woodpecker"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/github-actions",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "manageengine",
+    "name": "ManageEngine",
+    "solutions": [
+      "fog",
+      "fusioninventory",
+      "ocs-inventory-ng",
+      "ocs-inventory",
+      "pulse",
+      "snipe-it",
+      "wapt-community"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/manageengine",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "testrail",
+    "name": "TestRail",
+    "solutions": [
+      "fitnesse",
+      "squash-keywordframework",
+      "squash-tf-cucumber-java-runner",
+      "squash-tf-execution-server",
+      "squash-tf",
+      "squash-tm",
+      "testlink"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/testrail",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "sendgrid",
+    "name": "SendGrid",
+    "solutions": [
+      "emaillabs",
+      "ox-dovecot-pro",
+      "postal",
+      "scaleway-tem",
+      "serenamail",
+      "stalwart-mail-server",
+      "tipimail"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/sendgrid",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "gotomeeting",
+    "name": "GoToMeeting",
+    "solutions": [
+      "digital-samba",
+      "jangouts",
+      "opentalk",
+      "private-discuss",
+      "screego",
+      "spreed",
+      "whereby"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/gotomeeting",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "dreamhost",
+    "name": "DreamHost",
+    "solutions": [
+      "aruba-wordpress",
+      "combell-wordpress",
+      "hostinger-wordpress",
+      "hostpoint-wordpress-hosting",
+      "infomaniak-wordpress-hosting",
+      "ionos-wordpress-hosting",
+      "simplenet"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/dreamhost",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "solutions": [
+      "argos",
+      "facette",
+      "glances",
+      "monitorix",
+      "node-exporter",
+      "phpsysinfo",
+      "scrutiny"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/prometheus",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-onedrive",
+    "name": "Microsoft OneDrive",
+    "solutions": [
+      "archifiltre",
+      "directory-lister",
+      "owncloud",
+      "projectsend",
+      "tresorit",
+      "truenas",
+      "turtl"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-onedrive",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "xero",
+    "name": "Xero",
+    "solutions": [
+      "akaunting",
+      "bigcapital",
+      "crater",
+      "dokos",
+      "invoice-ninja",
+      "invoiceshelf",
+      "solidinvoice"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/xero",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "m-files",
+    "name": "M-Files",
+    "solutions": [
+      "logicaldoc-community",
+      "maarch-edissyum-master-mem-courrier",
+      "maarch-rm",
+      "mayan-edms",
+      "nuxeo",
+      "openkm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/m-files",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "solutions": [
+      "incus",
+      "lxc",
+      "lxd",
+      "openvz",
+      "podman",
+      "vagrant"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/docker",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-maps-platform",
+    "name": "Google Maps Platform",
+    "solutions": [
+      "geoapify",
+      "jawgmaps",
+      "maptiler",
+      "mapy-cz",
+      "omniaccess-stellar-location-based-services-lbs",
+      "sdk-geoportail"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-maps-platform",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "solarwinds",
+    "name": "SolarWinds",
+    "solutions": [
+      "fusioninventory",
+      "librenms",
+      "ocs-inventory-ng",
+      "ocs-inventory",
+      "smokeping",
+      "wapt-community"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/solarwinds",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "amplitude",
+    "name": "Amplitude",
+    "solutions": [
+      "fusedeck",
+      "jentis",
+      "posthog",
+      "seal-metrics",
+      "stormly",
+      "telemetrydeck"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/amplitude",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "servicenow",
+    "name": "ServiceNow",
+    "solutions": [
+      "escalation",
+      "glpi-network",
+      "glpi",
+      "itop",
+      "publik",
+      "survey-questionnaire"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/servicenow",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "logstash",
+    "name": "Logstash",
+    "solutions": [
+      "elasticsearch",
+      "graylog",
+      "opensearch",
+      "quickwit",
+      "rsyslog",
+      "vector"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/logstash",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "rancher",
+    "name": "Rancher",
+    "solutions": [
+      "docker",
+      "incus",
+      "lxd-dashboard",
+      "lxd",
+      "opensvc",
+      "portainer"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/rancher",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "azure",
+    "name": "Azure",
+    "solutions": [
+      "clever-cloud",
+      "incus",
+      "point-of-delivery-pod",
+      "rapid-space",
+      "slapos",
+      "w-opla"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/azure",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "travis-ci",
+    "name": "Travis CI",
+    "solutions": [
+      "buildbot",
+      "forgejo-runner",
+      "gitea-runner",
+      "gitlab-runner",
+      "opentestfactory",
+      "woodpecker"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/travis-ci",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cisco",
+    "name": "Cisco",
+    "solutions": [
+      "basebox",
+      "compose-virtualisation",
+      "omniacess-stellar-access-points",
+      "omniswitch",
+      "oneaccess-ethernet-access-devices",
+      "oneaccess-voice-and-data-routers"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cisco",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "hellosign",
+    "name": "HelloSign",
+    "solutions": [
+      "autenti",
+      "docuseal",
+      "iparapheur",
+      "sign-plus",
+      "skribble",
+      "xitrust-moxis"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/hellosign",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "ibm-cloud",
+    "name": "IBM Cloud",
+    "solutions": [
+      "aruba-cloud",
+      "cloudist",
+      "data-hub",
+      "infomaniak-public-cloud",
+      "rapid-space",
+      "scaleway"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/ibm-cloud",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zabbix",
+    "name": "Zabbix",
+    "solutions": [
+      "argos",
+      "glances",
+      "monitorix",
+      "php-server-monitor",
+      "phpsysinfo",
+      "scrutiny"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zabbix",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "nagios",
+    "name": "Nagios",
+    "solutions": [
+      "argos",
+      "glances",
+      "monitorix",
+      "php-server-monitor",
+      "phpsysinfo",
+      "scrutiny"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/nagios",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "disqus",
+    "name": "Disqus",
+    "solutions": [
+      "apache-answer",
+      "chirpy",
+      "commento",
+      "cusdis",
+      "isso",
+      "question2answer"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/disqus",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-recaptcha",
+    "name": "Google reCAPTCHA",
+    "solutions": [
+      "altcha",
+      "captcha",
+      "captchafox",
+      "friendly-captcha",
+      "swetrix-captcha",
+      "trustcaptcha"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-recaptcha",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cisco-webex",
+    "name": "Cisco Webex",
+    "solutions": [
+      "alfaview",
+      "conferencing",
+      "digital-samba",
+      "omnipcx-enterprise-communication-server",
+      "sip-thor",
+      "sylk-suite"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cisco-webex",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "ringcentral",
+    "name": "RingCentral",
+    "solutions": [
+      "ale-connect",
+      "business-phones",
+      "omnipcx-enterprise-communication-server",
+      "opentouch-enterprise-cloud",
+      "oxo-connect",
+      "visual-automated-attendant"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/ringcentral",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "marketo",
+    "name": "Marketo",
+    "solutions": [
+      "aivie",
+      "dreamdata",
+      "encharge",
+      "friendly-automate",
+      "mautic",
+      "webmecanik-automation"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/marketo",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "solutions": [
+      "agorakit",
+      "apprise",
+      "nextcloud-social",
+      "relatedchat",
+      "rocketchat",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/discord",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "campaign-monitor",
+    "name": "Campaign Monitor",
+    "solutions": [
+      "acumbamail",
+      "clever-elements",
+      "mailbag",
+      "mailup",
+      "rapidmail",
+      "sympa"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/campaign-monitor",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "solutions": [
+      "activepieces",
+      "automatisch",
+      "matterbridge",
+      "n8n",
+      "rapidforge",
+      "webhook"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zapier",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zoho-crm",
+    "name": "Zoho CRM",
+    "solutions": [
+      "abilian-crm",
+      "dokos",
+      "dolibarr-erp-crm",
+      "dolibarr",
+      "espocrm",
+      "suitecrm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zoho-crm",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "solutions": [
+      "abantecart",
+      "drupal",
+      "evershop",
+      "prestashop",
+      "sitemagic-cms",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/shopify",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "practitest",
+    "name": "PractiTest",
+    "solutions": [
+      "squash-keywordframework",
+      "squash-tf-cucumber-java-runner",
+      "squash-tf-execution-server",
+      "squash-tf",
+      "squash-tm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/practitest",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "zephyr",
+    "name": "Zephyr",
+    "solutions": [
+      "squash-keywordframework",
+      "squash-tf-execution-server",
+      "squash-tf",
+      "squash-tm",
+      "testlink"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/zephyr",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "manageengine-opmanager",
+    "name": "ManageEngine OpManager",
+    "solutions": [
+      "omnivista-8770-network-management-system",
+      "omnivista",
+      "phpipam",
+      "watchyourlan",
+      "wireshark"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/manageengine-opmanager",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "solarwinds-network-performance-monitor",
+    "name": "SolarWinds Network Performance Monitor",
+    "solutions": [
+      "omnivista-8770-network-management-system",
+      "omnivista",
+      "phpipam",
+      "watchyourlan",
+      "wireshark"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/solarwinds-network-performance-monitor",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "statuscake",
+    "name": "StatusCake",
+    "solutions": [
+      "oh-dear",
+      "pingping",
+      "testomato",
+      "updown-io",
+      "uptimia"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/statuscake",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "alfresco",
+    "name": "Alfresco",
+    "solutions": [
+      "maarch-edissyum-master-mem-courrier",
+      "maarch-rm",
+      "mayan-edms",
+      "nuxeo",
+      "openkm"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/alfresco",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "prtg-network-monitor",
+    "name": "PRTG Network Monitor",
+    "solutions": [
+      "librenms",
+      "omnivista-8770-network-management-system",
+      "omnivista",
+      "smokeping",
+      "watchyourlan"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/prtg-network-monitor",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "vmware-vsphere",
+    "name": "VMware vSphere",
+    "solutions": [
+      "kvm",
+      "openvz",
+      "proxmox-virtual-environment",
+      "w-opla",
+      "xcp-ng"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/vmware-vsphere",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "freshservice",
+    "name": "Freshservice",
+    "solutions": [
+      "glpi-network",
+      "glpi",
+      "itop",
+      "snipe-it",
+      "survey-questionnaire"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/freshservice",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "arcgis-online",
+    "name": "ArcGIS Online",
+    "solutions": [
+      "geonetwork-opensource",
+      "lizmap",
+      "mviewer",
+      "prodige",
+      "terravisu"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/arcgis-online",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "messagebird",
+    "name": "MessageBird",
+    "solutions": [
+      "gatewayapi",
+      "seven",
+      "sms-to",
+      "smstools",
+      "threema-gateway"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/messagebird",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "twilio",
+    "name": "Twilio",
+    "solutions": [
+      "gatewayapi",
+      "seven",
+      "sms-to",
+      "smstools",
+      "threema-gateway"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/twilio",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "xray-test-management-for-jira",
+    "name": "Xray Test Management for Jira",
+    "solutions": [
+      "fitnesse",
+      "squash-keywordframework",
+      "squash-tf-cucumber-java-runner",
+      "squash-tf-execution-server",
+      "testlink"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/xray-test-management-for-jira",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "oracle-netsuite",
+    "name": "Oracle NetSuite",
+    "solutions": [
+      "erp5",
+      "idurar-erp-crm",
+      "libreerp",
+      "odoo-software",
+      "ofbiz"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/oracle-netsuite",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "squarespace",
+    "name": "Squarespace",
+    "solutions": [
+      "drupal-7",
+      "drupal",
+      "evershop",
+      "sitemagic-cms",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/squarespace",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "graylog",
+    "name": "Graylog",
+    "solutions": [
+      "dozzle",
+      "logdy",
+      "loki",
+      "rsyslog",
+      "syslog-ng"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/graylog",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "azure-app-service",
+    "name": "Azure App Service",
+    "solutions": [
+      "dokploy",
+      "platform-sh",
+      "scalingo",
+      "service-lifecycle-automation",
+      "virtuozzo-application-platform-paas"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/azure-app-service",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "aws-elastic-beanstalk",
+    "name": "AWS Elastic Beanstalk",
+    "solutions": [
+      "dokploy",
+      "platform-sh",
+      "scalingo",
+      "service-lifecycle-automation",
+      "virtuozzo-application-platform-paas"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/aws-elastic-beanstalk",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "phpbb",
+    "name": "phpBB",
+    "solutions": [
+      "discourse",
+      "flarum",
+      "fluxbb",
+      "mybb",
+      "nodebb"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/phpbb",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "solutions": [
+      "digipad",
+      "openboard",
+      "spacedeck",
+      "tableaunoir",
+      "tldraw"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/miro",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-translator",
+    "name": "Microsoft Translator",
+    "solutions": [
+      "deepl-pro",
+      "etranslation",
+      "modernmt",
+      "reverso",
+      "textshuttle"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-translator",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "solutions": [
+      "deepl-pro",
+      "etranslation",
+      "modernmt",
+      "reverso",
+      "textshuttle"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-translate",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "joomla",
+    "name": "Joomla",
+    "solutions": [
+      "concrete-cms",
+      "drupal-7",
+      "osuny",
+      "processwire",
+      "typo3"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/joomla",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "convertkit",
+    "name": "ConvertKit",
+    "solutions": [
+      "clever-elements",
+      "getresponse",
+      "keila",
+      "listmonk",
+      "mailcoach"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/convertkit",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "microsoft-azure-active-directory",
+    "name": "Microsoft Azure Active Directory",
+    "solutions": [
+      "cidaas",
+      "lsc-project",
+      "ocm-organizational-credential-manager",
+      "univention-corporate-server",
+      "vereign-seal"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/microsoft-azure-active-directory",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "freshdesk",
+    "name": "Freshdesk",
+    "solutions": [
+      "chatwoot",
+      "crisp",
+      "helprealm",
+      "osticket",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/freshdesk",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "solutions": [
+      "chatwoot",
+      "crisp",
+      "helprealm",
+      "smartsupp",
+      "userlike"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/intercom",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "blackboard",
+    "name": "Blackboard",
+    "solutions": [
+      "chamilo",
+      "ilias",
+      "moodle",
+      "scodoc",
+      "uportal"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/blackboard",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "canvas",
+    "name": "Canvas",
+    "solutions": [
+      "chamilo",
+      "ilias",
+      "moodle",
+      "scodoc",
+      "uportal"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/canvas",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "calendly",
+    "name": "Calendly",
+    "solutions": [
+      "cal-com",
+      "easy-appointments",
+      "grr",
+      "meetergo",
+      "open-web-calendar"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/calendly",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "imperva",
+    "name": "Imperva",
+    "solutions": [
+      "bunkerweb",
+      "captchafox",
+      "crowdsec",
+      "link11-ddos-protection",
+      "trustcaptcha"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/imperva",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "gitlab-ci",
+    "name": "GitLab CI",
+    "solutions": [
+      "buildbot",
+      "jenkins",
+      "opentestfactory",
+      "packer",
+      "woodpecker"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/gitlab-ci",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "jenkins",
+    "name": "Jenkins",
+    "solutions": [
+      "buildbot",
+      "forgejo-runner",
+      "gitea-runner",
+      "gitlab-runner",
+      "woodpecker"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/jenkins",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "solutions": [
+      "bugfender",
+      "flare",
+      "glitchtip",
+      "hyperping",
+      "oneuptime"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/sentry",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "backblaze-b2",
+    "name": "Backblaze B2",
+    "solutions": [
+      "borg-server",
+      "clever-cloud-cellar",
+      "ovhcloud-object-storage",
+      "scaleway-object-storage",
+      "tebi"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/backblaze-b2",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "google-cloud-functions",
+    "name": "Google Cloud Functions",
+    "solutions": [
+      "bknd",
+      "cronicle",
+      "opencloud",
+      "progressive-web-server-pws",
+      "scaleway-serverless-functions"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-functions",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "solutions": [
+      "baserow",
+      "grist",
+      "nocobase",
+      "nocodb",
+      "teable"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/airtable",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "aws-cognito",
+    "name": "AWS Cognito",
+    "solutions": [
+      "authman",
+      "logto",
+      "pocket-id",
+      "quasr",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/aws-cognito",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "qlik-sense",
+    "name": "Qlik Sense",
+    "solutions": [
+      "apache-superset",
+      "art",
+      "metabase",
+      "pentaho-community-edition",
+      "visidata"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/qlik-sense",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "algolia",
+    "name": "Algolia",
+    "solutions": [
+      "apache-solr",
+      "elasticsearch-8",
+      "meilisearch",
+      "tantivy",
+      "typesense"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/algolia",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "cloudflare-turnstile",
+    "name": "Cloudflare Turnstile",
+    "solutions": [
+      "altcha",
+      "captcha",
+      "captchafox",
+      "friendly-captcha",
+      "swetrix-captcha"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/cloudflare-turnstile",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "plausible-analytics",
+    "name": "Plausible Analytics",
+    "solutions": [
+      "alceris",
+      "nilly",
+      "offen",
+      "poeticmetric",
+      "swetrix"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/plausible-analytics",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "mimecast",
+    "name": "Mimecast",
+    "solutions": [
+      "agentj",
+      "cleanmail",
+      "proxmox-mail-gateway",
+      "rspamd-web-ui",
+      "rspamd"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/mimecast",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  },
+  {
+    "id": "sendinblue",
+    "name": "Sendinblue",
+    "solutions": [
+      "acumbamail",
+      "listmonk",
+      "mailbag",
+      "mailcoach",
+      "rapidmail"
+    ],
+    "source": {
+      "sourceName": "euro-stack",
+      "sourceUrl": "https://euro-stack.com/alternatives/sendinblue",
+      "fetchedAt": "2025-12-23T08:50:11.335Z"
+    }
+  }
+]

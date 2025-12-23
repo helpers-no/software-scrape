@@ -138,3 +138,6 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .DS_Store
+
+# Scraper cache - raw HTML files (can be re-fetched)
+data/raw/
