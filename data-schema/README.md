@@ -1,6 +1,8 @@
 # Data Schema
 
-JSON Schema definitions and sample data for the software catalog. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
+JSON Schema definitions and catalog data for the software catalog. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
+
+**This folder is the output location for `npm run catalog:build`**, which merges normalized scraper data into the catalog files.
 
 ## Structure
 
@@ -10,12 +12,14 @@ data-schema/
 │   ├── software-products.schema.json    # Product definitions
 │   ├── software-vendors.schema.json     # Vendor registry
 │   ├── software-assessments.schema.json # Risk/sovereignty assessments
+│   ├── software-alternatives.schema.json # Alternative relationships
 │   ├── software-taxonomy.schema.json    # Category taxonomies
 │   └── framework.schema.json            # Assessment frameworks (EU-CSF, NDSI)
 │
-├── software-products.json               # Sample product data
-├── software-vendors.json                # Vendor data
-├── software-assessments.json            # Assessment data
+├── software-products.json               # Product catalog (1,200+ products)
+├── software-vendors.json                # Vendor registry (800+ vendors)
+├── software-assessments.json            # Risk/sovereignty assessments
+├── software-alternatives.json           # Alternative relationships
 ├── software-taxonomy-business.json      # Business use categories
 ├── software-taxonomy-technical.json     # Technical categories
 ├── software-taxonomy-platforms.json     # Platform/OS categories
@@ -101,6 +105,17 @@ Flat list structure supporting multiple assessments per product and multiple fra
 | `key_concerns` | No | Main sovereignty concerns |
 | `mitigations` | No | Possible risk reduction actions |
 | `sources` | No | Source URLs for assessment |
+
+### Alternatives (`software-alternatives.schema.json`)
+
+Defines relationships between products and their alternatives.
+
+| Field | Required | Description |
+|-------|----------|-------------|
+| `product_id` | Yes | Reference to non-alternative product |
+| `name` | Yes | Display name of the product |
+| `alternatives` | Yes | Array of alternative product IDs |
+| `updated_at` | Yes | Date (YYYY-MM-DD) |
 
 ### Taxonomy (`software-taxonomy.schema.json`)
 

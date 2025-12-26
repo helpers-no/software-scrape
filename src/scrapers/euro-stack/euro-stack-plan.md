@@ -329,6 +329,54 @@ For euro-stack, this is alternatives data:
 
 ---
 
+## Phase 6: Catalog Build Integration
+
+**Goal:** Integrate scraper output with the unified catalog
+
+### Tasks
+
+- [ ] 6.1 Create product ID mapping file
+- [ ] 6.2 Create category ID mapping file
+- [ ] 6.3 Update catalog builder
+- [ ] 6.4 Full pipeline test
+- [ ] 6.5 Validation
+
+#### 6.1. Create product ID mapping file
+- Create `{source}-product-map.json` in scraper folder
+- Map source product IDs to canonical IDs (e.g., `microsoft-teams` → `ms-teams`)
+- Use `_skip` value to exclude products from catalog
+
+#### 6.2. Create category ID mapping file
+- Create `{source}-category-map.json` in scraper folder
+- Map source category IDs to taxonomy IDs
+- Use `_skip` value to exclude categories
+
+#### 6.3. Update catalog builder
+- Update `src/catalog/build-catalog.ts` to:
+  - Load the new source's mapping files
+  - Read normalized data from `data/normalized/{source}*.json`
+  - Merge products, vendors, alternatives, and categories
+
+#### 6.4. Full pipeline test
+```bash
+npm run scrape {source}
+npm run catalog:build
+npm run catalog:validate
+```
+
+#### 6.5. Validation
+- Verify no duplicate IDs in output
+- Check product counts before and after
+- Verify all category references resolve
+
+**Deliverables:**
+- `{source}-product-map.json`
+- `{source}-category-map.json`
+- Updated `build-catalog.ts`
+- Validated catalog files in `data-schema/`
+
+---
+
 ## Output File Structure
 
 ```
@@ -348,7 +396,8 @@ data/
 src/scrapers/{source}/
 ├── index.ts                         # Main scraper
 ├── types.ts                         # TypeScript interfaces
-├── {source}-category-map.json       # Category mapping
+├── {source}-product-map.json        # Product ID mapping (source → canonical)
+├── {source}-category-map.json       # Category ID mapping (source → taxonomy)
 ├── {source}-plan.md                 # This plan file
 └── README.md                        # Documentation
 ```
@@ -474,6 +523,12 @@ jobs:
         env:
           NODE_ENV: production
 
+      - name: Build catalog
+        run: npm run catalog:build
+
+      - name: Validate catalog
+        run: npm run catalog:validate
+
       # Save cache for next run
       - name: Save scraper cache
         uses: actions/cache@v4
@@ -486,7 +541,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/normalized/
+          git add data/normalized/ data-schema/
           git diff --staged --quiet || git commit -m "chore: update ${{ inputs.scraper }} data [skip ci]"
           git push
 ```
@@ -576,8 +631,12 @@ Example summary output:
 - [ ] Create `src/scrapers/{source}/types.ts` with interfaces
 - [ ] Create `src/scrapers/{source}/index.ts` with `run()` export
 - [ ] Add scraper to registry in `src/index.ts`
-- [ ] Create category mapping JSON if needed
+- [ ] Create `{source}-product-map.json` for ID normalization
+- [ ] Create `{source}-category-map.json` for taxonomy mapping
+- [ ] Update `src/catalog/build-catalog.ts` to include the new source
 - [ ] Test with `npm run scrape {source}`
+- [ ] Build catalog with `npm run catalog:build`
+- [ ] Validate with `npm run catalog:validate`
 - [ ] Create `README.md` documentation
-- [ ] Verify output files in `data/normalized/`
+- [ ] Verify output files in `data/normalized/` and `data-schema/`
 - [ ] Add to CI/CD schedule if applicable

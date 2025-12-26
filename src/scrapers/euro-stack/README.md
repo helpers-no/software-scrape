@@ -14,7 +14,20 @@ Scrapes software solutions from [euro-stack.com](https://euro-stack.com/), a dir
 
 ## Usage
 
-### Run via CLI
+### Full Workflow
+
+```bash
+# Step 1: Scrape euro-stack.com
+npm run scrape euro-stack
+
+# Step 2: Build catalog (merge to data-schema/)
+npm run catalog:build
+
+# Step 3: Validate catalog
+npm run catalog:validate
+```
+
+### Run Scraper Only
 
 ```bash
 npm run scrape euro-stack
@@ -58,6 +71,18 @@ The scraper runs in 5 phases:
 - Fetches `https://euro-stack.com/alternatives/`
 - Parses each alternative page to extract European solution alternatives
 - Output: `data/raw/euro-stack/alternatives-complete.json`
+
+### Phase 6: Catalog Build
+After scraping, build the unified catalog:
+```bash
+npm run catalog:build
+```
+
+This phase:
+- Applies ID mappings from `euro-stack-product-map.json` and `euro-stack-category-map.json`
+- Merges products, vendors, and alternatives into `data-schema/software-*.json`
+- Generates vendor entries from product homepages
+- Merges categories into taxonomy files
 
 ## Data Structures
 
@@ -150,15 +175,31 @@ data/raw/euro-stack/
 └── alternatives-complete.json # Parsed alternative details
 ```
 
-## Category Mapping
+## ID Mapping
 
-Some euro-stack categories are mapped to our taxonomy IDs:
+Two mapping files normalize euro-stack IDs to canonical IDs:
+
+### Product Mapping (`euro-stack-product-map.json`)
+
+Maps product IDs to canonical IDs (e.g., for major vendors):
+
+| Euro-stack ID | Canonical ID |
+|---------------|--------------|
+| `microsoft-teams` | `ms-teams` |
+| `microsoft-azure` | `azure` |
+| `amazon-web-services-aws` | `aws` |
+| `google-cloud-platform-gcp` | `gcp` |
+
+### Category Mapping (`euro-stack-category-map.json`)
+
+Maps category IDs to taxonomy IDs:
 
 | Euro-stack | Taxonomy ID |
 |------------|-------------|
 | `backend-as-a-service-baas` | `baas` |
 | `content-delivery-network` | `cdn` |
 | `platform-as-a-service-paas` | `paas` |
+| `other` | `_skip` (excluded) |
 
 ## Statistics
 
@@ -182,8 +223,9 @@ Top countries:
 src/scrapers/euro-stack/
 ├── index.ts                      # Main scraper (run function)
 ├── types.ts                      # TypeScript interfaces
-├── euro-stack-category-map.json  # Category mapping
-├── eurostack-plan.md             # Implementation plan
+├── euro-stack-product-map.json   # Product ID mapping (source → canonical)
+├── euro-stack-category-map.json  # Category ID mapping (source → taxonomy)
+├── euro-stack-plan.md            # Implementation plan (template for new scrapers)
 └── README.md                     # This file
 ```
 

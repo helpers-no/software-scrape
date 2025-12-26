@@ -47,7 +47,46 @@ Run all implemented scrapers:
 npm run scrape -- --all
 ```
 
-Output is saved to `data/normalized/<source>.json`.
+Scraper output is saved to `data/normalized/<source>.json`.
+
+### Build the catalog
+
+After scraping, build the unified catalog:
+```bash
+npm run catalog:build
+```
+
+This merges normalized scraper data into the canonical schema files in `data-schema/`.
+
+### Validate the catalog
+
+Validate the catalog against the JSON schemas:
+```bash
+npm run catalog:validate
+```
+
+## Data Pipeline
+
+The project uses a two-stage pipeline:
+
+```
+Stage 1: Scrape                    Stage 2: Build Catalog
+─────────────────                  ─────────────────────
+euro-stack.com                     data/normalized/*.json
+       │                                    │
+       ▼                                    ▼
+npm run scrape euro-stack    ───►  npm run catalog:build
+       │                                    │
+       ▼                                    ▼
+data/normalized/                   data-schema/
+├── euro-stack.json                ├── software-products.json
+├── euro-stack-categories.json     ├── software-vendors.json
+└── euro-stack-alternatives.json   ├── software-alternatives.json
+                                   └── software-taxonomy-technical.json
+```
+
+**Stage 1** fetches and normalizes data from external sources.
+**Stage 2** merges normalized data into the canonical schema, applying ID mappings and deduplication.
 
 ## Project Structure
 
@@ -60,20 +99,30 @@ src/
 │   ├── registry.ts         # Scraper registry and loader
 │   ├── storage.ts          # Storage adapter interface (future)
 │   └── normalize.ts        # Normalization utilities (future)
+├── catalog/
+│   └── build-catalog.ts    # Catalog builder (merges normalized data to data-schema)
 └── scrapers/
     ├── euro-stack/         # Example: euro-stack.com scraper
-    │   ├── index.ts
+    │   ├── index.ts                      # Main scraper
+    │   ├── types.ts                      # TypeScript interfaces
+    │   ├── euro-stack-category-map.json  # Category ID mapping
+    │   ├── euro-stack-product-map.json   # Product ID mapping
+    │   ├── euro-stack-plan.md            # Implementation plan (template)
     │   └── README.md
     ├── alternativeto/      # Placeholder for AlternativeTo scraper
     └── README.md           # Scrapers index with registry table
 
 data/
-├── raw/                    # Raw downloads from sources (if needed)
+├── raw/                    # Raw downloads from sources (gitignored)
 └── normalized/             # Normalized JSON output from scrapers
 
-data-schema/                # Canonical JSON Schema definitions and sample data
+data-schema/                # Canonical JSON Schema definitions and catalog data
 ├── schema/                 # JSON Schema files for products, vendors, assessments, etc.
-├── *.json                  # Sample/seed data files
+├── software-products.json  # Product catalog (output from catalog:build)
+├── software-vendors.json   # Vendor registry
+├── software-alternatives.json  # Alternative relationships
+├── software-assessments.json   # Risk/sovereignty assessments
+├── software-taxonomy-*.json    # Category taxonomies
 ├── validate.js             # Schema validation script
 └── README.md               # Schema documentation
 
@@ -130,10 +179,13 @@ See [data-schema/README.md](data-schema/README.md) for full schema documentation
 
 ## Adding a New Scraper
 
-1. Create a folder under `src/scrapers/<source>/`
-2. Implement `src/scrapers/<source>/index.ts` with a `run()` function returning `Software[]`
-3. Add the scraper to `src/core/registry.ts`
-4. Test with `npm run scrape <source>`
+1. Copy `src/scrapers/euro-stack/euro-stack-plan.md` as a template
+2. Create a folder under `src/scrapers/<source>/`
+3. Implement `src/scrapers/<source>/index.ts` with a `run()` function returning `Software[]`
+4. Create mapping files (e.g., `<source>-product-map.json`, `<source>-category-map.json`)
+5. Add the scraper to `src/core/registry.ts`
+6. Update `src/catalog/build-catalog.ts` to include the new source
+7. Test with `npm run scrape <source> && npm run catalog:build && npm run catalog:validate`
 
 See `src/scrapers/euro-stack/` for a complete example.
 
