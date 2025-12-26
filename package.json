@@ -6,7 +6,10 @@
   "scripts": {
     "scrape": "ts-node-dev --respawn --transpile-only src/index.ts",
     "build": "tsc -p .",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "catalog:migrate": "ts-node src/catalog/migrate-products.ts",
+    "catalog:build": "ts-node src/catalog/build-catalog.ts",
+    "catalog:validate": "cd data-schema && npm run validate"
   },
   "keywords": [],
   "author": "",
@@ -16,6 +19,7 @@
     "cheerio": "^1.0.0-rc.12"
   },
   "devDependencies": {
+    "ts-node": "^10.9.0",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.1.0",
     "@types/node": "^20.4.0"

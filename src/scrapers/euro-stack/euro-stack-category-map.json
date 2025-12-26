@@ -1,7 +1,10 @@
 {
-  "_comment": "Maps euro-stack category slugs to our taxonomy IDs",
+  "_comment": "Maps euro-stack category IDs to canonical taxonomy IDs. Use _skip to exclude.",
+
   "backend-as-a-service-baas": "baas",
   "content-delivery-network": "cdn",
   "platform-as-a-service-paas": "paas",
-  "other": "other"
+  "infrastructure-as-a-service-iaas": "infrastructure-as-a-service-iaas",
+
+  "other": "_skip"
 }
