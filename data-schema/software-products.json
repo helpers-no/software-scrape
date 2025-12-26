@@ -1,17 +1,643 @@
 {
   "products": [
     {
+      "id": "aws",
+      "name": "Amazon Web Services (AWS)",
+      "description": "Leading cloud computing platform offering comprehensive infrastructure and services",
+      "vendor_id": "amazon",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage",
+          "dev"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "description": "Cloud computing platform offering IaaS, PaaS and SaaS services with Norway datacenter regions",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage",
+          "dev"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "bankid",
+      "name": "BankID Norge",
+      "description": "Norwegian electronic ID and signature solution used by 4.5+ million Norwegians for secure login to banks, public services and private sector applications",
+      "vendor_id": "bankid",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "none"
+    },
+    {
+      "id": "citrix-workspace",
+      "name": "Citrix Workspace / VDI",
+      "description": "Virtual desktop infrastructure (VDI) and remote access platform for secure application and desktop delivery",
+      "vendor_id": "citrix",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "dev"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "partial"
+    },
+    {
+      "id": "collabora-online",
+      "name": "Collabora Online",
+      "description": "Open source office suite based on LibreOffice, cloud-hosted or self-hosted",
+      "vendor_id": "collabora",
+      "open_source": true,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "office"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full",
+      "repository": {
+        "url": "https://github.com/CollaboraOnline/online"
+      }
+    },
+    {
+      "id": "confluence",
+      "name": "Confluence",
+      "description": "Team workspace for knowledge management, documentation and collaboration",
+      "vendor_id": "atlassian",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "collaboration"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "dhis2",
+      "name": "DHIS2",
+      "description": "Open source health information management platform developed at University of Oslo, used by 100+ countries for disease surveillance and health programs",
+      "vendor_id": "dhis2",
+      "open_source": true,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "project"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full",
+      "repository": {
+        "url": "https://github.com/dhis2/dhis2-core"
+      }
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox Business",
+      "description": "Cloud file storage and collaboration platform for businesses",
+      "vendor_id": "dropbox",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "element",
+      "name": "Element/Matrix",
+      "description": "Open source communication platform based on the Matrix protocol",
+      "vendor_id": "element",
+      "open_source": true,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full",
+      "repository": {
+        "url": "https://github.com/vector-im/element-web"
+      }
+    },
+    {
+      "id": "elements",
+      "name": "Elements",
+      "description": "Norwegian document management and archive system for public sector, supporting NOARK 5 standard for case handling and records management",
+      "vendor_id": "sikri",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "collaboration"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "entra-id",
+      "name": "Microsoft Entra ID",
+      "description": "Cloud-based identity and access management service (formerly Azure Active Directory) for SSO, MFA and conditional access",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "ephorte",
+      "name": "ePhorte",
+      "description": "Norwegian case management and archive system for public sector, NOARK 5 certified with workflow automation",
+      "vendor_id": "gecko",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "collaboration"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "World's largest platform for code hosting, version control and developer collaboration",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "dev"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "description": "Complete DevOps platform with code hosting, CI/CD and security scanning",
+      "vendor_id": "gitlab",
+      "open_source": true,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "dev"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full",
+      "repository": {
+        "url": "https://gitlab.com/gitlab-org/gitlab"
+      }
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "description": "Cloud file storage and synchronization service integrated with Google Workspace",
+      "vendor_id": "google",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace",
+      "description": "Cloud productivity and collaboration suite including Gmail, Drive, Docs, Meet and more",
+      "vendor_id": "google",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "office",
+          "collaboration",
+          "communication"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "description": "Atlassian's project management tool for agile teams and software development",
+      "vendor_id": "atlassian",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "project"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "jottacloud",
+      "name": "Jottacloud",
+      "description": "Norwegian cloud storage service with unlimited storage and strong privacy focus",
+      "vendor_id": "jotta",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "description": "Cloud-based productivity suite including Word, Excel, PowerPoint, Outlook and collaboration tools",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "office",
+          "collaboration"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
       "id": "ms-teams",
       "name": "Microsoft Teams",
       "description": "Collaboration platform with chat, video and file sharing, part of Microsoft 365",
       "vendor_id": "microsoft",
-      "taxonomies": {
-        "use_areas": ["communication", "collaboration"]
-      },
       "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication",
+          "collaboration"
+        ]
+      },
       "self_hostable": false,
-      "data_portability": "partial",
-      "updated_at": "2025-12-22"
+      "data_portability": "partial"
+    },
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud",
+      "description": "Open source, self-hosted file sync and collaboration platform",
+      "vendor_id": "nextcloud",
+      "open_source": true,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage",
+          "collaboration"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full",
+      "repository": {
+        "url": "https://github.com/nextcloud/server"
+      }
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "description": "Cloud-based identity and access management (IAM) platform providing SSO, MFA, and lifecycle management for enterprise organizations",
+      "vendor_id": "okta",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "onedrive",
+      "name": "OneDrive for Business",
+      "description": "Cloud file storage and synchronization service integrated with Microsoft 365",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "pexip",
+      "name": "Pexip",
+      "description": "Norwegian video conferencing solution with self-hosting capability and interoperability",
+      "vendor_id": "pexip",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "poweroffice-go",
+      "name": "PowerOffice Go",
+      "description": "Norwegian cloud accounting software ranked #1 in customer satisfaction, designed for SMEs and accounting firms",
+      "vendor_id": "poweroffice",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "finance"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "description": "World's leading CRM platform for sales, service and marketing",
+      "vendor_id": "salesforce",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "sales"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "sap-successfactors",
+      "name": "SAP SuccessFactors",
+      "description": "Cloud-based human capital management (HCM) suite for enterprise HR",
+      "vendor_id": "sap",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "hr"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "servicenow",
+      "name": "ServiceNow",
+      "description": "Cloud-based IT service management (ITSM) and workflow automation platform used for incident, problem, and change management",
+      "vendor_id": "servicenow",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "project"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "sharepoint",
+      "name": "SharePoint Online",
+      "description": "Document management and collaboration platform integrated with Microsoft 365",
+      "vendor_id": "microsoft",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "collaboration",
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "signicat",
+      "name": "Signicat",
+      "description": "Norwegian digital identity and electronic signature platform supporting BankID, eIDAS, and identity verification across the Nordics",
+      "vendor_id": "signicat",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "storage"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "simployer",
+      "name": "Simployer HRM",
+      "description": "Norwegian HR management system serving 1.2 million users, covering employee data, payroll, absence, and compliance",
+      "vendor_id": "simployer",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "hr"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "description": "Team messaging platform with channels, integrations and search",
+      "vendor_id": "salesforce",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication",
+          "collaboration"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "superoffice",
+      "name": "SuperOffice",
+      "description": "Scandinavian CRM solution focused on user-friendliness and European data storage",
+      "vendor_id": "superoffice",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "sales"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "tripletex",
+      "name": "Tripletex",
+      "description": "Norwegian cloud-based accounting system for SMB with automation and integrations",
+      "vendor_id": "tripletex",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "finance"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "unit4-erp",
+      "name": "Unit4 ERP",
+      "description": "Cloud ERP platform for service-centric organizations, covering finance, HR, projects and procurement. Strong presence in Norwegian public sector.",
+      "vendor_id": "unit4",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "finance"
+        ]
+      },
+      "self_hostable": true,
+      "data_portability": "full"
+    },
+    {
+      "id": "vipps",
+      "name": "Vipps",
+      "description": "Norwegian mobile payment platform used by 4.5+ million Norwegians for P2P payments, in-store payments, online checkout and business invoicing",
+      "vendor_id": "vipps",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "finance"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "visma-business",
+      "name": "Visma Business",
+      "description": "Norwegian ERP and accounting solution for medium to large enterprises with comprehensive business management",
+      "vendor_id": "visma",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "finance"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "full"
+    },
+    {
+      "id": "whereby",
+      "name": "Whereby",
+      "description": "Norwegian video conferencing solution focused on simplicity and user-friendliness",
+      "vendor_id": "whereby",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "workday",
+      "name": "Workday HCM",
+      "description": "Cloud-based enterprise human capital management and financial management platform",
+      "vendor_id": "workday",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "hr"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "zalaris",
+      "name": "Zalaris HR & Payroll",
+      "description": "Norwegian HR and payroll outsourcing serving 1.5+ million employees monthly across Europe and Asia Pacific",
+      "vendor_id": "zalaris",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "hr"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "description": "Video conferencing and online meeting platform widely used for remote work",
+      "vendor_id": "zoom",
+      "open_source": false,
+      "updated_at": "2025-12-26",
+      "taxonomies": {
+        "business": [
+          "communication"
+        ]
+      },
+      "self_hostable": false,
+      "data_portability": "partial"
     }
   ]
 }

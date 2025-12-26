@@ -1,0 +1,386 @@
+{
+  "alternatives": [
+    {
+      "product_id": "aws",
+      "alternative_ids": [
+        "azure"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "azure",
+      "alternative_ids": [
+        "aws"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "bankid",
+      "alternative_ids": [
+        "signicat"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "confluence",
+      "alternative_ids": [
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "dropbox",
+      "alternative_ids": [
+        "jottacloud",
+        "onedrive",
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "elements",
+      "alternative_ids": [
+        "ephorte"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "entra-id",
+      "alternative_ids": [
+        "okta",
+        "signicat"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "ephorte",
+      "alternative_ids": [
+        "elements"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "github",
+      "alternative_ids": [
+        "gitlab"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "gitlab",
+      "alternative_ids": [
+        "github"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "google-drive",
+      "alternative_ids": [
+        "onedrive",
+        "jottacloud",
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "google-workspace",
+      "alternative_ids": [
+        "microsoft-365",
+        "collabora-online"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "microsoft-365",
+      "alternative_ids": [
+        "collabora-online",
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "ms-teams",
+      "alternative_ids": [
+        "pexip",
+        "whereby",
+        "element"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "onedrive",
+      "alternative_ids": [
+        "jottacloud",
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "poweroffice-go",
+      "alternative_ids": [
+        "tripletex",
+        "visma-business"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "salesforce",
+      "alternative_ids": [
+        "superoffice"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "sap-successfactors",
+      "alternative_ids": [
+        "simployer",
+        "zalaris",
+        "workday"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "servicenow",
+      "alternative_ids": [
+        "jira"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "sharepoint",
+      "alternative_ids": [
+        "nextcloud"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "signicat",
+      "alternative_ids": [
+        "okta"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "simployer",
+      "alternative_ids": [
+        "zalaris"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "slack",
+      "alternative_ids": [
+        "element"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "unit4-erp",
+      "alternative_ids": [
+        "visma-business",
+        "sap-successfactors"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "visma-business",
+      "alternative_ids": [
+        "tripletex",
+        "poweroffice-go"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "workday",
+      "alternative_ids": [
+        "sap-successfactors",
+        "simployer"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "zalaris",
+      "alternative_ids": [
+        "simployer"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    },
+    {
+      "product_id": "zoom",
+      "alternative_ids": [
+        "pexip",
+        "whereby",
+        "ms-teams"
+      ],
+      "sources": [
+        {
+          "sourceName": "manual",
+          "fetchedAt": "2025-12-26T10:05:20.617Z"
+        }
+      ],
+      "updated_at": "2025-12-26"
+    }
+  ]
+}
