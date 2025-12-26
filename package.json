@@ -7,7 +7,6 @@
     "scrape": "ts-node-dev --respawn --transpile-only src/index.ts",
     "build": "tsc -p .",
     "start": "node dist/index.js",
-    "catalog:migrate": "ts-node src/catalog/migrate-products.ts",
     "catalog:build": "ts-node src/catalog/build-catalog.ts",
     "catalog:validate": "cd data-schema && npm run validate"
   },
