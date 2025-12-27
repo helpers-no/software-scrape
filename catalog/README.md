@@ -1,4 +1,4 @@
-# Data Schema
+# Catalog
 
 JSON Schema definitions and catalog data for the software catalog. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
 
@@ -7,7 +7,7 @@ JSON Schema definitions and catalog data for the software catalog. This is the c
 ## Structure
 
 ```
-data-schema/
+catalog/
 ├── schema/                              # JSON Schema definitions
 │   ├── software-products.schema.json    # Product definitions
 │   ├── software-vendors.schema.json     # Vendor registry
@@ -34,7 +34,7 @@ data-schema/
 Before pushing data to the website, validate all data files against their schemas:
 
 ```bash
-cd data-schema
+cd catalog
 yarn install        # First time only
 npm run validate
 ```

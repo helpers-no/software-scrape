@@ -1,10 +1,10 @@
 /**
  * Build Software Catalog from normalized euro-stack data
  *
- * Reads from: data/normalized/euro-stack*.json
- * Writes to: data-schema/software-*.json
+ * Reads from: scraped/normalized/euro-stack*.json
+ * Writes to: catalog/software-*.json
  *
- * Merges with existing data-schema files (legacy products take precedence)
+ * Merges with existing catalog files (legacy products take precedence)
  *
  * Usage: npx ts-node src/catalog/build-catalog.ts
  */
@@ -13,8 +13,8 @@ import * as fs from 'fs';
 import * as path from 'path';
 
 // === PATHS ===
-const NORMALIZED_DIR = path.join(__dirname, '../../data/normalized');
-const DATA_SCHEMA_DIR = path.join(__dirname, '../../data-schema');
+const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
+const CATALOG_DIR = path.join(__dirname, '../../catalog');
 
 // Input files (from scraper)
 const EURO_STACK_PRODUCTS = path.join(NORMALIZED_DIR, 'euro-stack.json');
@@ -25,11 +25,11 @@ const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.j
 const EURO_STACK_PRODUCT_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-product-map.json');
 const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
 
-// Output files (data-schema)
-const OUTPUT_PRODUCTS = path.join(DATA_SCHEMA_DIR, 'software-products.json');
-const OUTPUT_VENDORS = path.join(DATA_SCHEMA_DIR, 'software-vendors.json');
-const OUTPUT_ALTERNATIVES = path.join(DATA_SCHEMA_DIR, 'software-alternatives.json');
-const OUTPUT_TAXONOMY_TECHNICAL = path.join(DATA_SCHEMA_DIR, 'software-taxonomy-technical.json');
+// Output files (catalog)
+const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
+const OUTPUT_VENDORS = path.join(CATALOG_DIR, 'software-vendors.json');
+const OUTPUT_ALTERNATIVES = path.join(CATALOG_DIR, 'software-alternatives.json');
+const OUTPUT_TAXONOMY_TECHNICAL = path.join(CATALOG_DIR, 'software-taxonomy-technical.json');
 
 // === TYPES ===
 
@@ -441,8 +441,8 @@ function buildCatalog() {
   );
   console.log(`  - Euro-stack categories: ${euroCategories.length}`);
 
-  // === LOAD EXISTING DATA-SCHEMA FILES ===
-  console.log('\nLoading existing data-schema files...');
+  // === LOAD EXISTING CATALOG FILES ===
+  console.log('\nLoading existing catalog files...');
 
   let existingProducts: CatalogProduct[] = [];
   if (fs.existsSync(OUTPUT_PRODUCTS)) {

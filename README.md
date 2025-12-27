@@ -47,7 +47,7 @@ Run all implemented scrapers:
 npm run scrape -- --all
 ```
 
-Scraper output is saved to `data/normalized/<source>.json`.
+Scraper output is saved to `scraped/normalized/<source>.json`.
 
 ### Build the catalog
 
@@ -56,7 +56,7 @@ After scraping, build the unified catalog:
 npm run catalog:build
 ```
 
-This merges normalized scraper data into the canonical schema files in `data-schema/`.
+This merges normalized scraper data into the canonical schema files in `catalog/`.
 
 ### Validate the catalog
 
@@ -72,13 +72,13 @@ The project uses a two-stage pipeline:
 ```
 Stage 1: Scrape                    Stage 2: Build Catalog
 ─────────────────                  ─────────────────────
-euro-stack.com                     data/normalized/*.json
+euro-stack.com                     scraped/normalized/*.json
        │                                    │
        ▼                                    ▼
 npm run scrape euro-stack    ───►  npm run catalog:build
        │                                    │
        ▼                                    ▼
-data/normalized/                   data-schema/
+scraped/normalized/                   catalog/
 ├── euro-stack.json                ├── software-products.json
 ├── euro-stack-categories.json     ├── software-vendors.json
 └── euro-stack-alternatives.json   ├── software-alternatives.json
@@ -100,7 +100,7 @@ src/
 │   ├── storage.ts          # Storage adapter interface (future)
 │   └── normalize.ts        # Normalization utilities (future)
 ├── catalog/
-│   └── build-catalog.ts    # Catalog builder (merges normalized data to data-schema)
+│   └── build-catalog.ts    # Catalog builder (merges normalized data to catalog/)
 └── scrapers/
     ├── euro-stack/         # Example: euro-stack.com scraper
     │   ├── index.ts                      # Main scraper
@@ -112,11 +112,11 @@ src/
     ├── alternativeto/      # Placeholder for AlternativeTo scraper
     └── README.md           # Scrapers index with registry table
 
-data/
+scraped/
 ├── raw/                    # Raw downloads from sources (gitignored)
 └── normalized/             # Normalized JSON output from scrapers
 
-data-schema/                # Canonical JSON Schema definitions and catalog data
+catalog/                # Canonical JSON Schema definitions and catalog data
 ├── schema/                 # JSON Schema files for products, vendors, assessments, etc.
 ├── software-products.json  # Product catalog (output from catalog:build)
 ├── software-vendors.json   # Vendor registry
@@ -167,7 +167,7 @@ The scrapers in this repository should consume and augment this dataset with new
 
 ## Data Schema & Validation
 
-The `data-schema/` folder contains the canonical JSON Schema definitions for the software catalog. Before pushing data to sovereignsky.no, validate all data files:
+The `catalog/` folder contains the canonical JSON Schema definitions for the software catalog. Before pushing data to sovereignsky.no, validate all data files:
 
 ```bash
 cd data-schema
@@ -175,7 +175,7 @@ yarn install        # First time only
 npm run validate
 ```
 
-See [data-schema/README.md](data-schema/README.md) for full schema documentation.
+See [catalog/README.md](catalog/README.md) for full schema documentation.
 
 ## Adding a New Scraper
 

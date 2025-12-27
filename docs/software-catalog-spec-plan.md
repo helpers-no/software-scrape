@@ -29,25 +29,25 @@
 
 | Location | Content | Role | Status |
 |----------|---------|------|--------|
-| `data/normalized/euro-stack.json` | 1,103 EU products | **SOURCE** | Old schema (flat categories) |
-| `data/normalized/euro-stack-categories.json` | 60 categories | **SOURCE** | Ready |
-| `data/normalized/euro-stack-alternatives.json` | 171 alternatives | **SOURCE** | Ready |
-| `data-schema/products.json` | **41 rich products** | **SOURCE (legacy)** | Migrate FROM this |
-| `data-schema/software-products.json` | 1 product (ms-teams) | **TARGET** | Migrate TO this schema |
-| `data-schema/software-vendors.json` | ~30 curated vendors | **TARGET** | High quality, manual |
-| `data-schema/software-assessments.json` | 1 assessment | **TARGET** | NDSI framework example |
-| `data-schema/software-taxonomy-*.json` | 3 taxonomy files | **TARGET** | Ready |
-| `data-schema/schema/*.schema.json` | JSON schemas | **TARGET** | Ready |
+| `scraped/normalized/euro-stack.json` | 1,103 EU products | **SOURCE** | Old schema (flat categories) |
+| `scraped/normalized/euro-stack-categories.json` | 60 categories | **SOURCE** | Ready |
+| `scraped/normalized/euro-stack-alternatives.json` | 171 alternatives | **SOURCE** | Ready |
+| `catalog/products.json` | **41 rich products** | **SOURCE (legacy)** | Migrate FROM this |
+| `catalog/software-products.json` | 1 product (ms-teams) | **TARGET** | Migrate TO this schema |
+| `catalog/software-vendors.json` | ~30 curated vendors | **TARGET** | High quality, manual |
+| `catalog/software-assessments.json` | 1 assessment | **TARGET** | NDSI framework example |
+| `catalog/software-taxonomy-*.json` | 3 taxonomy files | **TARGET** | Ready |
+| `catalog/schema/*.schema.json` | JSON schemas | **TARGET** | Ready |
 
 ### Migration Flow
 
 ```
 SOURCE FILES                           TARGET FILES (catalog/)
 ─────────────────────────────────────────────────────────────────
-data-schema/products.json         ──┬──► software-products.json
+catalog/products.json         ──┬──► software-products.json
   (41 legacy products)              │      (normalized products)
                                     │
-data/normalized/euro-stack.json  ───┤
+scraped/normalized/euro-stack.json  ───┤
   (1,103 EU products)               │
                                     │
                                     ├──► software-assessments.json
@@ -56,7 +56,7 @@ data/normalized/euro-stack.json  ───┤
 euro-stack-alternatives.json     ───┼──► software-alternatives.json
 products.json alternatives          │      (merged from both sources)
                                     │
-data-schema/software-vendors.json ──┴──► software-vendors.json
+catalog/software-vendors.json ──┴──► software-vendors.json
   (curated + auto-generated)             (complete vendor registry)
 ```
 
@@ -65,7 +65,7 @@ data-schema/software-vendors.json ──┴──► software-vendors.json
 **Important:** `products.json` is the **OLD legacy file** we are migrating FROM.
 The **NEW target file** is `software-products.json` (normalized schema).
 
-The `data-schema/products.json` file contains 41 products in a rich legacy format with:
+The `catalog/products.json` file contains 41 products in a rich legacy format with:
 - Embedded NDSI assessments with dimension scores and rationales
 - Hosting information (self_hosted, data_residency, jurisdiction_exposure)
 - Key concerns and mitigations
@@ -104,7 +104,7 @@ These 41 products need to be:
 
 ### Schema Gap Analysis
 
-Current `data/normalized/euro-stack.json` uses:
+Current `scraped/normalized/euro-stack.json` uses:
 ```typescript
 interface Software {
   id: string;
@@ -179,7 +179,7 @@ When resuming work:
 - [ ] 1.4 Create software-alternatives schema
 
 #### 1.1. Validate existing schemas
-- Verify all `data-schema/schema/*.schema.json` are valid JSON Schema draft-07
+- Verify all `catalog/schema/*.schema.json` are valid JSON Schema draft-07
 - Check that example data validates against schemas
 - Run: `npx ajv validate -s schema/software-products.schema.json -d software-products.json`
 
@@ -203,8 +203,8 @@ catalog/
 ```
 
 #### 1.3. Copy/move schema files to catalog
-- Move `data-schema/schema/*.schema.json` to `catalog/schema/`
-- Move `data-schema/software-taxonomy-*.json` to `catalog/`
+- Move `catalog/schema/*.schema.json` to `catalog/schema/`
+- Move `catalog/software-taxonomy-*.json` to `catalog/`
 
 #### 1.4. Create software-alternatives schema
 - Create `catalog/schema/software-alternatives.schema.json` per spec section 3.3
@@ -240,7 +240,7 @@ Transformation rules:
 | `https://github.com/user/repo` | `user` | GitHub org/user |
 
 #### 2.2. Merge with existing curated vendors
-- Load `data-schema/software-vendors.json` (high-quality manual entries)
+- Load `catalog/software-vendors.json` (high-quality manual entries)
 - These take precedence over auto-generated
 - Keep existing vendor data intact
 
@@ -291,7 +291,7 @@ For each unique vendor not in existing:
 - [ ] 3.8 Validation
 
 #### 3.1. Migrate rich products from products.json
-Transform `data-schema/products.json` (41 products) to normalized schema:
+Transform `catalog/products.json` (41 products) to normalized schema:
 
 | Legacy Field | Target Field | Transformation |
 |--------------|--------------|----------------|
@@ -337,7 +337,7 @@ Risk level mapping:
 
 #### 3.3. Create euro-stack transformation script
 - Create `src/catalog/transform-euro-stack.ts`
-- Read from `data/normalized/euro-stack.json`
+- Read from `scraped/normalized/euro-stack.json`
 - Transform to catalog schema
 - Output to `catalog/software-products.json`
 
@@ -353,7 +353,7 @@ const PRODUCT_ID_MAP = {
 ```
 
 #### 3.5. Map categories to taxonomies
-- Load `data/normalized/euro-stack-categories.json`
+- Load `scraped/normalized/euro-stack-categories.json`
 - Map to `taxonomies.technical` using category map from spec section 10.3
 - Preserve original categories in `source_categories.euro_stack`
 
@@ -412,7 +412,7 @@ Merge strategy:
 - [ ] 4.6 Validation
 
 #### 4.1. Transform euro-stack alternatives
-- Read `data/normalized/euro-stack-alternatives.json`
+- Read `scraped/normalized/euro-stack-alternatives.json`
 - Transform to catalog schema per spec section 6.2
 
 Input format:
@@ -517,7 +517,7 @@ return {
 Rate limiting:
 - GitHub API: 60 requests/hour unauthenticated, 5000/hour with token
 - Use `GITHUB_TOKEN` environment variable if available
-- Cache results in `data/raw/github-metadata.json`
+- Cache results in `scraped/raw/github-metadata.json`
 
 #### 5.4. Update products with repository data
 ```json
@@ -542,7 +542,7 @@ Rate limiting:
 
 **Deliverables:**
 - Updated `catalog/software-products.json` with repository data
-- `data/raw/github-metadata.json` cache file
+- `scraped/raw/github-metadata.json` cache file
 - `catalog/repository-missing.json` list of products needing manual repository URL
 
 ---
@@ -606,7 +606,7 @@ Create `catalog/schema/framework.schema.json`:
 ```
 
 #### 6.2. Migrate existing assessment
-- Copy `data-schema/software-assessments.json` to `catalog/`
+- Copy `catalog/software-assessments.json` to `catalog/`
 - Verify it conforms to `software-assessments.schema.json`
 
 #### 6.3. Create assessment template

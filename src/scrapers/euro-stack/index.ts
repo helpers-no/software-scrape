@@ -10,7 +10,7 @@
  * 3. Fetch all solution detail pages
  * 4. Parse solution details and normalize to Software interface
  *
- * Raw data is cached in data/raw/euro-stack/ to enable resumable runs.
+ * Raw data is cached in scraped/raw/euro-stack/ to enable resumable runs.
  */
 
 import * as fs from 'fs';
@@ -29,8 +29,8 @@ import {
 } from './types';
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../data/raw/euro-stack');
-const NORMALIZED_DIR = path.join(__dirname, '../../../data/normalized');
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
+const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 const CATEGORIES_DIR = path.join(RAW_DIR, 'categories');
 const SOLUTIONS_DIR = path.join(RAW_DIR, 'solutions');
 const ALTERNATIVES_DIR = path.join(RAW_DIR, 'alternatives');

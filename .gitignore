@@ -140,4 +140,7 @@ vite.config.ts.timestamp-*
 .DS_Store
 
 # Scraper cache - raw HTML files (can be re-fetched)
-data/raw/
+scraped/raw/
+
+# Top secret folder - contains credentials (NEVER commit)
+.devcontainer.secrets/

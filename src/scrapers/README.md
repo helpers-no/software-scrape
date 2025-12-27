@@ -22,10 +22,10 @@ This file lists implemented scrapers and those planned for later. Use the simple
 The full workflow from scraping to validated catalog:
 
 ```bash
-# Step 1: Run scraper (outputs to data/normalized/)
+# Step 1: Run scraper (outputs to scraped/normalized/)
 npm run scrape euro-stack
 
-# Step 2: Build catalog (merges to data-schema/)
+# Step 2: Build catalog (merges to catalog/)
 npm run catalog:build
 
 # Step 3: Validate against schemas
@@ -35,7 +35,7 @@ npm run catalog:validate
 ## Guidelines
 
 - Each scraper folder should export a `run()` function that returns `Software[]` (see `src/core/schema.ts`)
-- Keep raw downloads in `data/raw/<source>/` and write normalized output to `data/normalized/<source>.json`
+- Keep raw downloads in `scraped/raw/<source>/` and write normalized output to `scraped/normalized/<source>.json`
 - Create mapping files for ID normalization:
   - `<source>-product-map.json` - Maps source product IDs to canonical IDs
   - `<source>-category-map.json` - Maps source categories to taxonomy IDs

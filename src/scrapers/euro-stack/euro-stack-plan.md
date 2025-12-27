@@ -131,7 +131,7 @@ Task status is tracked directly in this markdown file using checkboxes. This kee
 When resuming work on a scraper:
 
 1. Read this plan file and find tasks marked `[~]` (in progress)
-2. Check cached files in `data/raw/{source}/` to verify what's already done
+2. Check cached files in `scraped/raw/{source}/` to verify what's already done
 3. Continue from the in-progress task
 4. Update checkboxes as you complete each task
 
@@ -150,13 +150,13 @@ When resuming work on a scraper:
 
 #### 1.1. Fetch discovery pages
 - Fetch main listing pages (categories, alternatives)
-- Save raw HTML to `data/raw/{source}/` for caching
-- Example: `data/raw/euro-stack/categories.html`
+- Save raw HTML to `scraped/raw/{source}/` for caching
+- Example: `scraped/raw/euro-stack/categories.html`
 
 #### 1.2. Parse discovery data
 - Extract item slugs/IDs and metadata
 - Output to JSON for next phase
-- Example: `data/raw/euro-stack/categories.json`
+- Example: `scraped/raw/euro-stack/categories.json`
 
 #### 1.3. Create TypeScript types
 - Add interfaces to `types.ts`:
@@ -187,14 +187,14 @@ When resuming work on a scraper:
 
 #### 2.1. Fetch item pages
 - Iterate through items from Phase 1
-- Save each page to `data/raw/{source}/{type}/{slug}.html`
+- Save each page to `scraped/raw/{source}/{type}/{slug}.html`
 - Implement rate limiting
 - Skip already-cached pages (resumable)
 
 #### 2.2. Parse item details
 - Extract all available fields
 - Handle missing/optional data gracefully
-- Output: `data/raw/{source}/{type}-complete.json`
+- Output: `scraped/raw/{source}/{type}-complete.json`
 
 #### 2.3. Validation
 - Count parsed vs expected
@@ -232,7 +232,7 @@ For euro-stack, this is alternatives data:
 - Verify solution references exist in main data
 
 **Deliverables:**
-- `data/raw/euro-stack/alternatives-complete.json`
+- `scraped/raw/euro-stack/alternatives-complete.json`
 
 ---
 
@@ -269,9 +269,9 @@ For euro-stack, this is alternatives data:
   - `content-delivery-network` → `cdn`
 
 #### 4.3. Create normalized outputs
-- `data/normalized/{source}.json` - software records
-- `data/normalized/{source}-categories.json` - category definitions
-- `data/normalized/{source}-alternatives.json` - relationships (if applicable)
+- `scraped/normalized/{source}.json` - software records
+- `scraped/normalized/{source}-categories.json` - category definitions
+- `scraped/normalized/{source}-alternatives.json` - relationships (if applicable)
 
 #### 4.4. Validation
 - Validate against schema
@@ -354,7 +354,7 @@ For euro-stack, this is alternatives data:
 #### 6.3. Update catalog builder
 - Update `src/catalog/build-catalog.ts` to:
   - Load the new source's mapping files
-  - Read normalized data from `data/normalized/{source}*.json`
+  - Read normalized data from `scraped/normalized/{source}*.json`
   - Merge products, vendors, alternatives, and categories
 
 #### 6.4. Full pipeline test
@@ -373,14 +373,14 @@ npm run catalog:validate
 - `{source}-product-map.json`
 - `{source}-category-map.json`
 - Updated `build-catalog.ts`
-- Validated catalog files in `data-schema/`
+- Validated catalog files in `catalog/`
 
 ---
 
 ## Output File Structure
 
 ```
-data/
+scraped/
 ├── raw/{source}/                    # Cached raw data (gitignored)
 │   ├── {listing}.html               # Main listing pages
 │   ├── {listing}.json               # Parsed listings
@@ -508,7 +508,7 @@ jobs:
         if: ${{ !inputs.force_fetch }}
         uses: actions/cache@v4
         with:
-          path: data/raw/
+          path: scraped/raw/
           key: scraper-cache-${{ inputs.scraper }}-${{ github.run_id }}
           restore-keys: |
             scraper-cache-${{ inputs.scraper }}-
@@ -516,7 +516,7 @@ jobs:
       # Force fresh fetch if requested
       - name: Clear cache for full scrape
         if: ${{ inputs.force_fetch }}
-        run: rm -rf data/raw/${{ inputs.scraper }}/
+        run: rm -rf scraped/raw/${{ inputs.scraper }}/
 
       - name: Run scraper
         run: npm run scrape ${{ inputs.scraper }}
@@ -533,7 +533,7 @@ jobs:
       - name: Save scraper cache
         uses: actions/cache@v4
         with:
-          path: data/raw/
+          path: scraped/raw/
           key: scraper-cache-${{ inputs.scraper }}-${{ github.run_id }}
 
       # Commit updated data
@@ -541,7 +541,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/normalized/ data-schema/
+          git add scraped/normalized/ catalog/
           git diff --staged --quiet || git commit -m "chore: update ${{ inputs.scraper }} data [skip ci]"
           git push
 ```
@@ -573,7 +573,7 @@ For pipelines that need to publish or process the data:
         uses: actions/upload-artifact@v4
         with:
           name: normalized-data
-          path: data/normalized/
+          path: scraped/normalized/
           retention-days: 30
 ```
 
@@ -638,5 +638,5 @@ Example summary output:
 - [ ] Build catalog with `npm run catalog:build`
 - [ ] Validate with `npm run catalog:validate`
 - [ ] Create `README.md` documentation
-- [ ] Verify output files in `data/normalized/` and `data-schema/`
+- [ ] Verify output files in `scraped/normalized/` and `catalog/`
 - [ ] Add to CI/CD schedule if applicable

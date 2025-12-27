@@ -20,7 +20,7 @@ Scrapes software solutions from [euro-stack.com](https://euro-stack.com/), a dir
 # Step 1: Scrape euro-stack.com
 npm run scrape euro-stack
 
-# Step 2: Build catalog (merge to data-schema/)
+# Step 2: Build catalog (merge to catalog/)
 npm run catalog:build
 
 # Step 3: Validate catalog
@@ -35,7 +35,7 @@ npm run scrape euro-stack
 
 ### Output Files
 
-Three normalized output files are generated in `data/normalized/`:
+Three normalized output files are generated in `scraped/normalized/`:
 
 | File | Description |
 |------|-------------|
@@ -50,17 +50,17 @@ The scraper runs in 5 phases:
 ### Phase 1: Category Discovery
 - Fetches `https://euro-stack.com/categories/`
 - Parses category names, slugs, and solution counts
-- Output: `data/raw/euro-stack/categories.json`
+- Output: `scraped/raw/euro-stack/categories.json`
 
 ### Phase 2: Solution Discovery
 - Fetches each category page (60 pages)
 - Extracts solution slugs and category assignments
-- Output: `data/raw/euro-stack/solutions-unique.json`
+- Output: `scraped/raw/euro-stack/solutions-unique.json`
 
 ### Phase 3: Solution Details
 - Fetches each solution page (1,100+ pages)
 - Parses: name, description, country, open source status, homepage, source code URL
-- Output: `data/raw/euro-stack/solutions-complete.json`
+- Output: `scraped/raw/euro-stack/solutions-complete.json`
 
 ### Phase 4: Normalization
 - Transforms euro-stack data to `Software` interface
@@ -70,7 +70,7 @@ The scraper runs in 5 phases:
 ### Phase 5: Alternatives
 - Fetches `https://euro-stack.com/alternatives/`
 - Parses each alternative page to extract European solution alternatives
-- Output: `data/raw/euro-stack/alternatives-complete.json`
+- Output: `scraped/raw/euro-stack/alternatives-complete.json`
 
 ### Phase 6: Catalog Build
 After scraping, build the unified catalog:
@@ -80,7 +80,7 @@ npm run catalog:build
 
 This phase:
 - Applies ID mappings from `euro-stack-product-map.json` and `euro-stack-category-map.json`
-- Merges products, vendors, and alternatives into `data-schema/software-*.json`
+- Merges products, vendors, and alternatives into `catalog/software-*.json`
 - Generates vendor entries from product homepages
 - Merges categories into taxonomy files
 
@@ -153,13 +153,13 @@ euro-stack-alternatives.json
 
 ## Cached Files
 
-Raw HTML is cached in `data/raw/euro-stack/` to enable:
+Raw HTML is cached in `scraped/raw/euro-stack/` to enable:
 - Resumable runs (skip already-fetched pages)
 - Re-parsing without re-fetching
 - Debugging and inspection
 
 ```
-data/raw/euro-stack/
+scraped/raw/euro-stack/
 ├── categories.html           # Categories page
 ├── categories.json           # Parsed categories
 ├── categories/               # Individual category pages
@@ -236,13 +236,13 @@ src/scrapers/euro-stack/
 Delete the cached HTML files to force re-fetching:
 
 ```bash
-rm -rf data/raw/euro-stack/
+rm -rf scraped/raw/euro-stack/
 npm run scrape euro-stack
 ```
 
 ### Force re-fetch alternatives only
 
 ```bash
-rm -rf data/raw/euro-stack/alternatives*
+rm -rf scraped/raw/euro-stack/alternatives*
 npm run scrape euro-stack
 ```
