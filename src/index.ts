@@ -3,7 +3,7 @@ import path from 'path';
 import { getScraper, listScrapers } from './core/registry';
 import { Software } from './core/schema';
 
-const DATA_DIR = path.join(process.cwd(), 'data', 'normalized');
+const DATA_DIR = path.join(process.cwd(), 'scraped', 'normalized');
 
 async function ensureDataDir() {
   try {

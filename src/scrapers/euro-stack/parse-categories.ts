@@ -6,7 +6,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { EuroStackCategory } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../data/raw/euro-stack');
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
 
 function parseCategories(): EuroStackCategory[] {
   const htmlPath = path.join(RAW_DIR, 'categories.html');

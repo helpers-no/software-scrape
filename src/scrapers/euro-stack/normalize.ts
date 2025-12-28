@@ -6,8 +6,8 @@ import * as path from 'path';
 import { Software, SourceProvenance } from '../../core/schema';
 import { EuroStackSolutionDetails } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../data/raw/euro-stack');
-const NORMALIZED_DIR = path.join(__dirname, '../../../data/normalized');
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
+const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 const SCRAPER_DIR = __dirname;
 
 // Category mapping: euro-stack slug -> taxonomy ID

@@ -6,7 +6,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { EuroStackCategory, EuroStackSolutionIndex } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../data/raw/euro-stack');
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
 const CATEGORIES_DIR = path.join(RAW_DIR, 'categories');
 
 interface SolutionCategoryMap {

@@ -6,7 +6,7 @@ import * as path from 'path';
 import { fetchWithRetry } from '../../core/http';
 import { EuroStackCategory } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../data/raw/euro-stack');
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
 const CATEGORIES_DIR = path.join(RAW_DIR, 'categories');
 const RATE_LIMIT_MS = 1000; // 1 second between requests
 
