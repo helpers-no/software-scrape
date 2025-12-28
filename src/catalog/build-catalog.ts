@@ -240,15 +240,62 @@ function extractVendorId(homepage: string): string {
   }
 }
 
-/**
- * Extract country code from tags
- */
-function extractCountry(tags?: string[]): string {
-  if (!tags) return 'XX';
+// Country TLD to ISO code mapping
+const TLD_COUNTRY_MAP: Record<string, string> = {
+  'at': 'AT', 'be': 'BE', 'bg': 'BG', 'ch': 'CH', 'cz': 'CZ',
+  'de': 'DE', 'dk': 'DK', 'ee': 'EE', 'es': 'ES', 'fi': 'FI',
+  'fr': 'FR', 'gr': 'GR', 'hr': 'HR', 'hu': 'HU', 'ie': 'IE',
+  'it': 'IT', 'lt': 'LT', 'lu': 'LU', 'lv': 'LV', 'nl': 'NL',
+  'no': 'NO', 'pl': 'PL', 'pt': 'PT', 'ro': 'RO', 'se': 'SE',
+  'si': 'SI', 'sk': 'SK', 'ua': 'UA', 'uk': 'GB', 'co.uk': 'GB',
+};
 
-  for (const tag of tags) {
-    if (tag.startsWith('country:')) {
-      return tag.replace('country:', '').toUpperCase();
+/**
+ * Extract country code from TLD
+ */
+function extractCountryFromUrl(url: string): string | null {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+
+    // Check for country TLDs (e.g., .fr, .de, .co.uk)
+    const parts = host.split('.');
+    if (parts.length >= 2) {
+      // Try two-part TLD first (e.g., co.uk)
+      const twoPartTld = parts.slice(-2).join('.');
+      if (TLD_COUNTRY_MAP[twoPartTld]) {
+        return TLD_COUNTRY_MAP[twoPartTld];
+      }
+      // Try single TLD
+      const tld = parts[parts.length - 1];
+      if (TLD_COUNTRY_MAP[tld]) {
+        return TLD_COUNTRY_MAP[tld];
+      }
+    }
+  } catch {
+    // Invalid URL
+  }
+  return null;
+}
+
+/**
+ * Extract country code from tags or URL
+ */
+function extractCountry(tags?: string[], homepage?: string): string {
+  // First check tags
+  if (tags) {
+    for (const tag of tags) {
+      if (tag.startsWith('country:')) {
+        return tag.replace('country:', '').toUpperCase();
+      }
+    }
+  }
+
+  // Then try to extract from homepage URL TLD
+  if (homepage) {
+    const countryFromUrl = extractCountryFromUrl(homepage);
+    if (countryFromUrl) {
+      return countryFromUrl;
     }
   }
 
@@ -286,7 +333,17 @@ function generateVendorName(vendorId: string): string {
 function generateVendorWebsite(vendorId: string, homepage: string): string {
   try {
     const url = new URL(homepage);
-    return `${url.protocol}//${url.hostname}`;
+    const host = url.hostname;
+
+    // For GitHub/GitLab, include the user/org path
+    if (host === 'github.com' || host === 'gitlab.com') {
+      const parts = url.pathname.split('/').filter(Boolean);
+      if (parts.length > 0) {
+        return `${url.protocol}//${host}/${parts[0]}`;
+      }
+    }
+
+    return `${url.protocol}//${host}`;
   } catch {
     return `https://${vendorId}.com`;
   }
@@ -352,7 +409,8 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
  */
 function generateVendor(product: EuroStackProduct): CatalogVendor {
   const vendorId = extractVendorId(product.homepage);
-  const countryCode = extractCountry(product.tags);
+  // Pass homepage to extract country from TLD if not found in tags
+  const countryCode = extractCountry(product.tags, product.homepage);
 
   return {
     id: vendorId,
@@ -514,31 +572,57 @@ function buildCatalog() {
 
   const vendorMap = new Map<string, CatalogVendor>();
 
-  // First, add existing vendors (these take precedence, are curated)
+  // First, add existing vendors (curated ones take precedence)
+  let curatedCount = 0;
+  let needsReviewCount = 0;
   for (const vendor of existingVendors) {
     vendorMap.set(vendor.id, vendor);
-  }
-  const existingVendorCount = vendorMap.size;
-
-  // Generate vendors from euro-stack products
-  let generatedVendors = 0;
-  for (const euroProduct of euroProducts) {
-    const vendor = generateVendor(euroProduct);
-    if (!vendorMap.has(vendor.id)) {
-      vendorMap.set(vendor.id, vendor);
-      generatedVendors++;
+    if (vendor._needs_review) {
+      needsReviewCount++;
+    } else {
+      curatedCount++;
     }
   }
-  console.log(`  - Kept from existing (curated): ${existingVendorCount}`);
-  console.log(`  - Generated from euro-stack: ${generatedVendors}`);
+
+  // Generate/update vendors from euro-stack products
+  let generatedVendors = 0;
+  let updatedVendors = 0;
+  for (const euroProduct of euroProducts) {
+    const vendor = generateVendor(euroProduct);
+    const existing = vendorMap.get(vendor.id);
+
+    if (!existing) {
+      // New vendor
+      vendorMap.set(vendor.id, vendor);
+      generatedVendors++;
+    } else if (existing._needs_review) {
+      // Update vendor that needs review with better data
+      existing.website = vendor.website;
+      existing.country = vendor.country;
+      existing.country_name = vendor.country_name;
+      existing.updated_at = TODAY;
+      updatedVendors++;
+    }
+    // Curated vendors (no _needs_review) are kept as-is
+  }
+  console.log(`  - Curated (kept as-is): ${curatedCount}`);
+  console.log(`  - Needs review (updated): ${updatedVendors}`);
+  console.log(`  - Generated new: ${generatedVendors}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
 
   const alternativeMap = new Map<string, CatalogAlternative>();
 
-  // First, add existing alternatives
+  // First, add existing alternatives (deduplicate sources)
   for (const alt of existingAlternatives) {
+    // Deduplicate sources by sourceName
+    const seenSources = new Set<string>();
+    alt.sources = alt.sources.filter(s => {
+      if (seenSources.has(s.sourceName)) return false;
+      seenSources.add(s.sourceName);
+      return true;
+    });
     alternativeMap.set(alt.product_id, alt);
   }
   const existingAltCount = alternativeMap.size;
@@ -546,21 +630,36 @@ function buildCatalog() {
   // Add euro-stack alternatives (merge if exists)
   let addedAlternatives = 0;
   let mergedAlternatives = 0;
+  let unchangedAlternatives = 0;
   for (const euroAlt of euroAlternatives) {
     const mappedId = mapProductId(euroAlt.id);
     const existing = alternativeMap.get(mappedId);
     if (existing) {
-      // Merge: union of alternative_ids, add source
+      // Check if there are new alternatives to add
       const mappedSolutions = euroAlt.solutions.map(mapProductId);
-      const newAltIds = new Set([...existing.alternative_ids, ...mappedSolutions]);
-      existing.alternative_ids = Array.from(newAltIds);
-      existing.sources.push({
-        sourceName: euroAlt.source.sourceName,
-        sourceUrl: euroAlt.source.sourceUrl,
-        fetchedAt: euroAlt.source.fetchedAt,
-      });
-      existing.updated_at = TODAY;
-      mergedAlternatives++;
+      const existingSet = new Set(existing.alternative_ids);
+      const newAlts = mappedSolutions.filter(id => !existingSet.has(id));
+
+      if (newAlts.length > 0) {
+        // Merge: add new alternative_ids
+        existing.alternative_ids = [...existing.alternative_ids, ...newAlts];
+        existing.updated_at = TODAY;
+        mergedAlternatives++;
+      } else {
+        unchangedAlternatives++;
+      }
+
+      // Update source fetchedAt if source exists, otherwise add it
+      const existingSource = existing.sources.find(s => s.sourceName === euroAlt.source.sourceName);
+      if (existingSource) {
+        existingSource.fetchedAt = euroAlt.source.fetchedAt;
+      } else {
+        existing.sources.push({
+          sourceName: euroAlt.source.sourceName,
+          sourceUrl: euroAlt.source.sourceUrl,
+          fetchedAt: euroAlt.source.fetchedAt,
+        });
+      }
     } else {
       alternativeMap.set(mappedId, transformAlternative(euroAlt));
       addedAlternatives++;
@@ -568,7 +667,8 @@ function buildCatalog() {
   }
   console.log(`  - Kept from existing: ${existingAltCount}`);
   console.log(`  - Added from euro-stack: ${addedAlternatives}`);
-  console.log(`  - Merged with existing: ${mergedAlternatives}`);
+  console.log(`  - Merged (new alts): ${mergedAlternatives}`);
+  console.log(`  - Unchanged: ${unchangedAlternatives}`);
 
   // === BUILD CATEGORY MAP ===
   console.log('\nBuilding category catalog...');
