@@ -863,7 +863,24 @@ function buildCatalog() {
   }
   console.log(`  - Curated (kept as-is): ${curatedCount}`);
   console.log(`  - Needs review (updated): ${updatedVendors}`);
-  console.log(`  - Generated new: ${generatedVendors}`);
+  console.log(`  - Generated new from euro-stack: ${generatedVendors}`);
+
+  // Generate/update vendors from switching-software products
+  let generatedFromSwitching = 0;
+  for (const switchingProduct of switchingProducts) {
+    if (!switchingProduct.homepage) continue;
+
+    const vendor = generateVendor(switchingProduct);
+    const existing = vendorMap.get(vendor.identifier);
+
+    if (!existing) {
+      // New vendor
+      vendorMap.set(vendor.identifier, vendor);
+      generatedFromSwitching++;
+    }
+    // Don't update existing vendors from switching-software (less reliable country data)
+  }
+  console.log(`  - Generated new from switching-software: ${generatedFromSwitching}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');

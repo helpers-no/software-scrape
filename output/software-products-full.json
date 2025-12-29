@@ -2503,6 +2503,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://apertium.org/index.eng.html",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "apertium",
+        "name": "Apertium",
+        "url": "https://apertium.org"
+      },
       "isSimilarTo": [
         "google-translate"
       ],
@@ -4612,6 +4618,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://bigbluebutton.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "bigbluebutton",
+        "name": "Bigbluebutton",
+        "url": "https://bigbluebutton.org"
+      },
       "isSimilarTo": [
         "google-hangouts",
         "google-meet",
@@ -4916,6 +4928,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.blender.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "blender",
+        "name": "Blender",
+        "url": "https://www.blender.org"
+      },
       "isSimilarTo": [
         "adobe-after-effects"
       ],
@@ -5060,6 +5078,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://joinbookwyrm.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "joinbookwyrm",
+        "name": "Joinbookwyrm",
+        "url": "https://joinbookwyrm.com"
+      },
       "isSimilarTo": [
         "amazon-goodreads"
       ],
@@ -9779,6 +9803,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://umap.openstreetmap.fr/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "openstreetmap",
+        "name": "Openstreetmap",
+        "url": "https://www.openstreetmap.org"
+      },
       "isSimilarTo": [
         "google-maps"
       ],
@@ -9908,6 +9938,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.darktable.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "darktable",
+        "name": "Darktable",
+        "url": "https://www.darktable.org"
+      },
       "isSimilarTo": [
         "adobe-lightroom"
       ],
@@ -10564,6 +10600,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://delta.chat/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "delta",
+        "name": "Delta",
+        "url": "https://delta.chat"
+      },
       "isSimilarTo": [
         "facebook-messenger",
         "whatsapp"
@@ -11340,6 +11382,16 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://distrochooser.de/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "distrochooser",
+        "name": "Distrochooser",
+        "url": "https://distrochooser.de",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "DE"
+        }
+      },
       "isSimilarTo": [
         "mac-os",
         "windows"
@@ -11444,6 +11496,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://near.blog/you-probably-dont-need-recaptcha/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "near",
+        "name": "Near",
+        "url": "https://near.blog"
+      },
       "isSimilarTo": [
         "google-recaptcha"
       ],
@@ -12496,6 +12554,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://duckduckgo.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "duckduckgo",
+        "name": "Duckduckgo",
+        "url": "https://duckduckgo.com"
+      },
       "isSimilarTo": [
         "google-search"
       ],
@@ -13316,6 +13380,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://elementary.io",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "elementary",
+        "name": "Elementary",
+        "url": "https://elementary.io"
+      },
       "isSimilarTo": [
         "mac-os",
         "windows"
@@ -13941,6 +14011,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.etesync.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "etesync",
+        "name": "Etesync",
+        "url": "https://www.etesync.com"
+      },
       "isSimilarTo": [
         "google-calendar"
       ],
@@ -13967,6 +14043,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://etherpad.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "etherpad",
+        "name": "Etherpad",
+        "url": "https://etherpad.org"
+      },
       "isSimilarTo": [
         "google-drive"
       ],
@@ -14648,6 +14730,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://fastmail.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "fastmail",
+        "name": "Fastmail",
+        "url": "https://fastmail.com"
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -14826,6 +14914,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.mozilla.org/firefox/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mozilla",
+        "name": "Mozilla",
+        "url": "https://www.mozilla.org"
+      },
       "isSimilarTo": [
         "google-chrome"
       ],
@@ -15590,6 +15684,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://framadate.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "framadate",
+        "name": "Framadate",
+        "url": "https://framadate.org"
+      },
       "isSimilarTo": [
         "doodle"
       ],
@@ -15666,6 +15766,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://directory.fsf.org/wiki/Main_Page",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "fsf",
+        "name": "Fsf",
+        "url": "https://directory.fsf.org"
+      },
       "isSimilarTo": [
         "switching.software"
       ],
@@ -15923,6 +16029,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://friction.graphics/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "friction",
+        "name": "Friction",
+        "url": "https://friction.graphics"
+      },
       "isSimilarTo": [
         "adobe-after-effects"
       ],
@@ -15949,6 +16061,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://nerdica.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "nerdica",
+        "name": "Nerdica",
+        "url": "https://nerdica.net"
+      },
       "isSimilarTo": [
         "facebook",
         "linkedin",
@@ -16284,6 +16402,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://funkwhale.audio/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "funkwhale",
+        "name": "Funkwhale",
+        "url": "https://funkwhale.audio"
+      },
       "isSimilarTo": [
         "soundcloud"
       ],
@@ -16644,6 +16768,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://gath.io/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gath",
+        "name": "Gath",
+        "url": "https://gath.io"
+      },
       "isSimilarTo": [
         "meetup"
       ],
@@ -17222,6 +17352,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://gettogether.community/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gettogether",
+        "name": "Gettogether",
+        "url": "https://gettogether.community"
+      },
       "isSimilarTo": [
         "meetup"
       ],
@@ -17248,6 +17384,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://ghost.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "ghost",
+        "name": "Ghost",
+        "url": "https://ghost.org"
+      },
       "isSimilarTo": [
         "medium",
         "patreon",
@@ -17844,6 +17986,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://glaxnimate.mattbas.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mattbas",
+        "name": "Mattbas",
+        "url": "https://glaxnimate.mattbas.org"
+      },
       "isSimilarTo": [
         "adobe-after-effects"
       ],
@@ -18099,6 +18247,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://gimp.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gimp",
+        "name": "Gimp",
+        "url": "https://gimp.org"
+      },
       "isSimilarTo": [
         "adobe-photoshop"
       ],
@@ -18161,6 +18315,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.goatcounter.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "goatcounter",
+        "name": "Goatcounter",
+        "url": "https://www.goatcounter.com"
+      },
       "isSimilarTo": [
         "google-analytics"
       ],
@@ -18293,6 +18453,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.gog.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gog",
+        "name": "Gog",
+        "url": "https://www.gog.com"
+      },
       "isSimilarTo": [
         "steam"
       ],
@@ -19028,6 +19194,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.aph.gov.au/e-petitions",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gov",
+        "name": "Gov",
+        "url": "https://www.aph.gov.au"
+      },
       "isSimilarTo": [
         "change.org"
       ],
@@ -19566,6 +19738,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://doist.com/blog/pen-and-paper-productivity/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "doist",
+        "name": "Doist",
+        "url": "https://doist.com"
+      },
       "isSimilarTo": [
         "evernote",
         "google-keep",
@@ -19970,6 +20148,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.mailpoet.com/blog/email-honeypot-traps/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mailpoet",
+        "name": "Mailpoet",
+        "url": "https://www.mailpoet.com"
+      },
       "isSimilarTo": [
         "google-recaptcha"
       ],
@@ -20476,6 +20660,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.humblebundle.com/store/search?sort=bestselling&drm=download",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "humblebundle",
+        "name": "Humblebundle",
+        "url": "https://www.humblebundle.com"
+      },
       "isSimilarTo": [
         "steam"
       ],
@@ -21317,6 +21507,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://inkscape.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "inkscape",
+        "name": "Inkscape",
+        "url": "https://inkscape.org"
+      },
       "isSimilarTo": [
         "adobe-illustrator"
       ],
@@ -21510,6 +21706,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://inventaire.io/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "inventaire",
+        "name": "Inventaire",
+        "url": "https://inventaire.io"
+      },
       "isSimilarTo": [
         "amazon-goodreads"
       ],
@@ -22106,6 +22308,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://itch.io/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "itch",
+        "name": "Itch",
+        "url": "https://itch.io"
+      },
       "isSimilarTo": [
         "steam"
       ],
@@ -22286,6 +22494,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://jami.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "jami",
+        "name": "Jami",
+        "url": "https://jami.net"
+      },
       "isSimilarTo": [
         "facebook-messenger",
         "google-hangouts",
@@ -22725,6 +22939,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://jitsi.org/jitsi-meet/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "jitsi",
+        "name": "Jitsi",
+        "url": "https://jitsi.org"
+      },
       "isSimilarTo": [
         "google-hangouts",
         "google-meet",
@@ -22802,6 +23022,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://joplinapp.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "joplinapp",
+        "name": "Joplinapp",
+        "url": "https://joplinapp.org"
+      },
       "isSimilarTo": [
         "evernote",
         "google-keep",
@@ -23157,6 +23383,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://kdenlive.org/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "kdenlive",
+        "name": "Kdenlive",
+        "url": "https://kdenlive.org"
+      },
       "isSimilarTo": [
         "adobe-premiere-pro"
       ],
@@ -23376,6 +23608,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://keyoxide.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "keyoxide",
+        "name": "Keyoxide",
+        "url": "https://keyoxide.org"
+      },
       "isSimilarTo": [
         "keybase"
       ],
@@ -23556,6 +23794,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://kolabnow.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "kolabnow",
+        "name": "Kolabnow",
+        "url": "https://kolabnow.com"
+      },
       "isSimilarTo": [
         "gmail",
         "google-calendar"
@@ -23708,6 +23952,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://krita.org/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "krita",
+        "name": "Krita",
+        "url": "https://krita.org"
+      },
       "isSimilarTo": [
         "adobe-illustrator",
         "adobe-photoshop"
@@ -24172,6 +24422,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://lemmy.ml/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "lemmy",
+        "name": "Lemmy",
+        "url": "https://lemmy.ml"
+      },
       "isSimilarTo": [
         "reddit"
       ],
@@ -24291,6 +24547,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://liberapay.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "liberapay",
+        "name": "Liberapay",
+        "url": "https://liberapay.com"
+      },
       "isSimilarTo": [
         "patreon"
       ],
@@ -24488,6 +24750,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://librespeed.org",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "librespeed",
+        "name": "Librespeed",
+        "url": "https://librespeed.org"
+      },
       "isSimilarTo": [
         "speedtest.net"
       ],
@@ -24594,6 +24862,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.libreture.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "libreture",
+        "name": "Libreture",
+        "url": "https://www.libreture.com"
+      },
       "isSimilarTo": [
         "amazon-goodreads"
       ],
@@ -24620,6 +24894,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://librewolf.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "librewolf",
+        "name": "Librewolf",
+        "url": "https://librewolf.net"
+      },
       "isSimilarTo": [
         "google-chrome"
       ],
@@ -24646,6 +24926,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://librivox.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "librivox",
+        "name": "Librivox",
+        "url": "https://librivox.org"
+      },
       "isSimilarTo": [
         "audible"
       ],
@@ -24672,6 +24958,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://libro.fm/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "libro",
+        "name": "Libro",
+        "url": "https://libro.fm"
+      },
       "isSimilarTo": [
         "audible"
       ],
@@ -24890,6 +25182,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://linuxmint.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "linuxmint",
+        "name": "Linuxmint",
+        "url": "https://linuxmint.com"
+      },
       "isSimilarTo": [
         "mac-os",
         "windows"
@@ -25081,6 +25379,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.indiebound.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "indiebound",
+        "name": "Indiebound",
+        "url": "https://www.indiebound.org"
+      },
       "isSimilarTo": [
         "amazon-books"
       ],
@@ -25444,6 +25748,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.luanti.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "luanti",
+        "name": "Luanti",
+        "url": "https://www.luanti.org"
+      },
       "isSimilarTo": [
         "minecraft"
       ],
@@ -25470,6 +25780,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.chatons.org/search/by-service?service_type_target_id=All&field_alternatives_aux_services_target_id=All&field_software_target_id=229&field_is_shared_value=All&title=",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "chatons",
+        "name": "Chatons",
+        "url": "https://entraide.chatons.org"
+      },
       "isSimilarTo": [
         "wetransfer"
       ],
@@ -25496,6 +25812,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://entraide.chatons.org/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "chatons",
+        "name": "Chatons",
+        "url": "https://entraide.chatons.org"
+      },
       "isSimilarTo": [
         "imgur",
         "photobucket"
@@ -25948,6 +26270,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://mailbox.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mailbox",
+        "name": "Mailbox",
+        "url": "https://mailbox.org"
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -28280,6 +28608,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://joinmobilizon.org/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "joinmobilizon",
+        "name": "Joinmobilizon",
+        "url": "https://joinmobilizon.org"
+      },
       "isSimilarTo": [
         "facebook",
         "meetup"
@@ -28393,6 +28727,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://mojeek.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mojeek",
+        "name": "Mojeek",
+        "url": "https://mojeek.com"
+      },
       "isSimilarTo": [
         "google-search"
       ],
@@ -29001,6 +29341,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.mumble.info/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "mumble",
+        "name": "Mumble",
+        "url": "https://www.mumble.info"
+      },
       "isSimilarTo": [
         "discord"
       ],
@@ -29462,6 +29808,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://osmapp.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "osmapp",
+        "name": "Osmapp",
+        "url": "https://osmapp.org"
+      },
       "isSimilarTo": [
         "google-maps"
       ],
@@ -30296,6 +30648,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://github.com/Lokno/click-captcha",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "lokno",
+        "name": "Lokno",
+        "url": "https://github.com/Lokno"
+      },
       "isSimilarTo": [
         "google-recaptcha"
       ],
@@ -31139,6 +31497,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://okular.kde.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "kde",
+        "name": "Kde",
+        "url": "https://okular.kde.org"
+      },
       "isSimilarTo": [
         "adobe-acrobat"
       ],
@@ -31916,6 +32280,16 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.buch7.de/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "buch7",
+        "name": "Buch7",
+        "url": "https://www.buch7.de",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "DE"
+        }
+      },
       "isSimilarTo": [
         "amazon-books"
       ],
@@ -31942,6 +32316,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://archive.org/details/texts",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "archive",
+        "name": "Archive",
+        "url": "https://archive.org"
+      },
       "isSimilarTo": [
         "amazon-books"
       ],
@@ -32049,6 +32429,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://opencollective.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "opencollective",
+        "name": "Opencollective",
+        "url": "https://opencollective.com"
+      },
       "isSimilarTo": [
         "patreon"
       ],
@@ -32075,6 +32461,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://openlibrary.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "openlibrary",
+        "name": "Openlibrary",
+        "url": "https://openlibrary.org"
+      },
       "isSimilarTo": [
         "amazon-goodreads"
       ],
@@ -32141,6 +32533,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://libregamewiki.org/List_of_games",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "libregamewiki",
+        "name": "Libregamewiki",
+        "url": "https://libregamewiki.org"
+      },
       "isSimilarTo": [
         "steam"
       ],
@@ -32924,6 +33322,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://opensource.builders/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "opensource",
+        "name": "Opensource",
+        "url": "https://opensource.builders"
+      },
       "isSimilarTo": [
         "switching.software"
       ],
@@ -32991,6 +33395,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.openstreetmap.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "openstreetmap",
+        "name": "Openstreetmap",
+        "url": "https://www.openstreetmap.org"
+      },
       "isSimilarTo": [
         "google-maps"
       ],
@@ -33582,6 +33992,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.openstreetmap.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "openstreetmap",
+        "name": "Openstreetmap",
+        "url": "https://www.openstreetmap.org"
+      },
       "isSimilarTo": [
         "google-maps"
       ],
@@ -36013,6 +36429,16 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://pixelfed.de",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "pixelfed",
+        "name": "Pixelfed",
+        "url": "https://pixelfed.de",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "DE"
+        }
+      },
       "isSimilarTo": [
         "instagram"
       ],
@@ -36311,6 +36737,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://fediverse.blog/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "fediverse",
+        "name": "Fediverse",
+        "url": "https://fediverse.blog"
+      },
       "isSimilarTo": [
         "medium",
         "substack"
@@ -36723,6 +37155,16 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://posteo.de",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "posteo",
+        "name": "Posteo",
+        "url": "https://posteo.de",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "DE"
+        }
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -37059,6 +37501,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://postmill.xyz/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "postmill",
+        "name": "Postmill",
+        "url": "https://postmill.xyz"
+      },
       "isSimilarTo": [
         "reddit"
       ],
@@ -37372,6 +37820,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://prism-break.org/en/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "prism-break",
+        "name": "Prism Break",
+        "url": "https://prism-break.org"
+      },
       "isSimilarTo": [
         "switching.software"
       ],
@@ -37437,6 +37891,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.privacyguides.org",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "privacyguides",
+        "name": "Privacyguides",
+        "url": "https://www.privacyguides.org"
+      },
       "isSimilarTo": [
         "switching.software"
       ],
@@ -37880,6 +38340,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://protonmail.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "protonmail",
+        "name": "Protonmail",
+        "url": "https://protonmail.com"
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -38127,6 +38593,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.gutenberg.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "gutenberg",
+        "name": "Gutenberg",
+        "url": "https://www.gutenberg.org"
+      },
       "isSimilarTo": [
         "amazon-books"
       ],
@@ -38734,6 +39206,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.qwant.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "qwant",
+        "name": "Qwant",
+        "url": "https://www.qwant.com"
+      },
       "isSimilarTo": [
         "google-search"
       ],
@@ -39196,6 +39674,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.rawtherapee.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "rawtherapee",
+        "name": "Rawtherapee",
+        "url": "https://www.rawtherapee.com"
+      },
       "isSimilarTo": [
         "adobe-lightroom"
       ],
@@ -40247,6 +40731,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.thunderbird.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "thunderbird",
+        "name": "Thunderbird",
+        "url": "https://www.thunderbird.net"
+      },
       "isSimilarTo": [
         "google-news"
       ],
@@ -41403,6 +41893,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.scribus.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "scribus",
+        "name": "Scribus",
+        "url": "https://www.scribus.net"
+      },
       "isSimilarTo": [
         "adobe-indesign"
       ],
@@ -41637,6 +42133,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://searx.me/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "searx",
+        "name": "Searx",
+        "url": "https://searx.me"
+      },
       "isSimilarTo": [
         "google-search"
       ],
@@ -41862,6 +42364,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.dafont.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "dafont",
+        "name": "Dafont",
+        "url": "https://www.dafont.com"
+      },
       "isSimilarTo": [
         "google-fonts"
       ],
@@ -41931,6 +42439,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://drop.chapril.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "chapril",
+        "name": "Chapril",
+        "url": "https://drop.chapril.org"
+      },
       "isSimilarTo": [
         "wetransfer"
       ],
@@ -42652,6 +43166,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.shotcut.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "shotcut",
+        "name": "Shotcut",
+        "url": "https://www.shotcut.org"
+      },
       "isSimilarTo": [
         "adobe-premiere-pro"
       ],
@@ -42804,6 +43324,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://signal.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "signal",
+        "name": "Signal",
+        "url": "https://signal.org"
+      },
       "isSimilarTo": [
         "facebook-messenger",
         "whatsapp"
@@ -43706,6 +44232,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://snikket.org/hosting/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "snikket",
+        "name": "Snikket",
+        "url": "https://snikket.org"
+      },
       "isSimilarTo": [
         "facebook-messenger",
         "whatsapp"
@@ -44357,6 +44889,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://soverin.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "soverin",
+        "name": "Soverin",
+        "url": "https://soverin.net"
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -44561,6 +45099,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://spliit.app/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "spliit",
+        "name": "Spliit",
+        "url": "https://spliit.app"
+      },
       "isSimilarTo": [
         "splitwise",
         "tricount"
@@ -45513,6 +46057,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://standardnotes.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "standardnotes",
+        "name": "Standardnotes",
+        "url": "https://standardnotes.org"
+      },
       "isSimilarTo": [
         "evernote",
         "google-keep",
@@ -45633,6 +46183,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://wordpress.org/plugins/statify/#description",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "wordpress",
+        "name": "Wordpress",
+        "url": "https://wordpress.org"
+      },
       "isSimilarTo": [
         "google-analytics"
       ],
@@ -46018,6 +46574,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://ssd.eff.org/en",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "eff",
+        "name": "Eff",
+        "url": "https://ssd.eff.org"
+      },
       "isSimilarTo": [
         "switching.software"
       ],
@@ -46661,6 +47223,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://syncthing.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "syncthing",
+        "name": "Syncthing",
+        "url": "https://syncthing.net"
+      },
       "isSimilarTo": [
         "dropbox",
         "google-drive"
@@ -46771,6 +47339,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.w3schools.com/cssref/css_websafe_fonts.asp",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "w3schools",
+        "name": "W3schools",
+        "url": "https://www.w3schools.com"
+      },
       "isSimilarTo": [
         "google-fonts"
       ],
@@ -47788,6 +48362,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.thexyz.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "thexyz",
+        "name": "Thexyz",
+        "url": "https://www.thexyz.com"
+      },
       "isSimilarTo": [
         "gmail"
       ],
@@ -48078,6 +48658,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.thunderbird.net",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "thunderbird",
+        "name": "Thunderbird",
+        "url": "https://www.thunderbird.net"
+      },
       "isSimilarTo": [
         "microsoft-office"
       ],
@@ -48234,6 +48820,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://tildes.net/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "tildes",
+        "name": "Tildes",
+        "url": "https://tildes.net"
+      },
       "isSimilarTo": [
         "reddit"
       ],
@@ -48890,6 +49482,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.torproject.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "torproject",
+        "name": "Torproject",
+        "url": "https://www.torproject.org"
+      },
       "isSimilarTo": [
         "google-chrome"
       ],
@@ -49659,6 +50257,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://tuta.com/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "tuta",
+        "name": "Tuta",
+        "url": "https://tuta.com"
+      },
       "isSimilarTo": [
         "gmail",
         "google-calendar"
@@ -49887,6 +50491,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://ubuntu.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "ubuntu",
+        "name": "Ubuntu",
+        "url": "https://ubuntu.com"
+      },
       "isSimilarTo": [
         "mac-os",
         "windows"
@@ -50104,6 +50714,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://umami.is/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "umami",
+        "name": "Umami",
+        "url": "https://umami.is"
+      },
       "isSimilarTo": [
         "google-analytics"
       ],
@@ -52171,6 +52787,16 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.wallabag.it/en",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "wallabag",
+        "name": "Wallabag",
+        "url": "https://www.wallabag.it",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IT"
+        }
+      },
       "isSimilarTo": [
         "pocket"
       ],
@@ -52770,6 +53396,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://wheretofind.me/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "wheretofind",
+        "name": "Wheretofind",
+        "url": "https://wheretofind.me"
+      },
       "isSimilarTo": [
         "keybase"
       ],
@@ -53256,6 +53888,12 @@
         "sourceName": "generated",
         "license": "none"
       },
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "wordpress",
+        "name": "Wordpress",
+        "url": "https://wordpress.org"
+      },
       "isAlternativeFor": [
         "concrete-cms",
         "drupal",
@@ -53289,6 +53927,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://wordpress.org/plugins/activitypub/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "wordpress",
+        "name": "Wordpress",
+        "url": "https://wordpress.org"
+      },
       "isSimilarTo": [
         "medium"
       ],
@@ -53373,6 +54017,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://write.as/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "write",
+        "name": "Write",
+        "url": "https://write.as"
+      },
       "isSimilarTo": [
         "medium",
         "substack"
@@ -53555,6 +54205,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://chinwag.im/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "chinwag",
+        "name": "Chinwag",
+        "url": "https://chinwag.im"
+      },
       "isSimilarTo": [
         "facebook-messenger",
         "whatsapp"
@@ -54565,6 +55221,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://zorinos.com",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "zorinos",
+        "name": "Zorinos",
+        "url": "https://zorinos.com"
+      },
       "isSimilarTo": [
         "mac-os",
         "windows"
@@ -54597,6 +55259,12 @@
         "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://www.zotero.org/",
+      "manufacturer": {
+        "@type": "Organization",
+        "identifier": "zotero",
+        "name": "Zotero",
+        "url": "https://www.zotero.org"
+      },
       "isSimilarTo": [
         "endnote"
       ],
