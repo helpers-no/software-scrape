@@ -27,6 +27,37 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "adobe-acrobat",
+      "isSimilarTo": [
+        "xournal",
+        "okular"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-after-effects",
+      "isSimilarTo": [
+        "friction",
+        "blender",
+        "glaxnimate"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "adobe-analytics",
       "isSimilarTo": [
         "analyzati",
@@ -54,6 +85,81 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/adobe-analytics",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-illustrator",
+      "isSimilarTo": [
+        "inkscape",
+        "krita"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-indesign",
+      "isSimilarTo": [
+        "scribus"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-indesign/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-lightroom",
+      "isSimilarTo": [
+        "rawtherapee",
+        "darktable"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-photoshop",
+      "isSimilarTo": [
+        "gnu-image-manipulation-program-gimp",
+        "krita"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "adobe-premiere-pro",
+      "isSimilarTo": [
+        "kdenlive",
+        "shotcut",
+        "flowblade"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -167,6 +273,41 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "amazon-books",
+      "isSimilarTo": [
+        "public-libraries",
+        "online-libraries",
+        "local-bookshops",
+        "online-bookshops",
+        "public-domain-ebooks"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/amazon-books/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "amazon-goodreads",
+      "isSimilarTo": [
+        "bookwyrm",
+        "open-library",
+        "libreture",
+        "inventaire"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "amplitude",
       "isSimilarTo": [
         "fusedeck",
@@ -231,6 +372,22 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/asana",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "audible",
+      "isSimilarTo": [
+        "librivox",
+        "libro-fm",
+        "public-libraries"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/audible/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -767,6 +924,20 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "change.org",
+      "isSimilarTo": [
+        "governmental-petition-portals"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/change.org/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "circleci",
       "isSimilarTo": [
         "buildbot",
@@ -1114,13 +1285,20 @@
         "nextcloud-social",
         "relatedchat",
         "rocketchat",
-        "zulip"
+        "zulip",
+        "element-matrix",
+        "mumble"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/discord",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/discord/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1186,6 +1364,22 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "doodle",
+      "isSimilarTo": [
+        "framadate",
+        "cryptpad",
+        "nextcloud-polls"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/doodle/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "dreamhost",
       "isSimilarTo": [
         "aruba-wordpress",
@@ -1226,13 +1420,20 @@
         "pydio-cells",
         "tresorit",
         "truenas",
-        "turtl"
+        "turtl",
+        "nextcloud",
+        "syncthing"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/dropbox",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/dropbox/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1291,6 +1492,20 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "easychair",
+      "isSimilarTo": [
+        "indico"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/easychair/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "elasticsearch",
       "isSimilarTo": [
         "apache-solr",
@@ -1326,6 +1541,20 @@
         }
       ],
       "dateModified": "2025-12-26"
+    },
+    {
+      "identifier": "endnote",
+      "isSimilarTo": [
+        "zotero"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/endnote/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
     },
     {
       "identifier": "entra-id",
@@ -1375,6 +1604,60 @@
         }
       ],
       "dateModified": "2025-12-26"
+    },
+    {
+      "identifier": "evernote",
+      "isSimilarTo": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "cryptpad",
+        "xournal"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/evernote/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "facebook",
+      "isSimilarTo": [
+        "mastodon",
+        "friendica",
+        "mobilizon"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/facebook/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "facebook-messenger",
+      "isSimilarTo": [
+        "signal",
+        "element-matrix",
+        "snikket",
+        "xmpp",
+        "delta-chat",
+        "jami"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/facebook-messenger/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
     },
     {
       "identifier": "fastly",
@@ -1692,6 +1975,27 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "gmail",
+      "isSimilarTo": [
+        "tuta",
+        "protonmail",
+        "posteo",
+        "fastmail",
+        "soverin",
+        "thexyz",
+        "kolab-now",
+        "mailbox"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/gmail/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "godaddy",
       "isSimilarTo": [
         "aruba-domains",
@@ -1747,13 +2051,39 @@
         "tirreno",
         "vantevo",
         "visitor-analytics",
-        "wide-angle-analytics"
+        "wide-angle-analytics",
+        "plausible-analytics",
+        "umami",
+        "goatcounter",
+        "statify-for-wordpress"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-analytics",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-analytics/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-calendar",
+      "isSimilarTo": [
+        "nextcloud",
+        "tuta",
+        "kolab-now",
+        "etesync"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-calendar/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1778,6 +2108,22 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-chat",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-chrome",
+      "isSimilarTo": [
+        "firefox",
+        "librewolf",
+        "tor-browser"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-chrome/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1840,13 +2186,37 @@
         "pydio-cells",
         "tresorit",
         "truenas",
-        "turtl"
+        "turtl",
+        "nextcloud",
+        "cryptpad",
+        "etherpad",
+        "syncthing"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-drive",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-drive/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-fonts",
+      "isSimilarTo": [
+        "self-hosted-fonts",
+        "system-fonts"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-fonts/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1869,13 +2239,54 @@
         "surveylegend",
         "survio",
         "survs",
-        "typeform"
+        "typeform",
+        "cryptpad",
+        "nextcloud-forms"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-forms",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-forms/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-hangouts",
+      "isSimilarTo": [
+        "jami",
+        "jitsi-meet",
+        "bigbluebutton"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-hangouts/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-keep",
+      "isSimilarTo": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "xournal"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-keep/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1888,13 +2299,23 @@
         "maptiler",
         "mapy-cz",
         "omniaccess-stellar-location-based-services-lbs",
-        "sdk-geoportail"
+        "sdk-geoportail",
+        "openstreetmap",
+        "navigation-orientation-websites-based-on-osm",
+        "openstreetmap-based-mobile-apps",
+        "custom-maps-with-osm",
+        "osm-editors"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-maps-platform",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-maps/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1919,13 +2340,49 @@
         "sip-thor",
         "spreed",
         "sylk-suite",
-        "whereby"
+        "whereby",
+        "jitsi-meet",
+        "bigbluebutton",
+        "jami"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-meet",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-meet/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-news",
+      "isSimilarTo": [
+        "rss-really-simple-syndication"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-news/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-play",
+      "isSimilarTo": [
+        "f-droid"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-play/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1938,13 +2395,38 @@
         "captchafox",
         "friendly-captcha",
         "swetrix-captcha",
-        "trustcaptcha"
+        "trustcaptcha",
+        "do-you-really-need-recaptcha",
+        "honeypots",
+        "non-google-captchas"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-recaptcha",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-recaptcha/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "google-search",
+      "isSimilarTo": [
+        "searx",
+        "mojeek",
+        "qwant",
+        "duckduckgo"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-search/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -1956,13 +2438,21 @@
         "etranslation",
         "modernmt",
         "reverso",
-        "textshuttle"
+        "textshuttle",
+        "deepl",
+        "libretranslate",
+        "apertium"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-translate",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-translate/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -2231,6 +2721,20 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "imgur",
+      "isSimilarTo": [
+        "lutim"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/imgur/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "imperva",
       "isSimilarTo": [
         "bunkerweb",
@@ -2244,6 +2748,20 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/imperva",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "instagram",
+      "isSimilarTo": [
+        "pixelfed"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/instagram/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -2333,6 +2851,35 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "keybase",
+      "isSimilarTo": [
+        "wheretofind-me",
+        "keyoxide"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/keybase/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "linkedin",
+      "isSimilarTo": [
+        "friendica"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/linkedin/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "logstash",
       "isSimilarTo": [
         "elasticsearch",
@@ -2366,6 +2913,24 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/m-files",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "mac-os",
+      "isSimilarTo": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "elementary-os",
+        "zorin-os"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/mac-os/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -2505,6 +3070,39 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "medium",
+      "isSimilarTo": [
+        "write-freely",
+        "plume",
+        "ghost",
+        "wordpress-federated"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/medium/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "meetup",
+      "isSimilarTo": [
+        "mobilizon",
+        "gathio",
+        "gettogether"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/meetup/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "messagebird",
       "isSimilarTo": [
         "gatewayapi",
@@ -2569,6 +3167,40 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "microsoft-office",
+      "isSimilarTo": [
+        "cryptpad",
+        "libreoffice",
+        "thunderbird"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/microsoft-office/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "microsoft-onenote",
+      "isSimilarTo": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "xournal"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "microsoft-translator",
       "isSimilarTo": [
         "deepl-pro",
@@ -2600,6 +3232,20 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mimecast",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "minecraft",
+      "isSimilarTo": [
+        "luanti"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/minecraft/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -2736,13 +3382,21 @@
         "whaller",
         "whereby",
         "wire",
-        "zulip"
+        "zulip",
+        "jami",
+        "jitsi-meet",
+        "bigbluebutton"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-teams",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/microsoft-teams/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -2926,6 +3580,22 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "patreon",
+      "isSimilarTo": [
+        "liberapay",
+        "open-collective",
+        "ghost"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/patreon/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "paypal",
       "isSimilarTo": [
         "adyen",
@@ -2943,6 +3613,20 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/paypal",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "photobucket",
+      "isSimilarTo": [
+        "lutim"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/photobucket/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3030,6 +3714,20 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/plausible-analytics",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "pocket",
+      "isSimilarTo": [
+        "wallabag"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/pocket/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3184,6 +3882,22 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/rancher",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "reddit",
+      "isSimilarTo": [
+        "tildes",
+        "postmill",
+        "lemmy"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/reddit/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3414,6 +4128,22 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "skype",
+      "isSimilarTo": [
+        "jami",
+        "jitsi-meet",
+        "bigbluebutton"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/skype/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "slack",
       "isSimilarTo": [
         "abilian-sbe",
@@ -3450,13 +4180,19 @@
         "w-sweet",
         "whaller",
         "wire",
-        "zulip"
+        "zulip",
+        "element-matrix"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/slack",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/slack/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3494,6 +4230,48 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/solarwinds-network-performance-monitor",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "soundcloud",
+      "isSimilarTo": [
+        "funkwhale"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/soundcloud/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "speedtest.net",
+      "isSimilarTo": [
+        "librespeed"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/speedtest.net/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "splitwise",
+      "isSimilarTo": [
+        "spliit-app"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/splitwise/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3588,6 +4366,23 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "steam",
+      "isSimilarTo": [
+        "good-old-games-gog",
+        "itch-io",
+        "humble-store",
+        "open-source-games"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/steam/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "stripe",
       "isSimilarTo": [
         "adyen",
@@ -3605,6 +4400,22 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/stripe",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "substack",
+      "isSimilarTo": [
+        "ghost",
+        "write-freely",
+        "plume"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/substack/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3639,6 +4450,25 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/surveymonkey",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "switching.software",
+      "isSimilarTo": [
+        "prism-break",
+        "privacyguides",
+        "delightful-lists",
+        "free-software-directory",
+        "opensource-builders",
+        "surveillance-self-defense"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/switching.software/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3778,6 +4608,20 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "tricount",
+      "isSimilarTo": [
+        "spliit-app"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/tricount/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "twilio",
       "isSimilarTo": [
         "gatewayapi",
@@ -3791,6 +4635,21 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/twilio",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "twitter",
+      "isSimilarTo": [
+        "mastodon",
+        "friendica"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/twitter/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3920,6 +4779,58 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "wetransfer",
+      "isSimilarTo": [
+        "lufi",
+        "send"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/wetransfer/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "whatsapp",
+      "isSimilarTo": [
+        "signal",
+        "element-matrix",
+        "snikket",
+        "xmpp",
+        "delta-chat",
+        "jami"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/whatsapp/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "windows",
+      "isSimilarTo": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "zorin-os",
+        "elementary-os"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/windows/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
       "identifier": "wordpress",
       "isSimilarTo": [
         "concrete-cms",
@@ -4011,6 +4922,20 @@
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/xray-test-management-for-jira",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        }
+      ],
+      "dateModified": "2025-12-29"
+    },
+    {
+      "identifier": "youtube",
+      "isSimilarTo": [
+        "peertube"
+      ],
+      "sources": [
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/youtube/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -4183,13 +5108,21 @@
         "sylk-suite",
         "w-sweet",
         "whereby",
-        "wire"
+        "wire",
+        "jitsi-meet",
+        "bigbluebutton",
+        "jami"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoom",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/zoom/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
