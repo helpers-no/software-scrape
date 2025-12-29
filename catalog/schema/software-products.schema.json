@@ -113,6 +113,13 @@
                         "type": "boolean",
                         "description": "Whether the product can be self-hosted by the customer"
                     },
+                    "tags": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "description": "Cross-cutting tags for filtering (e.g., 'open-source', 'self-hosted', 'gdpr-compliant', 'docker')"
+                    },
                     "dataPortability": {
                         "type": "string",
                         "enum": ["none", "partial", "full"],

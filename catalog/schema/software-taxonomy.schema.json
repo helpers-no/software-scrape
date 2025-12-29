@@ -1,7 +1,7 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Software Taxonomy",
-    "description": "Schema for software taxonomy classification systems using Schema.org vocabulary",
+    "description": "Schema for software taxonomy, personas, and tags using Schema.org vocabulary",
     "type": "object",
     "properties": {
         "@context": {
@@ -11,6 +11,14 @@
         "@type": {
             "type": "string",
             "const": "DefinedTermSet"
+        },
+        "name": {
+            "type": "string",
+            "description": "Name of this taxonomy/term set"
+        },
+        "description": {
+            "type": "string",
+            "description": "Description of this taxonomy/term set"
         },
         "hasDefinedTerm": {
             "type": "array",
@@ -31,19 +39,41 @@
                     },
                     "description": {
                         "type": "string",
-                        "description": "Detailed description of the category"
+                        "description": "Detailed description of the term"
                     },
                     "icon": {
                         "type": "string",
                         "description": "Icon identifier"
                     },
+                    "parentTermCode": {
+                        "type": "string",
+                        "description": "Parent term for hierarchical taxonomies"
+                    },
+                    "inDefinedTermSet": {
+                        "type": "string",
+                        "description": "Group/category this term belongs to (for tags)"
+                    },
+                    "taxonomy": {
+                        "type": ["string", "null"],
+                        "description": "Associated taxonomy file (for personas)"
+                    },
+                    "filterCriteria": {
+                        "type": "object",
+                        "description": "Filtering criteria for this persona"
+                    },
+                    "exampleQueries": {
+                        "type": "array",
+                        "items": { "type": "string" },
+                        "description": "Example search queries for this persona"
+                    },
                     "dateModified": {
                         "type": "string",
                         "format": "date",
-                        "description": "Date when this taxonomy item was last updated (YYYY-MM-DD)"
+                        "description": "Date when this term was last updated (YYYY-MM-DD)"
                     }
                 },
-                "required": ["termCode", "name", "description", "dateModified"]
+                "required": ["termCode", "name", "description", "dateModified"],
+                "additionalProperties": true
             },
             "minItems": 1
         }

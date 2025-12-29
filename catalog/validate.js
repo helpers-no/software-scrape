@@ -35,6 +35,18 @@ const validations = [
     data: "software-taxonomy-platforms.json",
   },
   {
+    schema: "schema/software-taxonomy.schema.json",
+    data: "software-taxonomy-developer.json",
+  },
+  {
+    schema: "schema/software-taxonomy.schema.json",
+    data: "software-personas.json",
+  },
+  {
+    schema: "schema/software-taxonomy.schema.json",
+    data: "software-tags.json",
+  },
+  {
     schema: "schema/software-alternatives.schema.json",
     data: "software-alternatives.json",
   },
