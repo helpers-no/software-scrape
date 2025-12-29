@@ -44,6 +44,17 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 | **P2** | [Hacker News "Awesome" lists](https://github.com/topics/awesome) | `awesome-hn/` | developer | Curated dev tool collections by category. | **Various** - Most MIT/CC | Medium |
 | **P3** | [OpenAlternative](https://openalternative.co) | `openalternative/` | developer, cost-conscious | Open-source SaaS alternatives. Modern UI, active updates. | **Verify** - Check ToS | Low |
 
+#### Cloud Service Equivalents (AWS/Azure/GCP Mapping)
+
+| Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
+|:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P1** | [Google Cloud Service Comparison](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) | `cloud-service-map/` | developer, technical, cost-conscious | Official Google comparison. ~100 service mappings across AWS/Azure/GCP. Updated regularly. | **Public docs** - Google documentation | Low |
+| **P2** | [in28minutes/learning-paths](https://github.com/in28minutes/learning-paths-cloud-and-devops/blob/main/aws-vs-azure-vs-gcp.md) | `cloud-service-map/` | developer, technical | ~40 service mappings in markdown tables. Compute, storage, database, networking. | **Check license** | Low |
+| **P2** | [CloudComparer](https://github.com/ilyas-it83/CloudComparer) | `cloud-comparer/` | developer, technical | Interactive comparison site with YAML data. | **MIT** - Fully legal | Low |
+| **P3** | [milanm/Cloud-Product-Mapping](https://github.com/milanm/Cloud-Product-Mapping) | `cloud-product-map/` | developer, technical | Visual infographic with all major services. PDF/PNG format. | **Check license** | Medium |
+
+**Use case:** Creates `isSimilarTo` mappings between equivalent cloud services (e.g., AWS RDS ↔ Azure Database ↔ Cloud SQL ↔ self-hosted PostgreSQL).
+
 #### Privacy & Sovereignty Sources
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
@@ -159,6 +170,8 @@ Descriptions are the main copyright concern. Follow these rules:
 | AlternativeTo | Yes | Yes | Yes | **No** (proprietary) |
 | Flathub | Yes | Yes | No | Yes (from AppStream) |
 | GitHub Topics | Yes | Yes | No | Yes (from README) |
+| Google Cloud Comparison | Yes | Yes | Yes (equivalents) | No |
+| CloudComparer | Yes | Yes | Yes (equivalents) | No |
 
 ### Source Attribution
 
@@ -237,3 +250,6 @@ The "Target Personas" column maps to personas defined in `catalog/software-perso
 - [Flathub API discussion](https://github.com/flathub/website/issues/32) - Public API confirmed
 - [CNCF Landscape on GitHub](https://github.com/cncf/landscape) - Apache 2.0 (code) + CC-BY-4.0 (data)
 - [awesome-selfhosted on GitHub](https://github.com/awesome-selfhosted/awesome-selfhosted) - CC-BY-SA 3.0
+- [Google Cloud Service Comparison](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) - Public documentation
+- [CloudComparer on GitHub](https://github.com/ilyas-it83/CloudComparer) - MIT License
+- [in28minutes cloud comparison](https://github.com/in28minutes/learning-paths-cloud-and-devops/blob/main/aws-vs-azure-vs-gcp.md) - Check license
