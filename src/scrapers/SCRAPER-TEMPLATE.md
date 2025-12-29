@@ -4,10 +4,11 @@
 
 When user says **"create a new scraper for: {name}"**, you MUST:
 
-1. Read this template file
-2. Run `ls scraped/normalized/` to see existing output pattern
-3. Create PLAN.md with output files defined (products, categories, alternatives)
-4. **STOP and show user the output files section for approval before coding**
+1. Create a feature branch: `git checkout -b feature/{source-name}-scraper`
+2. Read this template file
+3. Run `ls scraped/normalized/` to see existing output pattern
+4. Create PLAN.md with output files defined (products, categories, alternatives)
+5. **STOP and show user the output files section for approval before coding**
 
 ---
 
