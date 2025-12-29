@@ -1,0 +1,905 @@
+[
+  {
+    "id": "adobe-acrobat",
+    "name": "Adobe Acrobat",
+    "solutions": [
+      "xournal",
+      "okular"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-after-effects",
+    "name": "Adobe After Effects",
+    "solutions": [
+      "friction",
+      "blender",
+      "glaxnimate"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "solutions": [
+      "inkscape",
+      "krita"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-indesign",
+    "name": "Adobe InDesign",
+    "solutions": [
+      "scribus"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-indesign/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-lightroom",
+    "name": "Adobe Lightroom",
+    "solutions": [
+      "rawtherapee",
+      "darktable"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "solutions": [
+      "gnu-image-manipulation-program-gimp",
+      "krita"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "solutions": [
+      "kdenlive",
+      "shotcut",
+      "flowblade"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "amazon-books",
+    "name": "Amazon Books",
+    "solutions": [
+      "public-libraries",
+      "online-libraries",
+      "local-bookshops",
+      "online-bookshops",
+      "public-domain-ebooks"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/amazon-books/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "amazon-goodreads",
+    "name": "Amazon Goodreads",
+    "solutions": [
+      "bookwyrm",
+      "open-library",
+      "libreture",
+      "inventaire"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "solutions": [
+      "librivox",
+      "libro-fm",
+      "public-libraries"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/audible/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "change.org",
+    "name": "Change.org",
+    "solutions": [
+      "governmental-petition-portals"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/change.org/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "solutions": [
+      "element-matrix",
+      "mumble"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/discord/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "doodle",
+    "name": "Doodle",
+    "solutions": [
+      "framadate",
+      "cryptpad",
+      "nextcloud-polls"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/doodle/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "solutions": [
+      "nextcloud",
+      "syncthing"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/dropbox/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "easychair",
+    "name": "EasyChair",
+    "solutions": [
+      "indico"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/easychair/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "endnote",
+    "name": "EndNote",
+    "solutions": [
+      "zotero"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/endnote/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "solutions": [
+      "handwritten-notes",
+      "standard-notes",
+      "joplin",
+      "nextcloud-notes",
+      "cryptpad",
+      "xournal"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/evernote/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "facebook",
+    "name": "Facebook",
+    "solutions": [
+      "mastodon",
+      "friendica",
+      "mobilizon"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/facebook/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "facebook-messenger",
+    "name": "Facebook Messenger",
+    "solutions": [
+      "signal",
+      "element-matrix",
+      "snikket",
+      "xmpp",
+      "delta-chat",
+      "jami"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/facebook-messenger/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "solutions": [
+      "tuta",
+      "protonmail",
+      "posteo",
+      "fastmail",
+      "soverin",
+      "thexyz",
+      "kolab-now",
+      "mailbox"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/gmail/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-analytics",
+    "name": "Google Analytics",
+    "solutions": [
+      "matomo",
+      "plausible-analytics",
+      "umami",
+      "goatcounter",
+      "statify-for-wordpress"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-analytics/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "solutions": [
+      "nextcloud",
+      "tuta",
+      "kolab-now",
+      "etesync"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-calendar/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-chrome",
+    "name": "Google Chrome",
+    "solutions": [
+      "firefox",
+      "librewolf",
+      "tor-browser"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-chrome/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive & Docs",
+    "solutions": [
+      "nextcloud",
+      "cryptpad",
+      "etherpad",
+      "syncthing"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-drive/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-fonts",
+    "name": "Google Fonts",
+    "solutions": [
+      "self-hosted-fonts",
+      "system-fonts"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-fonts/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-forms",
+    "name": "Google Forms",
+    "solutions": [
+      "cryptpad",
+      "framaforms",
+      "liberaforms",
+      "limesurvey",
+      "nextcloud-forms"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-forms/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-hangouts",
+    "name": "Google Hangouts",
+    "solutions": [
+      "jami",
+      "jitsi-meet",
+      "bigbluebutton"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-hangouts/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-keep",
+    "name": "Google Keep",
+    "solutions": [
+      "handwritten-notes",
+      "standard-notes",
+      "joplin",
+      "nextcloud-notes",
+      "xournal"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-keep/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps",
+    "solutions": [
+      "openstreetmap",
+      "navigation-orientation-websites-based-on-osm",
+      "openstreetmap-based-mobile-apps",
+      "custom-maps-with-osm",
+      "osm-editors"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-maps/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "solutions": [
+      "jitsi-meet",
+      "bigbluebutton",
+      "jami"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-meet/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-news",
+    "name": "Google News",
+    "solutions": [
+      "rss-really-simple-syndication"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-news/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-play",
+    "name": "Google Play",
+    "solutions": [
+      "f-droid"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-play/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-recaptcha",
+    "name": "Google reCAPTCHA",
+    "solutions": [
+      "do-you-really-need-recaptcha",
+      "honeypots",
+      "non-google-captchas"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-recaptcha/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-search",
+    "name": "Google Search",
+    "solutions": [
+      "searx",
+      "mojeek",
+      "qwant",
+      "duckduckgo"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-search/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "solutions": [
+      "deepl",
+      "libretranslate",
+      "apertium"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/google-translate/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "imgur",
+    "name": "Imgur",
+    "solutions": [
+      "lutim"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/imgur/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "solutions": [
+      "pixelfed"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/instagram/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "keybase",
+    "name": "Keybase",
+    "solutions": [
+      "wheretofind-me",
+      "keyoxide"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/keybase/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "solutions": [
+      "friendica"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/linkedin/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "mac-os",
+    "name": "macOS",
+    "solutions": [
+      "distrochooser",
+      "ubuntu",
+      "linux-mint",
+      "elementary-os",
+      "zorin-os"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/mac-os/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "medium",
+    "name": "Medium",
+    "solutions": [
+      "write-freely",
+      "plume",
+      "ghost",
+      "wordpress-federated"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/medium/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "meetup",
+    "name": "MeetUp",
+    "solutions": [
+      "mobilizon",
+      "gathio",
+      "gettogether"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/meetup/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "microsoft-office",
+    "name": "Microsoft Office",
+    "solutions": [
+      "cryptpad",
+      "libreoffice",
+      "thunderbird"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/microsoft-office/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "microsoft-onenote",
+    "name": "Microsoft OneNote",
+    "solutions": [
+      "handwritten-notes",
+      "standard-notes",
+      "joplin",
+      "nextcloud-notes",
+      "xournal"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "solutions": [
+      "jami",
+      "jitsi-meet",
+      "bigbluebutton"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/microsoft-teams/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "solutions": [
+      "luanti"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/minecraft/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "patreon",
+    "name": "Patreon",
+    "solutions": [
+      "liberapay",
+      "open-collective",
+      "ghost"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/patreon/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "photobucket",
+    "name": "Photobucket",
+    "solutions": [
+      "lutim"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/photobucket/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "pocket",
+    "name": "Pocket",
+    "solutions": [
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/pocket/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "solutions": [
+      "tildes",
+      "postmill",
+      "lemmy"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/reddit/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "skype",
+    "name": "Skype",
+    "solutions": [
+      "jami",
+      "jitsi-meet",
+      "bigbluebutton"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/skype/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "solutions": [
+      "element-matrix"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/slack/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "soundcloud",
+    "name": "Soundcloud",
+    "solutions": [
+      "funkwhale"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/soundcloud/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "speedtest.net",
+    "name": "Speedtest.net",
+    "solutions": [
+      "librespeed"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/speedtest.net/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "splitwise",
+    "name": "Splitwise",
+    "solutions": [
+      "spliit-app"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/splitwise/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "steam",
+    "name": "Steam",
+    "solutions": [
+      "good-old-games-gog",
+      "itch-io",
+      "humble-store",
+      "open-source-games"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/steam/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "substack",
+    "name": "Substack",
+    "solutions": [
+      "ghost",
+      "write-freely",
+      "plume"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/substack/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "switching.software",
+    "name": "switching.software",
+    "solutions": [
+      "prism-break",
+      "privacyguides",
+      "delightful-lists",
+      "free-software-directory",
+      "opensource-builders",
+      "surveillance-self-defense"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/switching.software/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "tricount",
+    "name": "Tricount",
+    "solutions": [
+      "spliit-app"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/tricount/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "twitter",
+    "name": "Twitter",
+    "solutions": [
+      "mastodon",
+      "friendica"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/twitter/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "wetransfer",
+    "name": "WeTransfer",
+    "solutions": [
+      "lufi",
+      "send"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/wetransfer/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "whatsapp",
+    "name": "Whatsapp",
+    "solutions": [
+      "signal",
+      "element-matrix",
+      "snikket",
+      "xmpp",
+      "delta-chat",
+      "jami"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/whatsapp/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "windows",
+    "name": "Windows",
+    "solutions": [
+      "distrochooser",
+      "ubuntu",
+      "linux-mint",
+      "zorin-os",
+      "elementary-os"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/windows/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "solutions": [
+      "peertube"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/youtube/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "solutions": [
+      "jitsi-meet",
+      "bigbluebutton",
+      "jami"
+    ],
+    "source": {
+      "sourceName": "switching.software",
+      "sourceUrl": "https://switching.software/replace/zoom/",
+      "fetchedAt": "2025-12-29T12:54:05.607Z"
+    }
+  }
+]

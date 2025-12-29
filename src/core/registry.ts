@@ -16,6 +16,12 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
+    name: 'switching-software',
+    folder: 'switching-software',
+    description: 'Ethical software alternatives (CC-BY-SA 4.0)',
+    status: 'implemented'
+  },
+  {
     name: 'alternativeto',
     folder: 'alternativeto',
     description: 'Crowdsourced software alternatives',
