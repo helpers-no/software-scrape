@@ -34,6 +34,10 @@ const validations = [
     schema: "schema/software-taxonomy.schema.json",
     data: "software-taxonomy-platforms.json",
   },
+  {
+    schema: "schema/software-alternatives.schema.json",
+    data: "software-alternatives.json",
+  },
 ];
 
 const baseDir = __dirname;

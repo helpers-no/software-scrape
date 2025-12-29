@@ -170,9 +170,9 @@ The scrapers in this repository should consume and augment this dataset with new
 The `catalog/` folder contains the canonical JSON Schema definitions for the software catalog. Before pushing data to sovereignsky.no, validate all data files:
 
 ```bash
-cd data-schema
+cd catalog
 yarn install        # First time only
-npm run validate
+npm run catalog:validate
 ```
 
 See [catalog/README.md](catalog/README.md) for full schema documentation.
@@ -195,17 +195,18 @@ Every scraped record follows the `Software` interface in `src/core/schema.ts`:
 
 ```typescript
 interface Software {
-  id: string;                    // canonical ID (slug)
+  identifier: string;            // canonical ID (slug)
   name: string;
   description?: string;
-  homepage?: string;
-  categories: string[];
+  url?: string;                  // homepage URL
+  applicationCategory: string[]; // category assignments
   tags?: string[];
   sources: SourceProvenance[];   // where the data came from
-  createdAt?: string;
-  updatedAt?: string;
+  dateModified?: string;         // ISO date (YYYY-MM-DD)
 }
 ```
+
+The catalog uses [Schema.org](https://schema.org) vocabulary for field naming. See [catalog/README.md](catalog/README.md) for full schema documentation.
 
 ## Scrapers Registry
 

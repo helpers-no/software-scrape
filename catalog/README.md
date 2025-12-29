@@ -1,6 +1,6 @@
 # Catalog
 
-JSON Schema definitions and catalog data for the software catalog. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
+JSON Schema definitions and catalog data for the software catalog using **Schema.org vocabulary**. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
 
 **This folder is the output location for `npm run catalog:build`**, which merges normalized scraper data into the catalog files.
 
@@ -9,17 +9,17 @@ JSON Schema definitions and catalog data for the software catalog. This is the c
 ```
 catalog/
 ├── schema/                              # JSON Schema definitions
-│   ├── software-products.schema.json    # Product definitions
-│   ├── software-vendors.schema.json     # Vendor registry
-│   ├── software-assessments.schema.json # Risk/sovereignty assessments
+│   ├── software-products.schema.json    # Product definitions (SoftwareApplication)
+│   ├── software-vendors.schema.json     # Vendor registry (Organization)
+│   ├── software-assessments.schema.json # Risk/sovereignty assessments (Review)
 │   ├── software-alternatives.schema.json # Alternative relationships
-│   ├── software-taxonomy.schema.json    # Category taxonomies
+│   ├── software-taxonomy.schema.json    # Category taxonomies (DefinedTermSet)
 │   └── framework.schema.json            # Assessment frameworks (EU-CSF, NDSI)
 │
-├── software-products.json               # Product catalog (1,200+ products)
-├── software-vendors.json                # Vendor registry (800+ vendors)
+├── software-products.json               # Product catalog (1,277 products)
+├── software-vendors.json                # Vendor registry (879 vendors)
 ├── software-assessments.json            # Risk/sovereignty assessments
-├── software-alternatives.json           # Alternative relationships
+├── software-alternatives.json           # Alternative relationships (178 mappings)
 ├── software-taxonomy-business.json      # Business use categories
 ├── software-taxonomy-technical.json     # Technical categories
 ├── software-taxonomy-platforms.json     # Platform/OS categories
@@ -27,6 +27,33 @@ catalog/
 ├── validate.js                          # Validation script
 ├── package.json                         # Dependencies
 └── README.md                            # This file
+
+output/
+└── software-products-full.json          # Enriched output with vendors merged
+```
+
+## Schema.org Alignment
+
+All data files use [Schema.org](https://schema.org) vocabulary for field naming and JSON-LD wrapper structure.
+
+### JSON-LD Wrapper
+
+**Products, Vendors, Alternatives, Assessments:**
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [...]
+}
+```
+
+**Taxonomies:**
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "hasDefinedTerm": [...]
+}
 ```
 
 ## Validation
@@ -49,9 +76,10 @@ Validating data files against schemas...
 ✓ software-taxonomy-business.json
 ✓ software-taxonomy-technical.json
 ✓ software-taxonomy-platforms.json
+✓ software-alternatives.json
 
 ──────────────────────────────────────────────────
-Results: 6 passed, 0 failed
+Results: 7 passed, 0 failed
 
 All validations passed!
 ```
@@ -62,70 +90,77 @@ The script exits with code 1 on failure, making it suitable for CI/CD pipelines.
 
 ### Products (`software-products.schema.json`)
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| `id` | Yes | Unique identifier (kebab-case) |
-| `name` | Yes | Product name |
-| `description` | Yes | Short description |
-| `vendor_id` | Yes | Reference to vendor |
-| `open_source` | Yes | Boolean |
-| `updated_at` | Yes | Date (YYYY-MM-DD) |
-| `url` | No | Official product website |
-| `repository` | Required if open_source=true | Repository info (url, stars, etc.) |
-| `taxonomies` | No | Category assignments |
-| `self_hostable` | No | Can be self-hosted |
-| `data_portability` | No | none/partial/full |
+Uses Schema.org `SoftwareApplication` type.
+
+| Field | Required | Schema.org | Description |
+|-------|----------|------------|-------------|
+| `@type` | Yes | SoftwareApplication | Type annotation |
+| `identifier` | Yes | identifier | Unique identifier (kebab-case) |
+| `name` | Yes | name | Product name |
+| `description` | Yes | description | Short description |
+| `manufacturer` | Yes | manufacturer | Reference to vendor identifier |
+| `isOpenSource` | Yes | - | Boolean |
+| `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
+| `url` | No | url | Official product website |
+| `repository` | Required if isOpenSource=true | codeRepository | Repository info (url, stars, etc.) |
+| `applicationCategory` | No | applicationCategory | Category assignments by taxonomy |
+| `self_hostable` | No | - | Can be self-hosted |
+| `data_portability` | No | - | none/partial/full |
 
 ### Vendors (`software-vendors.schema.json`)
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| `id` | Yes | Unique identifier |
-| `name` | Yes | Company name |
-| `country` | Yes | ISO country code |
-| `country_name` | Yes | Full country name |
-| `website` | Yes | Company website URL |
-| `updated_at` | Yes | Date (YYYY-MM-DD) |
-| `description` | No | Company description |
+Uses Schema.org `Organization` type.
+
+| Field | Required | Schema.org | Description |
+|-------|----------|------------|-------------|
+| `@type` | Yes | Organization | Type annotation |
+| `identifier` | Yes | identifier | Unique identifier |
+| `name` | Yes | name | Company name |
+| `addressCountry` | Yes | addressCountry | ISO country code |
+| `url` | Yes | url | Company website URL |
+| `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
+| `description` | No | description | Company description |
 
 ### Assessments (`software-assessments.schema.json`)
 
-Flat list structure supporting multiple assessments per product and multiple frameworks.
+Uses Schema.org `Review` and `Rating` types.
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| `product_id` | Yes | Reference to product |
-| `framework` | Yes | Framework ID (e.g., "ndsi", "eu-csf") |
-| `version` | Yes | Framework version used |
-| `date` | Yes | Assessment date |
-| `score` | Yes | Calculated weighted score |
-| `risk_level` | Yes | Integer risk level |
-| `updated_at` | Yes | Date (YYYY-MM-DD) |
-| `scores` | No | Individual dimension scores with rationales |
-| `key_concerns` | No | Main sovereignty concerns |
-| `mitigations` | No | Possible risk reduction actions |
-| `sources` | No | Source URLs for assessment |
+| Field | Required | Schema.org | Description |
+|-------|----------|------------|-------------|
+| `@type` | Yes | Review | Type annotation |
+| `itemReviewed` | Yes | itemReviewed | Reference to product identifier |
+| `framework` | Yes | - | Framework ID (e.g., "ndsi", "eu-csf") |
+| `version` | Yes | - | Framework version used |
+| `datePublished` | Yes | datePublished | Assessment date |
+| `reviewRating` | Yes | reviewRating | Rating object with ratingValue, bestRating, worstRating |
+| `riskLevel` | Yes | - | Integer risk level |
+| `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
+| `scores` | No | - | Individual dimension scores with rationales |
+| `negativeNotes` | No | negativeNotes | Main sovereignty concerns |
+| `suggestedActions` | No | potentialAction | Possible risk reduction actions |
+| `citation` | No | citation | Source URLs for assessment |
 
 ### Alternatives (`software-alternatives.schema.json`)
 
-Defines relationships between products and their alternatives.
-
-| Field | Required | Description |
-|-------|----------|-------------|
-| `product_id` | Yes | Reference to non-alternative product |
-| `name` | Yes | Display name of the product |
-| `alternatives` | Yes | Array of alternative product IDs |
-| `updated_at` | Yes | Date (YYYY-MM-DD) |
+| Field | Required | Schema.org | Description |
+|-------|----------|------------|-------------|
+| `identifier` | Yes | identifier | Reference to product identifier |
+| `isSimilarTo` | Yes | isSimilarTo | Array of alternative product identifiers |
+| `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
+| `sources` | No | - | Data sources for this relationship |
 
 ### Taxonomy (`software-taxonomy.schema.json`)
 
-| Field | Required | Description |
-|-------|----------|-------------|
-| `id` | Yes | Unique identifier (kebab-case) |
-| `name` | Yes | Display name |
-| `description` | Yes | Category description |
-| `updated_at` | Yes | Date (YYYY-MM-DD) |
-| `icon` | No | Icon identifier |
+Uses Schema.org `DefinedTermSet` and `DefinedTerm` types.
+
+| Field | Required | Schema.org | Description |
+|-------|----------|------------|-------------|
+| `@type` | Yes | DefinedTerm | Type annotation |
+| `termCode` | Yes | termCode | Unique identifier (kebab-case) |
+| `name` | Yes | name | Display name |
+| `description` | Yes | description | Category description |
+| `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
+| `icon` | No | - | Icon identifier |
 
 ### Framework (`framework.schema.json`)
 
@@ -142,6 +177,38 @@ Defines assessment frameworks with scoring scales, risk levels, and weighted dim
 | `scoring` | Yes | Score scale and labels |
 | `levels` | Yes | Risk level definitions |
 | `dimensions` | Yes | Scored dimensions with weights |
+
+## Enriched Output
+
+The build process generates `output/software-products-full.json` with:
+
+- Vendor details merged inline as full `Organization` objects
+- Bidirectional alternatives: `isSimilarTo` (can replace) + `isAlternativeFor` (has alternatives)
+- Full Schema.org JSON-LD structure
+
+Example enriched product:
+```json
+{
+  "@type": "SoftwareApplication",
+  "identifier": "nextcloud",
+  "name": "Nextcloud",
+  "description": "Open source, self-hosted file sync and collaboration platform",
+  "isOpenSource": true,
+  "dateModified": "2025-12-29",
+  "manufacturer": {
+    "@type": "Organization",
+    "identifier": "nextcloud",
+    "name": "Nextcloud GmbH",
+    "url": "https://nextcloud.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "DE"
+    }
+  },
+  "isSimilarTo": ["dropbox", "google-drive", "onedrive"],
+  "isAlternativeFor": ["dropbox", "google-drive"]
+}
+```
 
 ## Dependencies
 

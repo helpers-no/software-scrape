@@ -1,15 +1,27 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Software Taxonomy",
-    "description": "Schema for software taxonomy classification systems",
+    "description": "Schema for software taxonomy classification systems using Schema.org vocabulary",
     "type": "object",
     "properties": {
-        "categories": {
+        "@context": {
+            "type": "string",
+            "const": "https://schema.org"
+        },
+        "@type": {
+            "type": "string",
+            "const": "DefinedTermSet"
+        },
+        "hasDefinedTerm": {
             "type": "array",
             "items": {
                 "type": "object",
                 "properties": {
-                    "id": {
+                    "@type": {
+                        "type": "string",
+                        "const": "DefinedTerm"
+                    },
+                    "termCode": {
                         "type": "string",
                         "description": "Unique identifier (kebab-case)"
                     },
@@ -25,17 +37,16 @@
                         "type": "string",
                         "description": "Icon identifier"
                     },
-                    "updated_at": {
+                    "dateModified": {
                         "type": "string",
                         "format": "date",
                         "description": "Date when this taxonomy item was last updated (YYYY-MM-DD)"
                     }
                 },
-                "required": ["id", "name", "description", "updated_at"],
-                "additionalProperties": false
+                "required": ["termCode", "name", "description", "dateModified"]
             },
             "minItems": 1
         }
     },
-    "required": ["categories"]
+    "required": ["@context", "@type", "hasDefinedTerm"]
 }

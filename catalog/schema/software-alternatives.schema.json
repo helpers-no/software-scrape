@@ -1,0 +1,62 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Software Alternatives",
+    "description": "Schema for software alternative relationships using Schema.org vocabulary",
+    "type": "object",
+    "properties": {
+        "@context": {
+            "type": "string",
+            "const": "https://schema.org"
+        },
+        "@type": {
+            "type": "string",
+            "const": "ItemList"
+        },
+        "itemListElement": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "identifier": {
+                        "type": "string",
+                        "description": "Product identifier that has alternatives"
+                    },
+                    "isSimilarTo": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "description": "List of alternative product identifiers"
+                    },
+                    "sources": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "sourceName": {
+                                    "type": "string"
+                                },
+                                "sourceUrl": {
+                                    "type": "string",
+                                    "format": "uri"
+                                },
+                                "fetchedAt": {
+                                    "type": "string",
+                                    "format": "date-time"
+                                }
+                            },
+                            "required": ["sourceName"]
+                        }
+                    },
+                    "dateModified": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "Date when this alternative record was last updated (YYYY-MM-DD)"
+                    }
+                },
+                "required": ["identifier", "isSimilarTo", "dateModified"]
+            }
+        }
+    },
+    "required": ["@context", "@type", "itemListElement"]
+}

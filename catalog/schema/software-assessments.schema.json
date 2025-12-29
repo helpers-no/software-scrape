@@ -1,17 +1,29 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Software Assessments",
-    "description": "Schema for software risk and compliance assessments",
+    "description": "Schema for software risk and compliance assessments using Schema.org vocabulary",
     "type": "object",
     "properties": {
-        "assessments": {
+        "@context": {
+            "type": "string",
+            "const": "https://schema.org"
+        },
+        "@type": {
+            "type": "string",
+            "const": "ItemList"
+        },
+        "itemListElement": {
             "type": "array",
             "items": {
                 "type": "object",
                 "properties": {
-                    "product_id": {
+                    "@type": {
                         "type": "string",
-                        "description": "Reference to product ID"
+                        "const": "Review"
+                    },
+                    "itemReviewed": {
+                        "type": "string",
+                        "description": "Reference to product identifier"
                     },
                     "framework": {
                         "type": "string",
@@ -21,17 +33,35 @@
                         "type": "string",
                         "description": "Version of the framework used"
                     },
-                    "date": {
+                    "datePublished": {
                         "type": "string",
                         "format": "date",
                         "description": "Date of assessment (YYYY-MM-DD)"
                     },
-                    "score": {
-                        "type": "number",
-                        "minimum": 0,
-                        "description": "Calculated weighted average score (scale defined by framework)"
+                    "reviewRating": {
+                        "type": "object",
+                        "properties": {
+                            "@type": {
+                                "type": "string",
+                                "const": "Rating"
+                            },
+                            "ratingValue": {
+                                "type": "number",
+                                "minimum": 0,
+                                "description": "Calculated weighted average score"
+                            },
+                            "bestRating": {
+                                "type": "number",
+                                "description": "Best possible rating value"
+                            },
+                            "worstRating": {
+                                "type": "number",
+                                "description": "Worst possible rating value"
+                            }
+                        },
+                        "required": ["ratingValue", "bestRating", "worstRating"]
                     },
-                    "risk_level": {
+                    "riskLevel": {
                         "type": "integer",
                         "minimum": 0,
                         "description": "Risk level as integer (scale and labels defined by framework)"
@@ -55,14 +85,14 @@
                         },
                         "description": "Individual scores for each dimension in the framework"
                     },
-                    "key_concerns": {
+                    "negativeNotes": {
                         "type": "array",
                         "items": {
                             "type": "string"
                         },
                         "description": "Main sovereignty concerns identified"
                     },
-                    "mitigations": {
+                    "suggestedActions": {
                         "type": "array",
                         "items": {
                             "type": "object",
@@ -99,7 +129,7 @@
                         },
                         "description": "Possible actions to reduce sovereignty risk"
                     },
-                    "sources": {
+                    "citation": {
                         "type": "array",
                         "items": {
                             "type": "string",
@@ -107,15 +137,15 @@
                         },
                         "description": "URLs used as sources for this assessment"
                     },
-                    "updated_at": {
+                    "dateModified": {
                         "type": "string",
                         "format": "date",
                         "description": "Date when this assessment was last updated (YYYY-MM-DD)"
                     }
                 },
-                "required": ["product_id", "framework", "version", "date", "score", "risk_level", "updated_at"]
+                "required": ["itemReviewed", "framework", "version", "datePublished", "reviewRating", "riskLevel", "dateModified"]
             }
         }
     },
-    "required": ["assessments"]
+    "required": ["@context", "@type", "itemListElement"]
 }
