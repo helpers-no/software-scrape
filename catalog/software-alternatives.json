@@ -1,8 +1,10 @@
 {
-  "alternatives": [
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
     {
-      "product_id": "activecampaign",
-      "alternative_ids": [
+      "identifier": "activecampaign",
+      "isSimilarTo": [
         "aivie",
         "brevo",
         "carts-guru",
@@ -22,11 +24,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "adobe-analytics",
-      "alternative_ids": [
+      "identifier": "adobe-analytics",
+      "isSimilarTo": [
         "analyzati",
         "digistats",
         "dreamdata",
@@ -54,11 +56,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "adobe-sign",
-      "alternative_ids": [
+      "identifier": "adobe-sign",
+      "isSimilarTo": [
         "autenti",
         "docuseal",
         "esup-signature",
@@ -76,11 +78,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "airtable",
-      "alternative_ids": [
+      "identifier": "airtable",
+      "isSimilarTo": [
         "baserow",
         "grist",
         "nocobase",
@@ -94,11 +96,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "akamai",
-      "alternative_ids": [
+      "identifier": "akamai",
+      "isSimilarTo": [
         "blazingcdn",
         "bunkerweb",
         "bunny-cdn",
@@ -126,11 +128,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "alfresco",
-      "alternative_ids": [
+      "identifier": "alfresco",
+      "isSimilarTo": [
         "maarch-edissyum-master-mem-courrier",
         "maarch-rm",
         "mayan-edms",
@@ -144,11 +146,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "algolia",
-      "alternative_ids": [
+      "identifier": "algolia",
+      "isSimilarTo": [
         "apache-solr",
         "elasticsearch-8",
         "meilisearch",
@@ -162,11 +164,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "amplitude",
-      "alternative_ids": [
+      "identifier": "amplitude",
+      "isSimilarTo": [
         "fusedeck",
         "jentis",
         "posthog",
@@ -181,11 +183,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "arcgis-online",
-      "alternative_ids": [
+      "identifier": "arcgis-online",
+      "isSimilarTo": [
         "geonetwork-opensource",
         "lizmap",
         "mviewer",
@@ -199,11 +201,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "asana",
-      "alternative_ids": [
+      "identifier": "asana",
+      "isSimilarTo": [
         "agora",
         "awork",
         "bugzilla",
@@ -231,11 +233,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "auth0",
-      "alternative_ids": [
+      "identifier": "auth0",
+      "isSimilarTo": [
         "authelia",
         "authentik",
         "authman",
@@ -267,12 +269,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws",
-      "alternative_ids": [
-        "azure",
+      "identifier": "aws",
+      "isSimilarTo": [
         "aruba-cloud",
         "big-data-hub-bdh",
         "cleura",
@@ -321,20 +322,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-web-services-aws",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-cloudfront",
-      "alternative_ids": [
+      "identifier": "aws-cloudfront",
+      "isSimilarTo": [
         "blazingcdn",
         "bunny-cdn",
         "jsdelivr",
@@ -351,11 +348,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-cognito",
-      "alternative_ids": [
+      "identifier": "aws-cognito",
+      "isSimilarTo": [
         "authman",
         "logto",
         "pocket-id",
@@ -369,11 +366,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-elastic-beanstalk",
-      "alternative_ids": [
+      "identifier": "aws-elastic-beanstalk",
+      "isSimilarTo": [
         "dokploy",
         "platform-sh",
         "scalingo",
@@ -387,11 +384,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-rds",
-      "alternative_ids": [
+      "identifier": "aws-rds",
+      "isSimilarTo": [
         "mariadb-server",
         "mariadb-skysql",
         "mariadb-xpand",
@@ -409,11 +406,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-route53",
-      "alternative_ids": [
+      "identifier": "aws-route53",
+      "isSimilarTo": [
         "aruba-domains",
         "bunny-dns",
         "cloudns",
@@ -435,11 +432,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "aws-s3",
-      "alternative_ids": [
+      "identifier": "aws-s3",
+      "isSimilarTo": [
         "armadietto",
         "bunny-storage",
         "bunny-stream",
@@ -463,12 +460,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "azure",
-      "alternative_ids": [
-        "aws",
+      "identifier": "azure",
+      "isSimilarTo": [
         "aruba-cloud",
         "big-data-hub-bdh",
         "cleura",
@@ -521,20 +517,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-azure",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "azure-app-service",
-      "alternative_ids": [
+      "identifier": "azure-app-service",
+      "isSimilarTo": [
         "dokploy",
         "platform-sh",
         "scalingo",
@@ -548,11 +540,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "azure-blob-storage",
-      "alternative_ids": [
+      "identifier": "azure-blob-storage",
+      "isSimilarTo": [
         "bunny-storage",
         "ceph",
         "clever-cloud-cellar",
@@ -575,11 +567,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "azure-devops",
-      "alternative_ids": [
+      "identifier": "azure-devops",
+      "isSimilarTo": [
         "buildbot",
         "bunnyshell",
         "gitlab-community-edition",
@@ -596,11 +588,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "backblaze-b2",
-      "alternative_ids": [
+      "identifier": "backblaze-b2",
+      "isSimilarTo": [
         "borg-server",
         "clever-cloud-cellar",
         "ovhcloud-object-storage",
@@ -614,24 +606,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "bankid",
-      "alternative_ids": [
-        "signicat"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "bitbucket",
-      "alternative_ids": [
+      "identifier": "bitbucket",
+      "isSimilarTo": [
         "forgejo",
         "gerrit",
         "git",
@@ -650,11 +629,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "blackboard",
-      "alternative_ids": [
+      "identifier": "blackboard",
+      "isSimilarTo": [
         "chamilo",
         "ilias",
         "moodle",
@@ -668,11 +647,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "bluehost",
-      "alternative_ids": [
+      "identifier": "bluehost",
+      "isSimilarTo": [
         "aruba-domains",
         "aruba-wordpress",
         "combell-wordpress",
@@ -693,11 +672,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "box",
-      "alternative_ids": [
+      "identifier": "box",
+      "isSimilarTo": [
         "alfresco-content-app",
         "archifiltre",
         "armadietto",
@@ -717,11 +696,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "calendly",
-      "alternative_ids": [
+      "identifier": "calendly",
+      "isSimilarTo": [
         "cal-com",
         "easy-appointments",
         "grr",
@@ -735,11 +714,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "campaign-monitor",
-      "alternative_ids": [
+      "identifier": "campaign-monitor",
+      "isSimilarTo": [
         "acumbamail",
         "clever-elements",
         "mailbag",
@@ -754,11 +733,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "canvas",
-      "alternative_ids": [
+      "identifier": "canvas",
+      "isSimilarTo": [
         "chamilo",
         "ilias",
         "moodle",
@@ -772,11 +751,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "circleci",
-      "alternative_ids": [
+      "identifier": "circleci",
+      "isSimilarTo": [
         "buildbot",
         "forgejo-runner",
         "gitea-runner",
@@ -795,11 +774,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cisco",
-      "alternative_ids": [
+      "identifier": "cisco",
+      "isSimilarTo": [
         "basebox",
         "compose-virtualisation",
         "omniacess-stellar-access-points",
@@ -814,11 +793,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cisco-webex",
-      "alternative_ids": [
+      "identifier": "cisco-webex",
+      "isSimilarTo": [
         "alfaview",
         "conferencing",
         "digital-samba",
@@ -833,11 +812,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "clockify",
-      "alternative_ids": [
+      "identifier": "clockify",
+      "isSimilarTo": [
         "desktime",
         "kimai",
         "memtime",
@@ -856,11 +835,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cloudflare",
-      "alternative_ids": [
+      "identifier": "cloudflare",
+      "isSimilarTo": [
         "anubis",
         "blazingcdn",
         "bunkerweb",
@@ -888,11 +867,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cloudflare-dns",
-      "alternative_ids": [
+      "identifier": "cloudflare-dns",
+      "isSimilarTo": [
         "bunny-dns",
         "cloudns",
         "eurodns-dns",
@@ -909,11 +888,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cloudflare-turnstile",
-      "alternative_ids": [
+      "identifier": "cloudflare-turnstile",
+      "isSimilarTo": [
         "altcha",
         "captcha",
         "captchafox",
@@ -927,12 +906,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "confluence",
-      "alternative_ids": [
-        "nextcloud",
+      "identifier": "confluence",
+      "isSimilarTo": [
         "docmost",
         "documize",
         "dokuwiki",
@@ -946,20 +924,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/confluence",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "constant-contact",
-      "alternative_ids": [
+      "identifier": "constant-contact",
+      "isSimilarTo": [
         "acumbamail",
         "clever-elements",
         "getresponse",
@@ -978,11 +952,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "convertkit",
-      "alternative_ids": [
+      "identifier": "convertkit",
+      "isSimilarTo": [
         "clever-elements",
         "getresponse",
         "keila",
@@ -996,11 +970,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "cyberark",
-      "alternative_ids": [
+      "identifier": "cyberark",
+      "isSimilarTo": [
         "fusiondirectory-orchestrator",
         "fusiondirectory",
         "login-master",
@@ -1018,11 +992,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "datadog",
-      "alternative_ids": [
+      "identifier": "datadog",
+      "isSimilarTo": [
         "additional-alerts",
         "appsignal",
         "argos",
@@ -1081,11 +1055,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "digitalocean",
-      "alternative_ids": [
+      "identifier": "digitalocean",
+      "isSimilarTo": [
         "alphavps",
         "clouding-io",
         "combell-cloud",
@@ -1117,11 +1091,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "discord",
-      "alternative_ids": [
+      "identifier": "discord",
+      "isSimilarTo": [
         "agorakit",
         "apprise",
         "nextcloud-social",
@@ -1136,11 +1110,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "disqus",
-      "alternative_ids": [
+      "identifier": "disqus",
+      "isSimilarTo": [
         "apache-answer",
         "chirpy",
         "commento",
@@ -1155,11 +1129,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "docker",
-      "alternative_ids": [
+      "identifier": "docker",
+      "isSimilarTo": [
         "incus",
         "lxc",
         "lxd",
@@ -1174,11 +1148,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "docusign",
-      "alternative_ids": [
+      "identifier": "docusign",
+      "isSimilarTo": [
         "autenti",
         "docuseal",
         "esup-signature",
@@ -1196,11 +1170,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "dreamhost",
-      "alternative_ids": [
+      "identifier": "dreamhost",
+      "isSimilarTo": [
         "aruba-wordpress",
         "combell-wordpress",
         "hostinger-wordpress",
@@ -1216,14 +1190,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "dropbox",
-      "alternative_ids": [
-        "jottacloud",
-        "onedrive",
-        "nextcloud",
+      "identifier": "dropbox",
+      "isSimilarTo": [
         "alfresco-content-app",
         "archifiltre",
         "bunny-storage",
@@ -1246,20 +1217,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/dropbox",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "dynamics-365",
-      "alternative_ids": [
+      "identifier": "dynamics-365",
+      "isSimilarTo": [
         "abilian-crm",
         "civicrm-on-drupal",
         "dolibarr-erp-crm",
@@ -1280,11 +1247,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "dynatrace",
-      "alternative_ids": [
+      "identifier": "dynatrace",
+      "isSimilarTo": [
         "appsignal",
         "centreon",
         "checkmk",
@@ -1308,11 +1275,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "elasticsearch",
-      "alternative_ids": [
+      "identifier": "elasticsearch",
+      "isSimilarTo": [
         "apache-solr",
         "diskover",
         "graylog",
@@ -1332,26 +1299,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "elements",
-      "alternative_ids": [
-        "ephorte"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "entra-id",
-      "alternative_ids": [
-        "okta",
-        "signicat",
+      "identifier": "entra-id",
+      "isSimilarTo": [
         "authelia",
         "authentik",
         "authman",
@@ -1378,33 +1330,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure-active-directory",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "ephorte",
-      "alternative_ids": [
-        "elements"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "fastly",
-      "alternative_ids": [
+      "identifier": "fastly",
+      "isSimilarTo": [
         "blazingcdn",
         "bunny-cdn",
         "jsdelivr",
@@ -1424,11 +1359,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "freshbooks",
-      "alternative_ids": [
+      "identifier": "freshbooks",
+      "isSimilarTo": [
         "akaunting",
         "bigcapital",
         "crater",
@@ -1445,11 +1380,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "freshdesk",
-      "alternative_ids": [
+      "identifier": "freshdesk",
+      "isSimilarTo": [
         "chatwoot",
         "crisp",
         "helprealm",
@@ -1463,11 +1398,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "freshservice",
-      "alternative_ids": [
+      "identifier": "freshservice",
+      "isSimilarTo": [
         "glpi-network",
         "glpi",
         "itop",
@@ -1481,11 +1416,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gcp",
-      "alternative_ids": [
+      "identifier": "gcp",
+      "isSimilarTo": [
         "aruba-cloud",
         "big-data-hub-bdh",
         "cleura",
@@ -1540,11 +1475,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gcp-dns",
-      "alternative_ids": [
+      "identifier": "gcp-dns",
+      "isSimilarTo": [
         "bunny-dns",
         "cloudns",
         "eurodns-dns",
@@ -1564,11 +1499,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gcp-functions",
-      "alternative_ids": [
+      "identifier": "gcp-functions",
+      "isSimilarTo": [
         "bknd",
         "cronicle",
         "opencloud",
@@ -1582,11 +1517,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gcp-sql",
-      "alternative_ids": [
+      "identifier": "gcp-sql",
+      "isSimilarTo": [
         "mariadb-server",
         "mariadb-skysql",
         "mariadb-xpand",
@@ -1604,11 +1539,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gcp-storage",
-      "alternative_ids": [
+      "identifier": "gcp-storage",
+      "isSimilarTo": [
         "armadietto",
         "bunny-storage",
         "ceph",
@@ -1632,16 +1567,16 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "github",
-      "alternative_ids": [
-        "gitlab",
+      "identifier": "github",
+      "isSimilarTo": [
         "forgejo",
         "gerrit",
         "git",
         "gitlab-community-edition",
+        "gitlab",
         "gitlist",
         "onedev",
         "pagure",
@@ -1649,20 +1584,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/github",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "github-actions",
-      "alternative_ids": [
+      "identifier": "github-actions",
+      "isSimilarTo": [
         "forgejo-runner",
         "gitea-runner",
         "gitlab-runner",
@@ -1678,12 +1609,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gitlab",
-      "alternative_ids": [
-        "github",
+      "identifier": "gitlab",
+      "isSimilarTo": [
         "bunnyshell",
         "forgejo",
         "gerrit",
@@ -1697,20 +1627,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/gitlab",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gitlab-ci",
-      "alternative_ids": [
+      "identifier": "gitlab-ci",
+      "isSimilarTo": [
         "buildbot",
         "jenkins",
         "opentestfactory",
@@ -1724,11 +1650,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "godaddy",
-      "alternative_ids": [
+      "identifier": "godaddy",
+      "isSimilarTo": [
         "aruba-domains",
         "combell-domains",
         "hostpoint-domains",
@@ -1749,11 +1675,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-analytics",
-      "alternative_ids": [
+      "identifier": "google-analytics",
+      "isSimilarTo": [
         "alceris",
         "analyzati",
         "digistats",
@@ -1791,11 +1717,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-chat",
-      "alternative_ids": [
+      "identifier": "google-chat",
+      "isSimilarTo": [
         "fleep",
         "infomaniak-kchat",
         "mattermost",
@@ -1815,11 +1741,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-cloud-identity",
-      "alternative_ids": [
+      "identifier": "google-cloud-identity",
+      "isSimilarTo": [
         "authelia",
         "authentik",
         "bare-id",
@@ -1837,11 +1763,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-domains",
-      "alternative_ids": [
+      "identifier": "google-domains",
+      "isSimilarTo": [
         "aruba-domains",
         "combell-domains",
         "hostpoint-domains",
@@ -1860,14 +1786,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-drive",
-      "alternative_ids": [
-        "onedrive",
-        "jottacloud",
-        "nextcloud",
+      "identifier": "google-drive",
+      "isSimilarTo": [
         "alfresco-content-app",
         "archifiltre",
         "directory-lister",
@@ -1882,20 +1805,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-drive",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-forms",
-      "alternative_ids": [
+      "identifier": "google-forms",
+      "isSimilarTo": [
         "aidaform",
         "easyfeedback",
         "forms-app",
@@ -1920,11 +1839,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-maps",
-      "alternative_ids": [
+      "identifier": "google-maps",
+      "isSimilarTo": [
         "geoapify",
         "jawgmaps",
         "maptiler",
@@ -1939,11 +1858,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-meet",
-      "alternative_ids": [
+      "identifier": "google-meet",
+      "isSimilarTo": [
         "alfaview",
         "clickmeeting",
         "conferencing",
@@ -1970,11 +1889,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-recaptcha",
-      "alternative_ids": [
+      "identifier": "google-recaptcha",
+      "isSimilarTo": [
         "altcha",
         "captcha",
         "captchafox",
@@ -1989,11 +1908,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-translate",
-      "alternative_ids": [
+      "identifier": "google-translate",
+      "isSimilarTo": [
         "deepl-pro",
         "etranslation",
         "modernmt",
@@ -2007,17 +1926,16 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "google-workspace",
-      "alternative_ids": [
-        "microsoft-365",
-        "collabora-online",
+      "identifier": "google-workspace",
+      "isSimilarTo": [
         "agora",
         "agorakit",
         "bluemind",
         "collabora-office",
+        "collabora-online",
         "combell-email",
         "cryptpad",
         "docmost",
@@ -2070,20 +1988,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-workspace",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "gotomeeting",
-      "alternative_ids": [
+      "identifier": "gotomeeting",
+      "isSimilarTo": [
         "digital-samba",
         "jangouts",
         "opentalk",
@@ -2099,11 +2013,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "grafana",
-      "alternative_ids": [
+      "identifier": "grafana",
+      "isSimilarTo": [
         "argos",
         "beszel",
         "dashdot",
@@ -2121,11 +2035,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "graylog",
-      "alternative_ids": [
+      "identifier": "graylog",
+      "isSimilarTo": [
         "dozzle",
         "logdy",
         "loki",
@@ -2139,11 +2053,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "harvest",
-      "alternative_ids": [
+      "identifier": "harvest",
+      "isSimilarTo": [
         "desktime",
         "kimai",
         "timebuzzer",
@@ -2160,11 +2074,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "hellosign",
-      "alternative_ids": [
+      "identifier": "hellosign",
+      "isSimilarTo": [
         "autenti",
         "docuseal",
         "iparapheur",
@@ -2179,11 +2093,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "heroku",
-      "alternative_ids": [
+      "identifier": "heroku",
+      "isSimilarTo": [
         "abilian-hop3",
         "clever-cloud",
         "coolify",
@@ -2201,11 +2115,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "hostgator",
-      "alternative_ids": [
+      "identifier": "hostgator",
+      "isSimilarTo": [
         "aruba-wordpress",
         "combell-wordpress",
         "hostpress",
@@ -2223,11 +2137,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "hubspot",
-      "alternative_ids": [
+      "identifier": "hubspot",
+      "isSimilarTo": [
         "abilian-crm",
         "aivie",
         "brevo",
@@ -2256,11 +2170,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "ibm-cloud",
-      "alternative_ids": [
+      "identifier": "ibm-cloud",
+      "isSimilarTo": [
         "aruba-cloud",
         "cloudist",
         "data-hub",
@@ -2275,11 +2189,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "imperva",
-      "alternative_ids": [
+      "identifier": "imperva",
+      "isSimilarTo": [
         "bunkerweb",
         "captchafox",
         "crowdsec",
@@ -2293,11 +2207,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "intercom",
-      "alternative_ids": [
+      "identifier": "intercom",
+      "isSimilarTo": [
         "chatwoot",
         "crisp",
         "helprealm",
@@ -2311,11 +2225,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "jenkins",
-      "alternative_ids": [
+      "identifier": "jenkins",
+      "isSimilarTo": [
         "buildbot",
         "forgejo-runner",
         "gitea-runner",
@@ -2329,11 +2243,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "jira",
-      "alternative_ids": [
+      "identifier": "jira",
+      "isSimilarTo": [
         "awork",
         "bugzilla",
         "clockodo",
@@ -2359,11 +2273,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "joomla",
-      "alternative_ids": [
+      "identifier": "joomla",
+      "isSimilarTo": [
         "concrete-cms",
         "drupal-7",
         "osuny",
@@ -2377,11 +2291,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "logstash",
-      "alternative_ids": [
+      "identifier": "logstash",
+      "isSimilarTo": [
         "elasticsearch",
         "graylog",
         "opensearch",
@@ -2396,11 +2310,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "m-files",
-      "alternative_ids": [
+      "identifier": "m-files",
+      "isSimilarTo": [
         "logicaldoc-community",
         "maarch-edissyum-master-mem-courrier",
         "maarch-rm",
@@ -2415,11 +2329,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "mailchimp",
-      "alternative_ids": [
+      "identifier": "mailchimp",
+      "isSimilarTo": [
         "acumbamail",
         "aivie",
         "brevo",
@@ -2450,11 +2364,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "mailgun",
-      "alternative_ids": [
+      "identifier": "mailgun",
+      "isSimilarTo": [
         "emaillabs",
         "ox-dovecot-pro",
         "postal",
@@ -2471,11 +2385,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "manageengine",
-      "alternative_ids": [
+      "identifier": "manageengine",
+      "isSimilarTo": [
         "fog",
         "fusioninventory",
         "ocs-inventory-ng",
@@ -2491,11 +2405,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "manageengine-opmanager",
-      "alternative_ids": [
+      "identifier": "manageengine-opmanager",
+      "isSimilarTo": [
         "omnivista-8770-network-management-system",
         "omnivista",
         "phpipam",
@@ -2509,11 +2423,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "mapbox",
-      "alternative_ids": [
+      "identifier": "mapbox",
+      "isSimilarTo": [
         "geoapify",
         "geotrek",
         "jawgmaps",
@@ -2530,11 +2444,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "marketo",
-      "alternative_ids": [
+      "identifier": "marketo",
+      "isSimilarTo": [
         "aivie",
         "dreamdata",
         "encharge",
@@ -2549,11 +2463,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "messagebird",
-      "alternative_ids": [
+      "identifier": "messagebird",
+      "isSimilarTo": [
         "gatewayapi",
         "seven",
         "sms-to",
@@ -2567,16 +2481,15 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "microsoft-365",
-      "alternative_ids": [
-        "collabora-online",
-        "nextcloud",
+      "identifier": "microsoft-365",
+      "isSimilarTo": [
         "agorakit",
         "bluemind",
         "collabora-office",
+        "collabora-online",
         "combell-email",
         "cryptpad",
         "documize",
@@ -2609,20 +2522,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-365",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "microsoft-translator",
-      "alternative_ids": [
+      "identifier": "microsoft-translator",
+      "isSimilarTo": [
         "deepl-pro",
         "etranslation",
         "modernmt",
@@ -2636,11 +2545,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "mimecast",
-      "alternative_ids": [
+      "identifier": "mimecast",
+      "isSimilarTo": [
         "agentj",
         "cleanmail",
         "proxmox-mail-gateway",
@@ -2654,11 +2563,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "miro",
-      "alternative_ids": [
+      "identifier": "miro",
+      "isSimilarTo": [
         "digipad",
         "openboard",
         "spacedeck",
@@ -2672,11 +2581,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "mixpanel",
-      "alternative_ids": [
+      "identifier": "mixpanel",
+      "isSimilarTo": [
         "analyzati",
         "digistats",
         "friendly-analytics",
@@ -2706,11 +2615,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "monday",
-      "alternative_ids": [
+      "identifier": "monday",
+      "isSimilarTo": [
         "awork",
         "clockodo",
         "ganttproject",
@@ -2734,14 +2643,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "ms-teams",
-      "alternative_ids": [
-        "pexip",
-        "whereby",
-        "element",
+      "identifier": "ms-teams",
+      "isSimilarTo": [
         "abilian-sbe",
         "agora",
         "alfaview",
@@ -2789,25 +2695,22 @@
         "tracim",
         "w-sweet",
         "whaller",
+        "whereby",
         "wire",
         "zulip"
       ],
       "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-teams",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "nagios",
-      "alternative_ids": [
+      "identifier": "nagios",
+      "isSimilarTo": [
         "argos",
         "glances",
         "monitorix",
@@ -2822,11 +2725,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "namecheap",
-      "alternative_ids": [
+      "identifier": "namecheap",
+      "isSimilarTo": [
         "aruba-domains",
         "combell-domains",
         "hostpoint-domains",
@@ -2845,11 +2748,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "new-relic",
-      "alternative_ids": [
+      "identifier": "new-relic",
+      "isSimilarTo": [
         "appsignal",
         "cadvisor",
         "glitchtip",
@@ -2873,11 +2776,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "notion",
-      "alternative_ids": [
+      "identifier": "notion",
+      "isSimilarTo": [
         "baserow",
         "docmost",
         "documize",
@@ -2901,11 +2804,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "okta",
-      "alternative_ids": [
+      "identifier": "okta",
+      "isSimilarTo": [
         "authelia",
         "authentik",
         "authman",
@@ -2943,13 +2846,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "onedrive",
-      "alternative_ids": [
-        "jottacloud",
-        "nextcloud",
+      "identifier": "onedrive",
+      "isSimilarTo": [
         "archifiltre",
         "directory-lister",
         "owncloud",
@@ -2960,20 +2861,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-onedrive",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "oracle-netsuite",
-      "alternative_ids": [
+      "identifier": "oracle-netsuite",
+      "isSimilarTo": [
         "erp5",
         "idurar-erp-crm",
         "libreerp",
@@ -2987,11 +2884,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "paypal",
-      "alternative_ids": [
+      "identifier": "paypal",
+      "isSimilarTo": [
         "adyen",
         "clearhaus",
         "mangopay",
@@ -3009,11 +2906,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "phpbb",
-      "alternative_ids": [
+      "identifier": "phpbb",
+      "isSimilarTo": [
         "discourse",
         "flarum",
         "fluxbb",
@@ -3027,11 +2924,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "ping-identity",
-      "alternative_ids": [
+      "identifier": "ping-identity",
+      "isSimilarTo": [
         "authentik",
         "bare-id",
         "casdoor",
@@ -3056,11 +2953,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "pingdom",
-      "alternative_ids": [
+      "identifier": "pingdom",
+      "isSimilarTo": [
         "hyperping",
         "oh-dear",
         "phare-uptime",
@@ -3078,11 +2975,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "plausible-analytics",
-      "alternative_ids": [
+      "identifier": "plausible-analytics",
+      "isSimilarTo": [
         "alceris",
         "nilly",
         "offen",
@@ -3096,11 +2993,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "power-bi",
-      "alternative_ids": [
+      "identifier": "power-bi",
+      "isSimilarTo": [
         "apache-superset",
         "art",
         "cloudbeaver",
@@ -3117,25 +3014,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "poweroffice-go",
-      "alternative_ids": [
-        "tripletex",
-        "visma-business"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "practitest",
-      "alternative_ids": [
+      "identifier": "practitest",
+      "isSimilarTo": [
         "squash-keywordframework",
         "squash-tf-cucumber-java-runner",
         "squash-tf-execution-server",
@@ -3149,11 +3032,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "prometheus",
-      "alternative_ids": [
+      "identifier": "prometheus",
+      "isSimilarTo": [
         "argos",
         "facette",
         "glances",
@@ -3169,11 +3052,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "prtg-network-monitor",
-      "alternative_ids": [
+      "identifier": "prtg-network-monitor",
+      "isSimilarTo": [
         "librenms",
         "omnivista-8770-network-management-system",
         "omnivista",
@@ -3187,11 +3070,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "qlik-sense",
-      "alternative_ids": [
+      "identifier": "qlik-sense",
+      "isSimilarTo": [
         "apache-superset",
         "art",
         "metabase",
@@ -3205,11 +3088,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "qualtrics",
-      "alternative_ids": [
+      "identifier": "qualtrics",
+      "isSimilarTo": [
         "crowdtech",
         "easyfeedback",
         "edkimo",
@@ -3231,11 +3114,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "rancher",
-      "alternative_ids": [
+      "identifier": "rancher",
+      "isSimilarTo": [
         "docker",
         "incus",
         "lxd-dashboard",
@@ -3250,11 +3133,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "ringcentral",
-      "alternative_ids": [
+      "identifier": "ringcentral",
+      "isSimilarTo": [
         "ale-connect",
         "business-phones",
         "omnipcx-enterprise-communication-server",
@@ -3269,12 +3152,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "salesforce",
-      "alternative_ids": [
-        "superoffice",
+      "identifier": "salesforce",
+      "isSimilarTo": [
         "abilian-crm",
         "apache-answer",
         "civicrm-on-drupal",
@@ -3289,35 +3171,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/salesforce",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "sap-successfactors",
-      "alternative_ids": [
-        "simployer",
-        "zalaris",
-        "workday"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "sendgrid",
-      "alternative_ids": [
+      "identifier": "sendgrid",
+      "isSimilarTo": [
         "emaillabs",
         "ox-dovecot-pro",
         "postal",
@@ -3333,11 +3196,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "sendinblue",
-      "alternative_ids": [
+      "identifier": "sendinblue",
+      "isSimilarTo": [
         "acumbamail",
         "listmonk",
         "mailbag",
@@ -3351,11 +3214,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "sentry",
-      "alternative_ids": [
+      "identifier": "sentry",
+      "isSimilarTo": [
         "bugfender",
         "flare",
         "glitchtip",
@@ -3369,12 +3232,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "servicenow",
-      "alternative_ids": [
-        "jira",
+      "identifier": "servicenow",
+      "isSimilarTo": [
         "escalation",
         "glpi-network",
         "glpi",
@@ -3384,21 +3246,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/servicenow",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "sharepoint",
-      "alternative_ids": [
-        "nextcloud",
+      "identifier": "sharepoint",
+      "isSimilarTo": [
         "alfresco-content-app",
         "filestash",
         "logicaldoc-community",
@@ -3412,20 +3269,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/sharepoint",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "shopify",
-      "alternative_ids": [
+      "identifier": "shopify",
+      "isSimilarTo": [
         "abantecart",
         "drupal",
         "evershop",
@@ -3440,37 +3293,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "signicat",
-      "alternative_ids": [
-        "okta"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "simployer",
-      "alternative_ids": [
-        "zalaris"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "siteground",
-      "alternative_ids": [
+      "identifier": "siteground",
+      "isSimilarTo": [
         "aruba-wordpress",
         "combell-wordpress",
         "hostinger-wordpress",
@@ -3490,12 +3317,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "slack",
-      "alternative_ids": [
-        "element",
+      "identifier": "slack",
+      "isSimilarTo": [
         "abilian-sbe",
         "agora",
         "agorakit",
@@ -3534,20 +3360,16 @@
       ],
       "sources": [
         {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
-        {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/slack",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "solarwinds",
-      "alternative_ids": [
+      "identifier": "solarwinds",
+      "isSimilarTo": [
         "fusioninventory",
         "librenms",
         "ocs-inventory-ng",
@@ -3562,11 +3384,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "solarwinds-network-performance-monitor",
-      "alternative_ids": [
+      "identifier": "solarwinds-network-performance-monitor",
+      "isSimilarTo": [
         "omnivista-8770-network-management-system",
         "omnivista",
         "phpipam",
@@ -3580,11 +3402,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "splunk",
-      "alternative_ids": [
+      "identifier": "splunk",
+      "isSimilarTo": [
         "additional-alerts",
         "appsignal",
         "diskover",
@@ -3611,11 +3433,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "square",
-      "alternative_ids": [
+      "identifier": "square",
+      "isSimilarTo": [
         "adyen",
         "clearhaus",
         "mangopay",
@@ -3633,11 +3455,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "squarespace",
-      "alternative_ids": [
+      "identifier": "squarespace",
+      "isSimilarTo": [
         "drupal-7",
         "drupal",
         "evershop",
@@ -3651,11 +3473,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "statuscake",
-      "alternative_ids": [
+      "identifier": "statuscake",
+      "isSimilarTo": [
         "oh-dear",
         "pingping",
         "testomato",
@@ -3669,11 +3491,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "stripe",
-      "alternative_ids": [
+      "identifier": "stripe",
+      "isSimilarTo": [
         "adyen",
         "clearhaus",
         "mangopay",
@@ -3691,11 +3513,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "surveymonkey",
-      "alternative_ids": [
+      "identifier": "surveymonkey",
+      "isSimilarTo": [
         "aidaform",
         "crowdtech",
         "easyfeedback",
@@ -3725,11 +3547,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "tableau",
-      "alternative_ids": [
+      "identifier": "tableau",
+      "isSimilarTo": [
         "apache-superset",
         "art",
         "cloudbeaver",
@@ -3746,11 +3568,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "teamviewer",
-      "alternative_ids": [
+      "identifier": "teamviewer",
+      "isSimilarTo": [
         "apache-guacamole",
         "guacamole",
         "meshcentral",
@@ -3767,11 +3589,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "testrail",
-      "alternative_ids": [
+      "identifier": "testrail",
+      "isSimilarTo": [
         "fitnesse",
         "squash-keywordframework",
         "squash-tf-cucumber-java-runner",
@@ -3787,11 +3609,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "toggl-track",
-      "alternative_ids": [
+      "identifier": "toggl-track",
+      "isSimilarTo": [
         "clockodo",
         "desktime",
         "kimai",
@@ -3810,11 +3632,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "travis-ci",
-      "alternative_ids": [
+      "identifier": "travis-ci",
+      "isSimilarTo": [
         "buildbot",
         "forgejo-runner",
         "gitea-runner",
@@ -3829,11 +3651,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "trello",
-      "alternative_ids": [
+      "identifier": "trello",
+      "isSimilarTo": [
         "agora",
         "awork",
         "bugzilla",
@@ -3859,11 +3681,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "twilio",
-      "alternative_ids": [
+      "identifier": "twilio",
+      "isSimilarTo": [
         "gatewayapi",
         "seven",
         "sms-to",
@@ -3877,11 +3699,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "typeform",
-      "alternative_ids": [
+      "identifier": "typeform",
+      "isSimilarTo": [
         "aidaform",
         "crowdtech",
         "easyfeedback",
@@ -3911,25 +3733,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "unit4-erp",
-      "alternative_ids": [
-        "visma-business",
-        "sap-successfactors"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "uptimerobot",
-      "alternative_ids": [
+      "identifier": "uptimerobot",
+      "isSimilarTo": [
         "cachet",
         "hyperping",
         "oh-dear",
@@ -3946,25 +3754,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "visma-business",
-      "alternative_ids": [
-        "tripletex",
-        "poweroffice-go"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "vmware-vsphere",
-      "alternative_ids": [
+      "identifier": "vmware-vsphere",
+      "isSimilarTo": [
         "kvm",
         "openvz",
         "proxmox-virtual-environment",
@@ -3978,11 +3772,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "vultr",
-      "alternative_ids": [
+      "identifier": "vultr",
+      "isSimilarTo": [
         "clouding-io",
         "contabo",
         "hetzner",
@@ -4001,11 +3795,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "wordpress",
-      "alternative_ids": [
+      "identifier": "wordpress",
+      "isSimilarTo": [
         "concrete-cms",
         "drupal-7",
         "drupal",
@@ -4022,25 +3816,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "workday",
-      "alternative_ids": [
-        "sap-successfactors",
-        "simployer"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "wp-engine",
-      "alternative_ids": [
+      "identifier": "wp-engine",
+      "isSimilarTo": [
         "aruba-wordpress",
         "combell-wordpress",
         "hostinger-wordpress",
@@ -4059,11 +3839,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "xero",
-      "alternative_ids": [
+      "identifier": "xero",
+      "isSimilarTo": [
         "akaunting",
         "bigcapital",
         "crater",
@@ -4079,11 +3859,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "xray-test-management-for-jira",
-      "alternative_ids": [
+      "identifier": "xray-test-management-for-jira",
+      "isSimilarTo": [
         "fitnesse",
         "squash-keywordframework",
         "squash-tf-cucumber-java-runner",
@@ -4097,11 +3877,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zabbix",
-      "alternative_ids": [
+      "identifier": "zabbix",
+      "isSimilarTo": [
         "argos",
         "glances",
         "monitorix",
@@ -4116,24 +3896,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zalaris",
-      "alternative_ids": [
-        "simployer"
-      ],
-      "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        }
-      ],
-      "updated_at": "2025-12-26"
-    },
-    {
-      "product_id": "zapier",
-      "alternative_ids": [
+      "identifier": "zapier",
+      "isSimilarTo": [
         "activepieces",
         "automatisch",
         "matterbridge",
@@ -4148,11 +3915,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zendesk",
-      "alternative_ids": [
+      "identifier": "zendesk",
+      "isSimilarTo": [
         "apache-answer",
         "chatwoot",
         "crisp",
@@ -4174,11 +3941,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zephyr",
-      "alternative_ids": [
+      "identifier": "zephyr",
+      "isSimilarTo": [
         "squash-keywordframework",
         "squash-tf-execution-server",
         "squash-tf",
@@ -4192,11 +3959,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zoho-crm",
-      "alternative_ids": [
+      "identifier": "zoho-crm",
+      "isSimilarTo": [
         "abilian-crm",
         "dokos",
         "dolibarr-erp-crm",
@@ -4211,11 +3978,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zoho-mail",
-      "alternative_ids": [
+      "identifier": "zoho-mail",
+      "isSimilarTo": [
         "combell-email",
         "dovecot",
         "hostpoint-e-mail",
@@ -4238,14 +4005,11 @@
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     },
     {
-      "product_id": "zoom",
-      "alternative_ids": [
-        "pexip",
-        "whereby",
-        "ms-teams",
+      "identifier": "zoom",
+      "isSimilarTo": [
         "alfaview",
         "business-phones",
         "citadel-team",
@@ -4269,20 +4033,17 @@
         "spreed",
         "sylk-suite",
         "w-sweet",
+        "whereby",
         "wire"
       ],
       "sources": [
-        {
-          "sourceName": "manual",
-          "fetchedAt": "2025-12-26T12:37:48.429Z"
-        },
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoom",
           "fetchedAt": "2025-12-28T11:47:45.319Z"
         }
       ],
-      "updated_at": "2025-12-28"
+      "dateModified": "2025-12-29"
     }
   ]
 }

@@ -25,11 +25,15 @@ const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.j
 const EURO_STACK_PRODUCT_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-product-map.json');
 const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
 
-// Output files (catalog)
+// Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
 const OUTPUT_VENDORS = path.join(CATALOG_DIR, 'software-vendors.json');
 const OUTPUT_ALTERNATIVES = path.join(CATALOG_DIR, 'software-alternatives.json');
 const OUTPUT_TAXONOMY_TECHNICAL = path.join(CATALOG_DIR, 'software-taxonomy-technical.json');
+
+// Output files (enriched - for publishing)
+const OUTPUT_DIR = path.join(__dirname, '../../output');
+const OUTPUT_PRODUCTS_FULL = path.join(OUTPUT_DIR, 'software-products-full.json');
 
 // === TYPES ===
 
@@ -73,21 +77,22 @@ interface EuroStackCategory {
   };
 }
 
-// Software catalog format
+// Software catalog format (Schema.org aligned)
 interface CatalogProduct {
-  id: string;
+  '@type'?: 'SoftwareApplication';
+  identifier: string;              // was: id
   name: string;
   description: string;
   url?: string;
-  vendor_id: string;
-  taxonomies?: {
+  manufacturer: string;            // was: vendor_id
+  applicationCategory?: {          // was: taxonomies
     technical?: string[];
     business?: string[];
     platforms?: string[];
   };
-  open_source: boolean;
-  self_hostable?: boolean;
-  data_portability?: 'none' | 'partial' | 'full';
+  isOpenSource: boolean;           // was: open_source
+  selfHostable?: boolean;          // was: self_hostable
+  dataPortability?: 'none' | 'partial' | 'full';  // was: data_portability
   repository?: {
     url: string;
     stars?: number;
@@ -98,37 +103,72 @@ interface CatalogProduct {
     rawId?: string;
     fetchedAt?: string;
   }>;
-  source_categories?: Record<string, string[]>;
-  updated_at: string;
+  sourceCategories?: Record<string, string[]>;  // was: source_categories
+  dateModified: string;            // was: updated_at
 }
 
 interface CatalogVendor {
-  id: string;
+  '@type'?: 'Organization';
+  identifier: string;              // was: id
   name: string;
-  country: string;
-  country_name: string;
-  website: string;
+  addressCountry: string;          // was: country
+  url: string;                     // was: website
   description?: string;
   _needs_review?: boolean;
-  updated_at: string;
+  dateModified: string;            // was: updated_at
 }
 
 interface CatalogAlternative {
-  product_id: string;
-  alternative_ids: string[];
+  identifier: string;              // was: product_id
+  isSimilarTo: string[];           // was: alternative_ids
   sources: Array<{
     sourceName: string;
     sourceUrl?: string;
     fetchedAt?: string;
   }>;
-  updated_at: string;
+  dateModified: string;            // was: updated_at
 }
 
 interface CatalogCategory {
-  id: string;
+  '@type'?: 'DefinedTerm';
+  termCode: string;                // was: id
   name: string;
   description: string;
-  updated_at: string;
+  dateModified: string;            // was: updated_at
+}
+
+// Enriched product for full output (Schema.org aligned)
+interface EnrichedProduct {
+  '@type': 'SoftwareApplication';
+  identifier: string;
+  name: string;
+  description: string;
+  url?: string;
+  applicationCategory?: string[];
+  isOpenSource: boolean;
+  manufacturer?: {
+    '@type': 'Organization';
+    identifier: string;
+    name: string;
+    url: string;
+    address?: {
+      '@type': 'PostalAddress';
+      addressCountry: string;
+    };
+  };
+  // Bidirectional alternatives
+  isSimilarTo?: string[];        // Products this can replace (from alternatives where this is listed)
+  isAlternativeFor?: string[];   // Products that list this as alternative
+  repository?: {
+    url: string;
+    stars?: number;
+  };
+  sources?: Array<{
+    sourceName: string;
+    sourceUrl?: string;
+    fetchedAt?: string;
+  }>;
+  dateModified: string;          // was: updated_at
 }
 
 // === CONSTANTS ===
@@ -359,21 +399,22 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
   const openSource = isOpenSource(euroProduct.tags);
 
   const product: CatalogProduct = {
-    id: euroProduct.id,
+    '@type': 'SoftwareApplication',
+    identifier: euroProduct.id,
     name: euroProduct.name,
     description: euroProduct.description,
     url: euroProduct.homepage,
-    vendor_id: vendorId,
-    open_source: openSource,
-    updated_at: TODAY,
+    manufacturer: vendorId,
+    isOpenSource: openSource,
+    dateModified: TODAY,
   };
 
-  // Map categories to taxonomies
+  // Map categories to applicationCategory
   if (euroProduct.categories && euroProduct.categories.length > 0) {
-    product.taxonomies = {
+    product.applicationCategory = {
       technical: euroProduct.categories.map(mapCategory),
     };
-    product.source_categories = {
+    product.sourceCategories = {
       euro_stack: euroProduct.categories,
     };
   }
@@ -413,13 +454,13 @@ function generateVendor(product: EuroStackProduct): CatalogVendor {
   const countryCode = extractCountry(product.tags, product.homepage);
 
   return {
-    id: vendorId,
+    '@type': 'Organization',
+    identifier: vendorId,
     name: generateVendorName(vendorId),
-    country: countryCode,
-    country_name: COUNTRY_NAMES[countryCode] || 'Unknown',
-    website: generateVendorWebsite(vendorId, product.homepage),
+    addressCountry: countryCode,
+    url: generateVendorWebsite(vendorId, product.homepage),
     _needs_review: true,
-    updated_at: TODAY,
+    dateModified: TODAY,
   };
 }
 
@@ -430,14 +471,14 @@ function generateVendor(product: EuroStackProduct): CatalogVendor {
  */
 function transformAlternative(euroAlt: EuroStackAlternative): CatalogAlternative {
   return {
-    product_id: mapProductId(euroAlt.id),
-    alternative_ids: euroAlt.solutions.map(mapProductId),
+    identifier: mapProductId(euroAlt.id),
+    isSimilarTo: euroAlt.solutions.map(mapProductId),
     sources: [{
       sourceName: euroAlt.source.sourceName,
       sourceUrl: euroAlt.source.sourceUrl,
       fetchedAt: euroAlt.source.fetchedAt,
     }],
-    updated_at: TODAY,
+    dateModified: TODAY,
   };
 }
 
@@ -447,12 +488,13 @@ function transformAlternative(euroAlt: EuroStackAlternative): CatalogAlternative
 function createNonEuProduct(euroAlt: EuroStackAlternative): CatalogProduct {
   const mappedId = mapProductId(euroAlt.id);
   return {
-    id: mappedId,
+    '@type': 'SoftwareApplication',
+    identifier: mappedId,
     name: euroAlt.name,
     description: `Non-EU product. See alternatives for European options.`,
-    vendor_id: mappedId, // Use product ID as vendor ID for now
-    open_source: false,
-    updated_at: TODAY,
+    manufacturer: mappedId, // Use product ID as manufacturer ID for now
+    isOpenSource: false,
+    dateModified: TODAY,
     sources: [{
       sourceName: 'euro-stack-alternatives',
       sourceUrl: euroAlt.source.sourceUrl,
@@ -469,10 +511,11 @@ function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
   if (!mappedId) return null; // Skip this category
 
   return {
-    id: mappedId,
+    '@type': 'DefinedTerm',
+    termCode: mappedId,
     name: euroCat.name,
     description: euroCat.description,
-    updated_at: TODAY,
+    dateModified: TODAY,
   };
 }
 
@@ -505,28 +548,28 @@ function buildCatalog() {
   let existingProducts: CatalogProduct[] = [];
   if (fs.existsSync(OUTPUT_PRODUCTS)) {
     const data = JSON.parse(fs.readFileSync(OUTPUT_PRODUCTS, 'utf-8'));
-    existingProducts = data.products || [];
+    existingProducts = data.itemListElement || [];
     console.log(`  - Existing products: ${existingProducts.length}`);
   }
 
   let existingVendors: CatalogVendor[] = [];
   if (fs.existsSync(OUTPUT_VENDORS)) {
     const data = JSON.parse(fs.readFileSync(OUTPUT_VENDORS, 'utf-8'));
-    existingVendors = data.vendors || [];
+    existingVendors = data.itemListElement || [];
     console.log(`  - Existing vendors: ${existingVendors.length}`);
   }
 
   let existingAlternatives: CatalogAlternative[] = [];
   if (fs.existsSync(OUTPUT_ALTERNATIVES)) {
     const data = JSON.parse(fs.readFileSync(OUTPUT_ALTERNATIVES, 'utf-8'));
-    existingAlternatives = data.alternatives || [];
+    existingAlternatives = data.itemListElement || [];
     console.log(`  - Existing alternatives: ${existingAlternatives.length}`);
   }
 
   let existingCategories: CatalogCategory[] = [];
   if (fs.existsSync(OUTPUT_TAXONOMY_TECHNICAL)) {
     const data = JSON.parse(fs.readFileSync(OUTPUT_TAXONOMY_TECHNICAL, 'utf-8'));
-    existingCategories = data.categories || [];
+    existingCategories = data.hasDefinedTerm || [];
     console.log(`  - Existing categories: ${existingCategories.length}`);
   }
 
@@ -537,7 +580,7 @@ function buildCatalog() {
 
   // First, add all existing products (these take precedence)
   for (const product of existingProducts) {
-    productMap.set(product.id, product);
+    productMap.set(product.identifier, product);
   }
   const existingCount = productMap.size;
 
@@ -576,7 +619,7 @@ function buildCatalog() {
   let curatedCount = 0;
   let needsReviewCount = 0;
   for (const vendor of existingVendors) {
-    vendorMap.set(vendor.id, vendor);
+    vendorMap.set(vendor.identifier, vendor);
     if (vendor._needs_review) {
       needsReviewCount++;
     } else {
@@ -589,18 +632,17 @@ function buildCatalog() {
   let updatedVendors = 0;
   for (const euroProduct of euroProducts) {
     const vendor = generateVendor(euroProduct);
-    const existing = vendorMap.get(vendor.id);
+    const existing = vendorMap.get(vendor.identifier);
 
     if (!existing) {
       // New vendor
-      vendorMap.set(vendor.id, vendor);
+      vendorMap.set(vendor.identifier, vendor);
       generatedVendors++;
     } else if (existing._needs_review) {
       // Update vendor that needs review with better data
-      existing.website = vendor.website;
-      existing.country = vendor.country;
-      existing.country_name = vendor.country_name;
-      existing.updated_at = TODAY;
+      existing.url = vendor.url;
+      existing.addressCountry = vendor.addressCountry;
+      existing.dateModified = TODAY;
       updatedVendors++;
     }
     // Curated vendors (no _needs_review) are kept as-is
@@ -623,7 +665,7 @@ function buildCatalog() {
       seenSources.add(s.sourceName);
       return true;
     });
-    alternativeMap.set(alt.product_id, alt);
+    alternativeMap.set(alt.identifier, alt);
   }
   const existingAltCount = alternativeMap.size;
 
@@ -637,13 +679,13 @@ function buildCatalog() {
     if (existing) {
       // Check if there are new alternatives to add
       const mappedSolutions = euroAlt.solutions.map(mapProductId);
-      const existingSet = new Set(existing.alternative_ids);
+      const existingSet = new Set(existing.isSimilarTo);
       const newAlts = mappedSolutions.filter(id => !existingSet.has(id));
 
       if (newAlts.length > 0) {
-        // Merge: add new alternative_ids
-        existing.alternative_ids = [...existing.alternative_ids, ...newAlts];
-        existing.updated_at = TODAY;
+        // Merge: add new isSimilarTo
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        existing.dateModified = TODAY;
         mergedAlternatives++;
       } else {
         unchangedAlternatives++;
@@ -677,7 +719,7 @@ function buildCatalog() {
 
   // First, add existing categories (these take precedence)
   for (const cat of existingCategories) {
-    categoryMap.set(cat.id, cat);
+    categoryMap.set(cat.termCode, cat);
   }
   const existingCatCount = categoryMap.size;
 
@@ -690,8 +732,8 @@ function buildCatalog() {
       skippedCategories++;
       continue;
     }
-    if (!categoryMap.has(transformed.id)) {
-      categoryMap.set(transformed.id, transformed);
+    if (!categoryMap.has(transformed.termCode)) {
+      categoryMap.set(transformed.termCode, transformed);
       addedCategories++;
     }
   }
@@ -702,34 +744,161 @@ function buildCatalog() {
   // === SORT AND WRITE OUTPUT ===
   console.log('\nWriting output files...');
 
-  const finalProducts = Array.from(productMap.values()).sort((a, b) => a.id.localeCompare(b.id));
-  const finalVendors = Array.from(vendorMap.values()).sort((a, b) => a.id.localeCompare(b.id));
-  const finalAlternatives = Array.from(alternativeMap.values()).sort((a, b) => a.product_id.localeCompare(b.product_id));
-  const finalCategories = Array.from(categoryMap.values()).sort((a, b) => a.id.localeCompare(b.id));
+  const finalProducts = Array.from(productMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
+  const finalVendors = Array.from(vendorMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
+  const finalAlternatives = Array.from(alternativeMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
+  const finalCategories = Array.from(categoryMap.values()).sort((a, b) => a.termCode.localeCompare(b.termCode));
 
-  fs.writeFileSync(OUTPUT_PRODUCTS, JSON.stringify({ products: finalProducts }, null, 2));
+  fs.writeFileSync(OUTPUT_PRODUCTS, JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: finalProducts,
+  }, null, 2));
   console.log(`  ✓ software-products.json: ${finalProducts.length} products`);
 
-  fs.writeFileSync(OUTPUT_VENDORS, JSON.stringify({ vendors: finalVendors }, null, 2));
+  fs.writeFileSync(OUTPUT_VENDORS, JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: finalVendors,
+  }, null, 2));
   console.log(`  ✓ software-vendors.json: ${finalVendors.length} vendors`);
 
-  fs.writeFileSync(OUTPUT_ALTERNATIVES, JSON.stringify({ alternatives: finalAlternatives }, null, 2));
+  fs.writeFileSync(OUTPUT_ALTERNATIVES, JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: finalAlternatives,
+  }, null, 2));
   console.log(`  ✓ software-alternatives.json: ${finalAlternatives.length} alternatives`);
 
-  fs.writeFileSync(OUTPUT_TAXONOMY_TECHNICAL, JSON.stringify({ categories: finalCategories }, null, 2));
+  fs.writeFileSync(OUTPUT_TAXONOMY_TECHNICAL, JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    hasDefinedTerm: finalCategories,
+  }, null, 2));
   console.log(`  ✓ software-taxonomy-technical.json: ${finalCategories.length} categories`);
+
+  // === BUILD ENRICHED OUTPUT ===
+  console.log('\nBuilding enriched output (Schema.org aligned)...');
+
+  // Ensure output directory exists
+  if (!fs.existsSync(OUTPUT_DIR)) {
+    fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+  }
+
+  // Build lookup maps for enrichment
+  const vendorLookup = new Map<string, CatalogVendor>();
+  for (const vendor of finalVendors) {
+    vendorLookup.set(vendor.identifier, vendor);
+  }
+
+  // Build bidirectional alternatives lookup
+  // isSimilarTo: identifier -> what it can replace (products that list this as alternative)
+  // isAlternativeFor: identifier -> products that have this as alternative
+  const isSimilarToMap = new Map<string, Set<string>>();
+  const isAlternativeForMap = new Map<string, Set<string>>();
+
+  for (const alt of finalAlternatives) {
+    // isAlternativeFor: the identifier has these as alternatives
+    if (!isAlternativeForMap.has(alt.identifier)) {
+      isAlternativeForMap.set(alt.identifier, new Set());
+    }
+    for (const altId of alt.isSimilarTo) {
+      isAlternativeForMap.get(alt.identifier)!.add(altId);
+
+      // isSimilarTo: each alternative can replace the identifier
+      if (!isSimilarToMap.has(altId)) {
+        isSimilarToMap.set(altId, new Set());
+      }
+      isSimilarToMap.get(altId)!.add(alt.identifier);
+    }
+  }
+
+  // Count bidirectional stats
+  const productsWithIsSimilarTo = isSimilarToMap.size;
+  const productsWithIsAlternativeFor = isAlternativeForMap.size;
+  console.log(`  - Products with isSimilarTo (can replace): ${productsWithIsSimilarTo}`);
+  console.log(`  - Products with isAlternativeFor (has alternatives): ${productsWithIsAlternativeFor}`);
+
+  // Build enriched products
+  const enrichedProducts: EnrichedProduct[] = finalProducts.map(product => {
+    const vendor = vendorLookup.get(product.manufacturer);
+    const isSimilarTo = isSimilarToMap.get(product.identifier);
+    const isAlternativeFor = isAlternativeForMap.get(product.identifier);
+
+    const enriched: EnrichedProduct = {
+      '@type': 'SoftwareApplication',
+      identifier: product.identifier,
+      name: product.name,
+      description: product.description,
+      isOpenSource: product.isOpenSource,
+      dateModified: product.dateModified,
+    };
+
+    if (product.url) {
+      enriched.url = product.url;
+    }
+
+    if (product.applicationCategory?.technical && product.applicationCategory.technical.length > 0) {
+      enriched.applicationCategory = product.applicationCategory.technical;
+    }
+
+    if (vendor) {
+      enriched.manufacturer = {
+        '@type': 'Organization',
+        identifier: vendor.identifier,
+        name: vendor.name,
+        url: vendor.url,
+      };
+      if (vendor.addressCountry && vendor.addressCountry !== 'XX') {
+        enriched.manufacturer.address = {
+          '@type': 'PostalAddress',
+          addressCountry: vendor.addressCountry,
+        };
+      }
+    }
+
+    // Bidirectional alternatives
+    if (isSimilarTo && isSimilarTo.size > 0) {
+      enriched.isSimilarTo = Array.from(isSimilarTo).sort();
+    }
+    if (isAlternativeFor && isAlternativeFor.size > 0) {
+      enriched.isAlternativeFor = Array.from(isAlternativeFor).sort();
+    }
+
+    if (product.repository) {
+      enriched.repository = product.repository;
+    }
+
+    if (product.sources) {
+      enriched.sources = product.sources;
+    }
+
+    return enriched;
+  });
+
+  // Write enriched output
+  fs.writeFileSync(OUTPUT_PRODUCTS_FULL, JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    numberOfItems: enrichedProducts.length,
+    itemListElement: enrichedProducts,
+  }, null, 2));
+  console.log(`  ✓ output/software-products-full.json: ${enrichedProducts.length} products`);
 
   // === SUMMARY ===
   console.log('\n--- Summary ---');
   console.log(`Products: ${finalProducts.length}`);
-  console.log(`  - Open source: ${finalProducts.filter(p => p.open_source).length}`);
+  console.log(`  - Open source: ${finalProducts.filter(p => p.isOpenSource).length}`);
   console.log(`  - With repository: ${finalProducts.filter(p => p.repository).length}`);
   console.log(`Vendors: ${finalVendors.length}`);
   console.log(`  - Curated: ${finalVendors.filter(v => !v._needs_review).length}`);
   console.log(`  - Needs review: ${finalVendors.filter(v => v._needs_review).length}`);
   console.log(`Alternatives: ${finalAlternatives.length}`);
-  console.log(`  - Total relationships: ${finalAlternatives.reduce((sum, a) => sum + a.alternative_ids.length, 0)}`);
+  console.log(`  - Total relationships: ${finalAlternatives.reduce((sum, a) => sum + a.isSimilarTo.length, 0)}`);
   console.log(`Categories: ${finalCategories.length}`);
+  console.log(`\nEnriched output:`);
+  console.log(`  - Products with isSimilarTo: ${productsWithIsSimilarTo}`);
+  console.log(`  - Products with isAlternativeFor: ${productsWithIsAlternativeFor}`);
 }
 
 // Run

@@ -1,358 +1,419 @@
 {
-  "categories": [
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "hasDefinedTerm": [
     {
-      "id": "accounting-and-erp",
-      "name": "Accounting & ERP",
-      "description": "Financial, ERP and accounting systems for businesses.",
-      "updated_at": "2025-12-22"
+      "@type": "DefinedTerm",
+      "termCode": "accounting-and-erp",
+      "name": "Accounting and ERP",
+      "description": "Software and hardware for automating business processes and financial record-keeping.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "api-gateway",
+      "@type": "DefinedTerm",
+      "termCode": "api-gateway",
       "name": "API Gateway",
-      "description": "Centralized management and routing for APIs and services.",
-      "updated_at": "2025-12-22"
+      "description": "Centralized management and routing for client-backend interactions.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "automation",
+      "@type": "DefinedTerm",
+      "termCode": "automation",
       "name": "Automation",
-      "description": "General automation tooling for tasks and system operations.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for automating tasks and processes.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "baas",
+      "@type": "DefinedTerm",
+      "termCode": "baas",
       "name": "Backend as a Service (BaaS)",
-      "description": "Cloud backends offering managed data, auth and APIs for apps.",
-      "updated_at": "2025-12-22"
+      "description": "Cloud-based infrastructure for simplified application development.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "backup",
+      "@type": "DefinedTerm",
+      "termCode": "backup",
       "name": "Backup",
-      "description": "Data protection and recovery solutions.",
-      "updated_at": "2025-12-22"
+      "description": "Data protection and recovery solutions for computers.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "business-application",
+      "@type": "DefinedTerm",
+      "termCode": "business-application",
       "name": "Business Application",
-      "description": "Vertical or horizontal business apps (finance, HR, ERP, specialised suites).",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for improved business operations and management.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "business-intelligence",
+      "@type": "DefinedTerm",
+      "termCode": "business-intelligence",
       "name": "Business Intelligence",
-      "description": "Tools for analytics, reporting and data visualisation.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for insightful data analysis and reporting",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "cdn",
-      "name": "Content Delivery Network (CDN)",
-      "description": "Distributed networks for fast content delivery and caching.",
-      "updated_at": "2025-12-22"
+      "@type": "DefinedTerm",
+      "termCode": "cdn",
+      "name": "Content Delivery Network",
+      "description": "A globally distributed network for fast content delivery.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "cloud-database",
+      "@type": "DefinedTerm",
+      "termCode": "cloud-database",
       "name": "Cloud Database",
-      "description": "Managed cloud DB services and hosted database offerings.",
-      "updated_at": "2025-12-22"
+      "description": "Remotely accessible data storage and management system using cloud infrastructure.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "cloud-storage",
+      "@type": "DefinedTerm",
+      "termCode": "cloud-storage",
       "name": "Cloud Storage",
-      "description": "Online object/block storage and managed storage services.",
-      "updated_at": "2025-12-22"
+      "description": "Online data storage for accessibility and collaboration",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "collaboration",
+      "@type": "DefinedTerm",
+      "termCode": "collaboration",
       "name": "Collaboration",
-      "description": "Team communication and information-sharing platforms (chat, wikis, groupware).",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for team communication and information sharing.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "container-management",
+      "@type": "DefinedTerm",
+      "termCode": "container-management",
       "name": "Container Management",
-      "description": "Orchestration and management of containerized applications (Kubernetes, Docker tooling).",
-      "updated_at": "2025-12-22"
+      "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "content-management-system",
+      "@type": "DefinedTerm",
+      "termCode": "content-management-system",
       "name": "Content Management System",
-      "description": "Systems for creating, managing and publishing digital content (CMS).",
-      "updated_at": "2025-12-22"
+      "description": "Software for creating, managing, and publishing digital content.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "customer-relationship-management",
-      "name": "Customer Relationship Management (CRM)",
-      "description": "Tools for managing customer interactions, sales and marketing data.",
-      "updated_at": "2025-12-22"
+      "@type": "DefinedTerm",
+      "termCode": "customer-relationship-management",
+      "name": "Customer Relationship Management",
+      "description": "Software for managing and analyzing customer interactions and data.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "data-analytics",
+      "@type": "DefinedTerm",
+      "termCode": "data-analytics",
       "name": "Data Analytics",
-      "description": "Platforms and tools for extracting insights from data.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for extracting meaningful insights from data.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "data-management-platform",
+      "@type": "DefinedTerm",
+      "termCode": "data-management-platform",
       "name": "Data Management Platform",
-      "description": "Systems for storing, processing and analysing structured data at scale.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for efficient data storage, processing, and analysis.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "database",
+      "@type": "DefinedTerm",
+      "termCode": "database",
       "name": "Database",
-      "description": "Organized persistent storage engines and DBMSs.",
-      "updated_at": "2025-12-22"
+      "description": "Organized, persistent storage and retrieval of structured data, powering applications.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "database-management",
+      "@type": "DefinedTerm",
+      "termCode": "database-management",
       "name": "Database Management",
-      "description": "Administration, backup and monitoring tools for DBMSs.",
-      "updated_at": "2025-12-22"
+      "description": "Tools for advanced administration, monitoring, and maintenance of DBMSs.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "devops",
+      "@type": "DefinedTerm",
+      "termCode": "devops",
       "name": "DevOps",
-      "description": "Tools and technologies for automating software development and IT operations (CI/CD, orchestration).",
-      "updated_at": "2025-12-22"
+      "description": "Tools and technologies for automating software development and IT operations.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "document-management",
+      "@type": "DefinedTerm",
+      "termCode": "document-management",
       "name": "Document Management",
-      "description": "Systems for organizing, archiving and retrieving digital documents.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for managing digital documents.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "e-commerce",
+      "@type": "DefinedTerm",
+      "termCode": "e-commerce",
       "name": "E-commerce",
-      "description": "Software for online selling, payments and store management.",
-      "updated_at": "2025-12-22"
+      "description": "Software for online buying and selling of goods and services.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "e-signature",
+      "@type": "DefinedTerm",
+      "termCode": "e-signature",
       "name": "E-Signature",
-      "description": "Software for legally-binding digital signatures and approvals.",
-      "updated_at": "2025-12-22"
+      "description": "Software for creating and verifying legally-binding digital signatures.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "edge-computing",
+      "@type": "DefinedTerm",
+      "termCode": "edge-computing",
       "name": "Edge Computing",
-      "description": "Local data processing and compute at the edge.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware systems enabling local data processing.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "email-server",
+      "@type": "DefinedTerm",
+      "termCode": "email-server",
       "name": "Email Server",
-      "description": "Software/hardware for managing and delivering email services.",
-      "updated_at": "2025-12-22"
+      "description": "Software or hardware for managing and delivering emails.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "file-management",
+      "@type": "DefinedTerm",
+      "termCode": "file-management",
       "name": "File Management",
-      "description": "Tools for organizing, indexing and manipulating files.",
-      "updated_at": "2025-12-22"
+      "description": "Software for efficient digital file organization and manipulation",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "file-sharing",
+      "@type": "DefinedTerm",
+      "termCode": "file-sharing",
       "name": "File Sharing",
-      "description": "Services and tools for exchanging digital files.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for exchanging digital files.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "finance",
+      "@type": "DefinedTerm",
+      "termCode": "finance",
       "name": "Finance",
-      "description": "Tools for payment processing, billing and financial services.",
-      "updated_at": "2025-12-22"
+      "description": "Software and tools for managing money and investments.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "identity-and-access-management",
+      "@type": "DefinedTerm",
+      "termCode": "identity-and-access-management",
       "name": "Identity and Access Management",
-      "description": "Secure access control, SSO, MFA, and user lifecycle management.",
-      "updated_at": "2025-12-22"
+      "description": "Secure access control and user management for computer systems.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "infrastructure-as-a-service-iaas",
+      "@type": "DefinedTerm",
+      "termCode": "infrastructure-as-a-service-iaas",
       "name": "Infrastructure as a Service (IaaS)",
-      "description": "Virtualized compute, storage and networking resources provided on-demand.",
-      "updated_at": "2025-12-22"
+      "description": "Virtualized computing resources available on demand.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "knowledge-management",
+      "@type": "DefinedTerm",
+      "termCode": "knowledge-management",
       "name": "Knowledge Management",
-      "description": "Tools for organizing and sharing organisational knowledge.",
-      "updated_at": "2025-12-22"
+      "description": "Software and systems for creating, organizing, and sharing information and knowledge.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "live-video-streaming",
+      "@type": "DefinedTerm",
+      "termCode": "live-video-streaming",
       "name": "Live Video Streaming",
-      "description": "Real-time broadcasting platforms and streaming tools.",
-      "updated_at": "2025-12-22"
+      "description": "Real-time video broadcasting over the internet.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "low-code-platform",
+      "@type": "DefinedTerm",
+      "termCode": "low-code-platform",
       "name": "Low-code Platform",
       "description": "Visual development tools for rapid application creation.",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "marketing-automation",
+      "@type": "DefinedTerm",
+      "termCode": "marketing-automation",
       "name": "Marketing Automation",
-      "description": "Tools to automate marketing tasks, campaigns and customer journeys.",
-      "updated_at": "2025-12-22"
+      "description": "Software and tools that automate repetitive marketing tasks to increase efficiency and effectiveness.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "media-management",
+      "@type": "DefinedTerm",
+      "termCode": "media-management",
       "name": "Media Management",
-      "description": "Tools for cataloguing and distributing media assets.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for managing and accessing digital media libraries.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "media-server",
+      "@type": "DefinedTerm",
+      "termCode": "media-server",
       "name": "Media Server",
-      "description": "Software for managing and streaming media collections.",
-      "updated_at": "2025-12-22"
+      "description": "Software for managing and streaming personal media collections.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "messaging",
+      "@type": "DefinedTerm",
+      "termCode": "messaging",
       "name": "Messaging",
-      "description": "Real-time messaging platforms and brokers (MQ, XMPP, MQTT).",
-      "updated_at": "2025-12-22"
+      "description": "Software enabling real-time communication and data exchange.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "monitoring",
+      "@type": "DefinedTerm",
+      "termCode": "monitoring",
       "name": "Monitoring",
-      "description": "Real-time system health, performance and availability monitoring tools.",
-      "updated_at": "2025-12-22"
+      "description": "Real-time tracking of system health, performance, and availability.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "network-management",
+      "@type": "DefinedTerm",
+      "termCode": "network-management",
       "name": "Network Management",
-      "description": "Monitoring, configuring and troubleshooting network infrastructure.",
-      "updated_at": "2025-12-22"
+      "description": "Tools and technologies for monitoring, configuring, and troubleshooting network infrastructure.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "network-monitoring",
+      "@type": "DefinedTerm",
+      "termCode": "network-monitoring",
       "name": "Network Monitoring",
-      "description": "Monitoring tools focused on network infrastructure.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for observing and measuring network performance and reliability.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "network-security",
+      "@type": "DefinedTerm",
+      "termCode": "network-security",
       "name": "Network Security",
-      "description": "Tools for protecting networks and enforcing security policies.",
-      "updated_at": "2025-12-22"
+      "description": "Protecting digital assets and maintaining online privacy.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "network-testing",
+      "@type": "DefinedTerm",
+      "termCode": "network-testing",
       "name": "Network Testing",
-      "description": "Tools for assessing network performance and connectivity.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for assessing network performance and connectivity.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "networking",
+      "@type": "DefinedTerm",
+      "termCode": "networking",
       "name": "Networking",
-      "description": "Software and hardware enabling interconnected systems to communicate (DNS, SD-WAN, routing).",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware enabling interconnected systems to communicate.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "object-storage",
+      "@type": "DefinedTerm",
+      "termCode": "object-storage",
       "name": "Object Storage",
-      "description": "Scalable storage for unstructured data using objects and metadata.",
-      "updated_at": "2025-12-22"
+      "description": "Scalable storage for unstructured data using objects with metadata.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "office-suite",
+      "@type": "DefinedTerm",
+      "termCode": "office-suite",
       "name": "Office Suite",
-      "description": "Productivity suites for documents, spreadsheets and presentations.",
-      "updated_at": "2025-12-22"
+      "description": "Software suite for creating and editing documents, spreadsheets, and presentations.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "paas",
+      "@type": "DefinedTerm",
+      "termCode": "paas",
       "name": "Platform as a Service (PaaS)",
-      "description": "Hosted platforms for application development and deployment.",
-      "updated_at": "2025-12-22"
+      "description": "Cloud-based environment for application development and deployment.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "project-management",
+      "@type": "DefinedTerm",
+      "termCode": "project-management",
       "name": "Project Management",
-      "description": "Tools for planning, tracking and organising projects and tasks.",
-      "updated_at": "2025-12-22"
+      "description": "Software and tools for planning and organizing projects.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "remote-device-management",
+      "@type": "DefinedTerm",
+      "termCode": "remote-device-management",
       "name": "Remote Device Management",
-      "description": "Tools for managing and monitoring remote endpoints and IoT devices.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for managing and monitoring remote computers and devices",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "security",
+      "@type": "DefinedTerm",
+      "termCode": "security",
       "name": "Security",
-      "description": "General security tools for scanning, protection, and incident response.",
-      "updated_at": "2025-12-22"
+      "description": "Protective software and hardware for digital assets.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "server-control-panel",
+      "@type": "DefinedTerm",
+      "termCode": "server-control-panel",
       "name": "Server Control Panel",
-      "description": "Control panels to simplify server administration.",
-      "updated_at": "2025-12-22"
+      "description": "Software for simplifying and centralizing server administration.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "social-media-management",
+      "@type": "DefinedTerm",
+      "termCode": "social-media-management",
       "name": "Social Media Management",
-      "description": "Tools for scheduling and managing social content.",
-      "updated_at": "2025-12-22"
+      "description": "Software and services for efficient social media content creation and scheduling.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "social-networking",
+      "@type": "DefinedTerm",
+      "termCode": "social-networking",
       "name": "Social Networking",
-      "description": "Platforms for community building and social interaction.",
-      "updated_at": "2025-12-22"
+      "description": "Online spaces for connection, interaction, and community building.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "software-development-tool",
+      "@type": "DefinedTerm",
+      "termCode": "software-development-tool",
       "name": "Software Development Tool",
-      "description": "Applications and systems for building and maintaining software (IDEs, build tools, package managers, frameworks).",
-      "updated_at": "2025-12-22"
+      "description": "Applications and systems for building and maintaining software.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "static-site-generator",
+      "@type": "DefinedTerm",
+      "termCode": "static-site-generator",
       "name": "Static Site Generator",
-      "description": "Tools that build static websites from templates and data.",
-      "updated_at": "2025-12-22"
+      "description": "Software that creates websites from templates and data.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "time-tracking",
+      "@type": "DefinedTerm",
+      "termCode": "time-tracking",
       "name": "Time Tracking",
-      "description": "Software for recording time spent on tasks and projects.",
-      "updated_at": "2025-12-22"
+      "description": "Software or hardware for monitoring time spent on tasks and projects.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "url-shortening",
+      "@type": "DefinedTerm",
+      "termCode": "url-shortening",
       "name": "URL Shortening",
-      "description": "Services for generating short and custom URLs.",
-      "updated_at": "2025-12-22"
+      "description": "Tools to create shortened and customized URLs for easier sharing.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "video-conferencing",
+      "@type": "DefinedTerm",
+      "termCode": "video-conferencing",
       "name": "Video Conferencing",
-      "description": "Platforms for remote face-to-face communication and meetings.",
-      "updated_at": "2025-12-22"
+      "description": "Software and hardware for remote face-to-face communication.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "web-analytics",
+      "@type": "DefinedTerm",
+      "termCode": "web-analytics",
       "name": "Web Analytics",
-      "description": "Digital tools for website traffic analysis and user behaviour tracking.",
-      "updated_at": "2025-12-22"
+      "description": "Digital tools for website traffic analysis and user behavior tracking.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "wiki-software",
+      "@type": "DefinedTerm",
+      "termCode": "wiki-software",
       "name": "Wiki Software",
-      "description": "Collaborative text editing and knowledge management systems.",
-      "updated_at": "2025-12-22"
+      "description": "Software for collaborative, hyperlinked text editing and knowledge management.",
+      "dateModified": "2025-12-29"
     },
     {
-      "id": "workflow-automation",
+      "@type": "DefinedTerm",
+      "termCode": "workflow-automation",
       "name": "Workflow Automation",
-      "description": "Systems to automate tasks, orchestration and integrations.",
-      "updated_at": "2025-12-22"
+      "description": "Software and systems for automating tasks and improving efficiency.",
+      "dateModified": "2025-12-29"
     }
   ]
 }

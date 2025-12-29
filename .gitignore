@@ -144,3 +144,6 @@ scraped/raw/
 
 # Top secret folder - contains credentials (NEVER commit)
 .devcontainer.secrets/
+
+# my debug stuff
+terchris/
