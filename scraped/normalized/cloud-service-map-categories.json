@@ -1,0 +1,321 @@
+[
+  {
+    "id": "api-management",
+    "name": "API management",
+    "parentCategory": "Cloud Services",
+    "productCount": 16,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "artifact-management",
+    "name": "Artifact management",
+    "parentCategory": "Cloud Services",
+    "productCount": 5,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "artificial-intelligence-machine-learning",
+    "name": "Artificial intelligence & machine learning",
+    "parentCategory": "Cloud Services",
+    "productCount": 77,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "backup-disaster-recovery",
+    "name": "Backup & disaster recovery",
+    "parentCategory": "Cloud Services",
+    "productCount": 6,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "cloud-services",
+    "name": "Cloud services",
+    "parentCategory": "Cloud Services",
+    "productCount": 7,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "compute",
+    "name": "Compute",
+    "parentCategory": "Cloud Services",
+    "productCount": 59,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "container-services",
+    "name": "Container services",
+    "parentCategory": "Cloud Services",
+    "productCount": 20,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "container-services",
+    "name": "Container Services",
+    "parentCategory": "Cloud Services",
+    "productCount": 13,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "data-analytics",
+    "name": "Data analytics",
+    "parentCategory": "Cloud Services",
+    "productCount": 44,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "database",
+    "name": "Database",
+    "parentCategory": "Cloud Services",
+    "productCount": 34,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer tools",
+    "parentCategory": "Cloud Services",
+    "productCount": 44,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "distributed-cloud",
+    "name": "Distributed cloud",
+    "parentCategory": "Cloud Services",
+    "productCount": 5,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "parentCategory": "Cloud Services",
+    "productCount": 12,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "generative-ai-services",
+    "name": "Generative AI services",
+    "parentCategory": "Cloud Services",
+    "productCount": 16,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "government-services",
+    "name": "Government services",
+    "parentCategory": "Cloud Services",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "identity",
+    "name": "Identity",
+    "parentCategory": "Cloud Services",
+    "productCount": 2,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "ipaas",
+    "name": "iPaaS",
+    "parentCategory": "Cloud Services",
+    "productCount": 4,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "management-tools",
+    "name": "Management tools",
+    "parentCategory": "Cloud Services",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "media",
+    "name": "Media",
+    "parentCategory": "Cloud Services",
+    "productCount": 13,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "migration",
+    "name": "Migration",
+    "parentCategory": "Cloud Services",
+    "productCount": 24,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "parentCategory": "Cloud Services",
+    "productCount": 77,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "operations",
+    "name": "Operations",
+    "parentCategory": "Cloud Services",
+    "productCount": 15,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "parentCategory": "Cloud Services",
+    "productCount": 6,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "security-identity",
+    "name": "Security & identity",
+    "parentCategory": "Cloud Services",
+    "productCount": 77,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "security-identity",
+    "name": "Security & Identity",
+    "parentCategory": "Cloud Services",
+    "productCount": 8,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "serverless",
+    "name": "Serverless",
+    "parentCategory": "Cloud Services",
+    "productCount": 59,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "serverless-apps",
+    "name": "Serverless apps",
+    "parentCategory": "Cloud Services",
+    "productCount": 8,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "storage",
+    "name": "Storage",
+    "parentCategory": "Cloud Services",
+    "productCount": 15,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  },
+  {
+    "id": "web-proxy",
+    "name": "Web proxy",
+    "parentCategory": "Cloud Services",
+    "productCount": 2,
+    "source": {
+      "sourceName": "cloud-service-map",
+      "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "fetchedAt": "2025-12-29T17:20:36.961Z"
+    }
+  }
+]

@@ -1109,6 +1109,24 @@
     },
     {
       "@type": "Organization",
+      "identifier": "aws",
+      "name": "Amazon Web Services",
+      "addressCountry": "US",
+      "url": "https://aws.amazon.com/",
+      "_needs_review": false,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "azure",
+      "name": "Microsoft Azure",
+      "addressCountry": "US",
+      "url": "https://azure.microsoft.com/",
+      "_needs_review": false,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "backend",
       "name": "Backend",
       "addressCountry": "XX",
@@ -5177,6 +5195,15 @@
       "addressCountry": "XX",
       "url": "https://gcore.com",
       "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gcp",
+      "name": "Google Cloud Platform",
+      "addressCountry": "US",
+      "url": "https://cloud.google.com/",
+      "_needs_review": false,
       "dateModified": "2025-12-29"
     },
     {

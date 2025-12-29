@@ -31,6 +31,7 @@ See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for full checklist.
 | euro-stack | `euro-stack/` | business, sovereignty, enterprise | Yes | Yes | Yes | Template scraper with 1,100+ solutions |
 | switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Yes | No | Yes | Privacy-focused alternatives. CC-BY-SA 4.0 |
 | cncf-landscape | `cncf-landscape/` | developer, technical | Yes | Yes | No | 1,354 cloud-native tools. CC-BY-4.0 licensed |
+| cloud-service-map | `cloud-service-map/` | developer, technical, cost-conscious | Yes | Yes | Yes | 582 AWS/Azure/GCP service equivalents |
 
 ### Planned
 
@@ -49,12 +50,13 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
 |:--------:|--------|--------|-----------------|-------|--------------|------------|
-| **P1** | [Google Cloud Service Comparison](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) | `cloud-service-map/` | developer, technical, cost-conscious | Official Google comparison. ~100 service mappings across AWS/Azure/GCP. Updated regularly. | **Public docs** - Google documentation | Low |
 | **P2** | [in28minutes/learning-paths](https://github.com/in28minutes/learning-paths-cloud-and-devops/blob/main/aws-vs-azure-vs-gcp.md) | `cloud-service-map/` | developer, technical | ~40 service mappings in markdown tables. Compute, storage, database, networking. | **Check license** | Low |
 | **P2** | [CloudComparer](https://github.com/ilyas-it83/CloudComparer) | `cloud-comparer/` | developer, technical | Interactive comparison site with YAML data. | **MIT** - Fully legal | Low |
 | **P3** | [milanm/Cloud-Product-Mapping](https://github.com/milanm/Cloud-Product-Mapping) | `cloud-product-map/` | developer, technical | Visual infographic with all major services. PDF/PNG format. | **Check license** | Medium |
 
 **Use case:** Creates `isSimilarTo` mappings between equivalent cloud services (e.g., AWS RDS ↔ Azure Database ↔ Cloud SQL ↔ self-hosted PostgreSQL).
+
+**Note:** Google Cloud Service Comparison is now implemented as `cloud-service-map/`.
 
 #### Privacy & Sovereignty Sources
 

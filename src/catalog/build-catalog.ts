@@ -35,6 +35,12 @@ const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switch
 const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
 const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-landscape/cncf-landscape-category-map.json');
 
+// Cloud Service Map input files
+const CLOUD_SERVICE_MAP_PRODUCTS = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
+const CLOUD_SERVICE_MAP_ALTERNATIVES = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
+const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-category-map.json');
+const CLOUD_SERVICE_MAP_PRODUCT_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-product-map.json');
+
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
 const OUTPUT_VENDORS = path.join(CATALOG_DIR, 'software-vendors.json');
@@ -104,6 +110,35 @@ interface CNCFProduct {
     fetchedAt: string;
   }>;
   updatedAt: string;
+}
+
+// Cloud Service Map normalized format
+interface CloudServiceMapProduct {
+  id: string;
+  name: string;
+  description: string;
+  homepage: string;
+  categories: string[];
+  tags: string[];
+  platforms: string[];
+  sources: Array<{
+    sourceName: string;
+    sourceUrl: string;
+    license: string;
+    fetchedAt: string;
+  }>;
+  updatedAt: string;
+}
+
+interface CloudServiceMapAlternative {
+  id: string;
+  name: string;
+  isSimilarTo: string[];
+  source: {
+    sourceName: string;
+    sourceUrl: string;
+    fetchedAt: string;
+  };
 }
 
 // Software catalog format (Schema.org aligned)
@@ -272,6 +307,9 @@ const PRODUCT_ID_MAP: Record<string, string> = {
   ...JSON.parse(fs.readFileSync(EURO_STACK_PRODUCT_MAP, 'utf-8')),
   ...(fs.existsSync(SWITCHING_SOFTWARE_PRODUCT_MAP)
     ? JSON.parse(fs.readFileSync(SWITCHING_SOFTWARE_PRODUCT_MAP, 'utf-8'))
+    : {}),
+  ...(fs.existsSync(CLOUD_SERVICE_MAP_PRODUCT_MAP)
+    ? JSON.parse(fs.readFileSync(CLOUD_SERVICE_MAP_PRODUCT_MAP, 'utf-8'))
     : {}),
 };
 
@@ -696,6 +734,53 @@ function transformCNCFProduct(product: CNCFProduct): CatalogProduct {
 }
 
 /**
+ * Transform Cloud Service Map product to catalog product
+ */
+function transformCloudServiceMapProduct(product: CloudServiceMapProduct): CatalogProduct {
+  // Vendor is derived from platforms (aws, azure, gcp)
+  const vendorId = product.platforms[0] || 'unknown';
+
+  // Get source info for description attribution
+  const sourceInfo = product.sources[0];
+
+  const catalogProduct: CatalogProduct = {
+    '@type': 'SoftwareApplication',
+    identifier: mapProductId(product.id),
+    name: product.name,
+    description: product.description,
+    descriptionSource: {
+      sourceName: 'cloud-service-map',
+      sourceUrl: sourceInfo?.sourceUrl,
+      license: 'public-docs',
+      fetchedAt: sourceInfo?.fetchedAt,
+    },
+    url: product.homepage,
+    manufacturer: vendorId,
+    isOpenSource: false, // Cloud services are not open source
+    dateModified: TODAY,
+  };
+
+  // Map categories to applicationCategory
+  if (product.categories && product.categories.length > 0) {
+    catalogProduct.applicationCategory = {
+      technical: product.categories.filter(c => c !== '_skip'),
+    };
+    catalogProduct.sourceCategories = {
+      cloud_service_map: product.categories,
+    };
+  }
+
+  // Add sources
+  catalogProduct.sources = product.sources.map(s => ({
+    sourceName: s.sourceName,
+    sourceUrl: s.sourceUrl,
+    fetchedAt: s.fetchedAt,
+  }));
+
+  return catalogProduct;
+}
+
+/**
  * Transform euro-stack category to catalog category
  */
 function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
@@ -762,6 +847,23 @@ function buildCatalog() {
     console.log(`  - CNCF Landscape products: ${cncfProducts.length}`);
   }
 
+  let cloudServiceMapProducts: CloudServiceMapProduct[] = [];
+  let cloudServiceMapAlternatives: CloudServiceMapAlternative[] = [];
+
+  if (fs.existsSync(CLOUD_SERVICE_MAP_PRODUCTS)) {
+    cloudServiceMapProducts = JSON.parse(
+      fs.readFileSync(CLOUD_SERVICE_MAP_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - Cloud Service Map products: ${cloudServiceMapProducts.length}`);
+  }
+
+  if (fs.existsSync(CLOUD_SERVICE_MAP_ALTERNATIVES)) {
+    cloudServiceMapAlternatives = JSON.parse(
+      fs.readFileSync(CLOUD_SERVICE_MAP_ALTERNATIVES, 'utf-8')
+    );
+    console.log(`  - Cloud Service Map alternatives: ${cloudServiceMapAlternatives.length}`);
+  }
+
   // === LOAD EXISTING CATALOG FILES ===
   console.log('\nLoading existing catalog files...');
 
@@ -805,10 +907,34 @@ function buildCatalog() {
   }
 
   // First, add all existing products (these take precedence)
-  // Migrate old field names and backfill missing fields
+  // Apply product ID mapping to merge duplicates, migrate old field names, backfill missing fields
   let backfilledDescriptionSource = 0;
   let migratedFieldNames = 0;
+  let mergedDuplicates = 0;
   for (const product of existingProducts) {
+    // Apply product ID mapping to existing products
+    const canonicalId = mapProductId(product.identifier);
+
+    // Check if a product with the canonical ID already exists
+    const existing = productMap.get(canonicalId);
+    if (existing && existing !== product) {
+      // Merge sources from this duplicate into the existing product
+      if (product.sources) {
+        existing.sources = existing.sources || [];
+        for (const source of product.sources) {
+          if (!existing.sources.some(s => s.sourceName === source.sourceName)) {
+            existing.sources.push(source);
+          }
+        }
+      }
+      mergedDuplicates++;
+      continue; // Skip adding this product, it was merged
+    }
+
+    // Update identifier if it was mapped
+    if (canonicalId !== product.identifier) {
+      product.identifier = canonicalId;
+    }
     // Migrate old snake_case field names to camelCase
     const anyProduct = product as unknown as Record<string, unknown>;
     if ('self_hostable' in anyProduct) {
@@ -856,6 +982,7 @@ function buildCatalog() {
     }
   }
   console.log(`  - Kept from existing: ${existingCount}`);
+  console.log(`  - Merged duplicates: ${mergedDuplicates}`);
   console.log(`  - Migrated field names: ${migratedFieldNames}`);
   console.log(`  - Backfilled descriptionSource: ${backfilledDescriptionSource}`);
   console.log(`  - Added from euro-stack: ${addedFromEuroStack}`);
@@ -982,6 +1109,46 @@ function buildCatalog() {
   console.log(`  - Added from CNCF Landscape: ${addedFromCNCF}`);
   console.log(`  - Merged from CNCF Landscape: ${mergedFromCNCF}`);
 
+  // Transform and add Cloud Service Map products (merge if already exists)
+  let addedFromCloudServiceMap = 0;
+  let mergedFromCloudServiceMap = 0;
+  for (const cloudProduct of cloudServiceMapProducts) {
+    const mappedId = mapProductId(cloudProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add cloud-service-map as additional source
+      const hasSource = existing.sources?.some(s => s.sourceName === 'cloud-service-map');
+      if (!hasSource && cloudProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudProduct.sources[0].sourceUrl,
+          fetchedAt: cloudProduct.sources[0].fetchedAt,
+        });
+
+        // Merge categories
+        if (cloudProduct.categories && cloudProduct.categories.length > 0) {
+          existing.applicationCategory = existing.applicationCategory || {};
+          const existingTech = existing.applicationCategory.technical || [];
+          const newCats = cloudProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
+          if (newCats.length > 0) {
+            existing.applicationCategory.technical = [...existingTech, ...newCats];
+          }
+          existing.sourceCategories = existing.sourceCategories || {};
+          existing.sourceCategories.cloud_service_map = cloudProduct.categories;
+        }
+
+        mergedFromCloudServiceMap++;
+      }
+    } else {
+      productMap.set(mappedId, transformCloudServiceMapProduct(cloudProduct));
+      addedFromCloudServiceMap++;
+    }
+  }
+  console.log(`  - Added from Cloud Service Map: ${addedFromCloudServiceMap}`);
+  console.log(`  - Merged from Cloud Service Map: ${mergedFromCloudServiceMap}`);
+
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
 
@@ -1064,6 +1231,45 @@ function buildCatalog() {
     }
   }
   console.log(`  - Generated new from CNCF Landscape: ${generatedFromCNCF}`);
+
+  // Generate/update vendors from Cloud Service Map products
+  let generatedFromCloudServiceMap = 0;
+  for (const cloudProduct of cloudServiceMapProducts) {
+    // Cloud service vendors are aws, azure, gcp
+    const vendorId = cloudProduct.platforms[0] || 'unknown';
+    const existing = vendorMap.get(vendorId);
+
+    if (!existing) {
+      const vendorNames: Record<string, string> = {
+        aws: 'Amazon Web Services',
+        azure: 'Microsoft Azure',
+        gcp: 'Google Cloud Platform',
+      };
+      const vendorUrls: Record<string, string> = {
+        aws: 'https://aws.amazon.com/',
+        azure: 'https://azure.microsoft.com/',
+        gcp: 'https://cloud.google.com/',
+      };
+      const vendorCountries: Record<string, string> = {
+        aws: 'US',
+        azure: 'US',
+        gcp: 'US',
+      };
+
+      const vendor: CatalogVendor = {
+        '@type': 'Organization',
+        identifier: vendorId,
+        name: vendorNames[vendorId] || vendorId,
+        addressCountry: vendorCountries[vendorId] || 'XX',
+        url: vendorUrls[vendorId] || '',
+        _needs_review: false,
+        dateModified: TODAY,
+      };
+      vendorMap.set(vendorId, vendor);
+      generatedFromCloudServiceMap++;
+    }
+  }
+  console.log(`  - Generated new from Cloud Service Map: ${generatedFromCloudServiceMap}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
@@ -1171,6 +1377,46 @@ function buildCatalog() {
   }
   console.log(`  - Added from switching-software: ${addedSwitchingAlts}`);
   console.log(`  - Merged from switching-software: ${mergedSwitchingAlts}`);
+
+  // Add cloud-service-map alternatives
+  let addedCloudServiceMapAlts = 0;
+  let mergedCloudServiceMapAlts = 0;
+  for (const cloudAlt of cloudServiceMapAlternatives) {
+    const mappedId = mapProductId(cloudAlt.id);
+    const existing = alternativeMap.get(mappedId);
+
+    if (existing) {
+      // Merge alternatives
+      const newAlts = cloudAlt.isSimilarTo.map(mapProductId).filter(alt => !existing.isSimilarTo.includes(alt));
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        mergedCloudServiceMapAlts++;
+      }
+      // Add source if not present
+      const hasSource = existing.sources.some(s => s.sourceName === 'cloud-service-map');
+      if (!hasSource) {
+        existing.sources.push({
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudAlt.source.sourceUrl,
+          fetchedAt: cloudAlt.source.fetchedAt,
+        });
+      }
+    } else {
+      alternativeMap.set(mappedId, {
+        identifier: mappedId,
+        isSimilarTo: cloudAlt.isSimilarTo.map(mapProductId),
+        sources: [{
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudAlt.source.sourceUrl,
+          fetchedAt: cloudAlt.source.fetchedAt,
+        }],
+        dateModified: TODAY,
+      });
+      addedCloudServiceMapAlts++;
+    }
+  }
+  console.log(`  - Added from cloud-service-map: ${addedCloudServiceMapAlts}`);
+  console.log(`  - Merged from cloud-service-map: ${mergedCloudServiceMapAlts}`);
 
   // === BUILD CATEGORY MAP ===
   console.log('\nBuilding category catalog...');
