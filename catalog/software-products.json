@@ -3518,8 +3518,8 @@
           "storage"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "none"
+      "selfHostable": false,
+      "dataPortability": "none"
     },
     {
       "@type": "SoftwareApplication",
@@ -5873,8 +5873,8 @@
           "dev"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "partial"
+      "selfHostable": true,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -9315,11 +9315,11 @@
           "project"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full",
       "repository": {
         "url": "https://github.com/dhis2/dhis2-core"
-      }
+      },
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -11453,11 +11453,11 @@
           "communication"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full",
       "repository": {
         "url": "https://github.com/vector-im/element-web"
-      }
+      },
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -11591,8 +11591,8 @@
           "collaboration"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full"
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -11863,8 +11863,8 @@
           "collaboration"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full"
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -19763,8 +19763,8 @@
           "storage"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "full"
+      "selfHostable": false,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -25781,8 +25781,6 @@
           "collaboration"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full",
       "repository": {
         "url": "https://github.com/nextcloud/server"
       },
@@ -25793,7 +25791,8 @@
           "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
-      "selfHostable": true
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -30810,8 +30809,8 @@
           "communication"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full"
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -32536,8 +32535,8 @@
           "finance"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "full"
+      "selfHostable": false,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -35604,8 +35603,8 @@
           "hr"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -37519,8 +37518,8 @@
           "storage"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -37674,8 +37673,8 @@
           "hr"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -40193,8 +40192,8 @@
           "sales"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full"
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -43145,8 +43144,8 @@
           "finance"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "full"
+      "selfHostable": false,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -43943,8 +43942,8 @@
           "finance"
         ]
       },
-      "self_hostable": true,
-      "data_portability": "full"
+      "selfHostable": true,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -44794,8 +44793,8 @@
           "finance"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -45088,8 +45087,8 @@
           "finance"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "full"
+      "selfHostable": false,
+      "dataPortability": "full"
     },
     {
       "@type": "SoftwareApplication",
@@ -46598,8 +46597,8 @@
           "hr"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",
@@ -47300,8 +47299,8 @@
           "hr"
         ]
       },
-      "self_hostable": false,
-      "data_portability": "partial"
+      "selfHostable": false,
+      "dataPortability": "partial"
     },
     {
       "@type": "SoftwareApplication",

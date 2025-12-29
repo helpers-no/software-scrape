@@ -708,9 +708,23 @@ function buildCatalog() {
   }
 
   // First, add all existing products (these take precedence)
-  // But backfill descriptionSource if missing
+  // Migrate old field names and backfill missing fields
   let backfilledDescriptionSource = 0;
+  let migratedFieldNames = 0;
   for (const product of existingProducts) {
+    // Migrate old snake_case field names to camelCase
+    const anyProduct = product as unknown as Record<string, unknown>;
+    if ('self_hostable' in anyProduct) {
+      product.selfHostable = anyProduct.self_hostable as boolean;
+      delete anyProduct.self_hostable;
+      migratedFieldNames++;
+    }
+    if ('data_portability' in anyProduct) {
+      product.dataPortability = anyProduct.data_portability as 'none' | 'partial' | 'full';
+      delete anyProduct.data_portability;
+      migratedFieldNames++;
+    }
+
     // Backfill descriptionSource for products that don't have it
     if (!product.descriptionSource) {
       // Check if this product came from euro-stack
@@ -745,6 +759,7 @@ function buildCatalog() {
     }
   }
   console.log(`  - Kept from existing: ${existingCount}`);
+  console.log(`  - Migrated field names: ${migratedFieldNames}`);
   console.log(`  - Backfilled descriptionSource: ${backfilledDescriptionSource}`);
   console.log(`  - Added from euro-stack: ${addedFromEuroStack}`);
 

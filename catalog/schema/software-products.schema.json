@@ -109,14 +109,24 @@
                         "type": "boolean",
                         "description": "Whether the product is open source"
                     },
-                    "data_portability": {
+                    "selfHostable": {
+                        "type": "boolean",
+                        "description": "Whether the product can be self-hosted by the customer"
+                    },
+                    "dataPortability": {
                         "type": "string",
                         "enum": ["none", "partial", "full"],
                         "description": "Level of data portability supported"
                     },
-                    "self_hostable": {
-                        "type": "boolean",
-                        "description": "Whether the product can be self-hosted by the customer"
+                    "sourceCategories": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "description": "Original category assignments from each source (e.g., euro_stack, switching_software)"
                     },
                     "sources": {
                         "type": "array",
