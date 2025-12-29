@@ -1,0 +1,416 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "Developer Technology Categories",
+  "description": "Granular categories for developers to find alternatives to cloud services and development tools",
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "termCode": "relational-database",
+      "name": "Relational Database",
+      "description": "SQL databases with ACID transactions (alternatives to Azure SQL, AWS RDS, Cloud SQL)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "document-database",
+      "name": "Document Database",
+      "description": "NoSQL databases storing JSON/BSON documents (alternatives to Cosmos DB, DynamoDB, MongoDB Atlas)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "graph-database",
+      "name": "Graph Database",
+      "description": "Databases optimized for connected data and relationships (alternatives to Neptune, Cosmos Gremlin)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "key-value-store",
+      "name": "Key-Value Store",
+      "description": "High-performance caching and session storage (alternatives to ElastiCache, MemoryDB, Azure Cache)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "time-series-database",
+      "name": "Time Series Database",
+      "description": "Databases optimized for time-stamped data (alternatives to Timestream, InfluxDB Cloud)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "vector-database",
+      "name": "Vector Database",
+      "description": "Databases for AI/ML embeddings and similarity search (alternatives to Pinecone, Weaviate Cloud)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "search-engine",
+      "name": "Search Engine",
+      "description": "Full-text search and indexing (alternatives to Algolia, AWS OpenSearch, Azure Cognitive Search)",
+      "parentTermCode": "database",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "message-queue",
+      "name": "Message Queue",
+      "description": "Asynchronous messaging and task queues (alternatives to SQS, Azure Service Bus, Cloud Tasks)",
+      "parentTermCode": "messaging",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "event-streaming",
+      "name": "Event Streaming",
+      "description": "Real-time event streaming platforms (alternatives to Kinesis, Event Hubs, Confluent Cloud)",
+      "parentTermCode": "messaging",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "pubsub",
+      "name": "Pub/Sub Messaging",
+      "description": "Publish-subscribe messaging systems (alternatives to Google Pub/Sub, SNS, Azure Event Grid)",
+      "parentTermCode": "messaging",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "serverless-functions",
+      "name": "Serverless Functions",
+      "description": "Function-as-a-Service platforms (alternatives to Lambda, Azure Functions, Cloud Functions)",
+      "parentTermCode": "compute",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "container-orchestration",
+      "name": "Container Orchestration",
+      "description": "Container scheduling and management (alternatives to EKS, AKS, GKE)",
+      "parentTermCode": "compute",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "container-registry",
+      "name": "Container Registry",
+      "description": "Docker/OCI image storage and distribution (alternatives to ECR, ACR, GCR)",
+      "parentTermCode": "compute",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "container-runtime",
+      "name": "Container Runtime",
+      "description": "Container execution environments (Docker, containerd, Podman)",
+      "parentTermCode": "compute",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "object-storage",
+      "name": "Object Storage",
+      "description": "S3-compatible blob storage (alternatives to S3, Azure Blob, Cloud Storage)",
+      "parentTermCode": "storage",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "block-storage",
+      "name": "Block Storage",
+      "description": "Persistent volume storage for VMs/containers (alternatives to EBS, Azure Disk, Persistent Disk)",
+      "parentTermCode": "storage",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "file-storage",
+      "name": "File Storage",
+      "description": "Network file systems and NAS (alternatives to EFS, Azure Files, Filestore)",
+      "parentTermCode": "storage",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "api-gateway",
+      "name": "API Gateway",
+      "description": "API management and routing (alternatives to AWS API Gateway, Azure API Management, Apigee)",
+      "parentTermCode": "networking",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "service-mesh",
+      "name": "Service Mesh",
+      "description": "Microservice networking and observability (Istio, Linkerd, Consul Connect)",
+      "parentTermCode": "networking",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "load-balancer",
+      "name": "Load Balancer",
+      "description": "Traffic distribution and reverse proxy (alternatives to ALB/NLB, Azure LB, Cloud Load Balancing)",
+      "parentTermCode": "networking",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "dns",
+      "name": "DNS",
+      "description": "Domain name system and traffic management (alternatives to Route 53, Azure DNS, Cloud DNS)",
+      "parentTermCode": "networking",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "vpn",
+      "name": "VPN",
+      "description": "Virtual private networks and secure tunnels (alternatives to AWS VPN, Azure VPN Gateway)",
+      "parentTermCode": "networking",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "secrets-management",
+      "name": "Secrets Management",
+      "description": "Secure storage for credentials and keys (alternatives to Secrets Manager, Key Vault, Secret Manager)",
+      "parentTermCode": "security",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "identity-provider",
+      "name": "Identity Provider",
+      "description": "Authentication and SSO (alternatives to Cognito, Azure AD B2C, Auth0)",
+      "parentTermCode": "security",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "certificate-management",
+      "name": "Certificate Management",
+      "description": "TLS/SSL certificate issuance and management (alternatives to ACM, Azure Certificates)",
+      "parentTermCode": "security",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "waf",
+      "name": "Web Application Firewall",
+      "description": "Application-layer security (alternatives to AWS WAF, Azure WAF, Cloud Armor)",
+      "parentTermCode": "security",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "metrics-monitoring",
+      "name": "Metrics & Monitoring",
+      "description": "Infrastructure and application metrics (alternatives to CloudWatch, Azure Monitor, Datadog)",
+      "parentTermCode": "observability",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "log-management",
+      "name": "Log Management",
+      "description": "Centralized logging and analysis (alternatives to CloudWatch Logs, Azure Log Analytics, Splunk)",
+      "parentTermCode": "observability",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "distributed-tracing",
+      "name": "Distributed Tracing",
+      "description": "Request tracing across services (alternatives to X-Ray, Azure App Insights, Jaeger)",
+      "parentTermCode": "observability",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "alerting",
+      "name": "Alerting & On-Call",
+      "description": "Incident management and notifications (alternatives to PagerDuty, Opsgenie)",
+      "parentTermCode": "observability",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "ci-cd",
+      "name": "CI/CD Pipeline",
+      "description": "Continuous integration and deployment (alternatives to CodePipeline, Azure DevOps, GitHub Actions)",
+      "parentTermCode": "devops",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "gitops",
+      "name": "GitOps",
+      "description": "Git-based infrastructure and deployment (ArgoCD, Flux, alternatives to AWS App Mesh)",
+      "parentTermCode": "devops",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "infrastructure-as-code",
+      "name": "Infrastructure as Code",
+      "description": "Declarative infrastructure provisioning (Terraform, Pulumi, alternatives to CloudFormation, ARM)",
+      "parentTermCode": "devops",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "artifact-repository",
+      "name": "Artifact Repository",
+      "description": "Package and artifact storage (alternatives to CodeArtifact, Azure Artifacts, Artifactory)",
+      "parentTermCode": "devops",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "source-control",
+      "name": "Source Control",
+      "description": "Git hosting and collaboration (alternatives to CodeCommit, Azure Repos, GitHub)",
+      "parentTermCode": "devops",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "email-api",
+      "name": "Email API",
+      "description": "Transactional email sending (alternatives to SES, SendGrid, Mailgun)",
+      "parentTermCode": "communication",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "sms-api",
+      "name": "SMS API",
+      "description": "SMS and voice messaging APIs (alternatives to SNS, Twilio)",
+      "parentTermCode": "communication",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "push-notifications",
+      "name": "Push Notifications",
+      "description": "Mobile and web push notifications (alternatives to SNS, Firebase Cloud Messaging)",
+      "parentTermCode": "communication",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "realtime-websocket",
+      "name": "Realtime & WebSocket",
+      "description": "Real-time communication and WebSocket servers (alternatives to Pusher, Ably, AWS IoT)",
+      "parentTermCode": "communication",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "ml-platform",
+      "name": "ML Platform",
+      "description": "Machine learning training and deployment (alternatives to SageMaker, Azure ML, Vertex AI)",
+      "parentTermCode": "ai-ml",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "llm-inference",
+      "name": "LLM Inference",
+      "description": "Large language model hosting and inference (alternatives to Bedrock, Azure OpenAI)",
+      "parentTermCode": "ai-ml",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "feature-store",
+      "name": "Feature Store",
+      "description": "ML feature management and serving (alternatives to SageMaker Feature Store)",
+      "parentTermCode": "ai-ml",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "workflow-orchestration",
+      "name": "Workflow Orchestration",
+      "description": "Data pipeline and workflow scheduling (alternatives to Step Functions, Airflow managed)",
+      "parentTermCode": "data",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "etl",
+      "name": "ETL & Data Integration",
+      "description": "Extract, transform, load pipelines (alternatives to Glue, Data Factory, Dataflow)",
+      "parentTermCode": "data",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "data-warehouse",
+      "name": "Data Warehouse",
+      "description": "Analytical data storage and querying (alternatives to Redshift, Synapse, BigQuery)",
+      "parentTermCode": "data",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "data-lake",
+      "name": "Data Lake",
+      "description": "Large-scale data storage and processing (alternatives to S3+Athena, ADLS+Synapse)",
+      "parentTermCode": "data",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "cron-scheduler",
+      "name": "Cron & Job Scheduler",
+      "description": "Scheduled task execution (alternatives to EventBridge Scheduler, Cloud Scheduler)",
+      "parentTermCode": "compute",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "backend-framework",
+      "name": "Backend Framework",
+      "description": "Server-side application frameworks (Express, FastAPI, Spring Boot)",
+      "parentTermCode": "development",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "frontend-framework",
+      "name": "Frontend Framework",
+      "description": "Client-side UI frameworks (React, Vue, Angular, Svelte)",
+      "parentTermCode": "development",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "orm",
+      "name": "ORM & Database Client",
+      "description": "Database abstraction and query builders (Prisma, TypeORM, SQLAlchemy)",
+      "parentTermCode": "development",
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "testing-framework",
+      "name": "Testing Framework",
+      "description": "Unit, integration, and E2E testing (Jest, Pytest, Playwright)",
+      "parentTermCode": "development",
+      "dateModified": "2025-12-29"
+    }
+  ]
+}
