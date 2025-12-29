@@ -1,0 +1,607 @@
+[
+  {
+    "id": "ai-machine-learning",
+    "name": "AI/Machine Learning",
+    "parentCategory": "Wasm",
+    "productCount": 7,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "api-gateway",
+    "name": "API Gateway",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 26,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "application-definition-image-build",
+    "name": "Application Definition & Image Build",
+    "parentCategory": "App Definition and Development",
+    "productCount": 73,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "application-frameworks",
+    "name": "Application Frameworks",
+    "parentCategory": "Wasm",
+    "productCount": 15,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "automation-configuration",
+    "name": "Automation & Configuration",
+    "parentCategory": "Provisioning",
+    "productCount": 58,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "automl",
+    "name": "AutoML",
+    "parentCategory": "CNAI",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "certified-kubernetes-distribution",
+    "name": "Certified Kubernetes - Distribution",
+    "parentCategory": "Platform",
+    "productCount": 67,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "certified-kubernetes-hosted",
+    "name": "Certified Kubernetes - Hosted",
+    "parentCategory": "Platform",
+    "productCount": 57,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "certified-kubernetes-installer",
+    "name": "Certified Kubernetes - Installer",
+    "parentCategory": "Platform",
+    "productCount": 19,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "chaos-engineering",
+    "name": "Chaos Engineering",
+    "parentCategory": "Observability and Analysis",
+    "productCount": 11,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "ci-cd-delivery",
+    "name": "CI/CD - Delivery",
+    "parentCategory": "CNAI",
+    "productCount": 5,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "cloud-native-network",
+    "name": "Cloud Native Network",
+    "parentCategory": "Runtime",
+    "productCount": 25,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "cloud-native-storage",
+    "name": "Cloud Native Storage",
+    "parentCategory": "Runtime",
+    "productCount": 71,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "container-registry",
+    "name": "Container Registry",
+    "parentCategory": "Provisioning",
+    "productCount": 14,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "container-runtime",
+    "name": "Container Runtime",
+    "parentCategory": "Runtime",
+    "productCount": 24,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "continuous-integration-delivery",
+    "name": "Continuous Integration & Delivery",
+    "parentCategory": "App Definition and Development",
+    "productCount": 59,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "continuous-optimization",
+    "name": "Continuous Optimization",
+    "parentCategory": "Observability and Analysis",
+    "productCount": 26,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "coordination-service-discovery",
+    "name": "Coordination & Service Discovery",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "data-architecture",
+    "name": "Data Architecture",
+    "parentCategory": "CNAI",
+    "productCount": 19,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "data-science",
+    "name": "Data Science",
+    "parentCategory": "CNAI",
+    "productCount": 7,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "database",
+    "name": "Database",
+    "parentCategory": "App Definition and Development",
+    "productCount": 80,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "debugging-observability",
+    "name": "Debugging & Observability",
+    "parentCategory": "Wasm",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "decentralized-platforms",
+    "name": "Decentralized Platforms",
+    "parentCategory": "Wasm",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "distributed-training",
+    "name": "Distributed Training",
+    "parentCategory": "CNAI",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "edge-bare-metal",
+    "name": "Edge/Bare metal",
+    "parentCategory": "Wasm",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "embedded-functions",
+    "name": "Embedded Functions",
+    "parentCategory": "Wasm",
+    "productCount": 12,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "feature-flagging",
+    "name": "Feature Flagging",
+    "parentCategory": "Observability and Analysis",
+    "productCount": 11,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "framework",
+    "name": "Framework",
+    "parentCategory": "Serverless",
+    "productCount": 15,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "general-orchestration",
+    "name": "General Orchestration",
+    "parentCategory": "CNAI",
+    "productCount": 4,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "governance-policy-security",
+    "name": "Governance, Policy & Security",
+    "parentCategory": "CNAI",
+    "productCount": 5,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "hosted-platform",
+    "name": "Hosted Platform",
+    "parentCategory": "Serverless",
+    "productCount": 23,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "hosted-platforms",
+    "name": "Hosted Platforms",
+    "parentCategory": "Wasm",
+    "productCount": 11,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "installable-platform",
+    "name": "Installable Platform",
+    "parentCategory": "Serverless",
+    "productCount": 11,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "key-management",
+    "name": "Key Management",
+    "parentCategory": "Provisioning",
+    "productCount": 8,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "kubernetes-and-cloud-native-training-partner",
+    "name": "Kubernetes and Cloud Native Training Partner",
+    "parentCategory": "Special",
+    "productCount": 53,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "languages",
+    "name": "Languages",
+    "parentCategory": "Wasm",
+    "productCount": 18,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "ml-serving",
+    "name": "ML Serving",
+    "parentCategory": "CNAI",
+    "productCount": 8,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "model-llm-observability",
+    "name": "Model/LLM Observability",
+    "parentCategory": "CNAI",
+    "productCount": 7,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "observability",
+    "name": "Observability",
+    "parentCategory": "Observability and Analysis",
+    "productCount": 150,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "open-enterprise-ai-blueprints",
+    "name": "Open Enterprise AI Blueprints",
+    "parentCategory": "CNAI",
+    "productCount": 1,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "orchestration-management",
+    "name": "Orchestration & Management",
+    "parentCategory": "Wasm",
+    "productCount": 14,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "paas-container-service",
+    "name": "PaaS/Container Service",
+    "parentCategory": "Platform",
+    "productCount": 20,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "packaging-registries-application-delivery",
+    "name": "Packaging, Registries & Application Delivery",
+    "parentCategory": "Wasm",
+    "productCount": 5,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "remote-procedure-call",
+    "name": "Remote Procedure Call",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 14,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "runtimes",
+    "name": "Runtimes",
+    "parentCategory": "Wasm",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "scheduling-orchestration",
+    "name": "Scheduling & Orchestration",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 47,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "parentCategory": "Serverless",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "security-compliance",
+    "name": "Security & Compliance",
+    "parentCategory": "Provisioning",
+    "productCount": 120,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "service-mesh",
+    "name": "Service Mesh",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 17,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "service-proxy",
+    "name": "Service Proxy",
+    "parentCategory": "Orchestration & Management",
+    "productCount": 22,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "streaming-messaging",
+    "name": "Streaming & Messaging",
+    "parentCategory": "App Definition and Development",
+    "productCount": 37,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "tooling",
+    "name": "Tooling",
+    "parentCategory": "Wasm",
+    "productCount": 13,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "tools",
+    "name": "Tools",
+    "parentCategory": "Serverless",
+    "productCount": 9,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "vector-databases",
+    "name": "Vector Databases",
+    "parentCategory": "CNAI",
+    "productCount": 3,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  },
+  {
+    "id": "workload-observability",
+    "name": "Workload Observability",
+    "parentCategory": "CNAI",
+    "productCount": 4,
+    "source": {
+      "sourceName": "cncf-landscape",
+      "sourceUrl": "https://landscape.cncf.io",
+      "fetchedAt": "2025-12-29T16:16:56.733Z"
+    }
+  }
+]
