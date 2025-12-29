@@ -1,0 +1,452 @@
+/**
+ * CNCF Landscape Scraper
+ *
+ * Fetches cloud-native software from the CNCF Landscape YAML file.
+ * https://github.com/cncf/landscape
+ *
+ * License: Apache 2.0 (code) + CC-BY-4.0 (data) - Fully legal with attribution
+ *
+ * Unlike HTML scrapers, this one simply fetches and parses the YAML file.
+ */
+
+import * as fs from 'fs';
+import * as path from 'path';
+import * as yaml from 'js-yaml';
+import { fetchWithRetry } from '../../core/http';
+import {
+  LandscapeData,
+  CategoryEntry,
+  SubcategoryEntry,
+  ItemEntry,
+  FlatLandscapeItem,
+  NormalizedCNCFProduct,
+} from './types';
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Configuration
+// ─────────────────────────────────────────────────────────────────────────────
+
+const LANDSCAPE_URL = 'https://raw.githubusercontent.com/cncf/landscape/master/landscape.yml';
+const SOURCE_NAME = 'cncf-landscape';
+const SOURCE_LICENSE = 'CC-BY-4.0';
+const LANDSCAPE_SITE_URL = 'https://landscape.cncf.io';
+
+// Directories
+const RAW_DIR = path.join(__dirname, '../../../scraped/raw/cncf-landscape');
+const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+
+// Cache TTL (24 hours in milliseconds)
+const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
+
+// Categories to skip (membership, certifications - not actual products)
+const SKIP_CATEGORIES = [
+  'CNCF Members',
+];
+
+const SKIP_SUBCATEGORIES = [
+  'Platinum',
+  'Gold',
+  'Silver',
+  'Academic',
+  'Nonprofit',
+  'End User Supporter',
+  'End User',
+  'Kubernetes Certified Service Provider',
+  'Kubernetes Training Partner',
+  'Certified CNFs',
+];
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Load category mapping
+// ─────────────────────────────────────────────────────────────────────────────
+
+const categoryMapPath = path.join(__dirname, 'cncf-landscape-category-map.json');
+const categoryMap: Record<string, string> = JSON.parse(
+  fs.readFileSync(categoryMapPath, 'utf-8')
+);
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Utility functions
+// ─────────────────────────────────────────────────────────────────────────────
+
+function ensureDir(dir: string): void {
+  if (!fs.existsSync(dir)) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
+}
+
+function log(message: string): void {
+  console.log(`[cncf-landscape] ${message}`);
+}
+
+function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+function getTimestamp(): string {
+  return new Date().toISOString();
+}
+
+function getDateStamp(): string {
+  return new Date().toISOString().split('T')[0];
+}
+
+function isCacheValid(filePath: string): boolean {
+  if (!fs.existsSync(filePath)) return false;
+  const stats = fs.statSync(filePath);
+  const age = Date.now() - stats.mtimeMs;
+  return age < CACHE_TTL_MS;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Phase 1: Fetch YAML
+// ─────────────────────────────────────────────────────────────────────────────
+
+async function fetchLandscapeYaml(): Promise<string> {
+  ensureDir(RAW_DIR);
+  const cachePath = path.join(RAW_DIR, 'landscape.yml');
+
+  // Check cache
+  if (isCacheValid(cachePath)) {
+    log(`Using cached landscape.yml (< 24h old)`);
+    return fs.readFileSync(cachePath, 'utf-8');
+  }
+
+  log(`Fetching landscape.yml from GitHub...`);
+  const yamlText = await fetchWithRetry(LANDSCAPE_URL);
+
+  // Cache it
+  fs.writeFileSync(cachePath, yamlText, 'utf-8');
+  log(`Cached landscape.yml (${(yamlText.length / 1024).toFixed(1)} KB)`);
+
+  return yamlText;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Phase 2: Parse and flatten YAML
+// ─────────────────────────────────────────────────────────────────────────────
+
+function parseLandscape(yamlText: string): LandscapeData {
+  log(`Parsing YAML...`);
+  const data = yaml.load(yamlText) as LandscapeData;
+  return data;
+}
+
+function flattenLandscape(data: LandscapeData): FlatLandscapeItem[] {
+  const items: FlatLandscapeItem[] = [];
+
+  for (const catEntry of data.landscape) {
+    const categoryName = catEntry.name;
+
+    // Skip membership categories
+    if (SKIP_CATEGORIES.includes(categoryName)) {
+      continue;
+    }
+
+    if (!catEntry.subcategories) continue;
+
+    for (const subEntry of catEntry.subcategories) {
+      const subcategoryName = subEntry.name;
+
+      // Skip certification/membership subcategories
+      if (SKIP_SUBCATEGORIES.includes(subcategoryName)) {
+        continue;
+      }
+
+      if (!subEntry.items) continue;
+
+      for (const itemEntry of subEntry.items) {
+        // ItemEntry has the item properties directly (with null 'item' marker)
+        items.push({
+          name: itemEntry.name,
+          homepage_url: itemEntry.homepage_url,
+          repo_url: itemEntry.repo_url,
+          description: itemEntry.description,
+          project: itemEntry.project,
+          crunchbase: itemEntry.crunchbase,
+          open_source: itemEntry.open_source,
+          second_path: itemEntry.second_path,
+          extra: itemEntry.extra,
+          category: categoryName,
+          subcategory: subcategoryName,
+        });
+      }
+    }
+  }
+
+  log(`Flattened ${items.length} items from landscape`);
+  return items;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Phase 3: Filter items
+// ─────────────────────────────────────────────────────────────────────────────
+
+function shouldInclude(item: FlatLandscapeItem): boolean {
+  // Must have at least a homepage or repo
+  if (!item.homepage_url && !item.repo_url) {
+    return false;
+  }
+
+  // Skip archived CNCF projects
+  if (item.project === 'archived') {
+    return false;
+  }
+
+  return true;
+}
+
+function filterItems(items: FlatLandscapeItem[]): FlatLandscapeItem[] {
+  const filtered = items.filter(shouldInclude);
+  log(`Filtered to ${filtered.length} items (excluded ${items.length - filtered.length})`);
+  return filtered;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Phase 4: Normalize to output schema
+// ─────────────────────────────────────────────────────────────────────────────
+
+function mapCategory(subcategory: string): string | null {
+  const mapped = categoryMap[subcategory];
+  if (mapped === '_skip') return null;
+  return mapped || null;
+}
+
+function getProjectTag(project?: string): string | null {
+  switch (project) {
+    case 'graduated':
+      return 'cncf-graduated';
+    case 'incubating':
+      return 'cncf-incubating';
+    case 'sandbox':
+      return 'cncf-sandbox';
+    default:
+      return null;
+  }
+}
+
+function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
+  const id = slugify(item.name);
+  const tags: string[] = [];
+
+  // Add CNCF project status tag
+  const projectTag = getProjectTag(item.project);
+  if (projectTag) {
+    tags.push(projectTag);
+  }
+
+  // Determine if open source
+  const isOpenSource = item.open_source === true || !!item.repo_url || !!item.project;
+  if (isOpenSource) {
+    tags.push('open-source');
+  }
+
+  // Map category
+  const categories: string[] = [];
+  const mappedCat = mapCategory(item.subcategory);
+  if (mappedCat) {
+    categories.push(mappedCat);
+  }
+
+  // Handle second_path (additional categories)
+  if (item.second_path) {
+    for (const secondPath of item.second_path) {
+      // second_path format is "Category / Subcategory"
+      const parts = secondPath.split('/').map(s => s.trim());
+      if (parts.length >= 2) {
+        const subcat = parts[parts.length - 1];
+        const mapped = mapCategory(subcat);
+        if (mapped && !categories.includes(mapped)) {
+          categories.push(mapped);
+        }
+      }
+    }
+  }
+
+  return {
+    id,
+    name: item.name,
+    description: item.description || '',
+    homepage: item.homepage_url || '',
+    repository: item.repo_url,
+    categories,
+    tags,
+    platforms: [],
+    sources: [
+      {
+        sourceName: SOURCE_NAME,
+        sourceUrl: LANDSCAPE_SITE_URL,
+        license: SOURCE_LICENSE,
+        fetchedAt: getTimestamp(),
+      },
+    ],
+    updatedAt: getDateStamp(),
+  };
+}
+
+function normalizeItems(items: FlatLandscapeItem[]): NormalizedCNCFProduct[] {
+  log(`Normalizing ${items.length} items...`);
+
+  const normalized = items.map(normalizeItem);
+
+  // Deduplicate by ID (some items appear in multiple subcategories)
+  const byId = new Map<string, NormalizedCNCFProduct>();
+  for (const product of normalized) {
+    const existing = byId.get(product.id);
+    if (existing) {
+      // Merge categories
+      for (const cat of product.categories) {
+        if (!existing.categories.includes(cat)) {
+          existing.categories.push(cat);
+        }
+      }
+      // Merge tags
+      for (const tag of product.tags) {
+        if (!existing.tags.includes(tag)) {
+          existing.tags.push(tag);
+        }
+      }
+    } else {
+      byId.set(product.id, product);
+    }
+  }
+
+  const deduped = Array.from(byId.values());
+  log(`Deduplicated to ${deduped.length} unique products`);
+
+  return deduped;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Phase 5: Write output
+// ─────────────────────────────────────────────────────────────────────────────
+
+interface NormalizedCategory {
+  id: string;
+  name: string;
+  parentCategory: string;
+  productCount: number;
+  source: {
+    sourceName: string;
+    sourceUrl: string;
+    fetchedAt: string;
+  };
+}
+
+function extractCategories(items: FlatLandscapeItem[]): NormalizedCategory[] {
+  const categoryMap = new Map<string, { name: string; parent: string; count: number }>();
+
+  for (const item of items) {
+    const key = item.subcategory;
+    const existing = categoryMap.get(key);
+    if (existing) {
+      existing.count++;
+    } else {
+      categoryMap.set(key, {
+        name: item.subcategory,
+        parent: item.category,
+        count: 1,
+      });
+    }
+  }
+
+  const timestamp = getTimestamp();
+  return Array.from(categoryMap.entries()).map(([id, data]) => ({
+    id: slugify(id),
+    name: data.name,
+    parentCategory: data.parent,
+    productCount: data.count,
+    source: {
+      sourceName: SOURCE_NAME,
+      sourceUrl: LANDSCAPE_SITE_URL,
+      fetchedAt: timestamp,
+    },
+  })).sort((a, b) => a.id.localeCompare(b.id));
+}
+
+function writeOutput(products: NormalizedCNCFProduct[], categories: NormalizedCategory[]): void {
+  ensureDir(NORMALIZED_DIR);
+
+  const productsPath = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
+  fs.writeFileSync(productsPath, JSON.stringify(products, null, 2), 'utf-8');
+  log(`Wrote ${products.length} products to ${productsPath}`);
+
+  const categoriesPath = path.join(NORMALIZED_DIR, 'cncf-landscape-categories.json');
+  fs.writeFileSync(categoriesPath, JSON.stringify(categories, null, 2), 'utf-8');
+  log(`Wrote ${categories.length} categories to ${categoriesPath}`);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Statistics
+// ─────────────────────────────────────────────────────────────────────────────
+
+function printStats(products: NormalizedCNCFProduct[]): void {
+  const cncfGraduated = products.filter(p => p.tags.includes('cncf-graduated')).length;
+  const cncfIncubating = products.filter(p => p.tags.includes('cncf-incubating')).length;
+  const cncfSandbox = products.filter(p => p.tags.includes('cncf-sandbox')).length;
+  const withRepo = products.filter(p => p.repository).length;
+  const withDescription = products.filter(p => p.description).length;
+  const withCategories = products.filter(p => p.categories.length > 0).length;
+
+  console.log('\n─────────────────────────────────────────────────────');
+  console.log('CNCF Landscape Scraper - Summary');
+  console.log('─────────────────────────────────────────────────────');
+  console.log(`Total products:      ${products.length}`);
+  console.log(`CNCF Graduated:      ${cncfGraduated}`);
+  console.log(`CNCF Incubating:     ${cncfIncubating}`);
+  console.log(`CNCF Sandbox:        ${cncfSandbox}`);
+  console.log(`With repository:     ${withRepo} (${((withRepo / products.length) * 100).toFixed(1)}%)`);
+  console.log(`With description:    ${withDescription} (${((withDescription / products.length) * 100).toFixed(1)}%)`);
+  console.log(`With categories:     ${withCategories} (${((withCategories / products.length) * 100).toFixed(1)}%)`);
+  console.log('─────────────────────────────────────────────────────\n');
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Main entry point
+// ─────────────────────────────────────────────────────────────────────────────
+
+export async function run(): Promise<NormalizedCNCFProduct[]> {
+  console.log('\n========================================');
+  console.log('CNCF Landscape Scraper');
+  console.log('========================================\n');
+
+  // Phase 1: Fetch YAML
+  const yamlText = await fetchLandscapeYaml();
+
+  // Phase 2: Parse and flatten
+  const landscape = parseLandscape(yamlText);
+  const flatItems = flattenLandscape(landscape);
+
+  // Phase 3: Filter
+  const filtered = filterItems(flatItems);
+
+  // Phase 4: Normalize
+  const products = normalizeItems(filtered);
+
+  // Extract categories from filtered items
+  const categories = extractCategories(filtered);
+
+  // Phase 5: Write output
+  writeOutput(products, categories);
+
+  // Print stats
+  printStats(products);
+
+  return products;
+}
+
+// Run if executed directly
+if (require.main === module) {
+  run()
+    .then(() => {
+      console.log('Done!');
+      process.exit(0);
+    })
+    .catch((error) => {
+      console.error('Error:', error);
+      process.exit(1);
+    });
+}

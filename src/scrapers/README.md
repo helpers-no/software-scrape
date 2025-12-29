@@ -2,14 +2,34 @@
 
 This file lists implemented scrapers and those planned for later. Use the simple by-source layout: one folder per source under `src/scrapers/<source>/`.
 
+---
+
+## Creating a New Scraper
+
+**Just say:**
+```
+Create a new scraper for: {name from list below}
+```
+
+**LLM INSTRUCTIONS:** When user says "create a new scraper for:", you MUST:
+1. Read `src/scrapers/SCRAPER-TEMPLATE.md`
+2. Run `ls scraped/normalized/` to see existing output pattern
+3. Create PLAN.md with output files defined (products, categories, alternatives)
+4. Stop and show user the output files section for approval before coding
+
+See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for full checklist.
+
+---
+
 ## Registry
 
 ### Implemented
 
-| Source | Folder | Target Personas | Notes |
-|--------|--------|-----------------|-------|
-| euro-stack | `euro-stack/` | business, sovereignty, enterprise | Template scraper with 1,100+ solutions, categories, and alternatives |
-| switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Privacy-focused ethical alternatives. CC-BY-SA 4.0 licensed. |
+| Source | Folder | Target Personas | Products | Categories | Alternatives | Notes |
+|--------|--------|-----------------|----------|------------|--------------|-------|
+| euro-stack | `euro-stack/` | business, sovereignty, enterprise | Yes | Yes | Yes | Template scraper with 1,100+ solutions |
+| switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Yes | No | Yes | Privacy-focused alternatives. CC-BY-SA 4.0 |
+| cncf-landscape | `cncf-landscape/` | developer, technical | Yes | Yes | No | 1,354 cloud-native tools. CC-BY-4.0 licensed |
 
 ### Planned
 
@@ -19,7 +39,6 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
 |:--------:|--------|--------|-----------------|-------|--------------|------------|
-| **P1** | [CNCF Landscape](https://landscape.cncf.io) | `cncf-landscape/` | developer, technical | 1,400+ cloud-native tools. Authoritative for K8s ecosystem. YAML data in GitHub repo. | **Apache 2.0 + CC-BY-4.0** - Fully legal | Low |
 | **P1** | [awesome-selfhosted](https://awesome-selfhosted.net) | `awesome-selfhosted/` | developer, self-hoster | 2,000+ self-hosted alternatives. Active community, excellent categorization. | **CC-BY-SA 3.0** - Legal with attribution | Low |
 | **P2** | [awesome-selfhosted-aws](https://github.com/zackproser/aws-react-terraform-github-actions) | `awesome-selfhosted-aws/` | developer, cost-conscious | AWS service alternatives. Direct cloud service mappings. | **MIT** - Fully legal | Low |
 | **P2** | [Hacker News "Awesome" lists](https://github.com/topics/awesome) | `awesome-hn/` | developer | Curated dev tool collections by category. | **Various** - Most MIT/CC | Medium |

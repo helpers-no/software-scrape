@@ -31,6 +31,10 @@ const SWITCHING_SOFTWARE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'switching-sof
 const SWITCHING_SOFTWARE_PRODUCT_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-product-map.json');
 const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-category-map.json');
 
+// CNCF Landscape input files
+const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
+const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-landscape/cncf-landscape-category-map.json');
+
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
 const OUTPUT_VENDORS = path.join(CATALOG_DIR, 'software-vendors.json');
@@ -81,6 +85,25 @@ interface EuroStackCategory {
     sourceUrl: string;
     fetchedAt: string;
   };
+}
+
+// CNCF Landscape normalized format
+interface CNCFProduct {
+  id: string;
+  name: string;
+  description: string;
+  homepage: string;
+  repository?: string;
+  categories: string[];
+  tags: string[];
+  platforms: string[];
+  sources: Array<{
+    sourceName: string;
+    sourceUrl: string;
+    license: string;
+    fetchedAt: string;
+  }>;
+  updatedAt: string;
 }
 
 // Software catalog format (Schema.org aligned)
@@ -237,6 +260,9 @@ const CATEGORY_MAP: Record<string, string> = {
   ...JSON.parse(fs.readFileSync(EURO_STACK_CATEGORY_MAP, 'utf-8')),
   ...(fs.existsSync(SWITCHING_SOFTWARE_CATEGORY_MAP)
     ? JSON.parse(fs.readFileSync(SWITCHING_SOFTWARE_CATEGORY_MAP, 'utf-8'))
+    : {}),
+  ...(fs.existsSync(CNCF_LANDSCAPE_CATEGORY_MAP)
+    ? JSON.parse(fs.readFileSync(CNCF_LANDSCAPE_CATEGORY_MAP, 'utf-8'))
     : {}),
 };
 
@@ -609,6 +635,67 @@ function transformSwitchingProduct(product: EuroStackProduct): CatalogProduct {
 }
 
 /**
+ * Transform CNCF Landscape product to catalog product
+ */
+function transformCNCFProduct(product: CNCFProduct): CatalogProduct {
+  const vendorId = product.homepage ? extractVendorId(product.homepage) : 'cncf';
+  const isOpenSourceTag = product.tags.includes('open-source');
+  const hasRepo = !!product.repository;
+
+  // Get source info for description attribution
+  const sourceInfo = product.sources[0];
+
+  const catalogProduct: CatalogProduct = {
+    '@type': 'SoftwareApplication',
+    identifier: mapProductId(product.id),
+    name: product.name,
+    description: product.description,
+    descriptionSource: {
+      sourceName: 'cncf-landscape',
+      sourceUrl: sourceInfo?.sourceUrl,
+      license: 'CC-BY-4.0',
+      fetchedAt: sourceInfo?.fetchedAt,
+    },
+    url: product.homepage,
+    manufacturer: vendorId,
+    isOpenSource: isOpenSourceTag || hasRepo,
+    dateModified: TODAY,
+  };
+
+  // Map categories to applicationCategory (developer taxonomy)
+  if (product.categories && product.categories.length > 0) {
+    catalogProduct.applicationCategory = {
+      technical: product.categories.filter(c => c !== '_skip'),
+    };
+    catalogProduct.sourceCategories = {
+      cncf_landscape: product.categories,
+    };
+  }
+
+  // Add CNCF maturity tags
+  const cncfTags = product.tags.filter(t =>
+    t.startsWith('cncf-') || t === 'open-source'
+  );
+  if (cncfTags.length > 0) {
+    // Store in sources or add to a tags field if available
+  }
+
+  // Add sources
+  catalogProduct.sources = product.sources.map(s => ({
+    sourceName: s.sourceName,
+    sourceUrl: s.sourceUrl,
+    fetchedAt: s.fetchedAt,
+  }));
+
+  // Add repository if available
+  if (product.repository) {
+    catalogProduct.repository = { url: product.repository };
+  }
+
+  return catalogProduct;
+}
+
+/**
  * Transform euro-stack category to catalog category
  */
 function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
@@ -663,6 +750,16 @@ function buildCatalog() {
       fs.readFileSync(SWITCHING_SOFTWARE_ALTERNATIVES, 'utf-8')
     );
     console.log(`  - Switching-software alternatives: ${switchingAlternatives.length}`);
+  }
+
+  // Load CNCF Landscape data (if available)
+  let cncfProducts: CNCFProduct[] = [];
+
+  if (fs.existsSync(CNCF_LANDSCAPE_PRODUCTS)) {
+    cncfProducts = JSON.parse(
+      fs.readFileSync(CNCF_LANDSCAPE_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - CNCF Landscape products: ${cncfProducts.length}`);
   }
 
   // === LOAD EXISTING CATALOG FILES ===
@@ -839,6 +936,52 @@ function buildCatalog() {
   }
   console.log(`  - Added proprietary stubs from switching-software: ${addedNonEuSwitching}`);
 
+  // Transform and add CNCF Landscape products (merge if already exists)
+  let addedFromCNCF = 0;
+  let mergedFromCNCF = 0;
+  for (const cncfProduct of cncfProducts) {
+    const mappedId = mapProductId(cncfProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add CNCF as additional source
+      const hasSource = existing.sources?.some(s => s.sourceName === 'cncf-landscape');
+      if (!hasSource && cncfProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'cncf-landscape',
+          sourceUrl: cncfProduct.sources[0].sourceUrl,
+          fetchedAt: cncfProduct.sources[0].fetchedAt,
+        });
+
+        // Add repository if existing doesn't have one
+        if (!existing.repository && cncfProduct.repository) {
+          existing.repository = { url: cncfProduct.repository };
+        }
+
+        // Merge developer categories
+        if (cncfProduct.categories && cncfProduct.categories.length > 0) {
+          existing.applicationCategory = existing.applicationCategory || {};
+          const existingTech = existing.applicationCategory.technical || [];
+          const newCats = cncfProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
+          if (newCats.length > 0) {
+            existing.applicationCategory.technical = [...existingTech, ...newCats];
+          }
+          // Add to sourceCategories
+          existing.sourceCategories = existing.sourceCategories || {};
+          existing.sourceCategories.cncf_landscape = cncfProduct.categories;
+        }
+
+        mergedFromCNCF++;
+      }
+    } else {
+      productMap.set(mappedId, transformCNCFProduct(cncfProduct));
+      addedFromCNCF++;
+    }
+  }
+  console.log(`  - Added from CNCF Landscape: ${addedFromCNCF}`);
+  console.log(`  - Merged from CNCF Landscape: ${mergedFromCNCF}`);
+
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
 
@@ -896,6 +1039,31 @@ function buildCatalog() {
     // Don't update existing vendors from switching-software (less reliable country data)
   }
   console.log(`  - Generated new from switching-software: ${generatedFromSwitching}`);
+
+  // Generate/update vendors from CNCF Landscape products
+  let generatedFromCNCF = 0;
+  for (const cncfProduct of cncfProducts) {
+    if (!cncfProduct.homepage) continue;
+
+    const vendorId = extractVendorId(cncfProduct.homepage);
+    const existing = vendorMap.get(vendorId);
+
+    if (!existing) {
+      // New vendor - CNCF doesn't have country data, so use XX
+      const vendor: CatalogVendor = {
+        '@type': 'Organization',
+        identifier: vendorId,
+        name: generateVendorName(vendorId),
+        addressCountry: 'XX',
+        url: generateVendorWebsite(vendorId, cncfProduct.homepage),
+        _needs_review: true,
+        dateModified: TODAY,
+      };
+      vendorMap.set(vendorId, vendor);
+      generatedFromCNCF++;
+    }
+  }
+  console.log(`  - Generated new from CNCF Landscape: ${generatedFromCNCF}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
