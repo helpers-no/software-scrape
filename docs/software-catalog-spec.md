@@ -1,6 +1,6 @@
 # Software Catalog Specification
 
-**Version:** 2.0
+**Version:** 3.0
 **Date:** 2025-12-29
 **Status:** Implementation Ready (Schema.org Aligned)
 
@@ -12,11 +12,12 @@ This specification defines a software catalog system for tracking software produ
 
 Design goals:
 
-1. **Aggregate data from multiple sources** (euro-stack, AlternativeTo, G2, manual entry)
+1. **Aggregate data from multiple sources** (euro-stack, switching.software, CNCF Landscape)
 2. **Support digital sovereignty assessments** (NDSI framework)
 3. **Map non-European software to European alternatives**
-4. **Enable multi-dimensional categorization** (technical, business, platform taxonomies)
-5. **Schema.org alignment** for interoperability and semantic web compatibility
+4. **Enable multi-dimensional categorization** (technical, business, developer, platform taxonomies)
+5. **Support multiple user personas** with persona-specific filtering
+6. **Schema.org alignment** for interoperability and semantic web compatibility
 
 ---
 
@@ -83,8 +84,9 @@ All data files use [Schema.org](https://schema.org) vocabulary:
 │  manufacturer (FK)  │       └─────────────────────┘  │
 │  applicationCategory│                                │
 │  isOpenSource       │◄───────────────────────────────┘
-│  self_hostable      │       (isSimilarTo references products)
-│  data_portability   │
+│  selfHostable       │       (isSimilarTo references products)
+│  dataPortability    │
+│  tags[]             │
 │  repository{}       │
 │  sources[]          │
 │  dateModified       │
@@ -103,7 +105,7 @@ All data files use [Schema.org](https://schema.org) vocabulary:
 │  datePublished      │       │  icon               │
 │  reviewRating{}     │       │  dateModified       │
 │  riskLevel          │       └─────────────────────┘
-│  scores{}           │       (3 files: technical, business, platforms)
+│  scores{}           │       (4 files: technical, business, developer, platforms)
 │  negativeNotes[]    │
 │  suggestedActions[] │
 │  citation[]         │
@@ -115,13 +117,16 @@ All data files use [Schema.org](https://schema.org) vocabulary:
 
 ```
 catalog/
-├── software-products.json           # All products (EU and non-EU)
-├── software-vendors.json            # All vendors
-├── software-alternatives.json       # Product → alternatives mapping
-├── software-assessments.json        # Risk/sovereignty assessments
-├── software-taxonomy-technical.json # Technical categories
-├── software-taxonomy-business.json  # Business function categories
-├── software-taxonomy-platforms.json # Platform categories
+├── software-products.json            # All products (EU and non-EU)
+├── software-vendors.json             # All vendors
+├── software-alternatives.json        # Product → alternatives mapping
+├── software-assessments.json         # Risk/sovereignty assessments
+├── software-taxonomy-technical.json  # Technical categories (59)
+├── software-taxonomy-business.json   # Business function categories (9)
+├── software-taxonomy-developer.json  # Developer/cloud categories (52)
+├── software-taxonomy-platforms.json  # Platform categories (10)
+├── software-personas.json            # User personas with filters (9)
+├── software-tags.json                # Cross-cutting tags (34)
 │
 └── schema/
     ├── software-products.schema.json
@@ -132,7 +137,15 @@ catalog/
     └── framework.schema.json
 
 output/
-└── software-products-full.json      # Enriched output with vendors merged
+└── software-products-full.json       # Enriched output with vendors merged
+
+scraped/
+├── raw/                              # Cached HTML from scrapers
+└── normalized/                       # Normalized scraper output
+    ├── euro-stack.json
+    ├── euro-stack-alternatives.json
+    ├── switching-software.json
+    └── switching-software-alternatives.json
 ```
 
 ---
@@ -154,20 +167,22 @@ Uses Schema.org `SoftwareApplication` type.
       "name": "Nextcloud",
       "description": "Open source file sync and collaboration platform",
       "descriptionSource": {
-        "sourceName": "euro-stack",
-        "sourceUrl": "https://euro-stack.com/solutions/nextcloud",
-        "license": "verify",
-        "fetchedAt": "2025-12-23T09:48:42.289Z"
+        "sourceName": "switching.software",
+        "sourceUrl": "https://switching.software/replace/google-drive/",
+        "license": "CC-BY-SA-4.0",
+        "fetchedAt": "2025-12-29T12:54:05.607Z"
       },
       "url": "https://nextcloud.com",
       "manufacturer": "nextcloud",
       "applicationCategory": {
         "technical": ["collaboration", "cloud-storage"],
-        "business": ["collaboration"]
+        "business": ["collaboration"],
+        "developer": ["object-storage", "file-storage"]
       },
+      "tags": ["open-source", "self-hosted", "docker", "gdpr-compliant", "eu-hosted"],
       "isOpenSource": true,
-      "self_hostable": true,
-      "data_portability": "full",
+      "selfHostable": true,
+      "dataPortability": "full",
       "repository": {
         "url": "https://github.com/nextcloud/server"
       },
@@ -176,6 +191,11 @@ Uses Schema.org `SoftwareApplication` type.
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/solutions/nextcloud",
           "fetchedAt": "2025-12-23T09:48:42.289Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/google-drive/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -197,10 +217,11 @@ Uses Schema.org `SoftwareApplication` type.
 | `isOpenSource` | Yes | - | Boolean |
 | `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
 | `url` | No | url | Official website |
-| `repository` | If open source | codeRepository | Repository info |
-| `applicationCategory` | No | applicationCategory | Taxonomy assignments |
-| `self_hostable` | No | - | Can be self-hosted |
-| `data_portability` | No | - | none/partial/full |
+| `repository` | No | codeRepository | Repository info |
+| `applicationCategory` | No | applicationCategory | Taxonomy assignments (technical, business, developer) |
+| `tags` | No | - | Cross-cutting tags for filtering (see software-tags.json) |
+| `selfHostable` | No | - | Can be self-hosted |
+| `dataPortability` | No | - | none/partial/full |
 | `sources` | No | - | Array of catalog sources where product was found |
 
 ### 4.2 Vendors Schema
@@ -372,31 +393,119 @@ Uses Schema.org `DefinedTermSet` and `DefinedTerm` types.
 
 Products can be categorized across multiple dimensions:
 
-| Dimension | File | Purpose | Example Values |
-|-----------|------|---------|----------------|
-| `technical` | software-taxonomy-technical.json | What the software does | devops, crm, monitoring |
-| `business` | software-taxonomy-business.json | Business function | sales, hr, finance |
-| `platform` | software-taxonomy-platforms.json | Deployment platform | online, windows, linux |
+| Dimension | File | Count | Purpose | Example Values |
+|-----------|------|-------|---------|----------------|
+| `technical` | software-taxonomy-technical.json | 59 | What the software does | devops, crm, monitoring |
+| `business` | software-taxonomy-business.json | 9 | Business function | sales, hr, finance |
+| `developer` | software-taxonomy-developer.json | 52 | Cloud/dev alternatives | relational-database, serverless-functions |
+| `platforms` | software-taxonomy-platforms.json | 10 | Deployment platform | online, windows, linux |
 
-### 5.2 Category Assignment
+### 5.2 Developer Taxonomy
+
+The developer taxonomy provides granular categories for finding alternatives to cloud services:
+
+| Parent | Categories |
+|--------|------------|
+| database | relational-database, document-database, graph-database, key-value-store, time-series-database, vector-database, search-engine |
+| messaging | message-queue, event-streaming, pubsub |
+| compute | serverless-functions, container-orchestration, container-registry, container-runtime, cron-scheduler |
+| storage | object-storage, block-storage, file-storage |
+| networking | api-gateway, service-mesh, load-balancer, dns, vpn |
+| security | secrets-management, identity-provider, certificate-management, waf |
+| observability | metrics-monitoring, log-management, distributed-tracing, alerting |
+| devops | ci-cd, gitops, infrastructure-as-code, artifact-repository, source-control |
+| ai-ml | ml-platform, llm-inference, feature-store |
+| data | workflow-orchestration, etl, data-warehouse, data-lake |
+
+### 5.3 Category Assignment
 
 Categories are assigned in the `applicationCategory` field:
 
 ```json
 {
-  "identifier": "nextcloud",
+  "identifier": "postgresql",
   "applicationCategory": {
-    "technical": ["collaboration", "cloud-storage"],
-    "business": ["collaboration", "storage"]
+    "technical": ["database"],
+    "developer": ["relational-database"],
+    "platforms": ["linux", "windows", "macos"]
   }
 }
 ```
 
 ---
 
-## 6. Alternatives System
+## 6. User Personas
 
-### 6.1 Design
+### 6.1 Persona Definition
+
+The catalog supports 9 user personas, each with specific filtering criteria:
+
+| Persona | Description | Primary Taxonomy |
+|---------|-------------|------------------|
+| `developer` | Cloud service alternatives, frameworks | developer |
+| `business` | CRM, HR, finance tools | business |
+| `technical` | Infrastructure, monitoring, security | technical |
+| `privacy-conscious` | Ethical alternatives, no tracking | (cross-cutting) |
+| `self-hoster` | Own infrastructure, Docker/K8s | (cross-cutting) |
+| `sovereignty` | EU-based, GDPR compliant | (cross-cutting) |
+| `enterprise` | Compliance, SLAs, vendor assessment | (cross-cutting) |
+| `cost-conscious` | Free/OSS alternatives | (cross-cutting) |
+| `end-user` | Everyday apps | business |
+
+### 6.2 Persona Structure
+
+```json
+{
+  "@type": "DefinedTerm",
+  "termCode": "developer",
+  "name": "Developer",
+  "description": "Software developers looking for alternatives to cloud services",
+  "taxonomy": "software-taxonomy-developer.json",
+  "filterCriteria": {
+    "preferTags": ["open-source", "self-hosted", "api", "sdk"],
+    "preferCategories": ["database", "messaging", "compute", "devops"],
+    "showFields": ["repository", "applicationCategory.platforms", "isOpenSource"]
+  },
+  "exampleQueries": [
+    "Alternative to AWS Lambda",
+    "Open source Kafka replacement"
+  ]
+}
+```
+
+---
+
+## 7. Cross-Cutting Tags
+
+### 7.1 Tag Categories
+
+Tags enable filtering across all taxonomies:
+
+| Category | Tags |
+|----------|------|
+| Licensing | `open-source`, `free-tier`, `source-available` |
+| Deployment | `self-hosted`, `saas`, `docker`, `kubernetes`, `helm` |
+| Privacy | `privacy-focused`, `no-tracking`, `end-to-end-encrypted`, `zero-knowledge` |
+| Compliance | `gdpr-compliant`, `hipaa-compliant`, `soc2`, `iso27001` |
+| Sovereignty | `eu-based`, `eu-hosted`, `data-residency` |
+| Enterprise | `enterprise`, `sla`, `support`, `sso`, `audit-log` |
+| Integration | `api`, `sdk`, `webhooks`, `s3-compatible` |
+| Maturity | `cncf-graduated`, `cncf-incubating`, `cncf-sandbox` |
+
+### 7.2 Tag Usage
+
+```json
+{
+  "identifier": "minio",
+  "tags": ["open-source", "self-hosted", "s3-compatible", "docker", "kubernetes"]
+}
+```
+
+---
+
+## 8. Alternatives System
+
+### 8.1 Design
 
 Alternatives are stored in a **separate file** (`software-alternatives.json`), enabling:
 
@@ -404,7 +513,7 @@ Alternatives are stored in a **separate file** (`software-alternatives.json`), e
 - Multiple data sources per relationship
 - Clean separation of concerns
 
-### 6.2 Bidirectional Relationships
+### 8.2 Bidirectional Relationships
 
 The enriched output (`output/software-products-full.json`) includes:
 
@@ -419,7 +528,7 @@ The enriched output (`output/software-products-full.json`) includes:
 }
 ```
 
-### 6.3 Query Examples
+### 8.3 Query Examples
 
 ```javascript
 // "What are alternatives to MS Teams?"
@@ -433,7 +542,7 @@ const altTo = alternatives.filter(a => a.isSimilarTo.includes('whereby'));
 
 ---
 
-## 7. Enriched Output
+## 9. Enriched Output
 
 The build process generates `output/software-products-full.json` with:
 
@@ -487,15 +596,15 @@ The `sourceCount` field indicates how many different catalogs list this product.
 
 ---
 
-## 8. ID Conventions
+## 10. ID Conventions
 
-### 8.1 ID Format
+### 10.1 ID Format
 
 - **Format:** kebab-case (lowercase, hyphens)
 - **Pattern:** `[a-z0-9]+(-[a-z0-9]+)*`
 - **Examples:** `ms-teams`, `nextcloud`, `aws-s3`
 
-### 8.2 ID Mapping
+### 10.2 ID Mapping
 
 Different sources may use different IDs. Mappings are defined in:
 - `src/scrapers/euro-stack/euro-stack-product-map.json`
@@ -510,7 +619,7 @@ Different sources may use different IDs. Mappings are defined in:
 
 ---
 
-## 9. Validation
+## 11. Validation
 
 Validate all data files against schemas:
 
@@ -526,29 +635,33 @@ Expected output:
 ✓ software-taxonomy-business.json
 ✓ software-taxonomy-technical.json
 ✓ software-taxonomy-platforms.json
+✓ software-taxonomy-developer.json
+✓ software-personas.json
+✓ software-tags.json
 ✓ software-alternatives.json
 
-Results: 7 passed, 0 failed
+Results: 10 passed, 0 failed
 ```
 
 ---
 
-## 10. Current Statistics
+## 12. Current Statistics
 
 | Metric | Count |
 |--------|-------|
-| Total products | 1,277 |
-| Total vendors | 879 |
-| Alternative mappings | 178 |
-| Total alternative relationships | 1,889 |
-| Open source products | 754 (59%) |
+| Total products | 1,448 |
+| Total vendors | 985 |
+| Alternative mappings | 178+ |
 | Technical categories | 59 |
 | Business categories | 9 |
+| Developer categories | 51 |
 | Platform categories | 10 |
+| User personas | 9 |
+| Cross-cutting tags | 34 |
 
 ---
 
-## 11. Field Migration Reference
+## 13. Field Migration Reference
 
 Schema.org alignment changed these field names:
 

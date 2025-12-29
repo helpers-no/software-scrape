@@ -6,31 +6,53 @@ This file lists implemented scrapers and those planned for later. Use the simple
 
 ### Implemented
 
-| Source | Folder | Notes |
-|--------|--------|-------|
-| euro-stack | `euro-stack/` | Template scraper with 1,100+ solutions, categories, and alternatives |
+| Source | Folder | Target Personas | Notes |
+|--------|--------|-----------------|-------|
+| euro-stack | `euro-stack/` | business, sovereignty, enterprise | Template scraper with 1,100+ solutions, categories, and alternatives |
+| switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Privacy-focused ethical alternatives. CC-BY-SA 4.0 licensed. |
 
 ### Planned
 
 Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** (lower)
 
-| Priority | Source | Folder | Value for sovereignsky.no | Legal Status | Complexity |
-|:--------:|--------|--------|---------------------------|--------------|------------|
-| **P1** | [switching.software](https://switching.software) | `switching-software/` | Curated ethical/privacy alternatives. EU-friendly recommendations aligned with sovereignty goals. | **CC-BY-SA 4.0** - Legal with attribution | Low |
-| **P1** | [European Commission OSS](https://code.europa.eu) | `ec-oss/` | EU government open-source projects. Official EU endorsement adds credibility for sovereignty claims. | **Public data** - EU government resource | Medium |
-| **P1** | [Prism Break](https://prism-break.org) | `prism-break/` | Privacy/security focused alternatives. Well-structured data, anti-surveillance focus. | **CC0/GPL-3.0** - Public domain | Low |
-| **P2** | [privacyguides.org](https://privacyguides.org) | `privacyguides/` | Privacy-vetted tools with detailed evaluation criteria. Trusted community recommendations. | **CC-BY-SA 4.0** - Legal with attribution | Low |
-| **P2** | [Open Source Alternatives](https://opensourcealternatives.org) | `oss-alternatives/` | Direct open-source alternatives to proprietary software. Clear replacement mappings. | **Verify** - Check ToS | Low |
-| **P2** | [FSFE](https://fsfe.org) | `fsfe/` | Free Software Foundation Europe. EU open-source advocacy, software directories, policy alignment. | **Verify** - Likely permissive | Medium |
-| **P2** | [AlternativeTo](https://alternativeto.net) | `alternativeto/` | Largest alternatives database. Massive volume of alternative mappings and user reviews. | **Verify ToS** - robots.txt blocks /api/, public pages allowed | Medium-High |
-| **P3** | [Flathub](https://flathub.org) | `flathub/` | Open-source desktop apps with structured metadata. Good for Linux/desktop software. | **Public API** - Legal via API | Low |
-| **P3** | [GitHub Topics](https://github.com/topics) | `github-topics/` | Open-source project discovery by topic. Repository metadata and stars. | **API with ToS** - Legal with rate limits | Medium |
-| **P3** | [Product Hunt](https://producthunt.com) | `product-hunt/` | New product discovery, recent launches. Good for trending tools. | **API** - Requires API key | Low |
-| **P3** | [Awesome Lists](https://github.com/sindresorhus/awesome) | `awesome-lists/` | Curated open-source collections. Community-vetted quality tools. | **Various licenses** - Most are MIT/CC | Medium |
-| **P4** | [NPM Registry](https://npmjs.com) | `npm/` | JavaScript packages. Developer tools focus, less relevant for end-user software. | **Public API** - Legal | Low |
-| **P4** | [PyPI](https://pypi.org) | `pypi/` | Python packages. Developer tools focus, less relevant for end-user software. | **Public API** - Legal | Low |
-| **P4** | [Snapcraft](https://snapcraft.io) | `snapcraft/` | Snap packages. Ubuntu-focused, limited cross-platform relevance. | **Public API** - Legal | Low |
-| **P4** | [AppImageHub](https://appimage.github.io) | `appimage/` | Desktop packaging. Smaller catalog, niche audience. | **Open source** - Legal | Low |
+#### Developer-Focused Sources (Cloud/Infrastructure Alternatives)
+
+| Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
+|:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P1** | [CNCF Landscape](https://landscape.cncf.io) | `cncf-landscape/` | developer, technical | 1,400+ cloud-native tools. Authoritative for K8s ecosystem. YAML data in GitHub repo. | **Apache 2.0 + CC-BY-4.0** - Fully legal | Low |
+| **P1** | [awesome-selfhosted](https://awesome-selfhosted.net) | `awesome-selfhosted/` | developer, self-hoster | 2,000+ self-hosted alternatives. Active community, excellent categorization. | **CC-BY-SA 3.0** - Legal with attribution | Low |
+| **P2** | [awesome-selfhosted-aws](https://github.com/zackproser/aws-react-terraform-github-actions) | `awesome-selfhosted-aws/` | developer, cost-conscious | AWS service alternatives. Direct cloud service mappings. | **MIT** - Fully legal | Low |
+| **P2** | [Hacker News "Awesome" lists](https://github.com/topics/awesome) | `awesome-hn/` | developer | Curated dev tool collections by category. | **Various** - Most MIT/CC | Medium |
+| **P3** | [OpenAlternative](https://openalternative.co) | `openalternative/` | developer, cost-conscious | Open-source SaaS alternatives. Modern UI, active updates. | **Verify** - Check ToS | Low |
+
+#### Privacy & Sovereignty Sources
+
+| Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
+|:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P1** | [European Commission OSS](https://code.europa.eu) | `ec-oss/` | sovereignty, enterprise | EU government open-source projects. Official EU endorsement. | **Public data** - EU government resource | Medium |
+| **P1** | [Prism Break](https://prism-break.org) | `prism-break/` | privacy-conscious, self-hoster | Privacy/security focused alternatives. Anti-surveillance focus. | **CC0/GPL-3.0** - Public domain | Low |
+| **P2** | [privacyguides.org](https://privacyguides.org) | `privacyguides/` | privacy-conscious, end-user | Privacy-vetted tools with detailed evaluation criteria. | **CC-BY-SA 4.0** - Legal with attribution | Low |
+| **P2** | [FSFE](https://fsfe.org) | `fsfe/` | sovereignty, enterprise | Free Software Foundation Europe. EU open-source advocacy. | **Verify** - Likely permissive | Medium |
+
+#### General Alternatives Sources
+
+| Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
+|:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P2** | [Open Source Alternatives](https://opensourcealternatives.org) | `oss-alternatives/` | cost-conscious, developer | Direct open-source alternatives to proprietary software. | **Verify** - Check ToS | Low |
+| **P2** | [AlternativeTo](https://alternativeto.net) | `alternativeto/` | end-user, business | Largest alternatives database. Massive volume of mappings. | **Verify ToS** - Public pages allowed | Medium-High |
+| **P3** | [Flathub](https://flathub.org) | `flathub/` | end-user, self-hoster | Open-source desktop apps. Linux/desktop software. | **Public API** - Legal via API | Low |
+| **P3** | [GitHub Topics](https://github.com/topics) | `github-topics/` | developer | Open-source project discovery. Repository metadata. | **API with ToS** - Legal with rate limits | Medium |
+| **P3** | [Product Hunt](https://producthunt.com) | `product-hunt/` | business, end-user | New product discovery, trending tools. | **API** - Requires API key | Low |
+| **P3** | [Awesome Lists](https://github.com/sindresorhus/awesome) | `awesome-lists/` | developer | Curated open-source collections. Community-vetted. | **Various licenses** - Most are MIT/CC | Medium |
+
+#### Package Registries (Lower Priority)
+
+| Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
+|:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P4** | [NPM Registry](https://npmjs.com) | `npm/` | developer | JavaScript packages. Developer tools focus. | **Public API** - Legal | Low |
+| **P4** | [PyPI](https://pypi.org) | `pypi/` | developer | Python packages. Developer tools focus. | **Public API** - Legal | Low |
+| **P4** | [Snapcraft](https://snapcraft.io) | `snapcraft/` | end-user | Snap packages. Ubuntu-focused. | **Public API** - Legal | Low |
+| **P4** | [AppImageHub](https://appimage.github.io) | `appimage/` | end-user | Desktop packaging. Smaller catalog. | **Open source** - Legal | Low |
 
 ### Legal Status Legend
 
@@ -108,7 +130,10 @@ Descriptions are the main copyright concern. Follow these rules:
 
 | Source | Products | Categories | Alternatives | Descriptions |
 |--------|:--------:|:----------:|:------------:|:------------:|
-| switching.software | Yes | Yes | Yes | Yes (CC-BY-SA) |
+| euro-stack | Yes | Yes | Yes | Yes (verify) |
+| switching.software | Yes | No | Yes | Yes (CC-BY-SA) |
+| CNCF Landscape | Yes | Yes | No | Yes (CC-BY-4.0) |
+| awesome-selfhosted | Yes | Yes | No | Yes (CC-BY-SA) |
 | European Commission OSS | Yes | Yes | No | Yes (Public) |
 | Prism Break | Yes | Yes | Yes | Yes (CC0) |
 | privacyguides.org | Yes | Yes | No | Yes (CC-BY-SA) |
@@ -169,9 +194,27 @@ npm run catalog:validate
 - Use `euro-stack/euro-stack-plan.md` as a template for new scrapers
 - **Always verify Terms of Service** before implementing a scraper for sources marked "Verify"
 
+## Target Personas Reference
+
+The "Target Personas" column maps to personas defined in `catalog/software-personas.json`:
+
+| Persona | Description |
+|---------|-------------|
+| `developer` | Cloud service alternatives, frameworks, infrastructure |
+| `business` | CRM, HR, finance, productivity tools |
+| `technical` | Infrastructure, monitoring, security tools |
+| `privacy-conscious` | No tracking, ethical alternatives |
+| `self-hoster` | Docker/K8s deployable, own infrastructure |
+| `sovereignty` | EU-based, GDPR compliant, data residency |
+| `enterprise` | SLAs, compliance, vendor assessment |
+| `cost-conscious` | Free/OSS alternatives, no vendor lock-in |
+| `end-user` | Everyday apps, consumer software |
+
 ## Sources
 
 - [switching.software license](https://switching.software/about/) - CC-BY-SA 4.0
 - [Privacy Guides license](https://privacyguides.org/en/about/) - CC-BY-SA 4.0
 - [PRISM Break on GitHub](https://github.com/prism-break/prism-break) - CC0/GPL-3.0
 - [Flathub API discussion](https://github.com/flathub/website/issues/32) - Public API confirmed
+- [CNCF Landscape on GitHub](https://github.com/cncf/landscape) - Apache 2.0 (code) + CC-BY-4.0 (data)
+- [awesome-selfhosted on GitHub](https://github.com/awesome-selfhosted/awesome-selfhosted) - CC-BY-SA 3.0

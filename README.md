@@ -10,10 +10,11 @@ The scraped and normalized data is consumed by **sovereignsky.no**, a [Hugo](htt
 
 Key objectives:
 1. **Scrape multiple sources** - Unified pipeline for collecting software metadata from diverse catalogs
-2. **Categorize software** - Organize tools by their function and purpose with canonical schema
+2. **Categorize software** - Multi-dimensional taxonomies (business, technical, developer, platforms)
 3. **Map alternatives** - Connect software tools that serve similar purposes
-4. **Discover relationships** - Find connections between proprietary and open-source alternatives
-5. **Feed sovereignsky.no** - Provide clean, normalized data to the sovereignsky.no Hugo website
+4. **Support user personas** - Developer, business, privacy-conscious, enterprise, and more
+5. **Tag-based filtering** - Cross-cutting tags for compliance, deployment, licensing, etc.
+6. **Feed sovereignsky.no** - Provide clean, normalized data to the sovereignsky.no Hugo website
 
 ## Example Use Cases
 
@@ -73,16 +74,18 @@ The project uses a two-stage pipeline:
 Stage 1: Scrape                    Stage 2: Build Catalog
 ─────────────────                  ─────────────────────
 euro-stack.com                     scraped/normalized/*.json
-       │                                    │
-       ▼                                    ▼
-npm run scrape euro-stack    ───►  npm run catalog:build
-       │                                    │
-       ▼                                    ▼
-scraped/normalized/                   catalog/
-├── euro-stack.json                ├── software-products.json
-├── euro-stack-categories.json     ├── software-vendors.json
-└── euro-stack-alternatives.json   ├── software-alternatives.json
-                                   └── software-taxonomy-technical.json
+switching.software                          │
+       │                                    ▼
+       ▼                           npm run catalog:build
+npm run scrape <source>                     │
+       │                                    ▼
+       ▼                              catalog/
+scraped/normalized/                ├── software-products.json (1,448 products)
+├── euro-stack.json                ├── software-vendors.json (985 vendors)
+├── euro-stack-alternatives.json   ├── software-alternatives.json
+├── switching-software.json        ├── software-taxonomy-*.json (4 taxonomies)
+└── switching-software-...         ├── software-personas.json (9 personas)
+                                   └── software-tags.json (34 tags)
 ```
 
 **Stage 1** fetches and normalizes data from external sources.
@@ -102,12 +105,16 @@ src/
 ├── catalog/
 │   └── build-catalog.ts    # Catalog builder (merges normalized data to catalog/)
 └── scrapers/
-    ├── euro-stack/         # Example: euro-stack.com scraper
+    ├── euro-stack/         # Euro Stack alternatives catalog
     │   ├── index.ts                      # Main scraper
     │   ├── types.ts                      # TypeScript interfaces
     │   ├── euro-stack-category-map.json  # Category ID mapping
     │   ├── euro-stack-product-map.json   # Product ID mapping
-    │   ├── euro-stack-plan.md            # Implementation plan (template)
+    │   └── README.md
+    ├── switching-software/ # Privacy-focused alternatives (switching.software)
+    │   ├── index.ts                      # Main scraper
+    │   ├── types.ts                      # TypeScript interfaces
+    │   ├── PLAN.md                       # Implementation plan
     │   └── README.md
     ├── alternativeto/      # Placeholder for AlternativeTo scraper
     └── README.md           # Scrapers index with registry table
@@ -116,15 +123,20 @@ scraped/
 ├── raw/                    # Raw downloads from sources (gitignored)
 └── normalized/             # Normalized JSON output from scrapers
 
-catalog/                # Canonical JSON Schema definitions and catalog data
-├── schema/                 # JSON Schema files for products, vendors, assessments, etc.
-├── software-products.json  # Product catalog (output from catalog:build)
-├── software-vendors.json   # Vendor registry
+catalog/                    # Canonical JSON Schema definitions and catalog data
+├── schema/                     # JSON Schema files for products, vendors, assessments, etc.
+├── software-products.json      # Product catalog (output from catalog:build)
+├── software-vendors.json       # Vendor registry
 ├── software-alternatives.json  # Alternative relationships
 ├── software-assessments.json   # Risk/sovereignty assessments
-├── software-taxonomy-*.json    # Category taxonomies
-├── validate.js             # Schema validation script
-└── README.md               # Schema documentation
+├── software-taxonomy-business.json   # Business function categories
+├── software-taxonomy-technical.json  # Technical categories
+├── software-taxonomy-developer.json  # Developer/cloud categories
+├── software-taxonomy-platforms.json  # Platform categories
+├── software-personas.json      # User personas with filter criteria
+├── software-tags.json          # Cross-cutting tags (compliance, deployment, etc.)
+├── validate.js                 # Schema validation script
+└── README.md                   # Schema documentation
 
 sovereignsky-site-data/     # Symbolic link to /Users/terje.christensen/learn/projects-2025/sovereignsky-site/data
                             # (Reference to sovereignsky.no website data for context)
@@ -212,14 +224,26 @@ The catalog uses [Schema.org](https://schema.org) vocabulary for field naming. S
 
 See [src/scrapers/README.md](src/scrapers/README.md) for the full list of implemented and planned scrapers.
 
-## Features (in development)
+## Features
 
-- [x] CLI for running scrapers
+### Implemented
+- [x] CLI for running scrapers (`npm run scrape`)
 - [x] Scraper registry and modular architecture
-- [x] TypeScript interfaces and JSON schema
+- [x] TypeScript interfaces and JSON schemas
+- [x] Multi-source catalog builder with deduplication
+- [x] Schema.org vocabulary alignment
+- [x] **Multi-dimensional taxonomies** - Business, technical, developer, platform categories
+- [x] **User personas** - 9 personas with filter criteria (developer, business, privacy-conscious, etc.)
+- [x] **Cross-cutting tags** - 34 tags for compliance, deployment, licensing, etc.
+
+### Scrapers
+- [x] **euro-stack** - Euro Stack alternatives catalog
+- [x] **switching-software** - Privacy-focused alternatives from switching.software
+
+### In Development
+- [ ] CNCF Landscape scraper (cloud-native infrastructure)
+- [ ] awesome-selfhosted scraper
 - [ ] Relationship graph builder
-- [ ] Storage adapters (JSON + SQLite)
-- [ ] Deduplication and normalization utilities
 - [ ] Graph export (GraphML, GEXF)
 - [ ] Tests and CI/CD
 
