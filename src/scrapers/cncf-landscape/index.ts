@@ -228,6 +228,12 @@ function getProjectTag(project?: string): string | null {
   }
 }
 
+function buildItemUrl(category: string, subcategory: string, itemId: string): string {
+  const categorySlug = slugify(category);
+  const subcategorySlug = slugify(subcategory);
+  return `${LANDSCAPE_SITE_URL}/?item=${categorySlug}--${subcategorySlug}--${itemId}`;
+}
+
 function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
   const id = slugify(item.name);
   const tags: string[] = [];
@@ -266,10 +272,20 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
     }
   }
 
-  return {
+  // Build item-specific URL
+  const itemUrl = buildItemUrl(item.category, item.subcategory, id);
+
+  // Extract extra fields
+  const extra = item.extra;
+
+  // Use summary_use_case as description if available, otherwise fall back to description
+  const description = extra?.summary_use_case || item.description || '';
+
+  // Build result with extra fields
+  const result: NormalizedCNCFProduct = {
     id,
     name: item.name,
-    description: item.description || '',
+    description,
     homepage: item.homepage_url || '',
     repository: item.repo_url,
     categories,
@@ -278,13 +294,58 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
     sources: [
       {
         sourceName: SOURCE_NAME,
-        sourceUrl: LANDSCAPE_SITE_URL,
+        sourceUrl: itemUrl,
         license: SOURCE_LICENSE,
         fetchedAt: getTimestamp(),
       },
     ],
     updatedAt: getDateStamp(),
   };
+
+  // Add maturity dates if available
+  if (extra?.accepted || extra?.incubating || extra?.graduated || extra?.archived) {
+    result.maturity = {};
+    if (extra.accepted) result.maturity.accepted = extra.accepted;
+    if (extra.incubating) result.maturity.incubating = extra.incubating;
+    if (extra.graduated) result.maturity.graduated = extra.graduated;
+    if (extra.archived) result.maturity.archived = extra.archived;
+  }
+
+  // Add summary fields if available
+  if (extra?.summary_use_case || extra?.summary_business_use_case || extra?.summary_personas ||
+      extra?.summary_tags || extra?.summary_integration || extra?.summary_integrations ||
+      extra?.summary_release_rate || extra?.summary_intro_url) {
+    result.summary = {};
+    if (extra.summary_use_case) result.summary.useCase = extra.summary_use_case;
+    if (extra.summary_business_use_case) result.summary.businessUseCase = extra.summary_business_use_case;
+    if (extra.summary_personas) {
+      result.summary.personas = extra.summary_personas.split(',').map(s => s.trim());
+    }
+    if (extra.summary_tags) {
+      result.summary.tags = extra.summary_tags.split(',').map(s => s.trim());
+    }
+    if (extra.summary_integration || extra.summary_integrations) {
+      const integrations = extra.summary_integration || extra.summary_integrations || '';
+      result.summary.integrations = integrations.split(',').map(s => s.trim());
+    }
+    if (extra.summary_release_rate) result.summary.releaseRate = extra.summary_release_rate;
+    if (extra.summary_intro_url) result.summary.introUrl = extra.summary_intro_url;
+  }
+
+  // Add audits if available
+  if (extra?.audits && extra.audits.length > 0) {
+    result.audits = extra.audits;
+  }
+
+  // Add links if available
+  if (extra?.blog_url || extra?.slack_url || extra?.dev_stats_url) {
+    result.links = {};
+    if (extra.blog_url) result.links.blog = extra.blog_url;
+    if (extra.slack_url) result.links.slack = extra.slack_url;
+    if (extra.dev_stats_url) result.links.devStats = extra.dev_stats_url;
+  }
+
+  return result;
 }
 
 function normalizeItems(items: FlatLandscapeItem[]): NormalizedCNCFProduct[] {

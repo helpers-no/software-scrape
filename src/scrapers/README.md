@@ -31,6 +31,7 @@ See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for full checklist.
 | euro-stack | `euro-stack/` | business, sovereignty, enterprise | Yes | Yes | Yes | Template scraper with 1,100+ solutions |
 | switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Yes | No | Yes | Privacy-focused alternatives. CC-BY-SA 4.0 |
 | cncf-landscape | `cncf-landscape/` | developer, technical | Yes | Yes | No | 1,354 cloud-native tools. CC-BY-4.0 licensed |
+| cloud-service-map | `cloud-service-map/` | developer, technical, cost-conscious | Yes | Yes | Yes | 582 AWS/Azure/GCP service equivalents |
 
 ### Planned
 
@@ -49,12 +50,13 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
 |:--------:|--------|--------|-----------------|-------|--------------|------------|
-| **P1** | [Google Cloud Service Comparison](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison) | `cloud-service-map/` | developer, technical, cost-conscious | Official Google comparison. ~100 service mappings across AWS/Azure/GCP. Updated regularly. | **Public docs** - Google documentation | Low |
 | **P2** | [in28minutes/learning-paths](https://github.com/in28minutes/learning-paths-cloud-and-devops/blob/main/aws-vs-azure-vs-gcp.md) | `cloud-service-map/` | developer, technical | ~40 service mappings in markdown tables. Compute, storage, database, networking. | **Check license** | Low |
 | **P2** | [CloudComparer](https://github.com/ilyas-it83/CloudComparer) | `cloud-comparer/` | developer, technical | Interactive comparison site with YAML data. | **MIT** - Fully legal | Low |
 | **P3** | [milanm/Cloud-Product-Mapping](https://github.com/milanm/Cloud-Product-Mapping) | `cloud-product-map/` | developer, technical | Visual infographic with all major services. PDF/PNG format. | **Check license** | Medium |
 
 **Use case:** Creates `isSimilarTo` mappings between equivalent cloud services (e.g., AWS RDS ↔ Azure Database ↔ Cloud SQL ↔ self-hosted PostgreSQL).
+
+**Note:** Google Cloud Service Comparison is now implemented as `cloud-service-map/`.
 
 #### Privacy & Sovereignty Sources
 
@@ -209,20 +211,50 @@ The full workflow from scraping to validated catalog:
 # Step 1: Run scraper (outputs to scraped/normalized/)
 npm run scrape euro-stack
 
-# Step 2: Build catalog (merges to catalog/)
+# Step 2: Build catalog (merges to catalog/ and generates output/)
 npm run catalog:build
 
 # Step 3: Validate against schemas
 npm run catalog:validate
+
+# Step 4: Check for duplicates (add to canonical registry if found)
+npm run catalog:check-duplicates
 ```
+
+### Data Flow Overview
+
+```
+Scrapers → scraped/normalized/*.json → build-catalog.ts → catalog/*.json → output/*.json
+                                              ↑
+                                    canonical-products.json
+                                    (resolves ID aliases)
+```
+
+For the complete data flow architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
+
+### Available Scripts
+
+| Command | Purpose |
+|---------|---------|
+| `npm run scrape` | Run all scrapers |
+| `npm run catalog:build` | Merge scraped data into catalog + generate output |
+| `npm run catalog:output` | Regenerate output only (faster, no re-merge) |
+| `npm run catalog:validate` | Validate catalog against schemas |
+| `npm run catalog:check-duplicates` | Find potential duplicates (prints to console) |
+| `npm run catalog:suggest-canonical` | Suggest new canonical entries (use `-- --apply` to add) |
+| `npm run catalog:export-canonical` | Bootstrap canonical-products.json (first-time only) |
 
 ## Guidelines
 
 - Each scraper folder should export a `run()` function that returns `Software[]` (see `src/core/schema.ts`)
 - Keep raw downloads in `scraped/raw/<source>/` and write normalized output to `scraped/normalized/<source>.json`
-- Create mapping files for ID normalization:
-  - `<source>-product-map.json` - Maps source product IDs to canonical IDs
-  - `<source>-category-map.json` - Maps source categories to taxonomy IDs
+- Create a category mapping file: `<source>-category-map.json` - Maps source categories to taxonomy IDs
+- **Product ID normalization is handled globally** via `catalog/canonical-products.json`:
+  - Scrapers output raw IDs (e.g., `ms-teams`, `amazon-s3`)
+  - `build-catalog.ts` resolves aliases to canonical IDs (e.g., `microsoft-teams`, `aws-s3`)
+  - After running your scraper, check for duplicates: `npm run catalog:check-duplicates`
+  - Add any new aliases to `catalog/canonical-products.json`
+  - **To rename a product:** Just add it to canonical-products.json and rebuild (see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md#renaming-a-product))
 - Add a `README.md` in each scraper folder documenting selectors, pagination, and any auth requirements
 - Use `euro-stack/euro-stack-plan.md` as a template for new scrapers
 - **Always verify Terms of Service** before implementing a scraper for sources marked "Verify"

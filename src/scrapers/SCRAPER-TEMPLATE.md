@@ -58,10 +58,11 @@ src/scrapers/{source-name}/
 ├── index.ts                              # Main scraper entry point
 ├── types.ts                              # TypeScript interfaces
 ├── {source-name}-category-map.json       # Category → taxonomy mapping
-├── {source-name}-product-map.json        # Product ID normalization (if needed)
 ├── README.md                             # Scraper documentation
 └── PLAN.md                               # This file (from template)
 ```
+
+**Note:** Product ID normalization is handled globally via `catalog/canonical-products.json`, not per-scraper. See [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md) for details.
 
 ### 4. Check Catalog Integration Requirements
 ```bash
@@ -207,13 +208,20 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] 5.2 Update `src/catalog/build-catalog.ts`:
   - [ ] Add path constants
   - [ ] Add type interface (if needed)
-  - [ ] Add transform function
+  - [ ] Add transform function (must use `mapProductId()` for IDs)
   - [ ] Add loading logic
   - [ ] Add merge logic
   - [ ] Add vendor generation
 - [ ] 5.3 Run `npm run catalog:build`
 - [ ] 5.4 Run `npm run catalog:validate`
 - [ ] 5.5 Verify all 10 validations pass
+
+#### Phase 6: Duplicate Resolution
+- [ ] 6.1 Run `npm run catalog:suggest-canonical` to find new duplicates
+- [ ] 6.2 Review suggestions
+- [ ] 6.3 Apply with `npm run catalog:suggest-canonical -- --apply` (or manually edit)
+- [ ] 6.4 Re-run `npm run catalog:build` to apply mappings
+- [ ] 6.5 Verify duplicate count decreased with `npm run catalog:check-duplicates`
 
 ---
 
@@ -228,6 +236,8 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] `npm run catalog:build` succeeds
 - [ ] `npm run catalog:validate` passes all 10 checks
 - [ ] Product counts in catalog increased as expected
+- [ ] `npm run catalog:suggest-canonical` run and suggestions reviewed
+- [ ] New aliases applied to `catalog/canonical-products.json`
 
 ---
 
@@ -237,16 +247,27 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 # Run scraper
 npm run scrape {source-name}
 
-# Rebuild catalog
+# Rebuild catalog (merges all sources + generates output/)
 npm run catalog:build
 
 # Validate
 npm run catalog:validate
 
+# Check for duplicates and suggest mappings
+npm run catalog:suggest-canonical
+
+# Apply suggestions (optional)
+npm run catalog:suggest-canonical -- --apply
+
+# Regenerate output only (faster, no re-merge)
+npm run catalog:output
+
 # Force re-fetch (delete cache)
 rm -rf scraped/raw/{source-name}/
 npm run scrape {source-name}
 ```
+
+For the complete data flow, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
 
 ---
 
@@ -260,6 +281,9 @@ npm run scrape {source-name}
 | Catalog products before | {count} | {count} |
 | Catalog products after | {count} | {count} |
 | Validations passed | 10/10 | {X}/10 |
+| Duplicate groups before | {count} | {count} |
+| Duplicate groups after | {count} | {count} |
+| Aliases added to canonical | 0 | {count} |
 
 ---
 

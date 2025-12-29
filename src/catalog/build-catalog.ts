@@ -11,6 +11,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
+import { loadCanonicalLookup, CanonicalLookup } from '../core/canonical-lookup';
 
 // === PATHS ===
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -21,19 +22,22 @@ const EURO_STACK_PRODUCTS = path.join(NORMALIZED_DIR, 'euro-stack.json');
 const EURO_STACK_ALTERNATIVES = path.join(NORMALIZED_DIR, 'euro-stack-alternatives.json');
 const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.json');
 
-// Mapping files
-const EURO_STACK_PRODUCT_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-product-map.json');
+// Category mapping files (per-scraper, maps source categories to taxonomy)
 const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
 
 // Switching-software input files
 const SWITCHING_SOFTWARE_PRODUCTS = path.join(NORMALIZED_DIR, 'switching-software.json');
 const SWITCHING_SOFTWARE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'switching-software-alternatives.json');
-const SWITCHING_SOFTWARE_PRODUCT_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-product-map.json');
 const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-category-map.json');
 
 // CNCF Landscape input files
 const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
 const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-landscape/cncf-landscape-category-map.json');
+
+// Cloud Service Map input files
+const CLOUD_SERVICE_MAP_PRODUCTS = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
+const CLOUD_SERVICE_MAP_ALTERNATIVES = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
+const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-category-map.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -104,9 +108,204 @@ interface CNCFProduct {
     fetchedAt: string;
   }>;
   updatedAt: string;
+  // Extra fields from CNCF landscape
+  maturity?: {
+    accepted?: string;
+    incubating?: string;
+    graduated?: string;
+    archived?: string;
+  };
+  summary?: {
+    useCase?: string;
+    businessUseCase?: string;
+    personas?: string[];
+    tags?: string[];
+    integrations?: string[];
+    releaseRate?: string;
+    introUrl?: string;
+  };
+  audits?: Array<{
+    date: string;
+    type: string;
+    url: string;
+    vendor: string;
+  }>;
+  links?: {
+    blog?: string;
+    slack?: string;
+    devStats?: string;
+  };
+}
+
+// Cloud Service Map normalized format
+interface CloudServiceMapProduct {
+  id: string;
+  name: string;
+  description: string;
+  homepage: string;
+  categories: string[];
+  tags: string[];
+  platforms: string[];
+  sources: Array<{
+    sourceName: string;
+    sourceUrl: string;
+    license: string;
+    fetchedAt: string;
+  }>;
+  updatedAt: string;
+}
+
+interface CloudServiceMapAlternative {
+  id: string;
+  name: string;
+  isSimilarTo: string[];
+  source: {
+    sourceName: string;
+    sourceUrl: string;
+    fetchedAt: string;
+  };
 }
 
 // Software catalog format (Schema.org aligned)
+// Target audience normalization mapping (CNCF personas → normalized)
+const TARGET_AUDIENCE_MAP: Record<string, string> = {
+  // Platform Engineers
+  'Platform Engineers': 'platform-engineer',
+  'Platform engineers': 'platform-engineer',
+  'platform engineers': 'platform-engineer',
+  'Platform engineering': 'platform-engineer',
+  'Platform teams': 'platform-engineer',
+  'Platform Architect': 'platform-engineer',
+  // Developers
+  'Developers': 'developer',
+  'developers': 'developer',
+  'Developers.': 'developer',
+  'Application Developer': 'developer',
+  'Application Developers': 'developer',
+  'Backend Engineers': 'developer',
+  'Cloud Developers': 'developer',
+  'Python Developers': 'developer',
+  'Machine Learning Developers': 'developer',
+  'Engineers': 'developer',
+  // SREs
+  'SREs': 'sre',
+  'SRE': 'sre',
+  'SRE Engineers': 'sre',
+  'SRE/ DevOps Engineers': 'sre',
+  'Developers and SRE/DevOps Engineers': 'sre',
+  // DevOps
+  'DevOps Engineers': 'devops',
+  'DevOps Engineer': 'devops',
+  'DevOps engineers': 'devops',
+  'DevOps': 'devops',
+  'DevOps practitioners': 'devops',
+  'DevOps Practitioners': 'devops',
+  'DevOps & Platform Engineers': 'devops',
+  'DevOps and Platform Engineers': 'devops',
+  // DevSecOps
+  'DevSecOps': 'devsecops',
+  'DevSecOps practitioners': 'devsecops',
+  // Architects
+  'Architects': 'architect',
+  'Cloud Architects': 'architect',
+  'Enterprise Architects': 'architect',
+  'Kubernetes Architects': 'architect',
+  // Security
+  'Security Engineers': 'security-engineer',
+  'Security teams': 'security-engineer',
+  'Security admins': 'security-engineer',
+  'Security Admin': 'security-engineer',
+  'Product security and CISO': 'security-engineer',
+  'CISO': 'security-engineer',
+  // Network
+  'Network Engineers': 'network-engineer',
+  'Network teams': 'network-engineer',
+  // Data
+  'Data Engineers': 'data-engineer',
+  'Data Scientists': 'data-engineer',
+  'Research Scientists': 'data-engineer',
+  // ML
+  'ML Engineers': 'ml-engineer',
+  // Cluster Admin
+  'Cluster admins': 'cluster-admin',
+  'Cluster Administrators': 'cluster-admin',
+  'Cluster administrators': 'cluster-admin',
+  'Cluster Admins': 'cluster-admin',
+  'Kubernetes Administrators': 'cluster-admin',
+  // Database Admin
+  'DBA': 'database-admin',
+  'DBAs': 'database-admin',
+  'PostgreSQL Administrators': 'database-admin',
+  // System Admin
+  'SysAdmins': 'system-admin',
+  'System Admin': 'system-admin',
+  'System Administrators': 'system-admin',
+  'Administrators': 'system-admin',
+  'Registry administrators': 'system-admin',
+  'Repository administrators': 'system-admin',
+  // IT Operations
+  'IT Operations': 'it-operations',
+  'IT Managers': 'it-operations',
+  'Operators': 'it-operations',
+  'Enterprise Operator': 'it-operations',
+  'Enterprise Operators': 'it-operations',
+  'Infrastructure teams': 'it-operations',
+  // Compliance
+  'Compliance officers': 'compliance-officer',
+  'Auditors': 'compliance-officer',
+  'Regulators': 'compliance-officer',
+  'Control assessors': 'compliance-officer',
+  'Control providers': 'compliance-officer',
+  'System owners': 'compliance-officer',
+  'Policy authors': 'compliance-officer',
+  'Sustainability Officers': 'compliance-officer',
+  // QA (map to developer)
+  'QA Testers': 'developer',
+  'Quality Assurance Engineer': 'developer',
+  // API (map to developer)
+  'API Managers': 'developer',
+  'API Owners': 'developer',
+};
+
+/**
+ * Map CNCF maturity to our 1-3 scale
+ * Returns { level, sourceLevel, date } or null if no maturity data
+ */
+function mapCNCFMaturity(cncfMaturity: {
+  accepted?: string;
+  incubating?: string;
+  graduated?: string;
+  archived?: string;
+}): { level: 1 | 2 | 3; sourceLevel: string; date: string } | null {
+  // Check in order of highest maturity first
+  if (cncfMaturity.graduated) {
+    return { level: 3, sourceLevel: 'graduated', date: cncfMaturity.graduated };
+  }
+  if (cncfMaturity.incubating) {
+    return { level: 2, sourceLevel: 'incubating', date: cncfMaturity.incubating };
+  }
+  if (cncfMaturity.accepted) {
+    // Sandbox = accepted but not incubating
+    return { level: 1, sourceLevel: 'sandbox', date: cncfMaturity.accepted };
+  }
+  return null;
+}
+
+/**
+ * Normalize CNCF personas to standard target audience values
+ */
+function normalizeTargetAudience(personas: string[]): string[] {
+  const normalized = new Set<string>();
+  for (const persona of personas) {
+    const mapped = TARGET_AUDIENCE_MAP[persona];
+    if (mapped) {
+      normalized.add(mapped);
+    }
+    // Skip unmapped personas (they're often technology keywords, not job roles)
+  }
+  return Array.from(normalized).sort();
+}
+
 interface CatalogProduct {
   '@type'?: 'SoftwareApplication';
   identifier: string;              // was: id
@@ -127,6 +326,21 @@ interface CatalogProduct {
   };
   isOpenSource: boolean;           // was: open_source
   selfHostable?: boolean;          // was: self_hostable
+  maturity?: {
+    level: 1 | 2 | 3;              // 1=experimental, 2=incubating, 3=stable
+    source?: {
+      name: string;
+      level?: string;              // Original terminology (e.g., 'graduated')
+      date?: string;               // When this level was reached
+    };
+  };
+  targetAudience?: string[];       // Normalized job roles (from CNCF personas)
+  tags?: string[];                 // Technology tags
+  links?: Array<{
+    type: 'blog' | 'chat' | 'documentation' | 'video' | 'statistics' | 'repository' | 'social' | 'other';
+    url: string;
+    label?: string;
+  }>;
   dataPortability?: 'none' | 'partial' | 'full';  // was: data_portability
   repository?: {
     url: string;
@@ -138,7 +352,6 @@ interface CatalogProduct {
     rawId?: string;
     fetchedAt?: string;
   }>;
-  sourceCategories?: Record<string, string[]>;  // was: source_categories
   dateModified: string;            // was: updated_at
 }
 
@@ -187,6 +400,21 @@ interface EnrichedProduct {
   url?: string;
   applicationCategory?: string[];
   isOpenSource: boolean;
+  maturity?: {
+    level: 1 | 2 | 3;
+    source?: {
+      name: string;
+      level?: string;
+      date?: string;
+    };
+  };
+  targetAudience?: string[];       // Normalized job roles
+  tags?: string[];                 // Technology tags
+  links?: Array<{
+    type: string;
+    url: string;
+    label?: string;
+  }>;
   manufacturer?: {
     '@type': 'Organization';
     identifier: string;
@@ -266,20 +494,14 @@ const CATEGORY_MAP: Record<string, string> = {
     : {}),
 };
 
-// Product ID mapping (source IDs → canonical IDs)
-// Merges mappings from all scrapers
-const PRODUCT_ID_MAP: Record<string, string> = {
-  ...JSON.parse(fs.readFileSync(EURO_STACK_PRODUCT_MAP, 'utf-8')),
-  ...(fs.existsSync(SWITCHING_SOFTWARE_PRODUCT_MAP)
-    ? JSON.parse(fs.readFileSync(SWITCHING_SOFTWARE_PRODUCT_MAP, 'utf-8'))
-    : {}),
-};
+// Load canonical product registry (single source of truth for product ID mappings)
+const canonicalLookup: CanonicalLookup = loadCanonicalLookup();
 
 /**
- * Map product ID to canonical ID
+ * Map product ID to canonical ID using the canonical registry
  */
 function mapProductId(id: string): string {
-  return PRODUCT_ID_MAP[id] || id;
+  return canonicalLookup.resolve(id);
 }
 
 /**
@@ -454,7 +676,7 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
 
   const product: CatalogProduct = {
     '@type': 'SoftwareApplication',
-    identifier: euroProduct.id,
+    identifier: mapProductId(euroProduct.id),
     name: euroProduct.name,
     description: euroProduct.description,
     descriptionSource: {
@@ -473,9 +695,6 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
   if (euroProduct.categories && euroProduct.categories.length > 0) {
     product.applicationCategory = {
       technical: euroProduct.categories.map(mapCategory),
-    };
-    product.sourceCategories = {
-      euro_stack: euroProduct.categories,
     };
   }
 
@@ -601,9 +820,6 @@ function transformSwitchingProduct(product: EuroStackProduct): CatalogProduct {
     catalogProduct.applicationCategory = {
       technical: product.categories.map(mapCategory),
     };
-    catalogProduct.sourceCategories = {
-      switching_software: product.categories,
-    };
   }
 
   // Add platforms if available
@@ -667,9 +883,6 @@ function transformCNCFProduct(product: CNCFProduct): CatalogProduct {
     catalogProduct.applicationCategory = {
       technical: product.categories.filter(c => c !== '_skip'),
     };
-    catalogProduct.sourceCategories = {
-      cncf_landscape: product.categories,
-    };
   }
 
   // Add CNCF maturity tags
@@ -691,6 +904,106 @@ function transformCNCFProduct(product: CNCFProduct): CatalogProduct {
   if (product.repository) {
     catalogProduct.repository = { url: product.repository };
   }
+
+  // Map CNCF maturity to general maturity field
+  if (product.maturity) {
+    const mapped = mapCNCFMaturity(product.maturity);
+    if (mapped) {
+      catalogProduct.maturity = {
+        level: mapped.level,
+        source: {
+          name: 'cncf',
+          level: mapped.sourceLevel,
+          date: mapped.date,
+        },
+      };
+    }
+  }
+
+  // Extract and normalize personas to targetAudience
+  if (product.summary) {
+    if (product.summary.personas && product.summary.personas.length > 0) {
+      const normalized = normalizeTargetAudience(product.summary.personas);
+      if (normalized.length > 0) {
+        catalogProduct.targetAudience = normalized;
+      }
+    }
+    // Move tags to general tags array
+    if (product.summary.tags && product.summary.tags.length > 0) {
+      catalogProduct.tags = product.summary.tags;
+    }
+    // Move introUrl to links array (only if it's a valid URL)
+    if (product.summary.introUrl && product.summary.introUrl.startsWith('http')) {
+      catalogProduct.links = catalogProduct.links || [];
+      catalogProduct.links.push({ type: 'video', url: product.summary.introUrl });
+    }
+  }
+
+  // Move cncfLinks to general links array
+  if (product.links) {
+    catalogProduct.links = catalogProduct.links || [];
+    if (product.links.blog) {
+      catalogProduct.links.push({ type: 'blog', url: product.links.blog });
+    }
+    if (product.links.slack) {
+      catalogProduct.links.push({ type: 'chat', url: product.links.slack });
+    }
+    if (product.links.devStats) {
+      catalogProduct.links.push({ type: 'statistics', url: product.links.devStats });
+    }
+  }
+
+  return catalogProduct;
+}
+
+/**
+ * Transform Cloud Service Map product to catalog product
+ */
+function transformCloudServiceMapProduct(product: CloudServiceMapProduct): CatalogProduct {
+  // Vendor is derived from platforms (aws, azure, gcp)
+  const vendorId = product.platforms[0] || 'unknown';
+
+  // Get source info for description attribution
+  const sourceInfo = product.sources[0];
+
+  const catalogProduct: CatalogProduct = {
+    '@type': 'SoftwareApplication',
+    identifier: mapProductId(product.id),
+    name: product.name,
+    description: product.description,
+    descriptionSource: {
+      sourceName: 'cloud-service-map',
+      sourceUrl: sourceInfo?.sourceUrl,
+      license: 'public-docs',
+      fetchedAt: sourceInfo?.fetchedAt,
+    },
+    url: product.homepage,
+    manufacturer: vendorId,
+    isOpenSource: false, // Cloud services are not open source
+    // Cloud services from major providers are production-ready
+    maturity: {
+      level: 3,
+      source: {
+        name: 'cloud-provider',
+        level: 'GA',
+      },
+    },
+    dateModified: TODAY,
+  };
+
+  // Map categories to applicationCategory
+  if (product.categories && product.categories.length > 0) {
+    catalogProduct.applicationCategory = {
+      technical: product.categories.filter(c => c !== '_skip'),
+    };
+  }
+
+  // Add sources
+  catalogProduct.sources = product.sources.map(s => ({
+    sourceName: s.sourceName,
+    sourceUrl: s.sourceUrl,
+    fetchedAt: s.fetchedAt,
+  }));
 
   return catalogProduct;
 }
@@ -715,6 +1028,13 @@ function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
 
 function buildCatalog() {
   console.log('Building software catalog from scraper data...\n');
+
+  // Show canonical registry stats
+  const stats = canonicalLookup.getStats();
+  console.log('Canonical product registry:');
+  console.log(`  - Canonical products: ${stats.products}`);
+  console.log(`  - Aliases: ${stats.aliases}`);
+  console.log('');
 
   // === LOAD INPUT DATA ===
   console.log('Loading input data...');
@@ -762,6 +1082,23 @@ function buildCatalog() {
     console.log(`  - CNCF Landscape products: ${cncfProducts.length}`);
   }
 
+  let cloudServiceMapProducts: CloudServiceMapProduct[] = [];
+  let cloudServiceMapAlternatives: CloudServiceMapAlternative[] = [];
+
+  if (fs.existsSync(CLOUD_SERVICE_MAP_PRODUCTS)) {
+    cloudServiceMapProducts = JSON.parse(
+      fs.readFileSync(CLOUD_SERVICE_MAP_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - Cloud Service Map products: ${cloudServiceMapProducts.length}`);
+  }
+
+  if (fs.existsSync(CLOUD_SERVICE_MAP_ALTERNATIVES)) {
+    cloudServiceMapAlternatives = JSON.parse(
+      fs.readFileSync(CLOUD_SERVICE_MAP_ALTERNATIVES, 'utf-8')
+    );
+    console.log(`  - Cloud Service Map alternatives: ${cloudServiceMapAlternatives.length}`);
+  }
+
   // === LOAD EXISTING CATALOG FILES ===
   console.log('\nLoading existing catalog files...');
 
@@ -805,10 +1142,34 @@ function buildCatalog() {
   }
 
   // First, add all existing products (these take precedence)
-  // Migrate old field names and backfill missing fields
+  // Apply product ID mapping to merge duplicates, migrate old field names, backfill missing fields
   let backfilledDescriptionSource = 0;
   let migratedFieldNames = 0;
+  let mergedDuplicates = 0;
   for (const product of existingProducts) {
+    // Apply product ID mapping to existing products
+    const canonicalId = mapProductId(product.identifier);
+
+    // Check if a product with the canonical ID already exists
+    const existing = productMap.get(canonicalId);
+    if (existing && existing !== product) {
+      // Merge sources from this duplicate into the existing product
+      if (product.sources) {
+        existing.sources = existing.sources || [];
+        for (const source of product.sources) {
+          if (!existing.sources.some(s => s.sourceName === source.sourceName)) {
+            existing.sources.push(source);
+          }
+        }
+      }
+      mergedDuplicates++;
+      continue; // Skip adding this product, it was merged
+    }
+
+    // Update identifier if it was mapped
+    if (canonicalId !== product.identifier) {
+      product.identifier = canonicalId;
+    }
     // Migrate old snake_case field names to camelCase
     const anyProduct = product as unknown as Record<string, unknown>;
     if ('self_hostable' in anyProduct) {
@@ -850,12 +1211,14 @@ function buildCatalog() {
   // Transform and add euro-stack products (skip if already exists)
   let addedFromEuroStack = 0;
   for (const euroProduct of euroProducts) {
-    if (!productMap.has(euroProduct.id)) {
-      productMap.set(euroProduct.id, transformProduct(euroProduct));
+    const mappedId = mapProductId(euroProduct.id);
+    if (!productMap.has(mappedId)) {
+      productMap.set(mappedId, transformProduct(euroProduct));
       addedFromEuroStack++;
     }
   }
   console.log(`  - Kept from existing: ${existingCount}`);
+  console.log(`  - Merged duplicates: ${mergedDuplicates}`);
   console.log(`  - Migrated field names: ${migratedFieldNames}`);
   console.log(`  - Backfilled descriptionSource: ${backfilledDescriptionSource}`);
   console.log(`  - Added from euro-stack: ${addedFromEuroStack}`);
@@ -944,36 +1307,109 @@ function buildCatalog() {
     const existing = productMap.get(mappedId);
 
     if (existing) {
-      // Merge: add CNCF as additional source
-      const hasSource = existing.sources?.some(s => s.sourceName === 'cncf-landscape');
-      if (!hasSource && cncfProduct.sources[0]) {
-        existing.sources = existing.sources || [];
+      // Merge: add or update CNCF source
+      existing.sources = existing.sources || [];
+      const existingSource = existing.sources.find(s => s.sourceName === 'cncf-landscape');
+      const sourceInfo = cncfProduct.sources[0];
+
+      if (existingSource && sourceInfo) {
+        // Update existing source URL (e.g., to item-specific URL)
+        existingSource.sourceUrl = sourceInfo.sourceUrl;
+        existingSource.fetchedAt = sourceInfo.fetchedAt;
+      } else if (!existingSource && sourceInfo) {
         existing.sources.push({
           sourceName: 'cncf-landscape',
-          sourceUrl: cncfProduct.sources[0].sourceUrl,
-          fetchedAt: cncfProduct.sources[0].fetchedAt,
+          sourceUrl: sourceInfo.sourceUrl,
+          fetchedAt: sourceInfo.fetchedAt,
         });
-
-        // Add repository if existing doesn't have one
-        if (!existing.repository && cncfProduct.repository) {
-          existing.repository = { url: cncfProduct.repository };
-        }
-
-        // Merge developer categories
-        if (cncfProduct.categories && cncfProduct.categories.length > 0) {
-          existing.applicationCategory = existing.applicationCategory || {};
-          const existingTech = existing.applicationCategory.technical || [];
-          const newCats = cncfProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
-          if (newCats.length > 0) {
-            existing.applicationCategory.technical = [...existingTech, ...newCats];
-          }
-          // Add to sourceCategories
-          existing.sourceCategories = existing.sourceCategories || {};
-          existing.sourceCategories.cncf_landscape = cncfProduct.categories;
-        }
-
-        mergedFromCNCF++;
       }
+
+      // Update description if existing is empty and CNCF has one
+      if ((!existing.description || existing.description === '') && cncfProduct.description) {
+        existing.description = cncfProduct.description;
+        existing.descriptionSource = {
+          sourceName: 'cncf-landscape',
+          sourceUrl: sourceInfo?.sourceUrl,
+          license: 'CC-BY-4.0',
+          fetchedAt: sourceInfo?.fetchedAt,
+        };
+      }
+
+      // Add repository if existing doesn't have one
+      if (!existing.repository && cncfProduct.repository) {
+        existing.repository = { url: cncfProduct.repository };
+      }
+
+      // Merge developer categories
+      if (cncfProduct.categories && cncfProduct.categories.length > 0) {
+        existing.applicationCategory = existing.applicationCategory || {};
+        const existingTech = existing.applicationCategory.technical || [];
+        const newCats = cncfProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
+        if (newCats.length > 0) {
+          existing.applicationCategory.technical = [...existingTech, ...newCats];
+        }
+      }
+
+      // Map CNCF maturity to general maturity field
+      if (cncfProduct.maturity) {
+        const mapped = mapCNCFMaturity(cncfProduct.maturity);
+        if (mapped) {
+          existing.maturity = {
+            level: mapped.level,
+            source: {
+              name: 'cncf',
+              level: mapped.sourceLevel,
+              date: mapped.date,
+            },
+          };
+        }
+      }
+
+      // Extract and normalize personas to targetAudience
+      if (cncfProduct.summary) {
+        if (cncfProduct.summary.personas && cncfProduct.summary.personas.length > 0) {
+          const normalized = normalizeTargetAudience(cncfProduct.summary.personas);
+          if (normalized.length > 0) {
+            // Merge with existing targetAudience if any
+            const existingAudience = new Set(existing.targetAudience || []);
+            for (const aud of normalized) {
+              existingAudience.add(aud);
+            }
+            existing.targetAudience = Array.from(existingAudience).sort();
+          }
+        }
+        // Merge tags
+        if (cncfProduct.summary.tags && cncfProduct.summary.tags.length > 0) {
+          const existingTags = new Set(existing.tags || []);
+          for (const tag of cncfProduct.summary.tags) {
+            existingTags.add(tag);
+          }
+          existing.tags = Array.from(existingTags);
+        }
+        // Add introUrl to links array (only if it's a valid URL)
+        if (cncfProduct.summary.introUrl && cncfProduct.summary.introUrl.startsWith('http')) {
+          existing.links = existing.links || [];
+          if (!existing.links.some(l => l.url === cncfProduct.summary!.introUrl)) {
+            existing.links.push({ type: 'video', url: cncfProduct.summary.introUrl });
+          }
+        }
+      }
+
+      // Merge cncfLinks to general links array
+      if (cncfProduct.links) {
+        existing.links = existing.links || [];
+        if (cncfProduct.links.blog && !existing.links.some(l => l.url === cncfProduct.links!.blog)) {
+          existing.links.push({ type: 'blog', url: cncfProduct.links.blog });
+        }
+        if (cncfProduct.links.slack && !existing.links.some(l => l.url === cncfProduct.links!.slack)) {
+          existing.links.push({ type: 'chat', url: cncfProduct.links.slack });
+        }
+        if (cncfProduct.links.devStats && !existing.links.some(l => l.url === cncfProduct.links!.devStats)) {
+          existing.links.push({ type: 'statistics', url: cncfProduct.links.devStats });
+        }
+      }
+
+      mergedFromCNCF++;
     } else {
       productMap.set(mappedId, transformCNCFProduct(cncfProduct));
       addedFromCNCF++;
@@ -981,6 +1417,55 @@ function buildCatalog() {
   }
   console.log(`  - Added from CNCF Landscape: ${addedFromCNCF}`);
   console.log(`  - Merged from CNCF Landscape: ${mergedFromCNCF}`);
+
+  // Transform and add Cloud Service Map products (merge if already exists)
+  let addedFromCloudServiceMap = 0;
+  let mergedFromCloudServiceMap = 0;
+  for (const cloudProduct of cloudServiceMapProducts) {
+    const mappedId = mapProductId(cloudProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Set maturity to stable if not already set (cloud services are GA)
+      if (!existing.maturity) {
+        existing.maturity = {
+          level: 3,
+          source: {
+            name: 'cloud-provider',
+            level: 'GA',
+          },
+        };
+      }
+
+      // Merge: add cloud-service-map as additional source
+      const hasSource = existing.sources?.some(s => s.sourceName === 'cloud-service-map');
+      if (!hasSource && cloudProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudProduct.sources[0].sourceUrl,
+          fetchedAt: cloudProduct.sources[0].fetchedAt,
+        });
+
+        // Merge categories
+        if (cloudProduct.categories && cloudProduct.categories.length > 0) {
+          existing.applicationCategory = existing.applicationCategory || {};
+          const existingTech = existing.applicationCategory.technical || [];
+          const newCats = cloudProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
+          if (newCats.length > 0) {
+            existing.applicationCategory.technical = [...existingTech, ...newCats];
+          }
+        }
+
+        mergedFromCloudServiceMap++;
+      }
+    } else {
+      productMap.set(mappedId, transformCloudServiceMapProduct(cloudProduct));
+      addedFromCloudServiceMap++;
+    }
+  }
+  console.log(`  - Added from Cloud Service Map: ${addedFromCloudServiceMap}`);
+  console.log(`  - Merged from Cloud Service Map: ${mergedFromCloudServiceMap}`);
 
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
@@ -1064,6 +1549,45 @@ function buildCatalog() {
     }
   }
   console.log(`  - Generated new from CNCF Landscape: ${generatedFromCNCF}`);
+
+  // Generate/update vendors from Cloud Service Map products
+  let generatedFromCloudServiceMap = 0;
+  for (const cloudProduct of cloudServiceMapProducts) {
+    // Cloud service vendors are aws, azure, gcp
+    const vendorId = cloudProduct.platforms[0] || 'unknown';
+    const existing = vendorMap.get(vendorId);
+
+    if (!existing) {
+      const vendorNames: Record<string, string> = {
+        aws: 'Amazon Web Services',
+        azure: 'Microsoft Azure',
+        gcp: 'Google Cloud Platform',
+      };
+      const vendorUrls: Record<string, string> = {
+        aws: 'https://aws.amazon.com/',
+        azure: 'https://azure.microsoft.com/',
+        gcp: 'https://cloud.google.com/',
+      };
+      const vendorCountries: Record<string, string> = {
+        aws: 'US',
+        azure: 'US',
+        gcp: 'US',
+      };
+
+      const vendor: CatalogVendor = {
+        '@type': 'Organization',
+        identifier: vendorId,
+        name: vendorNames[vendorId] || vendorId,
+        addressCountry: vendorCountries[vendorId] || 'XX',
+        url: vendorUrls[vendorId] || '',
+        _needs_review: false,
+        dateModified: TODAY,
+      };
+      vendorMap.set(vendorId, vendor);
+      generatedFromCloudServiceMap++;
+    }
+  }
+  console.log(`  - Generated new from Cloud Service Map: ${generatedFromCloudServiceMap}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
@@ -1172,6 +1696,46 @@ function buildCatalog() {
   console.log(`  - Added from switching-software: ${addedSwitchingAlts}`);
   console.log(`  - Merged from switching-software: ${mergedSwitchingAlts}`);
 
+  // Add cloud-service-map alternatives
+  let addedCloudServiceMapAlts = 0;
+  let mergedCloudServiceMapAlts = 0;
+  for (const cloudAlt of cloudServiceMapAlternatives) {
+    const mappedId = mapProductId(cloudAlt.id);
+    const existing = alternativeMap.get(mappedId);
+
+    if (existing) {
+      // Merge alternatives
+      const newAlts = cloudAlt.isSimilarTo.map(mapProductId).filter(alt => !existing.isSimilarTo.includes(alt));
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        mergedCloudServiceMapAlts++;
+      }
+      // Add source if not present
+      const hasSource = existing.sources.some(s => s.sourceName === 'cloud-service-map');
+      if (!hasSource) {
+        existing.sources.push({
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudAlt.source.sourceUrl,
+          fetchedAt: cloudAlt.source.fetchedAt,
+        });
+      }
+    } else {
+      alternativeMap.set(mappedId, {
+        identifier: mappedId,
+        isSimilarTo: cloudAlt.isSimilarTo.map(mapProductId),
+        sources: [{
+          sourceName: 'cloud-service-map',
+          sourceUrl: cloudAlt.source.sourceUrl,
+          fetchedAt: cloudAlt.source.fetchedAt,
+        }],
+        dateModified: TODAY,
+      });
+      addedCloudServiceMapAlts++;
+    }
+  }
+  console.log(`  - Added from cloud-service-map: ${addedCloudServiceMapAlts}`);
+  console.log(`  - Merged from cloud-service-map: ${mergedCloudServiceMapAlts}`);
+
   // === BUILD CATEGORY MAP ===
   console.log('\nBuilding category catalog...');
 
@@ -1204,7 +1768,16 @@ function buildCatalog() {
   // === SORT AND WRITE OUTPUT ===
   console.log('\nWriting output files...');
 
-  const finalProducts = Array.from(productMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
+  // Clean up products: filter out invalid links
+  const finalProducts = Array.from(productMap.values())
+    .map(p => {
+      if (p.links) {
+        p.links = p.links.filter(l => l.url && l.url.startsWith('http'));
+        if (p.links.length === 0) delete p.links;
+      }
+      return p;
+    })
+    .sort((a, b) => a.identifier.localeCompare(b.identifier));
   const finalVendors = Array.from(vendorMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
   const finalAlternatives = Array.from(alternativeMap.values()).sort((a, b) => a.identifier.localeCompare(b.identifier));
   const finalCategories = Array.from(categoryMap.values()).sort((a, b) => a.termCode.localeCompare(b.termCode));
@@ -1307,6 +1880,22 @@ function buildCatalog() {
 
     if (product.applicationCategory?.technical && product.applicationCategory.technical.length > 0) {
       enriched.applicationCategory = product.applicationCategory.technical;
+    }
+
+    if (product.maturity) {
+      enriched.maturity = product.maturity;
+    }
+
+    if (product.targetAudience && product.targetAudience.length > 0) {
+      enriched.targetAudience = product.targetAudience;
+    }
+
+    if (product.tags && product.tags.length > 0) {
+      enriched.tags = product.tags;
+    }
+
+    if (product.links && product.links.length > 0) {
+      enriched.links = product.links;
     }
 
     if (vendor) {

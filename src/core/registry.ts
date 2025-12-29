@@ -28,6 +28,12 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
+    name: 'cloud-service-map',
+    folder: 'cloud-service-map',
+    description: 'AWS/Azure/GCP service equivalents (public docs)',
+    status: 'implemented'
+  },
+  {
     name: 'alternativeto',
     folder: 'alternativeto',
     description: 'Crowdsourced software alternatives',
