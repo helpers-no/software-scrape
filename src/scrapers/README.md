@@ -211,20 +211,50 @@ The full workflow from scraping to validated catalog:
 # Step 1: Run scraper (outputs to scraped/normalized/)
 npm run scrape euro-stack
 
-# Step 2: Build catalog (merges to catalog/)
+# Step 2: Build catalog (merges to catalog/ and generates output/)
 npm run catalog:build
 
 # Step 3: Validate against schemas
 npm run catalog:validate
+
+# Step 4: Check for duplicates (add to canonical registry if found)
+npm run catalog:check-duplicates
 ```
+
+### Data Flow Overview
+
+```
+Scrapers → scraped/normalized/*.json → build-catalog.ts → catalog/*.json → output/*.json
+                                              ↑
+                                    canonical-products.json
+                                    (resolves ID aliases)
+```
+
+For the complete data flow architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
+
+### Available Scripts
+
+| Command | Purpose |
+|---------|---------|
+| `npm run scrape` | Run all scrapers |
+| `npm run catalog:build` | Merge scraped data into catalog + generate output |
+| `npm run catalog:output` | Regenerate output only (faster, no re-merge) |
+| `npm run catalog:validate` | Validate catalog against schemas |
+| `npm run catalog:check-duplicates` | Find potential duplicates (prints to console) |
+| `npm run catalog:suggest-canonical` | Suggest new canonical entries (use `-- --apply` to add) |
+| `npm run catalog:export-canonical` | Bootstrap canonical-products.json (first-time only) |
 
 ## Guidelines
 
 - Each scraper folder should export a `run()` function that returns `Software[]` (see `src/core/schema.ts`)
 - Keep raw downloads in `scraped/raw/<source>/` and write normalized output to `scraped/normalized/<source>.json`
-- Create mapping files for ID normalization:
-  - `<source>-product-map.json` - Maps source product IDs to canonical IDs
-  - `<source>-category-map.json` - Maps source categories to taxonomy IDs
+- Create a category mapping file: `<source>-category-map.json` - Maps source categories to taxonomy IDs
+- **Product ID normalization is handled globally** via `catalog/canonical-products.json`:
+  - Scrapers output raw IDs (e.g., `ms-teams`, `amazon-s3`)
+  - `build-catalog.ts` resolves aliases to canonical IDs (e.g., `microsoft-teams`, `aws-s3`)
+  - After running your scraper, check for duplicates: `npm run catalog:check-duplicates`
+  - Add any new aliases to `catalog/canonical-products.json`
+  - **To rename a product:** Just add it to canonical-products.json and rebuild (see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md#renaming-a-product))
 - Add a `README.md` in each scraper folder documenting selectors, pagination, and any auth requirements
 - Use `euro-stack/euro-stack-plan.md` as a template for new scrapers
 - **Always verify Terms of Service** before implementing a scraper for sources marked "Verify"

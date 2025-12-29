@@ -113,6 +113,39 @@
                         "type": "boolean",
                         "description": "Whether the product can be self-hosted by the customer"
                     },
+                    "maturity": {
+                        "type": "object",
+                        "description": "Software maturity assessment",
+                        "properties": {
+                            "level": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 3,
+                                "description": "Maturity level: 1=experimental, 2=incubating, 3=stable"
+                            },
+                            "source": {
+                                "type": "object",
+                                "description": "Source of the maturity assessment",
+                                "properties": {
+                                    "name": {
+                                        "type": "string",
+                                        "description": "Source name (e.g., 'cncf', 'vendor', 'manual')"
+                                    },
+                                    "level": {
+                                        "type": "string",
+                                        "description": "Original maturity terminology from source (e.g., 'graduated', 'GA')"
+                                    },
+                                    "date": {
+                                        "type": "string",
+                                        "format": "date",
+                                        "description": "Date when this maturity level was reached"
+                                    }
+                                },
+                                "required": ["name"]
+                            }
+                        },
+                        "required": ["level"]
+                    },
                     "tags": {
                         "type": "array",
                         "items": {
@@ -120,20 +153,34 @@
                         },
                         "description": "Cross-cutting tags for filtering (e.g., 'open-source', 'self-hosted', 'gdpr-compliant', 'docker')"
                     },
+                    "targetAudience": {
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "platform-engineer",
+                                "developer",
+                                "sre",
+                                "devops",
+                                "devsecops",
+                                "architect",
+                                "security-engineer",
+                                "network-engineer",
+                                "data-engineer",
+                                "ml-engineer",
+                                "cluster-admin",
+                                "database-admin",
+                                "system-admin",
+                                "it-operations",
+                                "compliance-officer"
+                            ]
+                        },
+                        "description": "Target job roles/personas who typically use this software (normalized from CNCF and other sources)"
+                    },
                     "dataPortability": {
                         "type": "string",
                         "enum": ["none", "partial", "full"],
                         "description": "Level of data portability supported"
-                    },
-                    "sourceCategories": {
-                        "type": "object",
-                        "additionalProperties": {
-                            "type": "array",
-                            "items": {
-                                "type": "string"
-                            }
-                        },
-                        "description": "Original category assignments from each source (e.g., euro_stack, switching_software)"
                     },
                     "sources": {
                         "type": "array",
@@ -162,6 +209,30 @@
                         "type": "string",
                         "format": "date",
                         "description": "Date when this product record was last updated (YYYY-MM-DD)"
+                    },
+                    "links": {
+                        "type": "array",
+                        "description": "Related links for this product (documentation, blog, chat, video, etc.)",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "type": {
+                                    "type": "string",
+                                    "description": "Type of link",
+                                    "enum": ["blog", "chat", "documentation", "video", "statistics", "repository", "social", "other"]
+                                },
+                                "url": {
+                                    "type": "string",
+                                    "format": "uri",
+                                    "description": "URL of the link"
+                                },
+                                "label": {
+                                    "type": "string",
+                                    "description": "Optional display label for the link"
+                                }
+                            },
+                            "required": ["type", "url"]
+                        }
                     }
                 },
                 "required": [

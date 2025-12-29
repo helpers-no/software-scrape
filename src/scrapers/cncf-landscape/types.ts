@@ -106,6 +106,33 @@ export interface NormalizedCNCFProduct {
   platforms: string[];
   sources: ProductSource[];
   updatedAt: string;
+  // Extra fields from CNCF landscape
+  maturity?: {
+    accepted?: string;
+    incubating?: string;
+    graduated?: string;
+    archived?: string;
+  };
+  summary?: {
+    useCase?: string;
+    businessUseCase?: string;
+    personas?: string[];
+    tags?: string[];
+    integrations?: string[];
+    releaseRate?: string;
+    introUrl?: string;
+  };
+  audits?: Array<{
+    date: string;
+    type: string;
+    url: string;
+    vendor: string;
+  }>;
+  links?: {
+    blog?: string;
+    slack?: string;
+    devStats?: string;
+  };
 }
 
 export interface ProductSource {

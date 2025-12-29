@@ -16,10 +16,10 @@ catalog/
 │   ├── software-taxonomy.schema.json    # Category taxonomies (DefinedTermSet)
 │   └── framework.schema.json            # Assessment frameworks (EU-CSF, NDSI)
 │
-├── software-products.json               # Product catalog (1,277 products)
-├── software-vendors.json                # Vendor registry (879 vendors)
+├── software-products.json               # Product catalog (3,245 products)
+├── software-vendors.json                # Vendor registry (1,940 vendors)
 ├── software-assessments.json            # Risk/sovereignty assessments
-├── software-alternatives.json           # Alternative relationships (178 mappings)
+├── software-alternatives.json           # Alternative relationships (789 mappings)
 ├── software-taxonomy-business.json      # Business use categories
 ├── software-taxonomy-technical.json     # Technical categories
 ├── software-taxonomy-platforms.json     # Platform/OS categories
@@ -103,10 +103,14 @@ Uses Schema.org `SoftwareApplication` type.
 | `isOpenSource` | Yes | - | Boolean |
 | `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
 | `url` | No | url | Official product website |
-| `repository` | Required if isOpenSource=true | codeRepository | Repository info (url, stars, etc.) |
+| `repository` | No | codeRepository | Repository info (url, stars, etc.) |
 | `applicationCategory` | No | applicationCategory | Category assignments by taxonomy |
-| `self_hostable` | No | - | Can be self-hosted |
-| `data_portability` | No | - | none/partial/full |
+| `maturity` | No | - | Maturity level (1=experimental, 2=incubating, 3=stable) |
+| `targetAudience` | No | - | Target job roles (developer, platform-engineer, etc.) |
+| `tags` | No | - | Cross-cutting tags for filtering |
+| `links` | No | - | Related links (blog, chat, documentation, video, statistics) |
+| `selfHostable` | No | - | Can be self-hosted |
+| `dataPortability` | No | - | none/partial/full |
 
 ### Vendors (`software-vendors.schema.json`)
 

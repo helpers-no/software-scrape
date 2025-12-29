@@ -12,7 +12,7 @@ This specification defines a software catalog system for tracking software produ
 
 Design goals:
 
-1. **Aggregate data from multiple sources** (euro-stack, switching.software, CNCF Landscape)
+1. **Aggregate data from multiple sources** (euro-stack, switching.software, CNCF Landscape, Cloud Service Map)
 2. **Support digital sovereignty assessments** (NDSI framework)
 3. **Map non-European software to European alternatives**
 4. **Enable multi-dimensional categorization** (technical, business, developer, platform taxonomies)
@@ -219,7 +219,10 @@ Uses Schema.org `SoftwareApplication` type.
 | `url` | No | url | Official website |
 | `repository` | No | codeRepository | Repository info |
 | `applicationCategory` | No | applicationCategory | Taxonomy assignments (technical, business, developer) |
-| `tags` | No | - | Cross-cutting tags for filtering (see software-tags.json) |
+| `maturity` | No | - | Maturity level (1=experimental, 2=incubating, 3=stable) with source info |
+| `targetAudience` | No | - | Target job roles (developer, platform-engineer, sre, etc.) |
+| `tags` | No | - | Cross-cutting tags for filtering |
+| `links` | No | - | Related links (blog, chat, documentation, video, statistics) |
 | `selfHostable` | No | - | Can be self-hosted |
 | `dataPortability` | No | - | none/partial/full |
 | `sources` | No | - | Array of catalog sources where product was found |
@@ -596,15 +599,75 @@ The `sourceCount` field indicates how many different catalogs list this product.
 
 ---
 
-## 10. ID Conventions
+## 10. Scraper Field Coverage
 
-### 10.1 ID Format
+Different data sources provide different fields. This table shows which optional fields each scraper populates:
+
+| Field | CNCF | cloud-service-map | euro-stack | switching.software |
+|-------|:----:|:-----------------:|:----------:|:------------------:|
+| `maturity` | ✓ | ✓ | - | - |
+| `targetAudience` | ✓ | - | - | - |
+| `tags` | ✓ | - | - | - |
+| `links` | ✓ | - | - | - |
+| `selfHostable` | - | - | - | ✓ |
+| `repository` | ✓ | - | ✓* | ✓* |
+
+*euro-stack uses placeholder URLs for open source products; switching.software only sets repository if homepage is on github/gitlab/codeberg.
+
+### Maturity Mapping
+
+The `maturity` field uses a 3-level scale for filtering:
+
+| Level | Label | Description |
+|-------|-------|-------------|
+| 1 | Experimental | Early stage, unstable API |
+| 2 | Incubating | Growing adoption, stabilizing |
+| 3 | Stable | Production-ready |
+
+**Source-specific mappings:**
+
+| Source | Level 1 | Level 2 | Level 3 |
+|--------|---------|---------|---------|
+| CNCF | Sandbox | Incubating | Graduated |
+| cloud-service-map | - | - | GA (all products) |
+
+Cloud services from major providers (AWS, Azure, GCP) are set to level 3 (stable) since they are production-ready GA services.
+
+### Target Audience
+
+The `targetAudience` field uses normalized job roles. CNCF personas are mapped to these values:
+
+- `platform-engineer`, `developer`, `sre`, `devops`, `devsecops`
+- `architect`, `security-engineer`, `network-engineer`
+- `data-engineer`, `ml-engineer`, `cluster-admin`
+- `database-admin`, `system-admin`, `it-operations`, `compliance-officer`
+
+### Links
+
+The `links` array contains typed links:
+
+| Type | Description |
+|------|-------------|
+| `blog` | Project blog |
+| `chat` | Community chat (Slack, Discord) |
+| `documentation` | Official docs |
+| `video` | Intro/demo video |
+| `statistics` | DevStats or similar |
+| `repository` | Source code repository |
+| `social` | Social media |
+| `other` | Other links |
+
+---
+
+## 11. ID Conventions
+
+### 11.1 ID Format
 
 - **Format:** kebab-case (lowercase, hyphens)
 - **Pattern:** `[a-z0-9]+(-[a-z0-9]+)*`
 - **Examples:** `ms-teams`, `nextcloud`, `aws-s3`
 
-### 10.2 ID Mapping
+### 11.2 ID Mapping
 
 Different sources may use different IDs. Mappings are defined in:
 - `src/scrapers/euro-stack/euro-stack-product-map.json`
@@ -619,7 +682,7 @@ Different sources may use different IDs. Mappings are defined in:
 
 ---
 
-## 11. Validation
+## 12. Validation
 
 Validate all data files against schemas:
 
@@ -645,23 +708,24 @@ Results: 10 passed, 0 failed
 
 ---
 
-## 12. Current Statistics
+## 13. Current Statistics
 
 | Metric | Count |
 |--------|-------|
-| Total products | 1,448 |
-| Total vendors | 985 |
-| Alternative mappings | 178+ |
+| Total products | 3,245 |
+| Total vendors | 1,940 |
+| Alternative mappings | 789 |
 | Technical categories | 59 |
 | Business categories | 9 |
-| Developer categories | 51 |
+| Developer categories | 52 |
 | Platform categories | 10 |
 | User personas | 9 |
 | Cross-cutting tags | 34 |
+| Products with maturity | 790 |
 
 ---
 
-## 13. Field Migration Reference
+## 14. Field Migration Reference
 
 Schema.org alignment changed these field names:
 

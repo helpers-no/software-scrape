@@ -171,15 +171,10 @@ function printDuplicateGroup(group: DuplicateGroup, index: number): void {
     }
   }
 
-  // Suggest which mapping file to update
+  // Suggest adding to canonical registry
   const sources = [...new Set(group.products.map(getSourceName))];
   if (sources.length > 1) {
-    console.log(`\n   → Update mapping in one of:`);
-    for (const source of sources) {
-      if (source !== 'unknown') {
-        console.log(`      src/scrapers/${source}/${source}-product-map.json`);
-      }
-    }
+    console.log(`\n   → Add to catalog/canonical-products.json`);
   }
 }
 
@@ -232,7 +227,8 @@ function main(): void {
   console.log('\nTo fix duplicates:');
   console.log('1. Review each group above');
   console.log('2. Decide which ID should be canonical');
-  console.log('3. Add mapping to the appropriate *-product-map.json file');
+  console.log('3. Add to catalog/canonical-products.json:');
+  console.log('   { "canonical-id": { "name": "Name", "aliases": ["alias-id"] } }');
   console.log('4. Run: npm run catalog:build');
   console.log('5. Run: npm run catalog:check-duplicates (to verify)');
 }

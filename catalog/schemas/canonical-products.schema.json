@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "canonical-products.schema.json",
+  "title": "Canonical Product Registry",
+  "description": "Single source of truth for product IDs and their aliases",
+  "type": "object",
+  "required": ["$schema", "products"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "JSON Schema reference"
+    },
+    "$comment": {
+      "type": "string",
+      "description": "Optional comment explaining the file"
+    },
+    "products": {
+      "type": "object",
+      "description": "Map of canonical product IDs to their metadata",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "aliases"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Display name of the product",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "description": "Alternative IDs that should map to this canonical ID",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "note": {
+            "type": "string",
+            "description": "Optional note explaining why these aliases exist"
+          }
+        }
+      }
+    }
+  }
+}
