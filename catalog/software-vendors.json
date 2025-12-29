@@ -292,6 +292,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "amazon",
+      "name": "Amazon Web Services, Inc.",
+      "addressCountry": "US",
+      "url": "https://aws.amazon.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "amnuts",
       "name": "Amnuts",
       "addressCountry": "XX",
@@ -463,6 +471,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "atlassian",
+      "name": "Atlassian Corporation",
+      "addressCountry": "US",
+      "url": "https://atlassian.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "autenti",
       "name": "Autenti",
       "addressCountry": "PL",
@@ -505,6 +521,14 @@
       "url": "https://www.awork.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "bankid",
+      "name": "BankID BankAxept AS",
+      "addressCountry": "NO",
+      "url": "https://bankid.no",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -949,6 +973,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "citrix",
+      "name": "Cloud Software Group (Citrix)",
+      "addressCountry": "US",
+      "url": "https://citrix.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "civicrm",
       "name": "Civicrm",
       "addressCountry": "XX",
@@ -1198,6 +1230,14 @@
       "url": "https://www.codesys.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "collabora",
+      "name": "Collabora Productivity Ltd",
+      "addressCountry": "GB",
+      "url": "https://collaboraoffice.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -1516,6 +1556,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "dhis2",
+      "name": "HISP Centre (University of Oslo)",
+      "addressCountry": "NO",
+      "url": "https://dhis2.org",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "digirisk",
       "name": "Digirisk",
       "addressCountry": "XX",
@@ -1702,6 +1750,14 @@
       "url": "https://www.drools.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "dropbox",
+      "name": "Dropbox, Inc.",
+      "addressCountry": "US",
+      "url": "https://dropbox.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -2413,6 +2469,14 @@
       "url": "https://www.gatsbyjs.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gecko",
+      "name": "Gecko Informasjonssystemer AS",
+      "addressCountry": "NO",
+      "url": "https://gecko.no",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -3244,6 +3308,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "jotta",
+      "name": "Jotta AS",
+      "addressCountry": "NO",
+      "url": "https://jottacloud.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "js",
       "name": "Js",
       "addressCountry": "XX",
@@ -3973,6 +4045,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "microsoft",
+      "name": "Microsoft Corporation",
+      "addressCountry": "US",
+      "url": "https://microsoft.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "migadu",
       "name": "Migadu",
       "addressCountry": "CH",
@@ -4447,6 +4527,14 @@
       "url": "https://ohdear.app",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "okta",
+      "name": "Okta, Inc.",
+      "addressCountry": "US",
+      "url": "https://okta.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -4936,6 +5024,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "pexip",
+      "name": "Pexip Holding ASA",
+      "addressCountry": "NO",
+      "url": "https://pexip.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "pfsense",
       "name": "Pfsense",
       "addressCountry": "XX",
@@ -5230,6 +5326,14 @@
       "url": "https://www.powerdns.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "poweroffice",
+      "name": "PowerOffice AS",
+      "addressCountry": "NO",
+      "url": "https://poweroffice.no",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -5764,6 +5868,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "salesforce",
+      "name": "Salesforce, Inc.",
+      "addressCountry": "US",
+      "url": "https://salesforce.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "saltproject",
       "name": "Saltproject",
       "addressCountry": "XX",
@@ -5788,6 +5900,14 @@
       "url": "https://www.sambaedu.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "sap",
+      "name": "SAP SE",
+      "addressCountry": "DE",
+      "url": "https://sap.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -5917,6 +6037,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "servicenow",
+      "name": "ServiceNow, Inc.",
+      "addressCountry": "US",
+      "url": "https://servicenow.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "seven",
       "name": "Seven",
       "addressCountry": "DE",
@@ -6016,12 +6144,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "signicat",
+      "name": "Signicat AS",
+      "addressCountry": "NO",
+      "url": "https://signicat.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "signoz",
       "name": "Signoz",
       "addressCountry": "XX",
       "url": "https://signoz.io",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "sikri",
+      "name": "SIKRI AS",
+      "addressCountry": "NO",
+      "url": "https://sikri.no",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -6049,6 +6193,14 @@
       "url": "https://www.simplicite.fr",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "simployer",
+      "name": "Simployer AS",
+      "addressCountry": "NO",
+      "url": "https://simployer.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -6454,6 +6606,14 @@
       "url": "https://supabase.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "superoffice",
+      "name": "SuperOffice AS",
+      "addressCountry": "NO",
+      "url": "https://superoffice.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -6970,6 +7130,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "tripletex",
+      "name": "Tripletex AS",
+      "addressCountry": "NO",
+      "url": "https://tripletex.no",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "trpc",
       "name": "Trpc",
       "addressCountry": "XX",
@@ -7066,6 +7234,14 @@
       "url": "https://uniqkey.eu",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "unit4",
+      "name": "Unit4 N.V.",
+      "addressCountry": "NL",
+      "url": "https://unit4.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -7249,6 +7425,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "vipps",
+      "name": "Vipps MobilePay AS",
+      "addressCountry": "NO",
+      "url": "https://vipps.no",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "virtua",
       "name": "Virtua",
       "addressCountry": "FR",
@@ -7282,6 +7466,14 @@
       "url": "https://www.visitor-analytics.io",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "visma",
+      "name": "Visma AS",
+      "addressCountry": "NO",
+      "url": "https://visma.com",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",
@@ -7492,6 +7684,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "workday",
+      "name": "Workday, Inc.",
+      "addressCountry": "US",
+      "url": "https://workday.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "worteks",
       "name": "Worteks",
       "addressCountry": "FR",
@@ -7600,6 +7800,14 @@
     },
     {
       "@type": "Organization",
+      "identifier": "zalaris",
+      "name": "Zalaris ASA",
+      "addressCountry": "NO",
+      "url": "https://zalaris.com",
+      "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
       "identifier": "zammad",
       "name": "Zammad",
       "addressCountry": "XX",
@@ -7651,6 +7859,14 @@
       "url": "http://www.zoneminder.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "zoom",
+      "name": "Zoom Video Communications, Inc.",
+      "addressCountry": "US",
+      "url": "https://zoom.us",
+      "dateModified": "2025-12-22"
     },
     {
       "@type": "Organization",

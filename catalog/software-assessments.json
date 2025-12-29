@@ -1,13 +1,21 @@
 {
-  "assessments": [
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
     {
-      "product_id": "aws",
+      "@type": "Review",
+      "itemReviewed": "aws",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.52,
-      "risk_level": 3,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.52,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 3,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -50,12 +58,12 @@
           "rationale": "No Norway datacenter, Stockholm is closest"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "No Norwegian datacenter (Stockholm closest)",
         "Market dominance creates dependency risk"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Stockholm region",
           "description": "Configure resources in eu-north-1 (Stockholm)",
@@ -69,19 +77,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://aws.amazon.com/compliance/",
         "https://www.lightreading.com/cloud/telenor-has-a-go-at-public-cloud-but-needs-aws-to-help"
       ]
     },
     {
-      "product_id": "azure",
+      "@type": "Review",
+      "itemReviewed": "azure",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.08,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.08,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -124,12 +138,12 @@
           "rationale": "Norway datacenters since 2019, local support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Strategic dependency on US provider",
         "Complex compliance landscape"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Norway regions exclusively",
           "description": "Configure all resources to use Norway East/West regions",
@@ -149,19 +163,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://azure.microsoft.com/en-us/explore/trusted-cloud/",
         "https://azure.microsoft.com/en-us/blog/microsoft-cloud-in-norway-opens-with-availability-of-microsoft-azure/"
       ]
     },
     {
-      "product_id": "bankid",
+      "@type": "Review",
+      "itemReviewed": "bankid",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.28,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.28,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -204,23 +224,29 @@
           "rationale": "Headquarters in Oslo, Norwegian operations"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Critical infrastructure - single point of failure for digital Norway",
         "Dependency on mobile apps (BankID app) and hardware tokens"
       ],
-      "sources": [
+      "citation": [
         "https://www.bankid.no/",
         "https://www.bankid.no/en/about-us/"
       ]
     },
     {
-      "product_id": "citrix-workspace",
+      "@type": "Review",
+      "itemReviewed": "citrix-workspace",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.18,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.18,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -263,12 +289,12 @@
           "rationale": "Partners available in Norway"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "US company subject to CLOUD Act for cloud services",
         "Complex licensing model",
         "Recent ownership changes (Vista Equity Partners)"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use on-premise deployment",
           "description": "Deploy Citrix on your own infrastructure to avoid cloud jurisdiction issues",
@@ -282,19 +308,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.citrix.com/",
         "https://www.citrix.com/about/legal/security-compliance/"
       ]
     },
     {
-      "product_id": "collabora-online",
+      "@type": "Review",
+      "itemReviewed": "collabora-online",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.75,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.75,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 1,
@@ -337,22 +369,28 @@
           "rationale": "Community support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Less polished than Microsoft 365 or Google Workspace",
         "Smaller ecosystem and fewer integrations"
       ],
-      "sources": [
+      "citation": [
         "https://www.collaboraoffice.com/"
       ]
     },
     {
-      "product_id": "confluence",
+      "@type": "Review",
+      "itemReviewed": "confluence",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.12,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.12,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 2,
@@ -395,12 +433,12 @@
           "rationale": "Partners available"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to CLOUD Act",
         "Forced migration from Server to Cloud/Data Center",
         "Data Center requires significant infrastructure"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Data Center edition",
           "description": "Host Confluence on your own infrastructure",
@@ -415,18 +453,24 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.atlassian.com/trust"
       ]
     },
     {
-      "product_id": "dhis2",
+      "@type": "Review",
+      "itemReviewed": "dhis2",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.38,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.38,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -469,23 +513,29 @@
           "rationale": "HISP Centre at University of Oslo"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Requires technical expertise for deployment",
         "Primarily designed for health sector use cases"
       ],
-      "sources": [
+      "citation": [
         "https://dhis2.org/",
         "https://dhis2.org/about/"
       ]
     },
     {
-      "product_id": "dropbox",
+      "@type": "Review",
+      "itemReviewed": "dropbox",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.32,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.32,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -528,11 +578,11 @@
           "rationale": "No Norwegian presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "No Norwegian datacenter"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable data residency",
           "description": "Configure EU data storage",
@@ -540,18 +590,24 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.dropbox.com/security"
       ]
     },
     {
-      "product_id": "element",
+      "@type": "Review",
+      "itemReviewed": "element",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 0.89,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.89,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 1,
@@ -594,24 +650,30 @@
           "rationale": "No Norwegian presence, community support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Requires technical expertise for self-hosting",
         "Less polished UX than Teams/Slack",
         "Fewer integrations"
       ],
-      "sources": [
+      "citation": [
         "https://element.io/security",
         "https://matrix.org"
       ]
     },
     {
-      "product_id": "elements",
+      "@type": "Review",
+      "itemReviewed": "elements",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.48,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.48,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -654,23 +716,29 @@
           "rationale": "Headquarters in Norway, dedicated support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Niche market (primarily Norwegian public sector)",
         "Modernization journey ongoing"
       ],
-      "sources": [
+      "citation": [
         "https://www.sikri.no/",
         "https://www.sikri.no/produkter/elements"
       ]
     },
     {
-      "product_id": "entra-id",
+      "@type": "Review",
+      "itemReviewed": "entra-id",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.45,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.45,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -713,13 +781,13 @@
           "rationale": "Norway datacenter, strong partner network"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act - identity data particularly sensitive",
         "Cloud-only with no self-hosting option",
         "Central dependency for Microsoft 365 users",
         "Single point of failure for authentication"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable EU Data Boundary",
           "description": "Configure for EU data storage using Norway datacenter",
@@ -740,19 +808,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id",
         "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new"
       ]
     },
     {
-      "product_id": "ephorte",
+      "@type": "Review",
+      "itemReviewed": "ephorte",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.52,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.52,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -795,23 +869,29 @@
           "rationale": "Norwegian headquarters and support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Legacy codebase being modernized",
         "Primarily Norwegian market"
       ],
-      "sources": [
+      "citation": [
         "https://www.gecko.no/",
         "https://www.gecko.no/ephorte"
       ]
     },
     {
-      "product_id": "github",
+      "@type": "Review",
+      "itemReviewed": "github",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 2.41,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.41,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -854,12 +934,12 @@
           "rationale": "No dedicated Norwegian support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Owned by Microsoft (CLOUD Act)",
         "Source code potentially accessible to US authorities",
         "Actions runners in US by default"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use GitHub Enterprise Cloud with EU data residency",
           "description": "Store code in Azure Netherlands/Sweden regions. GA since Oct 2024. Requires dedicated account representative.",
@@ -875,20 +955,26 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://github.com/security",
         "https://github.com/enterprise/data-residency",
         "https://github.blog/changelog/2024-10-29-github-enterprise-cloud-data-residency-in-the-eu-is-generally-available/"
       ]
     },
     {
-      "product_id": "gitlab",
+      "@type": "Review",
+      "itemReviewed": "gitlab",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 1.78,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 1.78,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 2,
@@ -931,11 +1017,11 @@
           "rationale": "No dedicated Norwegian support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "SaaS version under CLOUD Act",
         "Premium features require paid license"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use GitLab Self-Managed",
           "description": "Host GitLab on your own servers in Norway/EU",
@@ -943,19 +1029,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://about.gitlab.com/security/",
         "https://docs.gitlab.com/ee/subscriptions/gitlab_dedicated/"
       ]
     },
     {
-      "product_id": "google-drive",
+      "@type": "Review",
+      "itemReviewed": "google-drive",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.28,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.28,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -998,22 +1090,28 @@
           "rationale": "No Norwegian datacenter"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "No Norwegian datacenter"
       ],
-      "sources": [
+      "citation": [
         "https://workspace.google.com/security/"
       ]
     },
     {
-      "product_id": "google-workspace",
+      "@type": "Review",
+      "itemReviewed": "google-workspace",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.32,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.32,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1056,12 +1154,12 @@
           "rationale": "No Norway datacenter, EU regions available"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act and FISA",
         "Data may be used for AI/advertising purposes",
         "No Norwegian datacenter"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Select EU data region",
           "description": "Configure data storage to EU regions",
@@ -1076,18 +1174,24 @@
           "requires_license": "Enterprise Plus"
         }
       ],
-      "sources": [
+      "citation": [
         "https://workspace.google.com/security/"
       ]
     },
     {
-      "product_id": "jira",
+      "@type": "Review",
+      "itemReviewed": "jira",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 2.16,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.16,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 2,
@@ -1130,12 +1234,12 @@
           "rationale": "Partners available, no direct Norwegian presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "CLOUD Act exposure",
         "Forced migration from Server to Cloud",
         "Data Center requires own operations"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Jira Data Center",
           "description": "Host Jira on your own servers or in Norwegian cloud",
@@ -1150,19 +1254,25 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.atlassian.com/trust",
         "https://www.atlassian.com/trust/compliance"
       ]
     },
     {
-      "product_id": "jottacloud",
+      "@type": "Review",
+      "itemReviewed": "jottacloud",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.58,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.58,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -1205,22 +1315,28 @@
           "rationale": "Headquarters in Oslo"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Smaller company than global competitors",
         "Fewer enterprise features"
       ],
-      "sources": [
+      "citation": [
         "https://jottacloud.com/en/about/"
       ]
     },
     {
-      "product_id": "microsoft-365",
+      "@type": "Review",
+      "itemReviewed": "microsoft-365",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.18,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.18,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1263,12 +1379,12 @@
           "rationale": "Norway datacenter, strong partner network"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act despite EU Data Boundary",
         "Strong vendor lock-in to Microsoft ecosystem",
         "Dominant position creates strategic dependency"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable EU Data Boundary",
           "description": "Configure to store and process data within EU/EEA using Norway datacenter",
@@ -1291,19 +1407,25 @@
           "impact": "low"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.microsoft.com/en-us/trust-center",
         "https://azure.microsoft.com/en-us/blog/microsoft-cloud-in-norway-opens-with-availability-of-microsoft-azure/"
       ]
     },
     {
-      "product_id": "ms-teams",
+      "@type": "Review",
+      "itemReviewed": "ms-teams",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 2.24,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.24,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1346,12 +1468,12 @@
           "rationale": "Strong Norwegian partner network and local support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Strong vendor dependency",
         "Tight integration with Microsoft 365 ecosystem"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable EU Data Boundary",
           "description": "Ensure data is stored and processed within EU/EEA",
@@ -1368,19 +1490,25 @@
           "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.microsoft.com/en-us/trust-center",
         "https://learn.microsoft.com/en-us/compliance/"
       ]
     },
     {
-      "product_id": "nextcloud",
+      "@type": "Review",
+      "itemReviewed": "nextcloud",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.62,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.62,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 1,
@@ -1423,22 +1551,28 @@
           "rationale": "Community support, some Norwegian providers"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Requires technical expertise for self-hosting",
         "Support depends on hosting provider or enterprise subscription"
       ],
-      "sources": [
+      "citation": [
         "https://nextcloud.com/security/"
       ]
     },
     {
-      "product_id": "okta",
+      "@type": "Review",
+      "itemReviewed": "okta",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.65,
-      "risk_level": 3,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.65,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 3,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1481,13 +1615,13 @@
           "rationale": "Partners available, no Norwegian office"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act - identity data particularly sensitive",
         "2022 security breach by Lapsus$ group",
         "Single point of failure for authentication",
         "Cloud-only with no self-hosting option"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable EU data residency",
           "description": "Configure tenant for EU data storage",
@@ -1507,19 +1641,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.okta.com/security/",
         "https://www.okta.com/blog/2022/03/updated-okta-statement-on-lapsus/"
       ]
     },
     {
-      "product_id": "onedrive",
+      "@type": "Review",
+      "itemReviewed": "onedrive",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.15,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.15,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1562,11 +1702,11 @@
           "rationale": "Norway datacenter available"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Part of Microsoft ecosystem"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable Personal Vault",
           "description": "Use extra protection for sensitive files",
@@ -1574,18 +1714,24 @@
           "impact": "low"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.microsoft.com/en-us/trust-center"
       ]
     },
     {
-      "product_id": "pexip",
+      "@type": "Review",
+      "itemReviewed": "pexip",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 0.65,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.65,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -1628,22 +1774,28 @@
           "rationale": "Headquarters in Norway, local support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Smaller ecosystem than Teams/Zoom",
         "Requires more technical expertise for self-hosting"
       ],
-      "sources": [
+      "citation": [
         "https://pexip.com/trust-security"
       ]
     },
     {
-      "product_id": "poweroffice-go",
+      "@type": "Review",
+      "itemReviewed": "poweroffice-go",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.68,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.68,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -1686,23 +1838,29 @@
           "rationale": "Headquarters in Bodø, strong Norwegian presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Cloud-only (no on-premise option)",
         "Part of Visma group (potential consolidation risk)"
       ],
-      "sources": [
+      "citation": [
         "https://support.poweroffice.com/hc/no/articles/4419291538577-Teknisk-beskrivelse-av-programvaren-PowerOffice-Go",
         "https://www.regnskapnorge.no/faget/artikler/teknologi2/hvem-har-regnskapsbransjens-mest-fornoyde-kunder/"
       ]
     },
     {
-      "product_id": "salesforce",
+      "@type": "Review",
+      "itemReviewed": "salesforce",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 2.68,
-      "risk_level": 3,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.68,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 3,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1745,13 +1903,13 @@
           "rationale": "Partners available but limited Norwegian presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Extremely high vendor dependency",
         "Complex and expensive migration away",
         "Extensive data collection"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Hyperforce on EU region",
           "description": "Deploy on Hyperforce with EU data residency for better data control",
@@ -1766,19 +1924,25 @@
           "requires_license": "Shield Platform Encryption"
         }
       ],
-      "sources": [
+      "citation": [
         "https://trust.salesforce.com",
         "https://compliance.salesforce.com"
       ]
     },
     {
-      "product_id": "sap-successfactors",
+      "@type": "Review",
+      "itemReviewed": "sap-successfactors",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 1.68,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 1.68,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 2,
@@ -1821,12 +1985,12 @@
           "rationale": "Norwegian partners (Sariba, Zalaris)"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Complex implementation",
         "High total cost of ownership",
         "Cloud-only (no on-premise option for new customers)"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Use Norwegian implementation partner",
           "description": "Work with local partners like Sariba or Zalaris",
@@ -1834,19 +1998,25 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.sap.com/norway/products/hcm.html",
         "https://www.sap.com/about/trust-center.html"
       ]
     },
     {
-      "product_id": "servicenow",
+      "@type": "Review",
+      "itemReviewed": "servicenow",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.42,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.42,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1889,13 +2059,13 @@
           "rationale": "Partners like Sopra Steria in Norway"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Contains sensitive IT infrastructure and incident data",
         "High lock-in due to customization and integrations",
         "Cloud-only platform"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Select EU data center",
           "description": "Configure instance in EU region",
@@ -1915,19 +2085,25 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.servicenow.com/company/trust.html",
         "https://www.servicenow.com/security.html"
       ]
     },
     {
-      "product_id": "sharepoint",
+      "@type": "Review",
+      "itemReviewed": "sharepoint",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.21,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.21,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -1970,12 +2146,12 @@
           "rationale": "Norway datacenter, local partners"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Tightly coupled with Microsoft 365",
         "Migration complexity"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable Information Barriers",
           "description": "Control document access and sharing policies",
@@ -1989,18 +2165,24 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.microsoft.com/en-us/trust-center"
       ]
     },
     {
-      "product_id": "signicat",
+      "@type": "Review",
+      "itemReviewed": "signicat",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.72,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.72,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2043,23 +2225,29 @@
           "rationale": "Headquarters in Trondheim, strong Norwegian presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Dependency on bank eID infrastructure (BankID)",
         "Acquisition by Nordic Capital (PE) in 2019 may affect long-term strategy"
       ],
-      "sources": [
+      "citation": [
         "https://www.signicat.com/about",
         "https://www.signicat.com/trust-center"
       ]
     },
     {
-      "product_id": "simployer",
+      "@type": "Review",
+      "itemReviewed": "simployer",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.81,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.81,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2102,11 +2290,11 @@
           "rationale": "350 employees, offices in Norway, Sweden, Denmark"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Relies on US hyperscalers (Azure, AWS, GCP) with EU regions",
         "Cloud-only solution"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Verify data center location",
           "description": "Confirm your instance uses EU data centers (NL, IE, NO, or DE)",
@@ -2114,20 +2302,26 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.simployer.com/support/documentation/simployer-trust-center",
         "https://www.simployer.com/support/documentation/simployer-trust-center/security-and-it/it-security-policy/hosting-partners",
         "https://www.simployer.com/about"
       ]
     },
     {
-      "product_id": "slack",
+      "@type": "Review",
+      "itemReviewed": "slack",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 2.35,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.35,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -2170,12 +2364,12 @@
           "rationale": "No dedicated Norwegian support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Owned by Salesforce (CLOUD Act)",
         "All data in the cloud",
         "Enterprise features require expensive license"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable Enterprise Key Management (EKM)",
           "description": "Manage your own encryption keys via AWS KMS",
@@ -2190,19 +2384,25 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://slack.com/trust",
         "https://slack.com/security"
       ]
     },
     {
-      "product_id": "superoffice",
+      "@type": "Review",
+      "itemReviewed": "superoffice",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 0.81,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.81,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2245,22 +2445,28 @@
           "rationale": "Headquarters in Norway"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Smaller ecosystem than Salesforce",
         "Fewer integrations available"
       ],
-      "sources": [
+      "citation": [
         "https://www.superoffice.com/trust-center/"
       ]
     },
     {
-      "product_id": "tripletex",
+      "@type": "Review",
+      "itemReviewed": "tripletex",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 0.54,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.54,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2303,22 +2509,28 @@
           "rationale": "Full Norwegian presence and support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Cloud-only (no on-premise)",
         "Limited for large enterprise"
       ],
-      "sources": [
+      "citation": [
         "https://tripletex.no/sikkerhet"
       ]
     },
     {
-      "product_id": "unit4-erp",
+      "@type": "Review",
+      "itemReviewed": "unit4-erp",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.82,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.82,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 1,
@@ -2361,23 +2573,29 @@
           "rationale": "Strong Norwegian presence, local support in Oslo"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "PE ownership may affect long-term strategy",
         "Azure dependency for cloud version"
       ],
-      "sources": [
+      "citation": [
         "https://www.unit4.com/",
         "https://www.unit4.com/why-unit4/trust-security"
       ]
     },
     {
-      "product_id": "vipps",
+      "@type": "Review",
+      "itemReviewed": "vipps",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.32,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.32,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2420,23 +2638,29 @@
           "rationale": "Headquarters in Oslo, Norwegian support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Critical infrastructure - high availability requirements",
         "Merger with MobilePay creates Nordic consolidation"
       ],
-      "sources": [
+      "citation": [
         "https://vipps.no/om-oss/",
         "https://developer.vippsmobilepay.com/"
       ]
     },
     {
-      "product_id": "visma-business",
+      "@type": "Review",
+      "itemReviewed": "visma-business",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.72,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.72,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2479,23 +2703,29 @@
           "rationale": "Headquarters in Oslo, extensive Norwegian support"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Cloud dependency on US hyperscalers (AWS, Azure, GCP)",
         "Complex pricing for full feature set"
       ],
-      "sources": [
+      "citation": [
         "https://www.visma.com/trust-centre",
         "https://www.visma.com/trust-centre/certifications-and-audits"
       ]
     },
     {
-      "product_id": "whereby",
+      "@type": "Review",
+      "itemReviewed": "whereby",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-01",
-      "score": 0.76,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-01",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.76,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2538,22 +2768,28 @@
           "rationale": "Headquarters in Norway"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Less feature-rich than Teams/Zoom",
         "Cloud-only"
       ],
-      "sources": [
+      "citation": [
         "https://whereby.com/information/security"
       ]
     },
     {
-      "product_id": "workday",
+      "@type": "Review",
+      "itemReviewed": "workday",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.25,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.25,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -2596,12 +2832,12 @@
           "rationale": "Partners available, limited direct presence"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "High implementation cost",
         "Complex for smaller organizations"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Select EU data center",
           "description": "Configure data residency to EU",
@@ -2609,18 +2845,24 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://www.workday.com/en-us/company/about-workday/security-trust.html"
       ]
     },
     {
-      "product_id": "zalaris",
+      "@type": "Review",
+      "itemReviewed": "zalaris",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 0.86,
-      "risk_level": 1,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 0.86,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 1,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 0,
@@ -2663,11 +2905,11 @@
           "rationale": "Headquarters in Oslo, multiple Norwegian offices"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Outsourcing model means third-party handles sensitive payroll data",
         "International operations may involve data transfer"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Specify Norwegian processing",
           "description": "Ensure contract specifies data processing in Norwegian service centers",
@@ -2675,19 +2917,25 @@
           "impact": "high"
         }
       ],
-      "sources": [
+      "citation": [
         "https://zalaris.com/country/norway/",
         "https://en.wikipedia.org/wiki/Zalaris"
       ]
     },
     {
-      "product_id": "zoom",
+      "@type": "Review",
+      "itemReviewed": "zoom",
       "framework": "ndsi",
       "version": "1.0",
-      "date": "2025-12-19",
-      "score": 2.35,
-      "risk_level": 2,
-      "updated_at": "2025-12-26",
+      "datePublished": "2025-12-19",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 2.35,
+        "bestRating": 3,
+        "worstRating": 0
+      },
+      "riskLevel": 2,
+      "dateModified": "2025-12-26",
       "scores": {
         "strategic": {
           "score": 3,
@@ -2730,12 +2978,12 @@
           "rationale": "No Norwegian office"
         }
       },
-      "key_concerns": [
+      "negativeNotes": [
         "Subject to US CLOUD Act",
         "Past security incidents and scrutiny",
         "E2E encryption not available for all features"
       ],
-      "mitigations": [
+      "suggestedActions": [
         {
           "title": "Enable end-to-end encryption",
           "description": "Use E2EE for sensitive meetings",
@@ -2749,7 +2997,7 @@
           "impact": "medium"
         }
       ],
-      "sources": [
+      "citation": [
         "https://zoom.us/trust"
       ]
     }

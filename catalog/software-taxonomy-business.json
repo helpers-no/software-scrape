@@ -1,67 +1,78 @@
 {
-  "categories": [
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "hasDefinedTerm": [
     {
-      "id": "communication",
+      "@type": "DefinedTerm",
+      "termCode": "communication",
       "name": "Communication",
       "icon": "message-circle",
       "description": "Email, chat, video and other communication tools",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "collaboration",
+      "@type": "DefinedTerm",
+      "termCode": "collaboration",
       "name": "Collaboration & Documentation",
       "icon": "files",
       "description": "Wiki, file sharing and collaboration tools",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "project",
+      "@type": "DefinedTerm",
+      "termCode": "project",
       "name": "Project Management",
       "icon": "kanban",
       "description": "Task and project management tools",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "office",
+      "@type": "DefinedTerm",
+      "termCode": "office",
       "name": "Office Suite",
       "icon": "file-text",
       "description": "Word processing, spreadsheets, presentations",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "finance",
+      "@type": "DefinedTerm",
+      "termCode": "finance",
       "name": "Finance & Accounting",
       "icon": "calculator",
       "description": "Invoicing, accounting, payroll",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "hr",
+      "@type": "DefinedTerm",
+      "termCode": "hr",
       "name": "HR & People",
       "icon": "users",
       "description": "Employee data, absence, recruitment",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "sales",
+      "@type": "DefinedTerm",
+      "termCode": "sales",
       "name": "Sales & CRM",
       "icon": "handshake",
       "description": "CRM and sales tools",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "dev",
+      "@type": "DefinedTerm",
+      "termCode": "dev",
       "name": "Development & IT",
       "icon": "code",
       "description": "Code, deploy, monitoring",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     },
     {
-      "id": "storage",
+      "@type": "DefinedTerm",
+      "termCode": "storage",
       "name": "Storage & Security",
       "icon": "shield",
       "description": "Backup, access control, security",
-      "updated_at": "2025-12-22"
+      "dateModified": "2025-12-22"
     }
   ]
 }
