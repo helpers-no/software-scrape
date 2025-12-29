@@ -33,6 +33,31 @@
                         "type": "string",
                         "description": "Short product description"
                     },
+                    "descriptionSource": {
+                        "type": "object",
+                        "description": "Attribution for the description text (required for CC-licensed content)",
+                        "properties": {
+                            "sourceName": {
+                                "type": "string",
+                                "description": "Name of the source (e.g., 'switching.software', 'github')"
+                            },
+                            "sourceUrl": {
+                                "type": "string",
+                                "format": "uri",
+                                "description": "URL where the description was sourced from"
+                            },
+                            "license": {
+                                "type": "string",
+                                "description": "License of the source content (e.g., 'CC-BY-SA-4.0', 'CC0', 'MIT')"
+                            },
+                            "fetchedAt": {
+                                "type": "string",
+                                "format": "date-time",
+                                "description": "When the description was fetched"
+                            }
+                        },
+                        "required": ["sourceName"]
+                    },
                     "url": {
                         "type": "string",
                         "format": "uri",

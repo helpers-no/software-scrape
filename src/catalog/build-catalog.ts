@@ -83,6 +83,12 @@ interface CatalogProduct {
   identifier: string;              // was: id
   name: string;
   description: string;
+  descriptionSource?: {            // Attribution for description text
+    sourceName: string;
+    sourceUrl?: string;
+    license?: string;
+    fetchedAt?: string;
+  };
   url?: string;
   manufacturer: string;            // was: vendor_id
   applicationCategory?: {          // was: taxonomies
@@ -143,6 +149,12 @@ interface EnrichedProduct {
   identifier: string;
   name: string;
   description: string;
+  descriptionSource?: {            // Attribution for description text
+    sourceName: string;
+    sourceUrl?: string;
+    license?: string;
+    fetchedAt?: string;
+  };
   url?: string;
   applicationCategory?: string[];
   isOpenSource: boolean;
@@ -163,6 +175,7 @@ interface EnrichedProduct {
     url: string;
     stars?: number;
   };
+  sourceCount: number;           // Number of catalogs this product appears in (popularity signal)
   sources?: Array<{
     sourceName: string;
     sourceUrl?: string;
@@ -398,11 +411,20 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
   const vendorId = extractVendorId(euroProduct.homepage);
   const openSource = isOpenSource(euroProduct.tags);
 
+  // Get source info for description attribution
+  const sourceInfo = euroProduct.sources[0];
+
   const product: CatalogProduct = {
     '@type': 'SoftwareApplication',
     identifier: euroProduct.id,
     name: euroProduct.name,
     description: euroProduct.description,
+    descriptionSource: {
+      sourceName: 'euro-stack',
+      sourceUrl: sourceInfo?.sourceUrl,
+      license: 'verify', // euro-stack license needs verification
+      fetchedAt: sourceInfo?.fetchedAt,
+    },
     url: euroProduct.homepage,
     manufacturer: vendorId,
     isOpenSource: openSource,
@@ -492,6 +514,10 @@ function createNonEuProduct(euroAlt: EuroStackAlternative): CatalogProduct {
     identifier: mappedId,
     name: euroAlt.name,
     description: `Non-EU product. See alternatives for European options.`,
+    descriptionSource: {
+      sourceName: 'generated',
+      license: 'none', // Auto-generated description, no copyright
+    },
     manufacturer: mappedId, // Use product ID as manufacturer ID for now
     isOpenSource: false,
     dateModified: TODAY,
@@ -578,8 +604,37 @@ function buildCatalog() {
 
   const productMap = new Map<string, CatalogProduct>();
 
+  // Build lookup for euro-stack products by ID
+  const euroProductLookup = new Map<string, EuroStackProduct>();
+  for (const euroProduct of euroProducts) {
+    euroProductLookup.set(euroProduct.id, euroProduct);
+  }
+
   // First, add all existing products (these take precedence)
+  // But backfill descriptionSource if missing
+  let backfilledDescriptionSource = 0;
   for (const product of existingProducts) {
+    // Backfill descriptionSource for products that don't have it
+    if (!product.descriptionSource) {
+      // Check if this product came from euro-stack
+      const euroSource = product.sources?.find(s => s.sourceName === 'euro-stack');
+      if (euroSource) {
+        product.descriptionSource = {
+          sourceName: 'euro-stack',
+          sourceUrl: euroSource.sourceUrl,
+          license: 'verify', // euro-stack license needs verification
+          fetchedAt: euroSource.fetchedAt,
+        };
+        backfilledDescriptionSource++;
+      } else if (product.sources?.find(s => s.sourceName === 'euro-stack-alternatives')) {
+        // Non-EU stub products have generated descriptions
+        product.descriptionSource = {
+          sourceName: 'generated',
+          license: 'none', // Auto-generated description, no copyright
+        };
+        backfilledDescriptionSource++;
+      }
+    }
     productMap.set(product.identifier, product);
   }
   const existingCount = productMap.size;
@@ -593,6 +648,7 @@ function buildCatalog() {
     }
   }
   console.log(`  - Kept from existing: ${existingCount}`);
+  console.log(`  - Backfilled descriptionSource: ${backfilledDescriptionSource}`);
   console.log(`  - Added from euro-stack: ${addedFromEuroStack}`);
 
   // Add non-EU products from alternatives (if not already exists)
@@ -825,14 +881,21 @@ function buildCatalog() {
     const isSimilarTo = isSimilarToMap.get(product.identifier);
     const isAlternativeFor = isAlternativeForMap.get(product.identifier);
 
+    const sourceCount = product.sources?.length || 0;
+
     const enriched: EnrichedProduct = {
       '@type': 'SoftwareApplication',
       identifier: product.identifier,
       name: product.name,
       description: product.description,
       isOpenSource: product.isOpenSource,
+      sourceCount,
       dateModified: product.dateModified,
     };
+
+    if (product.descriptionSource) {
+      enriched.descriptionSource = product.descriptionSource;
+    }
 
     if (product.url) {
       enriched.url = product.url;
@@ -899,6 +962,18 @@ function buildCatalog() {
   console.log(`\nEnriched output:`);
   console.log(`  - Products with isSimilarTo: ${productsWithIsSimilarTo}`);
   console.log(`  - Products with isAlternativeFor: ${productsWithIsAlternativeFor}`);
+
+  // Source count distribution
+  const sourceCountDist = new Map<number, number>();
+  for (const p of enrichedProducts) {
+    const count = p.sourceCount;
+    sourceCountDist.set(count, (sourceCountDist.get(count) || 0) + 1);
+  }
+  console.log(`\nSource count distribution (popularity):`);
+  const sortedCounts = Array.from(sourceCountDist.entries()).sort((a, b) => b[0] - a[0]);
+  for (const [count, products] of sortedCounts) {
+    console.log(`  - ${count} source${count !== 1 ? 's' : ''}: ${products} products`);
+  }
 }
 
 // Run

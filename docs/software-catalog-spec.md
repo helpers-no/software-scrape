@@ -153,6 +153,12 @@ Uses Schema.org `SoftwareApplication` type.
       "identifier": "nextcloud",
       "name": "Nextcloud",
       "description": "Open source file sync and collaboration platform",
+      "descriptionSource": {
+        "sourceName": "euro-stack",
+        "sourceUrl": "https://euro-stack.com/solutions/nextcloud",
+        "license": "verify",
+        "fetchedAt": "2025-12-23T09:48:42.289Z"
+      },
       "url": "https://nextcloud.com",
       "manufacturer": "nextcloud",
       "applicationCategory": {
@@ -186,6 +192,7 @@ Uses Schema.org `SoftwareApplication` type.
 | `identifier` | Yes | identifier | Unique ID (kebab-case) |
 | `name` | Yes | name | Product name |
 | `description` | Yes | description | Short description |
+| `descriptionSource` | No | - | Attribution for description (sourceName, sourceUrl, license, fetchedAt) |
 | `manufacturer` | Yes | manufacturer | Reference to vendor identifier |
 | `isOpenSource` | Yes | - | Boolean |
 | `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
@@ -194,6 +201,7 @@ Uses Schema.org `SoftwareApplication` type.
 | `applicationCategory` | No | applicationCategory | Taxonomy assignments |
 | `self_hostable` | No | - | Can be self-hosted |
 | `data_portability` | No | - | none/partial/full |
+| `sources` | No | - | Array of catalog sources where product was found |
 
 ### 4.2 Vendors Schema
 
@@ -431,7 +439,9 @@ The build process generates `output/software-products-full.json` with:
 
 1. **Vendor details merged inline** as full `Organization` objects
 2. **Bidirectional alternatives** calculated from alternatives file
-3. **Full Schema.org JSON-LD structure**
+3. **`sourceCount`** - number of catalogs the product appears in (popularity signal)
+4. **`descriptionSource`** - attribution for description text
+5. **Full Schema.org JSON-LD structure**
 
 Example:
 ```json
@@ -444,7 +454,13 @@ Example:
       "identifier": "pexip",
       "name": "Pexip",
       "description": "Norwegian video conferencing solution",
+      "descriptionSource": {
+        "sourceName": "euro-stack",
+        "sourceUrl": "https://euro-stack.com/solutions/pexip",
+        "license": "verify"
+      },
       "isOpenSource": false,
+      "sourceCount": 2,
       "dateModified": "2025-12-29",
       "manufacturer": {
         "@type": "Organization",
@@ -457,11 +473,17 @@ Example:
         }
       },
       "isSimilarTo": ["ms-teams", "zoom"],
-      "isAlternativeFor": ["ms-teams", "zoom", "google-meet"]
+      "isAlternativeFor": ["ms-teams", "zoom", "google-meet"],
+      "sources": [
+        { "sourceName": "euro-stack" },
+        { "sourceName": "switching.software" }
+      ]
     }
   ]
 }
 ```
+
+The `sourceCount` field indicates how many different catalogs list this product. Higher counts suggest more well-known/popular software.
 
 ---
 

@@ -98,6 +98,7 @@ Uses Schema.org `SoftwareApplication` type.
 | `identifier` | Yes | identifier | Unique identifier (kebab-case) |
 | `name` | Yes | name | Product name |
 | `description` | Yes | description | Short description |
+| `descriptionSource` | No | - | Attribution for description (sourceName, sourceUrl, license, fetchedAt) |
 | `manufacturer` | Yes | manufacturer | Reference to vendor identifier |
 | `isOpenSource` | Yes | - | Boolean |
 | `dateModified` | Yes | dateModified | Date (YYYY-MM-DD) |
@@ -184,6 +185,7 @@ The build process generates `output/software-products-full.json` with:
 
 - Vendor details merged inline as full `Organization` objects
 - Bidirectional alternatives: `isSimilarTo` (can replace) + `isAlternativeFor` (has alternatives)
+- `sourceCount` - number of catalogs the product appears in (popularity signal)
 - Full Schema.org JSON-LD structure
 
 Example enriched product:
@@ -193,7 +195,14 @@ Example enriched product:
   "identifier": "nextcloud",
   "name": "Nextcloud",
   "description": "Open source, self-hosted file sync and collaboration platform",
+  "descriptionSource": {
+    "sourceName": "switching.software",
+    "sourceUrl": "https://switching.software/replace/google-drive/",
+    "license": "CC-BY-SA-4.0",
+    "fetchedAt": "2025-01-15T10:30:00Z"
+  },
   "isOpenSource": true,
+  "sourceCount": 3,
   "dateModified": "2025-12-29",
   "manufacturer": {
     "@type": "Organization",
@@ -206,7 +215,12 @@ Example enriched product:
     }
   },
   "isSimilarTo": ["dropbox", "google-drive", "onedrive"],
-  "isAlternativeFor": ["dropbox", "google-drive"]
+  "isAlternativeFor": ["dropbox", "google-drive"],
+  "sources": [
+    { "sourceName": "euro-stack" },
+    { "sourceName": "switching.software" },
+    { "sourceName": "prism-break" }
+  ]
 }
 ```
 
