@@ -381,6 +381,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "apertium",
+      "name": "Apertium",
+      "addressCountry": "XX",
+      "url": "https://apertium.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "appsignal",
       "name": "Appsignal",
       "addressCountry": "NL",
@@ -412,6 +421,15 @@
       "name": "Apsolu",
       "addressCountry": "FR",
       "url": "https://www.apsolu.fr",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "archive",
+      "name": "Archive",
+      "addressCountry": "XX",
+      "url": "https://archive.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -604,6 +622,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "bigbluebutton",
+      "name": "Bigbluebutton",
+      "addressCountry": "XX",
+      "url": "https://bigbluebutton.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "bigcapital",
       "name": "Bigcapital",
       "addressCountry": "XX",
@@ -644,6 +671,15 @@
       "name": "Blazingcdn",
       "addressCountry": "PL",
       "url": "https://blazingcdn.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "blender",
+      "name": "Blender",
+      "addressCountry": "XX",
+      "url": "https://www.blender.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -698,6 +734,15 @@
       "name": "Brevo",
       "addressCountry": "FR",
       "url": "https://www.brevo.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "buch7",
+      "name": "Buch7",
+      "addressCountry": "DE",
+      "url": "https://www.buch7.de",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -919,10 +964,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "chapril",
+      "name": "Chapril",
+      "addressCountry": "XX",
+      "url": "https://drop.chapril.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "charlesabarnes",
       "name": "Charlesabarnes",
       "addressCountry": "XX",
       "url": "https://github.com/charlesabarnes",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "chatons",
+      "name": "Chatons",
+      "addressCountry": "XX",
+      "url": "https://entraide.chatons.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -941,6 +1004,15 @@
       "name": "Checkmk",
       "addressCountry": "XX",
       "url": "https://checkmk.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "chinwag",
+      "name": "Chinwag",
+      "addressCountry": "XX",
+      "url": "https://chinwag.im",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -1466,6 +1538,24 @@
     },
     {
       "@type": "Organization",
+      "identifier": "dafont",
+      "name": "Dafont",
+      "addressCountry": "XX",
+      "url": "https://www.dafont.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "darktable",
+      "name": "Darktable",
+      "addressCountry": "XX",
+      "url": "https://www.darktable.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "davical",
       "name": "Davical",
       "addressCountry": "XX",
@@ -1524,6 +1614,15 @@
       "name": "Deidentifier",
       "addressCountry": "XX",
       "url": "https://arx.deidentifier.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "delta",
+      "name": "Delta",
+      "addressCountry": "XX",
+      "url": "https://delta.chat",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -1618,6 +1717,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "distrochooser",
+      "name": "Distrochooser",
+      "addressCountry": "DE",
+      "url": "https://distrochooser.de",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "djangoproject",
       "name": "Djangoproject",
       "addressCountry": "XX",
@@ -1676,6 +1784,15 @@
       "name": "Docuseal",
       "addressCountry": "XX",
       "url": "https://www.docuseal.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "doist",
+      "name": "Doist",
+      "addressCountry": "XX",
+      "url": "https://doist.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -1788,6 +1905,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "duckduckgo",
+      "name": "Duckduckgo",
+      "addressCountry": "XX",
+      "url": "https://duckduckgo.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "dumbwareio",
       "name": "Dumbwareio",
       "addressCountry": "XX",
@@ -1869,6 +1995,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "eff",
+      "name": "Eff",
+      "addressCountry": "XX",
+      "url": "https://ssd.eff.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "ekinops",
       "name": "Ekinops",
       "addressCountry": "FR",
@@ -1927,6 +2062,15 @@
       "name": "Element Hq",
       "addressCountry": "XX",
       "url": "https://github.com/element-hq",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "elementary",
+      "name": "Elementary",
+      "addressCountry": "XX",
+      "url": "https://elementary.io",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2031,10 +2175,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "etesync",
+      "name": "Etesync",
+      "addressCountry": "XX",
+      "url": "https://www.etesync.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "ether",
       "name": "Ether",
       "addressCountry": "XX",
       "url": "https://github.com/ether",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "etherpad",
+      "name": "Etherpad",
+      "addressCountry": "XX",
+      "url": "https://etherpad.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2125,6 +2287,24 @@
       "name": "Famedly",
       "addressCountry": "XX",
       "url": "https://gitlab.com/famedly",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "fastmail",
+      "name": "Fastmail",
+      "addressCountry": "XX",
+      "url": "https://fastmail.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "fediverse",
+      "name": "Fediverse",
+      "addressCountry": "XX",
+      "url": "https://fediverse.blog",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2301,6 +2481,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "framadate",
+      "name": "Framadate",
+      "addressCountry": "XX",
+      "url": "https://framadate.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "framaforms",
       "name": "Framaforms",
       "addressCountry": "FR",
@@ -2355,6 +2544,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "friction",
+      "name": "Friction",
+      "addressCountry": "XX",
+      "url": "https://friction.graphics",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "friendly",
       "name": "Friendly",
       "addressCountry": "CH",
@@ -2382,10 +2580,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "fsf",
+      "name": "Fsf",
+      "addressCountry": "XX",
+      "url": "https://directory.fsf.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "fuga",
       "name": "Fuga",
       "addressCountry": "NL",
       "url": "https://fuga.cloud",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "funkwhale",
+      "name": "Funkwhale",
+      "addressCountry": "XX",
+      "url": "https://funkwhale.audio",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2458,6 +2674,15 @@
       "name": "Gatewayapi",
       "addressCountry": "DK",
       "url": "https://gatewayapi.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gath",
+      "name": "Gath",
+      "addressCountry": "XX",
+      "url": "https://gath.io",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2579,6 +2804,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "getindico",
+      "name": "Getindico",
+      "addressCountry": "XX",
+      "url": "https://getindico.io",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "getinsights",
       "name": "Getinsights",
       "addressCountry": "AT",
@@ -2615,10 +2849,37 @@
     },
     {
       "@type": "Organization",
+      "identifier": "gettogether",
+      "name": "Gettogether",
+      "addressCountry": "XX",
+      "url": "https://gettogether.community",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "ghost",
+      "name": "Ghost",
+      "addressCountry": "XX",
+      "url": "https://ghost.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "giandonatoinverso",
       "name": "Giandonatoinverso",
       "addressCountry": "XX",
       "url": "https://github.com/giandonatoinverso",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gimp",
+      "name": "Gimp",
+      "addressCountry": "XX",
+      "url": "https://gimp.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2732,10 +2993,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "goatcounter",
+      "name": "Goatcounter",
+      "addressCountry": "XX",
+      "url": "https://www.goatcounter.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "goauthentik",
       "name": "Goauthentik",
       "addressCountry": "XX",
       "url": "https://goauthentik.io",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gog",
+      "name": "Gog",
+      "addressCountry": "XX",
+      "url": "https://www.gog.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2772,6 +3051,15 @@
       "name": "Gouv",
       "addressCountry": "FR",
       "url": "https://mes-adresses.data.gouv.fr",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gov",
+      "name": "Gov",
+      "addressCountry": "XX",
+      "url": "https://www.aph.gov.au",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2817,6 +3105,15 @@
       "name": "Gunicorn",
       "addressCountry": "XX",
       "url": "http://www.gunicorn.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "gutenberg",
+      "name": "Gutenberg",
+      "addressCountry": "XX",
+      "url": "https://www.gutenberg.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -2984,6 +3281,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "humblebundle",
+      "name": "Humblebundle",
+      "addressCountry": "XX",
+      "url": "https://www.humblebundle.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "humhub",
       "name": "Humhub",
       "addressCountry": "XX",
@@ -3074,6 +3380,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "indiebound",
+      "name": "Indiebound",
+      "addressCountry": "XX",
+      "url": "https://www.indiebound.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "influxdata",
       "name": "Influxdata",
       "addressCountry": "XX",
@@ -3087,6 +3402,15 @@
       "name": "Infomaniak",
       "addressCountry": "CH",
       "url": "https://www.infomaniak.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "inkscape",
+      "name": "Inkscape",
+      "addressCountry": "XX",
+      "url": "https://inkscape.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3114,6 +3438,15 @@
       "name": "Intercolo",
       "addressCountry": "DE",
       "url": "https://intercolo.de",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "inventaire",
+      "name": "Inventaire",
+      "addressCountry": "XX",
+      "url": "https://inventaire.io",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3182,6 +3515,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "itch",
+      "name": "Itch",
+      "addressCountry": "XX",
+      "url": "https://itch.io",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "itflow-org",
       "name": "Itflow Org",
       "addressCountry": "XX",
@@ -3195,6 +3537,15 @@
       "name": "Jamespot",
       "addressCountry": "FR",
       "url": "https://www.en.jamespot.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "jami",
+      "name": "Jami",
+      "addressCountry": "XX",
+      "url": "https://jami.net",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3290,6 +3641,24 @@
     },
     {
       "@type": "Organization",
+      "identifier": "jitsi",
+      "name": "Jitsi",
+      "addressCountry": "XX",
+      "url": "https://jitsi.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "joinbookwyrm",
+      "name": "Joinbookwyrm",
+      "addressCountry": "XX",
+      "url": "https://joinbookwyrm.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "joinmastodon",
       "name": "Joinmastodon",
       "addressCountry": "DE",
@@ -3299,10 +3668,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "joinmobilizon",
+      "name": "Joinmobilizon",
+      "addressCountry": "XX",
+      "url": "https://joinmobilizon.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "joinpeertube",
       "name": "Joinpeertube",
       "addressCountry": "FR",
       "url": "https://joinpeertube.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "joplinapp",
+      "name": "Joplinapp",
+      "addressCountry": "XX",
+      "url": "https://joplinapp.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3388,6 +3775,24 @@
     },
     {
       "@type": "Organization",
+      "identifier": "kde",
+      "name": "Kde",
+      "addressCountry": "XX",
+      "url": "https://okular.kde.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "kdenlive",
+      "name": "Kdenlive",
+      "addressCountry": "XX",
+      "url": "https://kdenlive.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "keila",
       "name": "Keila",
       "addressCountry": "DE",
@@ -3419,6 +3824,15 @@
       "name": "Keycloak",
       "addressCountry": "FR",
       "url": "https://www.keycloak.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "keyoxide",
+      "name": "Keyoxide",
+      "addressCountry": "XX",
+      "url": "https://keyoxide.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3460,6 +3874,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "kolabnow",
+      "name": "Kolabnow",
+      "addressCountry": "XX",
+      "url": "https://kolabnow.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "komo",
       "name": "Komo",
       "addressCountry": "XX",
@@ -3482,6 +3905,15 @@
       "name": "Krakend",
       "addressCountry": "XX",
       "url": "https://www.krakend.io",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "krita",
+      "name": "Krita",
+      "addressCountry": "XX",
+      "url": "https://krita.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3541,6 +3973,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "lemmy",
+      "name": "Lemmy",
+      "addressCountry": "XX",
+      "url": "https://lemmy.ml",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "lemonldap-ng",
       "name": "Lemonldap Ng",
       "addressCountry": "FR",
@@ -3554,6 +3995,24 @@
       "name": "Liberaforms",
       "addressCountry": "XX",
       "url": "https://gitlab.com/liberaforms",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "liberapay",
+      "name": "Liberapay",
+      "addressCountry": "XX",
+      "url": "https://liberapay.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "libregamewiki",
+      "name": "Libregamewiki",
+      "addressCountry": "XX",
+      "url": "https://libregamewiki.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3577,6 +4036,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "librespeed",
+      "name": "Librespeed",
+      "addressCountry": "XX",
+      "url": "https://librespeed.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "libretime",
       "name": "Libretime",
       "addressCountry": "XX",
@@ -3595,10 +4063,46 @@
     },
     {
       "@type": "Organization",
+      "identifier": "libreture",
+      "name": "Libreture",
+      "addressCountry": "XX",
+      "url": "https://www.libreture.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "librewolf",
+      "name": "Librewolf",
+      "addressCountry": "XX",
+      "url": "https://librewolf.net",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "libriciel",
       "name": "Libriciel",
       "addressCountry": "FR",
       "url": "https://www.libriciel.fr",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "librivox",
+      "name": "Librivox",
+      "addressCountry": "XX",
+      "url": "https://librivox.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "libro",
+      "name": "Libro",
+      "addressCountry": "XX",
+      "url": "https://libro.fm",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3644,6 +4148,15 @@
       "name": "Linuxcontainers",
       "addressCountry": "XX",
       "url": "https://linuxcontainers.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "linuxmint",
+      "name": "Linuxmint",
+      "addressCountry": "XX",
+      "url": "https://linuxmint.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3721,6 +4234,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "lokno",
+      "name": "Lokno",
+      "addressCountry": "XX",
+      "url": "https://github.com/Lokno",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "lrsjng",
       "name": "Lrsjng",
       "addressCountry": "XX",
@@ -3743,6 +4265,15 @@
       "name": "Ltb Project",
       "addressCountry": "FR",
       "url": "https://www.ltb-project.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "luanti",
+      "name": "Luanti",
+      "addressCountry": "XX",
+      "url": "https://www.luanti.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3793,6 +4324,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "mailbox",
+      "name": "Mailbox",
+      "addressCountry": "XX",
+      "url": "https://mailbox.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "mailcoach",
       "name": "Mailcoach",
       "addressCountry": "BE",
@@ -3815,6 +4355,15 @@
       "name": "Mailman",
       "addressCountry": "XX",
       "url": "https://gitlab.com/mailman",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "mailpoet",
+      "name": "Mailpoet",
+      "addressCountry": "XX",
+      "url": "https://www.mailpoet.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -3910,10 +4459,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "mastodon",
+      "name": "Mastodon",
+      "addressCountry": "XX",
+      "url": "https://mastodon.host",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "matomo",
       "name": "Matomo",
       "addressCountry": "XX",
       "url": "https://matomo.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "mattbas",
+      "name": "Mattbas",
+      "addressCountry": "XX",
+      "url": "https://glaxnimate.mattbas.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -4143,6 +4710,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "mojeek",
+      "name": "Mojeek",
+      "addressCountry": "XX",
+      "url": "https://mojeek.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "mollie",
       "name": "Mollie",
       "addressCountry": "NL",
@@ -4197,6 +4773,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "mozilla",
+      "name": "Mozilla",
+      "addressCountry": "XX",
+      "url": "https://www.mozilla.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "mremoteng",
       "name": "Mremoteng",
       "addressCountry": "XX",
@@ -4219,6 +4804,15 @@
       "name": "Mui",
       "addressCountry": "XX",
       "url": "https://mui.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "mumble",
+      "name": "Mumble",
+      "addressCountry": "XX",
+      "url": "https://www.mumble.info",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -4282,6 +4876,24 @@
       "name": "Nanelo",
       "addressCountry": "DE",
       "url": "https://nanelo.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "near",
+      "name": "Near",
+      "addressCountry": "XX",
+      "url": "https://near.blog",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "nerdica",
+      "name": "Nerdica",
+      "addressCountry": "XX",
+      "url": "https://nerdica.net",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -4646,6 +5258,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "opencollective",
+      "name": "Opencollective",
+      "addressCountry": "XX",
+      "url": "https://opencollective.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "opendcim",
       "name": "Opendcim",
       "addressCountry": "XX",
@@ -4677,6 +5298,15 @@
       "name": "Openldap",
       "addressCountry": "XX",
       "url": "https://www.openldap.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "openlibrary",
+      "name": "Openlibrary",
+      "addressCountry": "XX",
+      "url": "https://openlibrary.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -4727,10 +5357,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "opensource",
+      "name": "Opensource",
+      "addressCountry": "XX",
+      "url": "https://opensource.builders",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "openstack",
       "name": "Openstack",
       "addressCountry": "XX",
       "url": "https://www.openstack.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "openstreetmap",
+      "name": "Openstreetmap",
+      "addressCountry": "XX",
+      "url": "https://www.openstreetmap.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -4835,6 +5483,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "osmapp",
+      "name": "Osmapp",
+      "addressCountry": "XX",
+      "url": "https://osmapp.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "osticket",
       "name": "Osticket",
       "addressCountry": "XX",
@@ -4875,6 +5532,15 @@
       "name": "Owncloud",
       "addressCountry": "XX",
       "url": "https://doc.owncloud.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "owndrive",
+      "name": "Owndrive",
+      "addressCountry": "XX",
+      "url": "https://owndrive.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -5131,6 +5797,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "pixelfed",
+      "name": "Pixelfed",
+      "addressCountry": "DE",
+      "url": "https://pixelfed.de",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "pkp",
       "name": "Pkp",
       "addressCountry": "XX",
@@ -5180,6 +5855,15 @@
       "name": "Plikshare",
       "addressCountry": "XX",
       "url": "https://plikshare.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "ploud",
+      "name": "Ploud",
+      "addressCountry": "FR",
+      "url": "https://video.ploud.fr",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -5266,6 +5950,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "posteo",
+      "name": "Posteo",
+      "addressCountry": "DE",
+      "url": "https://posteo.de",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "postfix",
       "name": "Postfix",
       "addressCountry": "XX",
@@ -5320,6 +6013,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "postmill",
+      "name": "Postmill",
+      "addressCountry": "XX",
+      "url": "https://postmill.xyz",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "powerdns",
       "name": "Powerdns",
       "addressCountry": "NL",
@@ -5355,10 +6057,28 @@
     },
     {
       "@type": "Organization",
+      "identifier": "prism-break",
+      "name": "Prism Break",
+      "addressCountry": "XX",
+      "url": "https://prism-break.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "prisme",
       "name": "Prisme",
       "addressCountry": "XX",
       "url": "https://prisme.io",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "privacyguides",
+      "name": "Privacyguides",
+      "addressCountry": "XX",
+      "url": "https://www.privacyguides.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -5440,6 +6160,15 @@
       "name": "Prosody",
       "addressCountry": "XX",
       "url": "https://hg.prosody.im",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "protonmail",
+      "name": "Protonmail",
+      "addressCountry": "XX",
+      "url": "https://protonmail.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -5562,6 +6291,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "qwant",
+      "name": "Qwant",
+      "addressCountry": "XX",
+      "url": "https://www.qwant.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "raidboxes",
       "name": "Raidboxes",
       "addressCountry": "DE",
@@ -5620,6 +6358,15 @@
       "name": "Ravinou",
       "addressCountry": "XX",
       "url": "https://github.com/ravinou",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "rawtherapee",
+      "name": "Rawtherapee",
+      "addressCountry": "XX",
+      "url": "https://www.rawtherapee.com",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -5965,6 +6712,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "scribus",
+      "name": "Scribus",
+      "addressCountry": "XX",
+      "url": "https://www.scribus.net",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "sdkman",
       "name": "Sdkman",
       "addressCountry": "XX",
@@ -5978,6 +6734,15 @@
       "name": "Sealmetrics",
       "addressCountry": "ES",
       "url": "https://sealmetrics.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "searx",
+      "name": "Searx",
+      "addressCountry": "XX",
+      "url": "https://searx.me",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -6117,6 +6882,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "shotcut",
+      "name": "Shotcut",
+      "addressCountry": "XX",
+      "url": "https://www.shotcut.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "sigb",
       "name": "Sigb",
       "addressCountry": "XX",
@@ -6130,6 +6904,15 @@
       "name": "Sign",
       "addressCountry": "CH",
       "url": "https://www.sign.plus",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "signal",
+      "name": "Signal",
+      "addressCountry": "XX",
+      "url": "https://signal.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -6303,6 +7086,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "snikket",
+      "name": "Snikket",
+      "addressCountry": "XX",
+      "url": "https://snikket.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "snipeitapp",
       "name": "Snipeitapp",
       "addressCountry": "XX",
@@ -6384,6 +7176,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "soverin",
+      "name": "Soverin",
+      "addressCountry": "XX",
+      "url": "https://soverin.net",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "spacedeck",
       "name": "Spacedeck",
       "addressCountry": "XX",
@@ -6397,6 +7198,15 @@
       "name": "Sparklane Group",
       "addressCountry": "FR",
       "url": "https://www.sparklane-group.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "spliit",
+      "name": "Spliit",
+      "addressCountry": "XX",
+      "url": "https://spliit.app",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -6514,6 +7324,15 @@
       "name": "Stancer",
       "addressCountry": "FR",
       "url": "https://www.stancer.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "standardnotes",
+      "name": "Standardnotes",
+      "addressCountry": "XX",
+      "url": "https://standardnotes.org",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -6702,6 +7521,15 @@
       "name": "Sympa",
       "addressCountry": "XX",
       "url": "https://www.sympa.community",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "syncthing",
+      "name": "Syncthing",
+      "addressCountry": "XX",
+      "url": "https://syncthing.net",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -6923,6 +7751,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "thexyz",
+      "name": "Thexyz",
+      "addressCountry": "XX",
+      "url": "https://www.thexyz.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "threefold",
       "name": "Threefold",
       "addressCountry": "BE",
@@ -6941,6 +7778,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "thunderbird",
+      "name": "Thunderbird",
+      "addressCountry": "XX",
+      "url": "https://www.thunderbird.net",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "tiki",
       "name": "Tiki",
       "addressCountry": "CA",
@@ -6954,6 +7800,15 @@
       "name": "Tilaa",
       "addressCountry": "NL",
       "url": "https://www.tilaa.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "tildes",
+      "name": "Tildes",
+      "addressCountry": "XX",
+      "url": "https://tildes.net",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -7076,6 +7931,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "torproject",
+      "name": "Torproject",
+      "addressCountry": "XX",
+      "url": "https://www.torproject.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "totaljs",
       "name": "Totaljs",
       "addressCountry": "XX",
@@ -7192,6 +8056,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "tuta",
+      "name": "Tuta",
+      "addressCountry": "XX",
+      "url": "https://tuta.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "typeform",
       "name": "Typeform",
       "addressCountry": "ES",
@@ -7214,6 +8087,24 @@
       "name": "Typo3",
       "addressCountry": "XX",
       "url": "https://typo3.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "ubuntu",
+      "name": "Ubuntu",
+      "addressCountry": "XX",
+      "url": "https://ubuntu.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "umami",
+      "name": "Umami",
+      "addressCountry": "XX",
+      "url": "https://umami.is",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -7540,6 +8431,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "w3schools",
+      "name": "W3schools",
+      "addressCountry": "XX",
+      "url": "https://www.w3schools.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "waarp",
       "name": "Waarp",
       "addressCountry": "FR",
@@ -7553,6 +8453,15 @@
       "name": "Waldur",
       "addressCountry": "EE",
       "url": "https://waldur.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "wallabag",
+      "name": "Wallabag",
+      "addressCountry": "IT",
+      "url": "https://www.wallabag.it",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -7607,6 +8516,15 @@
       "name": "Whereby",
       "addressCountry": "NO",
       "url": "https://whereby.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "wheretofind",
+      "name": "Wheretofind",
+      "addressCountry": "XX",
+      "url": "https://wheretofind.me",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -7684,6 +8602,15 @@
     },
     {
       "@type": "Organization",
+      "identifier": "wordpress",
+      "name": "Wordpress",
+      "addressCountry": "XX",
+      "url": "https://wordpress.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
       "identifier": "workday",
       "name": "Workday, Inc.",
       "addressCountry": "US",
@@ -7696,6 +8623,15 @@
       "name": "Worteks",
       "addressCountry": "FR",
       "url": "https://www.worteks.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "write",
+      "name": "Write",
+      "addressCountry": "XX",
+      "url": "https://write.as",
       "_needs_review": true,
       "dateModified": "2025-12-29"
     },
@@ -7867,6 +8803,24 @@
       "addressCountry": "US",
       "url": "https://zoom.us",
       "dateModified": "2025-12-22"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "zorinos",
+      "name": "Zorinos",
+      "addressCountry": "XX",
+      "url": "https://zorinos.com",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "Organization",
+      "identifier": "zotero",
+      "name": "Zotero",
+      "addressCountry": "XX",
+      "url": "https://www.zotero.org",
+      "_needs_review": true,
+      "dateModified": "2025-12-29"
     },
     {
       "@type": "Organization",

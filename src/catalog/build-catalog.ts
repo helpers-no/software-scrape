@@ -1,7 +1,7 @@
 /**
- * Build Software Catalog from normalized euro-stack data
+ * Build Software Catalog from normalized scraper data
  *
- * Reads from: scraped/normalized/euro-stack*.json
+ * Reads from: scraped/normalized/*.json (euro-stack, switching-software, etc.)
  * Writes to: catalog/software-*.json
  *
  * Merges with existing catalog files (legacy products take precedence)
@@ -24,6 +24,12 @@ const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.j
 // Mapping files
 const EURO_STACK_PRODUCT_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-product-map.json');
 const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
+
+// Switching-software input files
+const SWITCHING_SOFTWARE_PRODUCTS = path.join(NORMALIZED_DIR, 'switching-software.json');
+const SWITCHING_SOFTWARE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'switching-software-alternatives.json');
+const SWITCHING_SOFTWARE_PRODUCT_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-product-map.json');
+const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-category-map.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -225,17 +231,23 @@ const COUNTRY_NAMES: Record<string, string> = {
   'XX': 'Unknown'
 };
 
-// Category mapping (euro-stack → canonical taxonomy)
-// Loaded from external file for maintainability
-const CATEGORY_MAP: Record<string, string> = JSON.parse(
-  fs.readFileSync(EURO_STACK_CATEGORY_MAP, 'utf-8')
-);
+// Category mapping (source → canonical taxonomy)
+// Merges mappings from all scrapers
+const CATEGORY_MAP: Record<string, string> = {
+  ...JSON.parse(fs.readFileSync(EURO_STACK_CATEGORY_MAP, 'utf-8')),
+  ...(fs.existsSync(SWITCHING_SOFTWARE_CATEGORY_MAP)
+    ? JSON.parse(fs.readFileSync(SWITCHING_SOFTWARE_CATEGORY_MAP, 'utf-8'))
+    : {}),
+};
 
-// Product ID mapping (euro-stack/alternatives → canonical IDs)
-// Loaded from external file for maintainability
-const PRODUCT_ID_MAP: Record<string, string> = JSON.parse(
-  fs.readFileSync(EURO_STACK_PRODUCT_MAP, 'utf-8')
-);
+// Product ID mapping (source IDs → canonical IDs)
+// Merges mappings from all scrapers
+const PRODUCT_ID_MAP: Record<string, string> = {
+  ...JSON.parse(fs.readFileSync(EURO_STACK_PRODUCT_MAP, 'utf-8')),
+  ...(fs.existsSync(SWITCHING_SOFTWARE_PRODUCT_MAP)
+    ? JSON.parse(fs.readFileSync(SWITCHING_SOFTWARE_PRODUCT_MAP, 'utf-8'))
+    : {}),
+};
 
 /**
  * Map product ID to canonical ID
@@ -530,6 +542,73 @@ function createNonEuProduct(euroAlt: EuroStackAlternative): CatalogProduct {
 }
 
 /**
+ * Transform switching-software product to catalog product
+ */
+function transformSwitchingProduct(product: EuroStackProduct): CatalogProduct {
+  const vendorId = extractVendorId(product.homepage || '');
+  const openSource = isOpenSource(product.tags);
+  const selfHosted = product.tags?.includes('self-hosted') || false;
+
+  // Get source info for description attribution
+  const sourceInfo = product.sources[0];
+
+  const catalogProduct: CatalogProduct = {
+    '@type': 'SoftwareApplication',
+    identifier: mapProductId(product.id),
+    name: product.name,
+    description: product.description,
+    descriptionSource: {
+      sourceName: 'switching.software',
+      sourceUrl: sourceInfo?.sourceUrl,
+      license: 'CC-BY-SA-4.0',
+      fetchedAt: sourceInfo?.fetchedAt,
+    },
+    url: product.homepage,
+    manufacturer: vendorId,
+    isOpenSource: openSource,
+    selfHostable: selfHosted || undefined,
+    dateModified: TODAY,
+  };
+
+  // Map categories to applicationCategory (if any)
+  if (product.categories && product.categories.length > 0) {
+    catalogProduct.applicationCategory = {
+      technical: product.categories.map(mapCategory),
+    };
+    catalogProduct.sourceCategories = {
+      switching_software: product.categories,
+    };
+  }
+
+  // Add platforms if available
+  const platforms = (product as { platforms?: string[] }).platforms;
+  if (platforms && platforms.length > 0) {
+    catalogProduct.applicationCategory = catalogProduct.applicationCategory || {};
+    catalogProduct.applicationCategory.platforms = platforms;
+  }
+
+  // Add sources
+  catalogProduct.sources = product.sources.map(s => ({
+    sourceName: s.sourceName,
+    sourceUrl: s.sourceUrl,
+    rawId: s.rawId,
+    fetchedAt: s.fetchedAt,
+  }));
+
+  // For open source products, add repository placeholder
+  if (openSource) {
+    if (product.homepage) {
+      const url = product.homepage.toLowerCase();
+      if (url.includes('github.com') || url.includes('gitlab.com') || url.includes('codeberg.org')) {
+        catalogProduct.repository = { url: product.homepage };
+      }
+    }
+  }
+
+  return catalogProduct;
+}
+
+/**
  * Transform euro-stack category to catalog category
  */
 function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
@@ -548,7 +627,7 @@ function transformCategory(euroCat: EuroStackCategory): CatalogCategory | null {
 // === MAIN BUILD FUNCTION ===
 
 function buildCatalog() {
-  console.log('Building software catalog from euro-stack data...\n');
+  console.log('Building software catalog from scraper data...\n');
 
   // === LOAD INPUT DATA ===
   console.log('Loading input data...');
@@ -567,6 +646,24 @@ function buildCatalog() {
     fs.readFileSync(EURO_STACK_CATEGORIES, 'utf-8')
   );
   console.log(`  - Euro-stack categories: ${euroCategories.length}`);
+
+  // Load switching-software data (if available)
+  let switchingProducts: EuroStackProduct[] = [];
+  let switchingAlternatives: EuroStackAlternative[] = [];
+
+  if (fs.existsSync(SWITCHING_SOFTWARE_PRODUCTS)) {
+    switchingProducts = JSON.parse(
+      fs.readFileSync(SWITCHING_SOFTWARE_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - Switching-software products: ${switchingProducts.length}`);
+  }
+
+  if (fs.existsSync(SWITCHING_SOFTWARE_ALTERNATIVES)) {
+    switchingAlternatives = JSON.parse(
+      fs.readFileSync(SWITCHING_SOFTWARE_ALTERNATIVES, 'utf-8')
+    );
+    console.log(`  - Switching-software alternatives: ${switchingAlternatives.length}`);
+  }
 
   // === LOAD EXISTING CATALOG FILES ===
   console.log('\nLoading existing catalog files...');
@@ -611,9 +708,23 @@ function buildCatalog() {
   }
 
   // First, add all existing products (these take precedence)
-  // But backfill descriptionSource if missing
+  // Migrate old field names and backfill missing fields
   let backfilledDescriptionSource = 0;
+  let migratedFieldNames = 0;
   for (const product of existingProducts) {
+    // Migrate old snake_case field names to camelCase
+    const anyProduct = product as unknown as Record<string, unknown>;
+    if ('self_hostable' in anyProduct) {
+      product.selfHostable = anyProduct.self_hostable as boolean;
+      delete anyProduct.self_hostable;
+      migratedFieldNames++;
+    }
+    if ('data_portability' in anyProduct) {
+      product.dataPortability = anyProduct.data_portability as 'none' | 'partial' | 'full';
+      delete anyProduct.data_portability;
+      migratedFieldNames++;
+    }
+
     // Backfill descriptionSource for products that don't have it
     if (!product.descriptionSource) {
       // Check if this product came from euro-stack
@@ -648,6 +759,7 @@ function buildCatalog() {
     }
   }
   console.log(`  - Kept from existing: ${existingCount}`);
+  console.log(`  - Migrated field names: ${migratedFieldNames}`);
   console.log(`  - Backfilled descriptionSource: ${backfilledDescriptionSource}`);
   console.log(`  - Added from euro-stack: ${addedFromEuroStack}`);
 
@@ -665,6 +777,67 @@ function buildCatalog() {
   }
   console.log(`  - Added non-EU from alternatives: ${addedNonEu}`);
   console.log(`  - Skipped (already exist): ${skippedNonEu}`);
+
+  // Transform and add switching-software products (merge if already exists)
+  let addedFromSwitching = 0;
+  let mergedFromSwitching = 0;
+  for (const switchingProduct of switchingProducts) {
+    const mappedId = mapProductId(switchingProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add switching-software as additional source
+      const hasSource = existing.sources?.some(s => s.sourceName === 'switching.software');
+      if (!hasSource && switchingProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'switching.software',
+          sourceUrl: switchingProduct.sources[0].sourceUrl,
+          fetchedAt: switchingProduct.sources[0].fetchedAt,
+        });
+        // Update selfHostable if switching-software has it
+        if (switchingProduct.tags?.includes('self-hosted')) {
+          existing.selfHostable = true;
+        }
+        mergedFromSwitching++;
+      }
+    } else {
+      productMap.set(mappedId, transformSwitchingProduct(switchingProduct));
+      addedFromSwitching++;
+    }
+  }
+  console.log(`  - Added from switching-software: ${addedFromSwitching}`);
+  console.log(`  - Merged from switching-software: ${mergedFromSwitching}`);
+
+  // Add non-EU products from switching-software alternatives
+  let addedNonEuSwitching = 0;
+  for (const switchingAlt of switchingAlternatives) {
+    const mappedId = mapProductId(switchingAlt.id);
+    if (!productMap.has(mappedId)) {
+      // Create stub product for the proprietary software being replaced
+      const stubProduct: CatalogProduct = {
+        '@type': 'SoftwareApplication',
+        identifier: mappedId,
+        name: switchingAlt.name,
+        description: `Proprietary software. See alternatives for privacy-conscious options.`,
+        descriptionSource: {
+          sourceName: 'generated',
+          license: 'none',
+        },
+        manufacturer: mappedId,
+        isOpenSource: false,
+        dateModified: TODAY,
+        sources: [{
+          sourceName: 'switching-software-alternatives',
+          sourceUrl: switchingAlt.source.sourceUrl,
+          fetchedAt: switchingAlt.source.fetchedAt,
+        }],
+      };
+      productMap.set(mappedId, stubProduct);
+      addedNonEuSwitching++;
+    }
+  }
+  console.log(`  - Added proprietary stubs from switching-software: ${addedNonEuSwitching}`);
 
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
@@ -705,7 +878,24 @@ function buildCatalog() {
   }
   console.log(`  - Curated (kept as-is): ${curatedCount}`);
   console.log(`  - Needs review (updated): ${updatedVendors}`);
-  console.log(`  - Generated new: ${generatedVendors}`);
+  console.log(`  - Generated new from euro-stack: ${generatedVendors}`);
+
+  // Generate/update vendors from switching-software products
+  let generatedFromSwitching = 0;
+  for (const switchingProduct of switchingProducts) {
+    if (!switchingProduct.homepage) continue;
+
+    const vendor = generateVendor(switchingProduct);
+    const existing = vendorMap.get(vendor.identifier);
+
+    if (!existing) {
+      // New vendor
+      vendorMap.set(vendor.identifier, vendor);
+      generatedFromSwitching++;
+    }
+    // Don't update existing vendors from switching-software (less reliable country data)
+  }
+  console.log(`  - Generated new from switching-software: ${generatedFromSwitching}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
@@ -767,6 +957,52 @@ function buildCatalog() {
   console.log(`  - Added from euro-stack: ${addedAlternatives}`);
   console.log(`  - Merged (new alts): ${mergedAlternatives}`);
   console.log(`  - Unchanged: ${unchangedAlternatives}`);
+
+  // Add switching-software alternatives (merge if exists)
+  let addedSwitchingAlts = 0;
+  let mergedSwitchingAlts = 0;
+  for (const switchingAlt of switchingAlternatives) {
+    const mappedId = mapProductId(switchingAlt.id);
+    const existing = alternativeMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add new alternatives
+      const mappedSolutions = switchingAlt.solutions.map(mapProductId);
+      const existingSet = new Set(existing.isSimilarTo);
+      const newAlts = mappedSolutions.filter(id => !existingSet.has(id));
+
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        existing.dateModified = TODAY;
+        mergedSwitchingAlts++;
+      }
+
+      // Add source if not present
+      const hasSource = existing.sources.some(s => s.sourceName === 'switching.software');
+      if (!hasSource) {
+        existing.sources.push({
+          sourceName: 'switching.software',
+          sourceUrl: switchingAlt.source.sourceUrl,
+          fetchedAt: switchingAlt.source.fetchedAt,
+        });
+      }
+    } else {
+      // Create new alternative entry
+      alternativeMap.set(mappedId, {
+        identifier: mappedId,
+        isSimilarTo: switchingAlt.solutions.map(mapProductId),
+        sources: [{
+          sourceName: 'switching.software',
+          sourceUrl: switchingAlt.source.sourceUrl,
+          fetchedAt: switchingAlt.source.fetchedAt,
+        }],
+        dateModified: TODAY,
+      });
+      addedSwitchingAlts++;
+    }
+  }
+  console.log(`  - Added from switching-software: ${addedSwitchingAlts}`);
+  console.log(`  - Merged from switching-software: ${mergedSwitchingAlts}`);
 
   // === BUILD CATEGORY MAP ===
   console.log('\nBuilding category catalog...');
