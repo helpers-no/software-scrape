@@ -164,17 +164,7 @@
                     "manufacturer",
                     "isOpenSource",
                     "dateModified"
-                ],
-                "if": {
-                    "properties": {
-                        "isOpenSource": {
-                            "const": true
-                        }
-                    }
-                },
-                "then": {
-                    "required": ["repository"]
-                }
+                ]
             }
         }
     },
