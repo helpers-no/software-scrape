@@ -1,0 +1,524 @@
+{
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Software Data Sources",
+    "description": "Registry of data sources with trust levels and publisher information for the software catalog",
+    "numberOfItems": 18,
+    "itemListElement": [
+        {
+            "@type": "DataCatalog",
+            "identifier": "euro-stack",
+            "name": "Euro Stack",
+            "description": "European-made and European-supported digital solutions directory with 1,100+ solutions",
+            "url": "https://euro-stack.com",
+            "publisher": {
+                "@type": "Corporation",
+                "name": "Abilian SAS",
+                "addressCountry": "FR",
+                "url": "https://abilian.com",
+                "parentOrganization": "EuroStack Industry Initiative"
+            },
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "license": "verify",
+            "dataFormat": "html",
+            "status": "implemented",
+            "folder": "euro-stack",
+            "targetPersonas": ["business", "sovereignty", "enterprise"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": false,
+            "productCount": 1100,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "switching-software",
+            "name": "switching.software",
+            "description": "Privacy-focused ethical alternatives to mainstream software",
+            "url": "https://switching.software",
+            "publisher": {
+                "@type": "Project",
+                "name": "Datenpunks",
+                "addressCountry": "DE",
+                "url": "https://switching.software/about/"
+            },
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "license": "CC-BY-SA-4.0",
+            "dataFormat": "html",
+            "status": "implemented",
+            "folder": "switching-software",
+            "targetPersonas": ["privacy-conscious", "end-user", "self-hoster"],
+            "outputs": {
+                "products": true,
+                "categories": false,
+                "alternatives": true
+            },
+            "descriptionUsable": true,
+            "productCount": 200,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "cncf-landscape",
+            "name": "CNCF Cloud Native Landscape",
+            "description": "Cloud Native Computing Foundation landscape of 1,354 cloud-native tools and projects",
+            "url": "https://landscape.cncf.io",
+            "publisher": {
+                "@type": "NonProfit",
+                "name": "CNCF",
+                "legalName": "Cloud Native Computing Foundation",
+                "addressCountry": "US",
+                "url": "https://www.cncf.io",
+                "parentOrganization": "Linux Foundation"
+            },
+            "trustLevel": 4,
+            "trustLabel": "foundation-backed",
+            "license": "CC-BY-4.0",
+            "dataFormat": "yaml",
+            "status": "implemented",
+            "folder": "cncf-landscape",
+            "targetPersonas": ["developer", "technical"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "productCount": 1354,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "cloud-service-map",
+            "name": "Cloud Service Map",
+            "description": "AWS/Azure/GCP service equivalents mapping with 582 services",
+            "url": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+            "publisher": {
+                "@type": "Corporation",
+                "name": "Google Cloud",
+                "addressCountry": "US",
+                "url": "https://cloud.google.com"
+            },
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "license": "public-docs",
+            "dataFormat": "html",
+            "status": "implemented",
+            "folder": "cloud-service-map",
+            "targetPersonas": ["developer", "technical", "cost-conscious"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": false,
+            "productCount": 582,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "openalternative",
+            "name": "OpenAlternative",
+            "description": "Open source alternatives to proprietary software with GitHub stats",
+            "url": "https://openalternative.co",
+            "publisher": {
+                "@type": "Project",
+                "name": "OpenAlternative",
+                "addressCountry": "US",
+                "url": "https://openalternative.co"
+            },
+            "trustLevel": 2,
+            "trustLabel": "community-curated",
+            "license": "verify",
+            "dataFormat": "html",
+            "status": "implemented",
+            "folder": "openalternative",
+            "targetPersonas": ["developer", "cost-conscious"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": false,
+            "productCount": 649,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "sill-france",
+            "name": "SILL - Socle Interministériel de Logiciels Libres",
+            "description": "Official French government catalog of ~300 recommended free software for public administration",
+            "url": "https://code.gouv.fr/sill",
+            "publisher": {
+                "@type": "GovernmentOrganization",
+                "name": "DINUM",
+                "legalName": "Direction interministérielle du numérique",
+                "addressCountry": "FR",
+                "url": "https://www.numerique.gouv.fr"
+            },
+            "trustLevel": 5,
+            "trustLabel": "government-vetted",
+            "license": "Etalab-2.0",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 1,
+            "folder": "sill-france",
+            "targetPersonas": ["enterprise", "sovereignty"],
+            "outputs": {
+                "products": true,
+                "categories": false,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "opencode-de",
+            "name": "openCode / ZenDiS",
+            "description": "German public administration platform focused on Sovereign Workplace",
+            "url": "https://opencode.de",
+            "publisher": {
+                "@type": "GovernmentOrganization",
+                "name": "ZenDiS",
+                "legalName": "Zentrum für Digitale Souveränität der Öffentlichen Verwaltung",
+                "addressCountry": "DE",
+                "url": "https://zendis.de"
+            },
+            "trustLevel": 5,
+            "trustLabel": "government-vetted",
+            "license": "public-sector",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 1,
+            "folder": "opencode-de",
+            "targetPersonas": ["enterprise", "sovereignty"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "developers-italia",
+            "name": "Developers Italia",
+            "description": "Italian public software catalog enforcing publiccode.yml standard",
+            "url": "https://developers.italia.it",
+            "publisher": {
+                "@type": "GovernmentOrganization",
+                "name": "Dipartimento per la Trasformazione Digitale",
+                "addressCountry": "IT",
+                "url": "https://innovazione.gov.it"
+            },
+            "trustLevel": 5,
+            "trustLabel": "government-vetted",
+            "license": "AGPL-3.0",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 1,
+            "folder": "developers-italia",
+            "targetPersonas": ["sovereignty", "government"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "eu-oss-catalogue",
+            "name": "EU OSS Catalogue",
+            "description": "Interoperable Europe aggregator of national open source catalogs",
+            "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue",
+            "publisher": {
+                "@type": "GovernmentOrganization",
+                "name": "European Commission",
+                "addressCountry": "EU",
+                "url": "https://ec.europa.eu"
+            },
+            "trustLevel": 5,
+            "trustLabel": "government-vetted",
+            "license": "verify",
+            "dataFormat": "mixed",
+            "status": "planned",
+            "priority": 1,
+            "folder": "eu-oss-cat",
+            "targetPersonas": ["sovereignty", "enterprise"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "euroalternative",
+            "name": "EuroAlternative",
+            "description": "265 European SaaS alternatives to US tech with GDPR focus",
+            "url": "https://euroalternative.co",
+            "publisher": {
+                "@type": "Project",
+                "name": "EuroAlternative",
+                "addressCountry": "EU",
+                "url": "https://euroalternative.co"
+            },
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "license": "verify",
+            "dataFormat": "html",
+            "status": "planned",
+            "priority": 1,
+            "folder": "euroalternative",
+            "targetPersonas": ["sovereignty", "business", "enterprise"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": false,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "awesome-selfhosted",
+            "name": "awesome-selfhosted",
+            "description": "Community-curated list of self-hosted software (filtered to business categories)",
+            "url": "https://awesome-selfhosted.net",
+            "publisher": {
+                "@type": "Project",
+                "name": "awesome-selfhosted community",
+                "addressCountry": "XX",
+                "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+            },
+            "trustLevel": 2,
+            "trustLabel": "community-curated",
+            "license": "CC-BY-SA-3.0",
+            "dataFormat": "markdown",
+            "status": "planned",
+            "priority": 2,
+            "folder": "awesome-selfhosted",
+            "targetPersonas": ["self-hoster", "business"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "filterStrategy": "Category whitelist: Business/Infrastructure only",
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "privacyguides",
+            "name": "Privacy Guides",
+            "description": "Vetted privacy tools with detailed evaluation criteria",
+            "url": "https://privacyguides.org",
+            "publisher": {
+                "@type": "NonProfit",
+                "name": "Privacy Guides",
+                "addressCountry": "US",
+                "url": "https://privacyguides.org"
+            },
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "license": "CC-BY-SA-4.0",
+            "dataFormat": "markdown",
+            "status": "planned",
+            "priority": 2,
+            "folder": "privacyguides",
+            "targetPersonas": ["privacy-conscious", "end-user"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "cloudcomparer",
+            "name": "CloudComparer",
+            "description": "Interactive cloud service comparison with YAML data",
+            "url": "https://github.com/ilyas-it83/CloudComparer",
+            "publisher": {
+                "@type": "Project",
+                "name": "CloudComparer",
+                "addressCountry": "XX",
+                "url": "https://github.com/ilyas-it83/CloudComparer"
+            },
+            "trustLevel": 2,
+            "trustLabel": "community-curated",
+            "license": "MIT",
+            "dataFormat": "yaml",
+            "status": "planned",
+            "priority": 2,
+            "folder": "cloud-comparer",
+            "targetPersonas": ["developer", "technical"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "alternativeto",
+            "name": "AlternativeTo",
+            "description": "Massive alternatives database (filtered to >500 likes)",
+            "url": "https://alternativeto.net",
+            "publisher": {
+                "@type": "Corporation",
+                "name": "AlternativeTo",
+                "addressCountry": "SE",
+                "url": "https://alternativeto.net"
+            },
+            "trustLevel": 1,
+            "trustLabel": "aggregator",
+            "license": "proprietary",
+            "dataFormat": "html",
+            "status": "planned",
+            "priority": 3,
+            "folder": "alternativeto",
+            "targetPersonas": ["end-user"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": false,
+            "filterStrategy": "Only items with >500 likes",
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "prism-break",
+            "name": "PRISM Break",
+            "description": "Anti-surveillance privacy tools (filtered to enterprise security)",
+            "url": "https://prism-break.org",
+            "publisher": {
+                "@type": "Project",
+                "name": "PRISM Break",
+                "addressCountry": "XX",
+                "url": "https://github.com/prism-break/prism-break"
+            },
+            "trustLevel": 2,
+            "trustLabel": "community-curated",
+            "license": "CC0-1.0",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 3,
+            "folder": "prism-break",
+            "targetPersonas": ["privacy-conscious"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": true
+            },
+            "descriptionUsable": true,
+            "filterStrategy": "Only Enterprise Security section",
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "awesome-lists",
+            "name": "Hacker News Awesome Lists",
+            "description": "Developer tool collections from GitHub awesome lists",
+            "url": "https://github.com/topics/awesome",
+            "publisher": {
+                "@type": "Project",
+                "name": "GitHub Community",
+                "addressCountry": "XX",
+                "url": "https://github.com"
+            },
+            "trustLevel": 1,
+            "trustLabel": "aggregator",
+            "license": "various",
+            "dataFormat": "markdown",
+            "status": "planned",
+            "priority": 3,
+            "folder": "awesome-hn",
+            "targetPersonas": ["developer"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": false,
+            "filterStrategy": "Whitelist specific dev-tool categories only",
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "flathub",
+            "name": "Flathub",
+            "description": "Open-source desktop apps via Flatpak",
+            "url": "https://flathub.org",
+            "publisher": {
+                "@type": "NonProfit",
+                "name": "Flathub",
+                "addressCountry": "XX",
+                "url": "https://flathub.org"
+            },
+            "trustLevel": 2,
+            "trustLabel": "community-curated",
+            "license": "public-api",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 3,
+            "folder": "flathub",
+            "targetPersonas": ["end-user", "self-hoster"],
+            "outputs": {
+                "products": true,
+                "categories": true,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "filterStrategy": "Filter to productivity/business apps only",
+            "dateModified": "2025-12-30"
+        },
+        {
+            "@type": "DataCatalog",
+            "identifier": "npm-registry",
+            "name": "NPM Registry",
+            "description": "JavaScript packages (developer tools focus)",
+            "url": "https://npmjs.com",
+            "publisher": {
+                "@type": "Corporation",
+                "name": "npm Inc",
+                "addressCountry": "US",
+                "url": "https://npmjs.com",
+                "parentOrganization": "GitHub / Microsoft"
+            },
+            "trustLevel": 1,
+            "trustLabel": "aggregator",
+            "license": "public-api",
+            "dataFormat": "json-api",
+            "status": "planned",
+            "priority": 4,
+            "folder": "npm",
+            "targetPersonas": ["developer"],
+            "outputs": {
+                "products": true,
+                "categories": false,
+                "alternatives": false
+            },
+            "descriptionUsable": true,
+            "dateModified": "2025-12-30"
+        }
+    ]
+}

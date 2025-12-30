@@ -11,44 +11,48 @@ addFormats(ajv);
 // Define schema-to-data mappings
 const validations = [
   {
-    schema: "schema/software-products.schema.json",
+    schema: "schemas/software-products.schema.json",
     data: "software-products.json",
   },
   {
-    schema: "schema/software-vendors.schema.json",
+    schema: "schemas/software-vendors.schema.json",
     data: "software-vendors.json",
   },
   {
-    schema: "schema/software-assessments.schema.json",
+    schema: "schemas/software-assessments.schema.json",
     data: "software-assessments.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-taxonomy-business.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-taxonomy-technical.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-taxonomy-platforms.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-taxonomy-developer.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-personas.json",
   },
   {
-    schema: "schema/software-taxonomy.schema.json",
+    schema: "schemas/software-taxonomy.schema.json",
     data: "software-tags.json",
   },
   {
-    schema: "schema/software-alternatives.schema.json",
+    schema: "schemas/software-alternatives.schema.json",
     data: "software-alternatives.json",
+  },
+  {
+    schema: "schemas/software-sources.schema.json",
+    data: "software-sources.json",
   },
 ];
 

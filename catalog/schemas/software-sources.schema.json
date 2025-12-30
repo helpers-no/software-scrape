@@ -1,0 +1,149 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "software-sources.schema.json",
+    "title": "Software Data Sources",
+    "description": "Registry of data sources with trust levels, publisher info, and scraper status",
+    "type": "object",
+    "properties": {
+        "@context": { "type": "string", "const": "https://schema.org" },
+        "@type": { "type": "string", "const": "ItemList" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "numberOfItems": { "type": "integer", "minimum": 0 },
+        "itemListElement": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "@type": { "type": "string", "const": "DataCatalog" },
+                    "identifier": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9-]+$",
+                        "description": "Unique source identifier (kebab-case)"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Display name of the source"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "What this source provides"
+                    },
+                    "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "description": "Source website URL"
+                    },
+                    "publisher": {
+                        "type": "object",
+                        "description": "Organization that publishes this source",
+                        "properties": {
+                            "@type": {
+                                "type": "string",
+                                "enum": ["GovernmentOrganization", "NonProfit", "Corporation", "Organization", "Project"],
+                                "description": "Type of publisher organization"
+                            },
+                            "name": {
+                                "type": "string",
+                                "description": "Publisher name"
+                            },
+                            "legalName": {
+                                "type": "string",
+                                "description": "Official registered name"
+                            },
+                            "addressCountry": {
+                                "type": "string",
+                                "pattern": "^[A-Z]{2}$",
+                                "description": "ISO 3166-1 alpha-2 country code"
+                            },
+                            "url": {
+                                "type": "string",
+                                "format": "uri",
+                                "description": "Publisher website"
+                            },
+                            "parentOrganization": {
+                                "type": "string",
+                                "description": "Parent organization name if applicable"
+                            }
+                        },
+                        "required": ["@type", "name", "addressCountry"]
+                    },
+                    "trustLevel": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 5,
+                        "description": "Trust level: 5=government-vetted, 4=foundation-backed, 3=expert-curated, 2=community-curated, 1=aggregator"
+                    },
+                    "trustLabel": {
+                        "type": "string",
+                        "enum": ["government-vetted", "foundation-backed", "expert-curated", "community-curated", "aggregator"],
+                        "description": "Human-readable trust category"
+                    },
+                    "license": {
+                        "type": "string",
+                        "description": "Data license (SPDX identifier or 'verify')"
+                    },
+                    "dataFormat": {
+                        "type": "string",
+                        "enum": ["json-api", "html", "yaml", "csv", "markdown", "mixed"],
+                        "description": "Primary data format"
+                    },
+                    "status": {
+                        "type": "string",
+                        "enum": ["implemented", "planned", "deprecated"],
+                        "description": "Scraper implementation status"
+                    },
+                    "priority": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 4,
+                        "description": "Implementation priority: 1=Critical/Sovereign, 2=High Value, 3=Needs Filter, 4=Low"
+                    },
+                    "folder": {
+                        "type": "string",
+                        "description": "Scraper folder name under src/scrapers/"
+                    },
+                    "targetPersonas": {
+                        "type": "array",
+                        "items": { "type": "string" },
+                        "description": "Target user personas from software-personas.json"
+                    },
+                    "outputs": {
+                        "type": "object",
+                        "properties": {
+                            "products": { "type": "boolean" },
+                            "categories": { "type": "boolean" },
+                            "alternatives": { "type": "boolean" }
+                        },
+                        "description": "What data types this source provides"
+                    },
+                    "descriptionUsable": {
+                        "type": "boolean",
+                        "description": "Can we use descriptions from this source (based on license)?"
+                    },
+                    "filterStrategy": {
+                        "type": "string",
+                        "description": "How to filter noisy sources (for P2/P3)"
+                    },
+                    "productCount": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Number of products from this source (computed at build)"
+                    },
+                    "lastFetchedAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "description": "When this source was last scraped"
+                    },
+                    "dateModified": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "When this source entry was last updated"
+                    }
+                },
+                "required": ["identifier", "name", "url", "publisher", "trustLevel", "trustLabel", "status", "dateModified"]
+            }
+        }
+    },
+    "required": ["@context", "@type", "name", "itemListElement"]
+}
