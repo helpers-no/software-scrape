@@ -1,0 +1,81 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "products-lite.schema.json",
+    "title": "Software Products Lite",
+    "description": "Minimal product data for PWA search, filtering, and selection (~500KB-1MB uncompressed)",
+    "type": "object",
+    "properties": {
+        "@context": { "type": "string", "const": "https://schema.org" },
+        "@type": { "type": "string", "const": "ItemList" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "numberOfItems": { "type": "integer", "minimum": 0 },
+        "itemListElement": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "identifier": {
+                        "type": "string",
+                        "description": "Unique identifier (kebab-case)"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Product name"
+                    },
+                    "manufacturer": {
+                        "type": "string",
+                        "description": "Reference to vendor identifier"
+                    },
+                    "vendorCountry": {
+                        "type": "string",
+                        "description": "ISO country code for jurisdiction filtering"
+                    },
+                    "isOpenSource": {
+                        "type": "boolean"
+                    },
+                    "selfHostable": {
+                        "type": "boolean"
+                    },
+                    "applicationCategory": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "array",
+                            "items": { "type": "string" }
+                        },
+                        "description": "Taxonomy category assignments for filtering"
+                    },
+                    "tags": {
+                        "type": "array",
+                        "items": { "type": "string" },
+                        "description": "Tags for filtering (open-source, gdpr-compliant, etc.)"
+                    },
+                    "riskLevel": {
+                        "type": ["integer", "null"],
+                        "minimum": 0,
+                        "maximum": 3,
+                        "description": "NDSI risk level: 0=Low, 1=Moderate, 2=Elevated, 3=High"
+                    },
+                    "assessmentMethod": {
+                        "type": "string",
+                        "enum": ["manual", "inferred", "none"],
+                        "description": "How the risk score was determined"
+                    },
+                    "maxSourceTrustLevel": {
+                        "type": ["integer", "null"],
+                        "minimum": 1,
+                        "maximum": 5,
+                        "description": "Highest trust level from any source (5=government-vetted)"
+                    },
+                    "vettedBy": {
+                        "type": "array",
+                        "items": { "type": "string" },
+                        "description": "Source identifiers with trustLevel >= 3 (for trust-based filtering)"
+                    }
+                },
+                "required": ["identifier", "name", "manufacturer"]
+            }
+        }
+    },
+    "required": ["@context", "@type", "itemListElement"]
+}

@@ -392,6 +392,27 @@ Full product data with denormalized fields from alternatives, assessments, and v
                                 "type": "string",
                                 "enum": ["manual", "inferred", "none"],
                                 "description": "How the risk score was determined"
+                            },
+                            "maxSourceTrustLevel": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 5,
+                                "description": "Highest trust level from any source (5=government-vetted)"
+                            },
+                            "sourceAttribution": {
+                                "type": "array",
+                                "description": "All sources that include this product with trust/publisher info",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "source": { "type": "string", "description": "Source identifier from software-sources.json" },
+                                        "trustLevel": { "type": "integer", "minimum": 1, "maximum": 5 },
+                                        "trustLabel": { "type": "string", "enum": ["government-vetted", "foundation-backed", "expert-curated", "community-curated", "aggregator"] },
+                                        "publisherName": { "type": "string", "description": "Publisher organization name" },
+                                        "publisherCountry": { "type": "string", "description": "ISO country code of publisher" }
+                                    },
+                                    "required": ["source", "trustLevel", "trustLabel"]
+                                }
                             }
                         }
                     }
@@ -414,6 +435,8 @@ Full product data with denormalized fields from alternatives, assessments, and v
 | `vendorName` | `software-vendors.json` | Lookup by manufacturer ID |
 | `vendorCountry` | `software-vendors.json` | Lookup by manufacturer ID |
 | `vendorUrl` | `software-vendors.json` | Lookup by manufacturer ID |
+| `maxSourceTrustLevel` | `software-sources.json` + product.sources | Max trustLevel from all sources that include this product |
+| `sourceAttribution[]` | `software-sources.json` + product.sources | For each source in product.sources, lookup trust level and publisher info |
 
 **Assessment method tiers:**
 - `manual` - Product has been manually assessed with NDSI framework (highest confidence)
@@ -438,7 +461,24 @@ Full product data with denormalized fields from alternatives, assessments, and v
     "assessmentMethod": "manual",
     "vendorName": "Mattermost, Inc.",
     "vendorCountry": "US",
-    "vendorUrl": "https://mattermost.com"
+    "vendorUrl": "https://mattermost.com",
+    "maxSourceTrustLevel": 4,
+    "sourceAttribution": [
+        {
+            "source": "cncf-landscape",
+            "trustLevel": 4,
+            "trustLabel": "foundation-backed",
+            "publisherName": "Linux Foundation",
+            "publisherCountry": "US"
+        },
+        {
+            "source": "switching-software",
+            "trustLevel": 3,
+            "trustLabel": "expert-curated",
+            "publisherName": "Switching.software",
+            "publisherCountry": "DE"
+        }
+    ]
 }
 ```
 
@@ -473,7 +513,9 @@ Minimal product data for fast PWA loading (~500KB-1MB uncompressed, ~100-200KB g
                     },
                     "tags": { "type": "array", "items": { "type": "string" } },
                     "riskLevel": { "type": "integer", "minimum": 0, "maximum": 3 },
-                    "assessmentMethod": { "type": "string", "enum": ["manual", "inferred", "none"] }
+                    "assessmentMethod": { "type": "string", "enum": ["manual", "inferred", "none"] },
+                    "maxSourceTrustLevel": { "type": "integer", "minimum": 1, "maximum": 5, "description": "Highest trust level from any source" },
+                    "vettedBy": { "type": "array", "items": { "type": "string" }, "description": "Source identifiers with trustLevel >= 3" }
                 },
                 "required": ["identifier", "name", "manufacturer"]
             }
@@ -490,12 +532,14 @@ Minimal product data for fast PWA loading (~500KB-1MB uncompressed, ~100-200KB g
 - `applicationCategory` - Category filtering
 - `tags[]` - Tag filtering (open-source, gdpr-compliant, etc.)
 - `riskLevel`, `assessmentMethod` - Risk filtering and confidence display
+- `maxSourceTrustLevel`, `vettedBy[]` - Trust filtering (e.g., "show only government-vetted")
 
 **Fields excluded (load on-demand):**
 - `description`, `url`, `repository` - Full product details
 - `sources`, `links`, `descriptionSource` - Metadata
 - `riskScore`, `isAlternativeFor` - Full assessment data
 - `vendorName`, `vendorUrl` - Full vendor details (vendorCountry included for filtering)
+- `sourceAttribution[]` - Full source details (vettedBy[] is sufficient for filtering)
 
 #### taxonomies.json Schema (New)
 
@@ -1448,3 +1492,5 @@ Each dimension is scored 0-3:
 | 2025-12-30 | Added `assessmentMethod` field (manual/inferred/none) for score transparency |
 | 2025-12-30 | Updated products-lite.json size estimate (~500KB-1MB, ~100-200KB gzipped) |
 | 2025-12-30 | Added Build Validation Requirements section with integrity checks |
+| 2025-12-30 | **Added source vetting fields**: `sourceAttribution[]`, `maxSourceTrustLevel` (from software-sources.json) |
+| 2025-12-30 | Added `vettedBy[]` to products-lite.json for trust-based filtering |

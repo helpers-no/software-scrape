@@ -1,0 +1,59 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "taxonomies.schema.json",
+    "title": "Software Taxonomies",
+    "description": "All taxonomies merged into single file for Hugo/PWA with product counts",
+    "type": "object",
+    "properties": {
+        "technical": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/term" },
+            "description": "Technical categories (communication, cloud-storage, ci-cd, etc.)"
+        },
+        "business": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/term" },
+            "description": "Business categories (crm, erp, hr, etc.)"
+        },
+        "platforms": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/term" },
+            "description": "Platform categories (aws, azure, gcp, etc.)"
+        },
+        "developer": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/term" },
+            "description": "Developer tool categories (ide, vcs, testing, etc.)"
+        }
+    },
+    "$defs": {
+        "term": {
+            "type": "object",
+            "properties": {
+                "termCode": {
+                    "type": "string",
+                    "description": "Unique identifier (kebab-case)"
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Human-readable name"
+                },
+                "description": {
+                    "type": "string",
+                    "description": "Category description"
+                },
+                "icon": {
+                    "type": "string",
+                    "description": "Icon identifier"
+                },
+                "productCount": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Number of products in this category (computed at build)"
+                }
+            },
+            "required": ["termCode", "name", "productCount"]
+        }
+    },
+    "required": ["technical", "business", "platforms", "developer"]
+}

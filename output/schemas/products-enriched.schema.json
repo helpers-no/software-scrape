@@ -1,0 +1,185 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "products-enriched.schema.json",
+    "title": "Software Products (Enriched)",
+    "description": "Product data enriched with alternatives, risk scores, vendor details, and source attribution for Hugo/PWA consumption",
+    "type": "object",
+    "properties": {
+        "@context": { "type": "string", "const": "https://schema.org" },
+        "@type": { "type": "string", "const": "ItemList" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "numberOfItems": { "type": "integer", "minimum": 0 },
+        "itemListElement": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "@type": { "type": "string", "const": "SoftwareApplication" },
+                    "identifier": { "type": "string", "description": "Unique identifier (kebab-case)" },
+                    "name": { "type": "string", "description": "Product name" },
+                    "description": { "type": "string", "description": "Short product description" },
+                    "descriptionSource": {
+                        "type": "object",
+                        "properties": {
+                            "sourceName": { "type": "string" },
+                            "sourceUrl": { "type": "string", "format": "uri" },
+                            "license": { "type": "string" },
+                            "fetchedAt": { "type": "string", "format": "date-time" }
+                        },
+                        "required": ["sourceName"]
+                    },
+                    "url": { "type": "string", "format": "uri" },
+                    "repository": {
+                        "type": "object",
+                        "properties": {
+                            "url": { "type": "string", "format": "uri" },
+                            "stars": { "type": "integer", "minimum": 0 },
+                            "created_at": { "type": "string", "format": "date-time" },
+                            "updated_at": { "type": "string", "format": "date-time" },
+                            "last_checked": { "type": "string", "format": "date-time" }
+                        },
+                        "required": ["url"]
+                    },
+                    "manufacturer": { "type": "string", "description": "Reference to vendor identifier" },
+                    "applicationCategory": {
+                        "type": "object",
+                        "additionalProperties": { "type": "array", "items": { "type": "string" } }
+                    },
+                    "isOpenSource": { "type": "boolean" },
+                    "selfHostable": { "type": "boolean" },
+                    "maturity": {
+                        "type": "object",
+                        "properties": {
+                            "level": { "type": "integer", "minimum": 1, "maximum": 3 },
+                            "source": {
+                                "type": "object",
+                                "properties": {
+                                    "name": { "type": "string" },
+                                    "level": { "type": "string" },
+                                    "date": { "type": "string", "format": "date" }
+                                },
+                                "required": ["name"]
+                            }
+                        },
+                        "required": ["level"]
+                    },
+                    "tags": { "type": "array", "items": { "type": "string" } },
+                    "targetAudience": {
+                        "type": "array",
+                        "items": { "type": "string" }
+                    },
+                    "dataPortability": { "type": "string", "enum": ["none", "partial", "full"] },
+                    "sources": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "sourceName": { "type": "string" },
+                                "sourceUrl": { "type": "string", "format": "uri" },
+                                "rawId": { "type": "string" },
+                                "fetchedAt": { "type": "string", "format": "date-time" }
+                            },
+                            "required": ["sourceName"]
+                        }
+                    },
+                    "dateModified": { "type": "string", "format": "date" },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "type": { "type": "string", "enum": ["blog", "chat", "documentation", "video", "statistics", "repository", "social", "other"] },
+                                "url": { "type": "string", "format": "uri" },
+                                "label": { "type": "string" }
+                            },
+                            "required": ["type", "url"]
+                        }
+                    },
+                    "isAlternativeFor": {
+                        "type": "array",
+                        "items": { "type": "string" },
+                        "description": "Product IDs this product is an alternative for (computed from alternatives.json)"
+                    },
+                    "riskLevel": {
+                        "type": ["integer", "null"],
+                        "minimum": 0,
+                        "maximum": 3,
+                        "description": "NDSI risk level: 0=Low, 1=Moderate, 2=Elevated, 3=High (from assessments)"
+                    },
+                    "riskScore": {
+                        "type": ["number", "null"],
+                        "minimum": 0,
+                        "maximum": 3,
+                        "description": "NDSI weighted average score 0-3 (from assessments)"
+                    },
+                    "assessmentMethod": {
+                        "type": "string",
+                        "enum": ["manual", "inferred", "none"],
+                        "description": "How the risk score was determined"
+                    },
+                    "vendorName": {
+                        "type": "string",
+                        "description": "Vendor display name (from vendors.json)"
+                    },
+                    "vendorCountry": {
+                        "type": "string",
+                        "description": "Vendor ISO country code (from vendors.json)"
+                    },
+                    "vendorUrl": {
+                        "type": "string",
+                        "format": "uri",
+                        "description": "Vendor website URL (from vendors.json)"
+                    },
+                    "maxSourceTrustLevel": {
+                        "type": ["integer", "null"],
+                        "minimum": 1,
+                        "maximum": 5,
+                        "description": "Highest trust level from any source (5=government-vetted)"
+                    },
+                    "sourceAttribution": {
+                        "type": "array",
+                        "description": "All sources that include this product with trust/publisher info",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "source": {
+                                    "type": "string",
+                                    "description": "Source identifier from software-sources.json"
+                                },
+                                "trustLevel": {
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 5
+                                },
+                                "trustLabel": {
+                                    "type": "string",
+                                    "enum": ["government-vetted", "foundation-backed", "expert-curated", "community-curated", "aggregator"]
+                                },
+                                "publisherName": {
+                                    "type": "string",
+                                    "description": "Publisher organization name"
+                                },
+                                "publisherCountry": {
+                                    "type": "string",
+                                    "description": "ISO country code of publisher"
+                                }
+                            },
+                            "required": ["source", "trustLevel", "trustLabel"]
+                        }
+                    }
+                },
+                "required": [
+                    "identifier",
+                    "name",
+                    "description",
+                    "manufacturer",
+                    "isOpenSource",
+                    "dateModified",
+                    "assessmentMethod"
+                ]
+            }
+        }
+    },
+    "required": ["@context", "@type", "itemListElement"]
+}
