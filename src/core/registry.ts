@@ -34,6 +34,12 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
+    name: 'openalternative',
+    folder: 'openalternative',
+    description: 'Open-source alternatives to proprietary software',
+    status: 'implemented'
+  },
+  {
     name: 'alternativeto',
     folder: 'alternativeto',
     description: 'Crowdsourced software alternatives',

@@ -1,6 +1,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "name": "Software Assessments",
+  "description": "Risk and sovereignty assessments for software products",
+  "numberOfItems": 41,
   "itemListElement": [
     {
       "@type": "Review",

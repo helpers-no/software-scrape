@@ -12,6 +12,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { loadCanonicalLookup, CanonicalLookup } from '../core/canonical-lookup';
+import { LICENSE_TAGS } from '../scrapers/openalternative/types';
 
 // === PATHS ===
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -38,6 +39,11 @@ const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-lands
 const CLOUD_SERVICE_MAP_PRODUCTS = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
 const CLOUD_SERVICE_MAP_ALTERNATIVES = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
 const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-category-map.json');
+
+// OpenAlternative input files
+const OPENALTERNATIVE_PRODUCTS = path.join(NORMALIZED_DIR, 'openalternative.json');
+const OPENALTERNATIVE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
+const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../scrapers/openalternative/openalternative-category-map.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -345,6 +351,14 @@ interface CatalogProduct {
   repository?: {
     url: string;
     stars?: number;
+    forks?: number;
+    // Date precision convention for lastCommitDate and firstCommitDate:
+    // - Day != 01: Exact date (e.g., "2025-12-30" means exactly Dec 30, 2025)
+    // - Day == 01: Month precision (e.g., "2025-10-01" means "October 2025")
+    // Display layer should interpret day=01 as approximate and show "Month Year".
+    lastCommitDate?: string;     // ISO date of last commit
+    firstCommitDate?: string;    // ISO date of first commit (repo creation)
+    statsUpdatedAt?: string;     // ISO timestamp when stats were fetched
   };
   sources?: Array<{
     sourceName: string;
@@ -431,6 +445,11 @@ interface EnrichedProduct {
   repository?: {
     url: string;
     stars?: number;
+    forks?: number;
+    // Date precision convention: see CatalogProduct.repository for details
+    lastCommitDate?: string;     // ISO date of last commit
+    firstCommitDate?: string;    // ISO date of first commit (repo creation)
+    statsUpdatedAt?: string;     // ISO timestamp when stats were fetched
   };
   sourceCount: number;           // Number of catalogs this product appears in (popularity signal)
   sources?: Array<{
@@ -491,6 +510,9 @@ const CATEGORY_MAP: Record<string, string> = {
     : {}),
   ...(fs.existsSync(CNCF_LANDSCAPE_CATEGORY_MAP)
     ? JSON.parse(fs.readFileSync(CNCF_LANDSCAPE_CATEGORY_MAP, 'utf-8'))
+    : {}),
+  ...(fs.existsSync(OPENALTERNATIVE_CATEGORY_MAP)
+    ? JSON.parse(fs.readFileSync(OPENALTERNATIVE_CATEGORY_MAP, 'utf-8'))
     : {}),
 };
 
@@ -980,6 +1002,7 @@ function transformCloudServiceMapProduct(product: CloudServiceMapProduct): Catal
     url: product.homepage,
     manufacturer: vendorId,
     isOpenSource: false, // Cloud services are not open source
+    selfHostable: false, // Cloud services run on provider infrastructure
     // Cloud services from major providers are production-ready
     maturity: {
       level: 3,
@@ -1097,6 +1120,24 @@ function buildCatalog() {
       fs.readFileSync(CLOUD_SERVICE_MAP_ALTERNATIVES, 'utf-8')
     );
     console.log(`  - Cloud Service Map alternatives: ${cloudServiceMapAlternatives.length}`);
+  }
+
+  // Load OpenAlternative data (if available)
+  let openAlternativeProducts: EuroStackProduct[] = [];
+  let openAlternativeAlternatives: EuroStackAlternative[] = [];
+
+  if (fs.existsSync(OPENALTERNATIVE_PRODUCTS)) {
+    openAlternativeProducts = JSON.parse(
+      fs.readFileSync(OPENALTERNATIVE_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - OpenAlternative products: ${openAlternativeProducts.length}`);
+  }
+
+  if (fs.existsSync(OPENALTERNATIVE_ALTERNATIVES)) {
+    openAlternativeAlternatives = JSON.parse(
+      fs.readFileSync(OPENALTERNATIVE_ALTERNATIVES, 'utf-8')
+    );
+    console.log(`  - OpenAlternative alternatives: ${openAlternativeAlternatives.length}`);
   }
 
   // === LOAD EXISTING CATALOG FILES ===
@@ -1467,6 +1508,200 @@ function buildCatalog() {
   console.log(`  - Added from Cloud Service Map: ${addedFromCloudServiceMap}`);
   console.log(`  - Merged from Cloud Service Map: ${mergedFromCloudServiceMap}`);
 
+  // Transform and add OpenAlternative products (merge if already exists)
+  let addedFromOpenAlternative = 0;
+  let mergedFromOpenAlternative = 0;
+  for (const openAltProduct of openAlternativeProducts) {
+    const mappedId = mapProductId(openAltProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add openalternative as additional source if not present
+      const hasSource = existing.sources?.some(s => s.sourceName === 'openalternative');
+      if (!hasSource && openAltProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'openalternative',
+          sourceUrl: openAltProduct.sources[0].sourceUrl,
+          fetchedAt: openAltProduct.sources[0].fetchedAt,
+        });
+      }
+
+      // Always update/merge fields (even if source already exists)
+      // Update selfHostable if openalternative has it
+      if (openAltProduct.tags?.includes('self-hosted')) {
+        existing.selfHostable = true;
+      }
+      // Merge categories
+      if (openAltProduct.categories && openAltProduct.categories.length > 0) {
+        existing.applicationCategory = existing.applicationCategory || {};
+        const existingTech = existing.applicationCategory.technical || [];
+        const newCats = openAltProduct.categories
+          .map(mapCategory)
+          .filter(c => c !== '_skip' && !existingTech.includes(c));
+        if (newCats.length > 0) {
+          existing.applicationCategory.technical = [...existingTech, ...newCats];
+        }
+      }
+      // Merge platforms
+      const platforms = (openAltProduct as { platforms?: string[] }).platforms;
+      if (platforms && platforms.length > 0) {
+        existing.applicationCategory = existing.applicationCategory || {};
+        const existingPlatforms = existing.applicationCategory.platforms || [];
+        const newPlatforms = platforms.filter(p => !existingPlatforms.includes(p));
+        if (newPlatforms.length > 0) {
+          existing.applicationCategory.platforms = [...existingPlatforms, ...newPlatforms];
+        }
+      }
+      // Merge tags
+      const productTags = (openAltProduct as { tags?: string[] }).tags;
+      if (productTags && productTags.length > 0) {
+        const filteredTags = productTags.filter(t =>
+          t !== 'open-source' && t !== 'self-hosted' && !LICENSE_TAGS[t]
+        );
+        if (filteredTags.length > 0) {
+          const existingTags = existing.tags || [];
+          const newTags = filteredTags.filter(t => !existingTags.includes(t));
+          if (newTags.length > 0) {
+            existing.tags = [...existingTags, ...newTags];
+          }
+        }
+      }
+      // Add/update repository with stats
+      const repoUrl = (openAltProduct as { repository?: string }).repository;
+      const stars = (openAltProduct as { stars?: number }).stars;
+      const forks = (openAltProduct as { forks?: number }).forks;
+      const lastCommitDate = (openAltProduct as { lastCommitDate?: string }).lastCommitDate;
+      const firstCommitDate = (openAltProduct as { firstCommitDate?: string }).firstCommitDate;
+      if (repoUrl) {
+        if (!existing.repository) {
+          existing.repository = { url: repoUrl };
+        }
+        // Update stats (always refresh since they change over time)
+        if (stars !== undefined) {
+          existing.repository.stars = stars;
+        }
+        if (forks !== undefined) {
+          existing.repository.forks = forks;
+        }
+        if (lastCommitDate) {
+          existing.repository.lastCommitDate = lastCommitDate;
+        }
+        if (firstCommitDate) {
+          existing.repository.firstCommitDate = firstCommitDate;
+        }
+        existing.repository.statsUpdatedAt = openAltProduct.sources[0]?.fetchedAt;
+      }
+      mergedFromOpenAlternative++;
+    } else {
+      // Create new product from OpenAlternative
+      const vendorId = openAltProduct.homepage ? extractVendorId(openAltProduct.homepage) : 'unknown';
+      const openSource = isOpenSource(openAltProduct.tags);
+      const selfHosted = openAltProduct.tags?.includes('self-hosted') || false;
+      const sourceInfo = openAltProduct.sources[0];
+      const repoUrl = (openAltProduct as { repository?: string }).repository;
+
+      const catalogProduct: CatalogProduct = {
+        '@type': 'SoftwareApplication',
+        identifier: mappedId,
+        name: openAltProduct.name,
+        description: openAltProduct.description,
+        descriptionSource: {
+          sourceName: 'openalternative',
+          sourceUrl: sourceInfo?.sourceUrl,
+          license: 'verify', // OpenAlternative license needs verification
+          fetchedAt: sourceInfo?.fetchedAt,
+        },
+        url: openAltProduct.homepage,
+        manufacturer: vendorId,
+        isOpenSource: openSource,
+        selfHostable: selfHosted || undefined,
+        dateModified: TODAY,
+      };
+
+      // Map categories and platforms
+      const platforms = (openAltProduct as { platforms?: string[] }).platforms;
+      if (openAltProduct.categories && openAltProduct.categories.length > 0) {
+        catalogProduct.applicationCategory = {
+          technical: openAltProduct.categories.map(mapCategory).filter(c => c !== '_skip'),
+          platforms: platforms && platforms.length > 0 ? platforms : undefined,
+        };
+      } else if (platforms && platforms.length > 0) {
+        catalogProduct.applicationCategory = { platforms };
+      }
+
+      // Map tags (exclude license and self-hosted which are handled separately)
+      const productTags = (openAltProduct as { tags?: string[] }).tags;
+      if (productTags && productTags.length > 0) {
+        const filteredTags = productTags.filter(t =>
+          t !== 'open-source' && t !== 'self-hosted' && !LICENSE_TAGS[t]
+        );
+        if (filteredTags.length > 0) {
+          catalogProduct.tags = filteredTags;
+        }
+      }
+
+      // Add sources
+      catalogProduct.sources = openAltProduct.sources.map(s => ({
+        sourceName: s.sourceName,
+        sourceUrl: s.sourceUrl,
+        rawId: s.rawId,
+        fetchedAt: s.fetchedAt,
+      }));
+
+      // Add repository with stats if available
+      const stars = (openAltProduct as { stars?: number }).stars;
+      const forks = (openAltProduct as { forks?: number }).forks;
+      const lastCommitDate = (openAltProduct as { lastCommitDate?: string }).lastCommitDate;
+      const firstCommitDate = (openAltProduct as { firstCommitDate?: string }).firstCommitDate;
+      if (repoUrl) {
+        catalogProduct.repository = {
+          url: repoUrl,
+          stars,
+          forks,
+          lastCommitDate,
+          firstCommitDate,
+          statsUpdatedAt: sourceInfo?.fetchedAt,
+        };
+      }
+
+      productMap.set(mappedId, catalogProduct);
+      addedFromOpenAlternative++;
+    }
+  }
+  console.log(`  - Added from OpenAlternative: ${addedFromOpenAlternative}`);
+  console.log(`  - Merged from OpenAlternative: ${mergedFromOpenAlternative}`);
+
+  // Add proprietary stubs from OpenAlternative alternatives
+  let addedProprietaryFromOpenAlternative = 0;
+  for (const openAlt of openAlternativeAlternatives) {
+    const mappedId = mapProductId(openAlt.id);
+    if (!productMap.has(mappedId)) {
+      // Create stub product for the proprietary software being replaced
+      const stubProduct: CatalogProduct = {
+        '@type': 'SoftwareApplication',
+        identifier: mappedId,
+        name: openAlt.name,
+        description: `Proprietary software. See alternatives for open-source options.`,
+        descriptionSource: {
+          sourceName: 'generated',
+          license: 'none',
+        },
+        manufacturer: mappedId,
+        isOpenSource: false,
+        dateModified: TODAY,
+        sources: [{
+          sourceName: 'openalternative-alternatives',
+          sourceUrl: openAlt.source.sourceUrl,
+          fetchedAt: openAlt.source.fetchedAt,
+        }],
+      };
+      productMap.set(mappedId, stubProduct);
+      addedProprietaryFromOpenAlternative++;
+    }
+  }
+  console.log(`  - Added proprietary stubs from OpenAlternative: ${addedProprietaryFromOpenAlternative}`);
+
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
 
@@ -1588,6 +1823,31 @@ function buildCatalog() {
     }
   }
   console.log(`  - Generated new from Cloud Service Map: ${generatedFromCloudServiceMap}`);
+
+  // Generate/update vendors from OpenAlternative products
+  let generatedFromOpenAlternative = 0;
+  for (const openAltProduct of openAlternativeProducts) {
+    if (!openAltProduct.homepage) continue;
+
+    const vendorId = extractVendorId(openAltProduct.homepage);
+    const existing = vendorMap.get(vendorId);
+
+    if (!existing) {
+      // New vendor
+      const vendor: CatalogVendor = {
+        '@type': 'Organization',
+        identifier: vendorId,
+        name: generateVendorName(vendorId),
+        addressCountry: 'XX', // OpenAlternative doesn't have country data
+        url: generateVendorWebsite(vendorId, openAltProduct.homepage),
+        _needs_review: true,
+        dateModified: TODAY,
+      };
+      vendorMap.set(vendorId, vendor);
+      generatedFromOpenAlternative++;
+    }
+  }
+  console.log(`  - Generated new from OpenAlternative: ${generatedFromOpenAlternative}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
@@ -1736,6 +1996,81 @@ function buildCatalog() {
   console.log(`  - Added from cloud-service-map: ${addedCloudServiceMapAlts}`);
   console.log(`  - Merged from cloud-service-map: ${mergedCloudServiceMapAlts}`);
 
+  // Add OpenAlternative alternatives
+  let addedOpenAlternativeAlts = 0;
+  let mergedOpenAlternativeAlts = 0;
+  for (const openAlt of openAlternativeAlternatives) {
+    const mappedId = mapProductId(openAlt.id);
+    const existing = alternativeMap.get(mappedId);
+
+    if (existing) {
+      // Merge alternatives
+      const newAlts = openAlt.solutions.map(mapProductId).filter(alt => !existing.isSimilarTo.includes(alt));
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        mergedOpenAlternativeAlts++;
+      }
+      // Add source if not present
+      const hasSource = existing.sources.some(s => s.sourceName === 'openalternative');
+      if (!hasSource) {
+        existing.sources.push({
+          sourceName: 'openalternative',
+          sourceUrl: openAlt.source.sourceUrl,
+          fetchedAt: openAlt.source.fetchedAt,
+        });
+      }
+    } else {
+      alternativeMap.set(mappedId, {
+        identifier: mappedId,
+        isSimilarTo: openAlt.solutions.map(mapProductId),
+        sources: [{
+          sourceName: 'openalternative',
+          sourceUrl: openAlt.source.sourceUrl,
+          fetchedAt: openAlt.source.fetchedAt,
+        }],
+        dateModified: TODAY,
+      });
+      addedOpenAlternativeAlts++;
+    }
+  }
+  console.log(`  - Added from openalternative: ${addedOpenAlternativeAlts}`);
+  console.log(`  - Merged from openalternative: ${mergedOpenAlternativeAlts}`);
+
+  // Add similarTo relationships from OpenAlternative products
+  // similarTo means "these open source tools are similar to this one"
+  let addedSimilarToAlts = 0;
+  let mergedSimilarToAlts = 0;
+  for (const openAltProduct of openAlternativeProducts) {
+    const similarTo = (openAltProduct as { similarTo?: string[] }).similarTo;
+    if (!similarTo || similarTo.length === 0) continue;
+
+    const mappedId = mapProductId(openAltProduct.id);
+    const existing = alternativeMap.get(mappedId);
+
+    if (existing) {
+      // Merge similar alternatives
+      const newAlts = similarTo.map(mapProductId).filter(alt => !existing.isSimilarTo.includes(alt));
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+        mergedSimilarToAlts++;
+      }
+    } else {
+      alternativeMap.set(mappedId, {
+        identifier: mappedId,
+        isSimilarTo: similarTo.map(mapProductId),
+        sources: [{
+          sourceName: 'openalternative-similarTo',
+          sourceUrl: `https://openalternative.co/${openAltProduct.id}`,
+          fetchedAt: openAltProduct.sources[0]?.fetchedAt,
+        }],
+        dateModified: TODAY,
+      });
+      addedSimilarToAlts++;
+    }
+  }
+  console.log(`  - Added similarTo relationships: ${addedSimilarToAlts}`);
+  console.log(`  - Merged similarTo relationships: ${mergedSimilarToAlts}`);
+
   // === BUILD CATEGORY MAP ===
   console.log('\nBuilding category catalog...');
 
@@ -1785,6 +2120,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_PRODUCTS, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Products',
+    description: 'Catalog of open source and privacy-focused software products',
+    numberOfItems: finalProducts.length,
     itemListElement: finalProducts,
   }, null, 2));
   console.log(`  ✓ software-products.json: ${finalProducts.length} products`);
@@ -1792,6 +2130,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_VENDORS, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Vendors',
+    description: 'Organizations that develop or maintain software products',
+    numberOfItems: finalVendors.length,
     itemListElement: finalVendors,
   }, null, 2));
   console.log(`  ✓ software-vendors.json: ${finalVendors.length} vendors`);
@@ -1799,6 +2140,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_ALTERNATIVES, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Alternatives',
+    description: 'Mappings between proprietary software and open source alternatives',
+    numberOfItems: finalAlternatives.length,
     itemListElement: finalAlternatives,
   }, null, 2));
   console.log(`  ✓ software-alternatives.json: ${finalAlternatives.length} alternatives`);
@@ -1806,6 +2150,8 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_TAXONOMY_TECHNICAL, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'DefinedTermSet',
+    name: 'Technical Categories',
+    description: 'Technical software categories for developers and IT operations',
     hasDefinedTerm: finalCategories,
   }, null, 2));
   console.log(`  ✓ software-taxonomy-technical.json: ${finalCategories.length} categories`);
@@ -1936,6 +2282,8 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_PRODUCTS_FULL, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Products (Full)',
+    description: 'Enriched catalog with vendor details and bidirectional alternatives',
     numberOfItems: enrichedProducts.length,
     itemListElement: enrichedProducts,
   }, null, 2));

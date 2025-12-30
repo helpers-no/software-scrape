@@ -12,6 +12,19 @@
             "type": "string",
             "const": "ItemList"
         },
+        "name": {
+            "type": "string",
+            "description": "Name of this item list"
+        },
+        "description": {
+            "type": "string",
+            "description": "Description of this item list"
+        },
+        "numberOfItems": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Number of items in this list"
+        },
         "itemListElement": {
             "type": "array",
             "items": {

@@ -13,12 +13,13 @@ Create a new scraper for: {name from list below}
 
 **LLM INSTRUCTIONS:** When user says "create a new scraper for:", you MUST:
 1. Create a feature branch: `git checkout -b feature/{source-name}-scraper`
-2. Read `src/scrapers/SCRAPER-TEMPLATE.md`
+2. Read `src/scrapers/SCRAPER-TEMPLATE.md` and `src/scrapers/FIELD-MAPPING-TEMPLATE.md`
 3. Run `ls scraped/normalized/` to see existing output pattern
 4. Create PLAN.md with output files defined (products, categories, alternatives)
-5. Stop and show user the output files section for approval before coding
+5. Create FIELD-MAPPING.md documenting source → catalog field mappings
+6. Stop and show user the output files section for approval before coding
 
-See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for full checklist.
+See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) and [FIELD-MAPPING-TEMPLATE.md](./FIELD-MAPPING-TEMPLATE.md) for full checklist.
 
 ---
 
@@ -32,6 +33,7 @@ See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for full checklist.
 | switching.software | `switching-software/` | privacy-conscious, end-user, self-hoster | Yes | No | Yes | Privacy-focused alternatives. CC-BY-SA 4.0 |
 | cncf-landscape | `cncf-landscape/` | developer, technical | Yes | Yes | No | 1,354 cloud-native tools. CC-BY-4.0 licensed |
 | cloud-service-map | `cloud-service-map/` | developer, technical, cost-conscious | Yes | Yes | Yes | 582 AWS/Azure/GCP service equivalents |
+| openalternative | `openalternative/` | developer, cost-conscious | Yes | Yes | Yes | 1,800+ open source alternatives with GitHub stats |
 
 ### Planned
 
@@ -62,6 +64,7 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
 |:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P1** | [EuroAlternative](https://euroalternative.co) | `euroalternative/` | sovereignty, business, enterprise | 265 European alternatives to US tech. GDPR-focused, country filters. | **Verify** - Check ToS | Low |
 | **P1** | [European Commission OSS](https://code.europa.eu) | `ec-oss/` | sovereignty, enterprise | EU government open-source projects. Official EU endorsement. | **Public data** - EU government resource | Medium |
 | **P1** | [Prism Break](https://prism-break.org) | `prism-break/` | privacy-conscious, self-hoster | Privacy/security focused alternatives. Anti-surveillance focus. | **CC0/GPL-3.0** - Public domain | Low |
 | **P2** | [privacyguides.org](https://privacyguides.org) | `privacyguides/` | privacy-conscious, end-user | Privacy-vetted tools with detailed evaluation criteria. | **CC-BY-SA 4.0** - Legal with attribution | Low |

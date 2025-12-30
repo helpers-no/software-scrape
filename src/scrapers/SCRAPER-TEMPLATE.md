@@ -58,9 +58,12 @@ src/scrapers/{source-name}/
 ├── index.ts                              # Main scraper entry point
 ├── types.ts                              # TypeScript interfaces
 ├── {source-name}-category-map.json       # Category → taxonomy mapping
+├── FIELD-MAPPING.md                      # Field mapping documentation (REQUIRED)
 ├── README.md                             # Scraper documentation
 └── PLAN.md                               # This file (from template)
 ```
+
+**IMPORTANT:** Copy `FIELD-MAPPING-TEMPLATE.md` to `{source-name}/FIELD-MAPPING.md` and fill in all mappings. This documents how source fields map to the catalog schema and must be kept up-to-date.
 
 **Note:** Product ID normalization is handled globally via `catalog/canonical-products.json`, not per-scraper. See [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md) for details.
 
@@ -183,8 +186,9 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] 1.1 Create folder structure
 - [ ] 1.2 Create types.ts with interfaces
 - [ ] 1.3 Create category-map.json
-- [ ] 1.4 Fetch discovery/index pages
-- [ ] 1.5 Parse and cache raw data
+- [ ] 1.4 Create FIELD-MAPPING.md (copy from FIELD-MAPPING-TEMPLATE.md)
+- [ ] 1.5 Fetch discovery/index pages
+- [ ] 1.6 Parse and cache raw data
 
 #### Phase 2: Data Extraction
 - [ ] 2.1 Extract products
@@ -210,11 +214,13 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
   - [ ] Add type interface (if needed)
   - [ ] Add transform function (must use `mapProductId()` for IDs)
   - [ ] Add loading logic
-  - [ ] Add merge logic
+  - [ ] Add merge logic (map ALL available fields)
   - [ ] Add vendor generation
-- [ ] 5.3 Run `npm run catalog:build`
-- [ ] 5.4 Run `npm run catalog:validate`
-- [ ] 5.5 Verify all 10 validations pass
+- [ ] 5.3 Update FIELD-MAPPING.md with implementation status (✅/❌/⬚)
+- [ ] 5.4 Run `npm run catalog:build`
+- [ ] 5.5 Run `npm run catalog:validate`
+- [ ] 5.6 Verify all 10 validations pass
+- [ ] 5.7 Verify mapped fields appear in catalog output (spot check)
 
 #### Phase 6: Duplicate Resolution
 - [ ] 6.1 Run `npm run catalog:suggest-canonical` to find new duplicates
@@ -233,6 +239,8 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] Products file has expected count
 - [ ] Categories file has expected count (if applicable)
 - [ ] Alternatives file has expected count (if applicable)
+- [ ] FIELD-MAPPING.md is complete with all status indicators (✅/❌/⬚/⏭️)
+- [ ] All available source fields are mapped (no ❌ status remaining)
 - [ ] `npm run catalog:build` succeeds
 - [ ] `npm run catalog:validate` passes all 10 checks
 - [ ] Product counts in catalog increased as expected
