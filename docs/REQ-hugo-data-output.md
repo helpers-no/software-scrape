@@ -364,16 +364,16 @@ Full product data with denormalized fields from alternatives, assessments, and v
                                 "description": "Product IDs this product is an alternative for"
                             },
                             "riskLevel": {
-                                "type": "integer",
+                                "type": ["integer", "null"],
                                 "minimum": 0,
                                 "maximum": 3,
-                                "description": "NDSI risk level: 0=Low, 1=Moderate, 2=Elevated, 3=High"
+                                "description": "NDSI risk level: 0=Low, 1=Moderate, 2=Elevated, 3=High (null if no assessment)"
                             },
                             "riskScore": {
-                                "type": "number",
+                                "type": ["number", "null"],
                                 "minimum": 0,
                                 "maximum": 3,
-                                "description": "NDSI weighted average score (0-3)"
+                                "description": "NDSI weighted average score 0-3 (null if no assessment)"
                             },
                             "vendorName": {
                                 "type": "string",
@@ -394,10 +394,10 @@ Full product data with denormalized fields from alternatives, assessments, and v
                                 "description": "How the risk score was determined"
                             },
                             "maxSourceTrustLevel": {
-                                "type": "integer",
+                                "type": ["integer", "null"],
                                 "minimum": 1,
                                 "maximum": 5,
-                                "description": "Highest trust level from any source (5=government-vetted)"
+                                "description": "Highest trust level from any source (5=government-vetted, null if no sources)"
                             },
                             "sourceAttribution": {
                                 "type": "array",
@@ -512,9 +512,9 @@ Minimal product data for fast PWA loading (~500KB-1MB uncompressed, ~100-200KB g
                         "additionalProperties": { "type": "array", "items": { "type": "string" } }
                     },
                     "tags": { "type": "array", "items": { "type": "string" } },
-                    "riskLevel": { "type": "integer", "minimum": 0, "maximum": 3 },
+                    "riskLevel": { "type": ["integer", "null"], "minimum": 0, "maximum": 3 },
                     "assessmentMethod": { "type": "string", "enum": ["manual", "inferred", "none"] },
-                    "maxSourceTrustLevel": { "type": "integer", "minimum": 1, "maximum": 5, "description": "Highest trust level from any source" },
+                    "maxSourceTrustLevel": { "type": ["integer", "null"], "minimum": 1, "maximum": 5, "description": "Highest trust level from any source" },
                     "vettedBy": { "type": "array", "items": { "type": "string" }, "description": "Source identifiers with trustLevel >= 3" }
                 },
                 "required": ["identifier", "name", "manufacturer"]
@@ -1494,3 +1494,4 @@ Each dimension is scored 0-3:
 | 2025-12-30 | Added Build Validation Requirements section with integrity checks |
 | 2025-12-30 | **Added source vetting fields**: `sourceAttribution[]`, `maxSourceTrustLevel` (from software-sources.json) |
 | 2025-12-30 | Added `vettedBy[]` to products-lite.json for trust-based filtering |
+| 2025-12-30 | Fixed nullable types: `riskLevel`, `riskScore`, `maxSourceTrustLevel` can be null |

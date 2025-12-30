@@ -67,7 +67,15 @@
                     "tags": { "type": "array", "items": { "type": "string" } },
                     "targetAudience": {
                         "type": "array",
-                        "items": { "type": "string" }
+                        "items": {
+                            "type": "string",
+                            "enum": [
+                                "platform-engineer", "developer", "sre", "devops", "devsecops",
+                                "architect", "security-engineer", "network-engineer", "data-engineer",
+                                "ml-engineer", "cluster-admin", "database-admin", "system-admin",
+                                "it-operations", "compliance-officer"
+                            ]
+                        }
                     },
                     "dataPortability": { "type": "string", "enum": ["none", "partial", "full"] },
                     "sources": {
