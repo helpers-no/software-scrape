@@ -37,7 +37,7 @@
 | `catalog/software-vendors.json` | ~30 curated vendors | **TARGET** | High quality, manual |
 | `catalog/software-assessments.json` | 1 assessment | **TARGET** | NDSI framework example |
 | `catalog/software-taxonomy-*.json` | 3 taxonomy files | **TARGET** | Ready |
-| `catalog/schema/*.schema.json` | JSON schemas | **TARGET** | Ready |
+| `catalog/schemas/*.schema.json` | JSON schemas | **TARGET** | Ready |
 
 ### Migration Flow
 
@@ -179,7 +179,7 @@ When resuming work:
 - [ ] 1.4 Create software-alternatives schema
 
 #### 1.1. Validate existing schemas
-- Verify all `catalog/schema/*.schema.json` are valid JSON Schema draft-07
+- Verify all `catalog/schemas/*.schema.json` are valid JSON Schema draft-07
 - Check that example data validates against schemas
 - Run: `npx ajv validate -s schema/software-products.schema.json -d software-products.json`
 
@@ -203,11 +203,11 @@ catalog/
 ```
 
 #### 1.3. Copy/move schema files to catalog
-- Move `catalog/schema/*.schema.json` to `catalog/schema/`
+- Move `catalog/schemas/*.schema.json` to `catalog/schemas/`
 - Move `catalog/software-taxonomy-*.json` to `catalog/`
 
 #### 1.4. Create software-alternatives schema
-- Create `catalog/schema/software-alternatives.schema.json` per spec section 3.3
+- Create `catalog/schemas/software-alternatives.schema.json` per spec section 3.3
 
 **Deliverables:**
 - `catalog/` directory with all schema files
@@ -560,7 +560,7 @@ Rate limiting:
 - [ ] 6.5 Validation
 
 #### 6.1. Create framework schema
-Create `catalog/schema/framework.schema.json`:
+Create `catalog/schemas/framework.schema.json`:
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -650,7 +650,7 @@ Create section in README or separate doc:
 - Check score calculations are correct
 
 **Deliverables:**
-- `catalog/schema/framework.schema.json`
+- `catalog/schemas/framework.schema.json`
 - `catalog/ndsi-framework.json`
 - `catalog/software-assessments.json`
 - Documentation for assessment methodology

@@ -125,16 +125,16 @@ Using the correct type enables:
 
 | File | Changes |
 |------|---------|
-| catalog/schema/software-taxonomy.schema.json | Add `name` (required), `description` (optional) |
-| catalog/schema/software-products.schema.json | Add `name`, `description`, `numberOfItems` (all optional) |
+| catalog/schemas/software-taxonomy.schema.json | Add `name` (required), `description` (optional) |
+| catalog/schemas/software-products.schema.json | Add `name`, `description`, `numberOfItems` (all optional) |
 
 ### 5. Other Schema Files (3 files)
 
 | File | Changes |
 |------|---------|
-| catalog/schema/software-vendors.schema.json | Add `name`, `description`, `numberOfItems` |
-| catalog/schema/software-alternatives.schema.json | Add `name`, `description`, `numberOfItems` |
-| catalog/schema/software-assessments.schema.json | Add `name`, `description`, `numberOfItems` |
+| catalog/schemas/software-vendors.schema.json | Add `name`, `description`, `numberOfItems` |
+| catalog/schemas/software-alternatives.schema.json | Add `name`, `description`, `numberOfItems` |
+| catalog/schemas/software-assessments.schema.json | Add `name`, `description`, `numberOfItems` |
 
 ### 6. Source Code
 
@@ -155,11 +155,11 @@ Using the correct type enables:
 
 ### Phase 1: Schema Update
 
-1. [ ] Update `catalog/schema/software-taxonomy.schema.json`:
+1. [ ] Update `catalog/schemas/software-taxonomy.schema.json`:
    - Add `name` (required string)
    - Add `description` (optional string)
 
-2. [ ] Update `catalog/schema/software-products.schema.json`:
+2. [ ] Update `catalog/schemas/software-products.schema.json`:
    - Add `name` (optional string)
    - Add `description` (optional string)
    - Add `numberOfItems` (optional integer)
