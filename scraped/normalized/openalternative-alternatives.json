@@ -1,0 +1,7428 @@
+[
+  {
+    "id": "1password",
+    "name": "1password",
+    "solutions": [
+      "bitwarden",
+      "cozy",
+      "keepassxc",
+      "keyshade",
+      "passbolt",
+      "phase",
+      "vault"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/1password",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "3commas",
+    "name": "3commas",
+    "solutions": [
+      "hummingbot",
+      "octobot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/3commas",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "adobe-commerce",
+    "name": "Adobe Commerce",
+    "solutions": [
+      "vendure",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/adobe-commerce",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "adobe-lightroom",
+    "name": "Adobe Lightroom",
+    "solutions": [
+      "darktable",
+      "rawtherapee"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/adobe-lightroom",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "affinity-photo",
+    "name": "Affinity Photo",
+    "solutions": [
+      "darktable",
+      "rawtherapee"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/affinity-photo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "airplane",
+    "name": "Airplane",
+    "solutions": [
+      "appsmith",
+      "budibase",
+      "evidence",
+      "illa",
+      "nocobase",
+      "refine",
+      "tooljet"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/airplane",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "solutions": [
+      "apitable",
+      "baserow",
+      "dropbase",
+      "grist",
+      "mathesar",
+      "nocobase",
+      "nocodb",
+      "rowy",
+      "teable",
+      "undb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/airtable",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "akeneo",
+    "name": "Akeneo",
+    "solutions": [
+      "unopim"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/akeneo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "alfred",
+    "name": "Alfred",
+    "solutions": [
+      "grinta",
+      "sol",
+      "ueli"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/alfred",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "algolia",
+    "name": "Algolia",
+    "solutions": [
+      "elasticsearch",
+      "manticore",
+      "meilisearch",
+      "onyx",
+      "opensearch",
+      "orama",
+      "qdrant",
+      "quickwit",
+      "swirl",
+      "trieve",
+      "typesense"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/algolia",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-api-gateway",
+    "name": "Amazon Api Gateway",
+    "solutions": [
+      "cocoindex",
+      "gravitee",
+      "unkey"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-api-gateway",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-codecatalyst",
+    "name": "Amazon Codecatalyst",
+    "solutions": [
+      "coder",
+      "gitpod"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-codecatalyst",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-neptune",
+    "name": "Amazon Neptune",
+    "solutions": [
+      "memgraph",
+      "neon-postgres",
+      "oceanbase",
+      "pixlie"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-neptune",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-s3",
+    "name": "Amazon S3",
+    "solutions": [
+      "ceph",
+      "garage",
+      "minio",
+      "slatedb",
+      "storj",
+      "vanguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-s3",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-sqs",
+    "name": "Amazon Sqs",
+    "solutions": [
+      "sequin",
+      "trigger"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-sqs",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amazon-timestream",
+    "name": "Amazon Timestream",
+    "solutions": [
+      "influxdb",
+      "questdb",
+      "tdengine",
+      "timescale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amazon-timestream",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "amplitude",
+    "name": "Amplitude",
+    "solutions": [
+      "aptabase",
+      "countly",
+      "databuddy",
+      "fathom",
+      "litlyx",
+      "openpanel",
+      "openreplay",
+      "posthog",
+      "rybbit",
+      "trench",
+      "vemetric"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/amplitude",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "anchor-browser",
+    "name": "Anchor Browser",
+    "solutions": [
+      "browser-use",
+      "lightpanda",
+      "skyvern"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/anchor-browser",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "angellist",
+    "name": "Angellist",
+    "solutions": [
+      "captable",
+      "flexile",
+      "malak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/angellist",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "anydesk",
+    "name": "Anydesk",
+    "solutions": [
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/anydesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apideck",
+    "name": "Apideck",
+    "solutions": [
+      "aci-dev",
+      "nango"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apideck",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apify",
+    "name": "Apify",
+    "solutions": [
+      "crawl4ai",
+      "firecrawl"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apigee",
+    "name": "Apigee",
+    "solutions": [
+      "gravitee",
+      "tyk",
+      "unkey"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apigee",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apollo-graphql",
+    "name": "Apollo Graphql",
+    "solutions": [
+      "hive",
+      "tailcall",
+      "wundergraph"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apollo-graphql",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "appflow",
+    "name": "Appflow",
+    "solutions": [
+      "capgo"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/appflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "appgate",
+    "name": "Appgate",
+    "solutions": [
+      "firezone",
+      "openvpn",
+      "tailscale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/appgate",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apple-airdrop",
+    "name": "Apple Airdrop",
+    "solutions": [
+      "localsend",
+      "pairdrop",
+      "palmr",
+      "send"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apple-airdrop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apple-mail",
+    "name": "Apple Mail",
+    "solutions": [
+      "tuta",
+      "twake-mail",
+      "zero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apple-mail",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "apple-notes",
+    "name": "Apple Notes",
+    "solutions": [
+      "standard-notes",
+      "zen"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/apple-notes",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "applitools",
+    "name": "Applitools",
+    "solutions": [
+      "argos",
+      "lostpixel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/applitools",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "appsheet",
+    "name": "Appsheet",
+    "solutions": [
+      "refine"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/appsheet",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "appwrite",
+    "name": "Appwrite",
+    "solutions": [
+      "bknd",
+      "convex",
+      "encore",
+      "nitric",
+      "pocketbase",
+      "supabase"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/appwrite",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "aqua-voice",
+    "name": "Aqua Voice",
+    "solutions": [
+      "ito",
+      "openwispr",
+      "voiceink",
+      "voicetypr"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/aqua-voice",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "arc",
+    "name": "Arc",
+    "solutions": [
+      "brave",
+      "flow",
+      "helium",
+      "ladybird",
+      "midori-browser",
+      "zen-browser"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/arc",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "solutions": [
+      "ever-gauzy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/asana",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas",
+    "solutions": [
+      "browser-operator"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/atlas",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "attio",
+    "name": "Attio",
+    "solutions": [
+      "atomic-crm",
+      "erpnext",
+      "erxes",
+      "espocrm",
+      "ever-gauzy",
+      "frappe-crm",
+      "krayin",
+      "odoo",
+      "twenty"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/attio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0",
+    "solutions": [
+      "better-auth",
+      "cerbos",
+      "hanko",
+      "keycloak",
+      "logto",
+      "ory",
+      "permify",
+      "stack-auth",
+      "supertokens",
+      "tesseral"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/auth0",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "aws-aurora",
+    "name": "Aws Aurora",
+    "solutions": [
+      "ferretdb",
+      "neon-postgres",
+      "supabase",
+      "tidb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/aws-aurora",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "aws-cognito",
+    "name": "Aws Cognito",
+    "solutions": [
+      "better-auth",
+      "cerbos",
+      "hanko",
+      "keycloak",
+      "logto",
+      "permify",
+      "stack-auth",
+      "supertokens",
+      "tesseral"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/aws-cognito",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "aws-guardduty",
+    "name": "Aws Guardduty",
+    "solutions": [
+      "projectdiscovery"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/aws-guardduty",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "aws-kendra",
+    "name": "Aws Kendra",
+    "solutions": [
+      "elasticsearch",
+      "manticore",
+      "meilisearch",
+      "onyx",
+      "opensearch",
+      "swirl",
+      "typesense"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/aws-kendra",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "axiom",
+    "name": "Axiom",
+    "solutions": [
+      "coroot",
+      "highlight",
+      "hyperdx",
+      "logfire",
+      "openllmetry",
+      "signoz",
+      "uptrace"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/axiom",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "azure-blob-storage",
+    "name": "Azure Blob Storage",
+    "solutions": [
+      "ceph",
+      "garage",
+      "minio",
+      "slatedb",
+      "storj"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/azure-blob-storage",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bandicam",
+    "name": "Bandicam",
+    "solutions": [
+      "cap",
+      "kap",
+      "obs-studio",
+      "screenity",
+      "screenvivid",
+      "sharex",
+      "snapify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bandicam",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "base44",
+    "name": "Base44",
+    "solutions": [
+      "app-build",
+      "bolt-new",
+      "dropbase",
+      "reflex"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/base44",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "beehiiv",
+    "name": "Beehiiv",
+    "solutions": [
+      "sigle"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/beehiiv",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bench",
+    "name": "Bench",
+    "solutions": [
+      "akaunting",
+      "crater",
+      "frappe-books",
+      "invoice-ninja"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bench",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "betterstack",
+    "name": "Betterstack",
+    "solutions": [
+      "cachet",
+      "checkmate",
+      "gatus",
+      "highlight",
+      "keep",
+      "kener",
+      "komiser",
+      "oneuptime",
+      "openstatus",
+      "sentry",
+      "statusnook",
+      "uptime-kuma",
+      "uptrace"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/betterstack",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bigcommerce",
+    "name": "Bigcommerce",
+    "solutions": [
+      "alokai",
+      "bagisto",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bigcommerce",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bigquery",
+    "name": "Bigquery",
+    "solutions": [
+      "activeloop",
+      "clickhouse",
+      "cloudquery",
+      "cratedb",
+      "databend",
+      "hydra",
+      "titan"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bigquery",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bitbucket",
+    "name": "Bitbucket",
+    "solutions": [
+      "gitea",
+      "gitlab",
+      "gitpod",
+      "gogs"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bitbucket",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bitly",
+    "name": "Bitly",
+    "solutions": [
+      "dub",
+      "fli-so",
+      "kutt",
+      "lua-sh",
+      "shlink",
+      "sink",
+      "slugy",
+      "wr-do"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bitly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bloomberg-terminal",
+    "name": "Bloomberg Terminal",
+    "solutions": [
+      "fincept-terminal",
+      "openbb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bloomberg-terminal",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "boltai",
+    "name": "Boltai",
+    "solutions": [
+      "5ire"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/boltai",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "boxcryptor",
+    "name": "Boxcryptor",
+    "solutions": [
+      "cozy",
+      "peergos"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/boxcryptor",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "brave",
+    "name": "Brave",
+    "solutions": [
+      "flow",
+      "helium",
+      "ladybird",
+      "midori-browser",
+      "zen-browser"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/brave",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "brevo",
+    "name": "Brevo",
+    "solutions": [
+      "billion-mail",
+      "dittofeed",
+      "hyvor-post",
+      "keila",
+      "laudspeaker",
+      "listmonk",
+      "mautic",
+      "plunk",
+      "postal",
+      "sendportal",
+      "sendune"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/brevo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "browserbase",
+    "name": "Browserbase",
+    "solutions": [
+      "browser-operator",
+      "browser-use",
+      "crawl4ai",
+      "firecrawl",
+      "lightpanda",
+      "skyvern"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/browserbase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "solutions": [
+      "flipt"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bucket",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "buffer",
+    "name": "Buffer",
+    "solutions": [
+      "mixpost",
+      "postiz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/buffer",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bugbot",
+    "name": "Bugbot",
+    "solutions": [
+      "kodus"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bugbot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bugherd",
+    "name": "Bugherd",
+    "solutions": [
+      "bugsink",
+      "sentry"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bugherd",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "bugsnag",
+    "name": "Bugsnag",
+    "solutions": [
+      "bugsink",
+      "sentry",
+      "signoz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/bugsnag",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "calendesk",
+    "name": "Calendesk",
+    "solutions": [
+      "cal-com",
+      "rallly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/calendesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "calendly",
+    "name": "Calendly",
+    "solutions": [
+      "cal-com",
+      "rallly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/calendly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "canny",
+    "name": "Canny",
+    "solutions": [
+      "astuto",
+      "changes-page",
+      "clearflask",
+      "eververse",
+      "fider",
+      "logchimp"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/canny",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "solutions": [
+      "graphite",
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/canva",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "capcut",
+    "name": "Capcut",
+    "solutions": [
+      "kdenlive",
+      "losslesscut",
+      "opencut",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/capcut",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "carrd",
+    "name": "Carrd",
+    "solutions": [
+      "btw",
+      "comma",
+      "nucelo",
+      "silex",
+      "webstudio"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/carrd",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "carta",
+    "name": "Carta",
+    "solutions": [
+      "captable",
+      "flexile",
+      "malak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/carta",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "ccleaner",
+    "name": "Ccleaner",
+    "solutions": [
+      "bleachbit",
+      "pearcleaner"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/ccleaner",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chanty",
+    "name": "Chanty",
+    "solutions": [
+      "campfire",
+      "mattermost",
+      "revolt-chat",
+      "sama",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chanty",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chargebee",
+    "name": "Chargebee",
+    "solutions": [
+      "autumn",
+      "billabear",
+      "lago",
+      "meteroid",
+      "openmeter"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chargebee",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chatbase",
+    "name": "Chatbase",
+    "solutions": [
+      "helper",
+      "typebot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chatbase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chatbot",
+    "name": "Chatbot",
+    "solutions": [
+      "helper",
+      "tiledesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chatbot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chatgpt",
+    "name": "Chatgpt",
+    "solutions": [
+      "5ire",
+      "khoj",
+      "leon",
+      "morphic",
+      "zola"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chatgpt",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "chromatic",
+    "name": "Chromatic",
+    "solutions": [
+      "argos",
+      "lostpixel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/chromatic",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "circle",
+    "name": "Circle",
+    "solutions": [
+      "discourse",
+      "flarum",
+      "storyden"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/circle",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "circleci",
+    "name": "Circleci",
+    "solutions": [
+      "harness",
+      "hatchet",
+      "semaphore"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/circleci",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cisco-secure-access",
+    "name": "Cisco Secure Access",
+    "solutions": [
+      "firezone",
+      "openvpn",
+      "tailscale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cisco-secure-access",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "solutions": [
+      "5ire",
+      "anythingllm",
+      "app-build",
+      "bolt-new",
+      "cherry-studio",
+      "fullmoon",
+      "jan",
+      "khoj",
+      "librechat",
+      "llmchat",
+      "lobechat",
+      "morphic",
+      "open-webui",
+      "vt-chat",
+      "zola"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/claude",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "solutions": [
+      "aider",
+      "cline",
+      "cody",
+      "continue",
+      "forgecode",
+      "kilocode",
+      "opencode",
+      "openhands",
+      "pearai",
+      "plandex",
+      "roo-code",
+      "tabby",
+      "void",
+      "zed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/claude-code",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cleanshot",
+    "name": "Cleanshot",
+    "solutions": [
+      "cap",
+      "kap",
+      "obs-studio",
+      "screenity",
+      "screenvivid",
+      "sharex",
+      "snapify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cleanshot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk",
+    "solutions": [
+      "better-auth",
+      "hanko",
+      "logto",
+      "ory",
+      "stack-auth",
+      "supertokens",
+      "tesseral",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/clerk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "clickup",
+    "name": "Clickup",
+    "solutions": [
+      "ever-teams",
+      "fizzy",
+      "focalboard",
+      "freeter",
+      "kan",
+      "kanba",
+      "kaneo",
+      "kanri",
+      "leantime",
+      "manage",
+      "openproject",
+      "operately",
+      "plane",
+      "super-productivity",
+      "taiga",
+      "tillywork",
+      "vikunja",
+      "worklenz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/clickup",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "clockify",
+    "name": "Clockify",
+    "solutions": [
+      "kimai",
+      "midday",
+      "solidtime",
+      "wakapi"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/clockify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "close",
+    "name": "Close",
+    "solutions": [
+      "relaticle"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/close",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cloudflare-analytics",
+    "name": "Cloudflare Analytics",
+    "solutions": [
+      "countly",
+      "databuddy",
+      "matomo",
+      "openpanel",
+      "openwebanalytics",
+      "plausible",
+      "prisme-analytics",
+      "swetrix",
+      "umami",
+      "vemetric"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cloudflare-analytics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cloudflare-r2",
+    "name": "Cloudflare R2",
+    "solutions": [
+      "ceph",
+      "minio",
+      "storj"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cloudflare-r2",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cloudflare-turnstile",
+    "name": "Cloudflare Turnstile",
+    "solutions": [
+      "altcha",
+      "private-captcha",
+      "procaptcha"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cloudflare-turnstile",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cloudflare-workers",
+    "name": "Cloudflare Workers",
+    "solutions": [
+      "rivet"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cloudflare-workers",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "coda",
+    "name": "Coda",
+    "solutions": [
+      "apitable"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/coda",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "codegpt",
+    "name": "Codegpt",
+    "solutions": [
+      "opencode",
+      "swe-agent"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/codegpt",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "coderabbit",
+    "name": "Coderabbit",
+    "solutions": [
+      "kodus"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/coderabbit",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "solutions": [
+      "browser-operator",
+      "flow",
+      "helium",
+      "ladybird",
+      "midori-browser",
+      "zen-browser"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/comet",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "commercetools",
+    "name": "Commercetools",
+    "solutions": [
+      "shopware",
+      "solidus",
+      "vendure",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/commercetools",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence",
+    "solutions": [
+      "affine",
+      "colanode",
+      "docmost",
+      "docs",
+      "huly",
+      "outline",
+      "typemill",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/confluence",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "contentful",
+    "name": "Contentful",
+    "solutions": [
+      "craft-cms",
+      "directus",
+      "keystonejs",
+      "marble-cms",
+      "payload",
+      "statamic",
+      "strapi",
+      "tinacms",
+      "twill-cms",
+      "vvveb-cms"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/contentful",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cookie-control",
+    "name": "Cookie Control",
+    "solutions": [
+      "c15t"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cookie-control",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cookieyes",
+    "name": "Cookieyes",
+    "solutions": [
+      "c15t"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cookieyes",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "solutions": [
+      "qrev"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/copper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cora",
+    "name": "Cora",
+    "solutions": [
+      "inboxzero",
+      "zero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cora",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "coralogix",
+    "name": "Coralogix",
+    "solutions": [
+      "openobserve"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/coralogix",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "courier",
+    "name": "Courier",
+    "solutions": [
+      "novu"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/courier",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "coursera",
+    "name": "Coursera",
+    "solutions": [
+      "classroomio",
+      "courselit",
+      "learnhouse",
+      "techblitz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/coursera",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "coveo",
+    "name": "Coveo",
+    "solutions": [
+      "elasticsearch",
+      "manticore",
+      "meilisearch",
+      "onyx",
+      "opensearch",
+      "orama",
+      "quickwit",
+      "swirl",
+      "trieve",
+      "typesense"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/coveo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cpanel",
+    "name": "Cpanel",
+    "solutions": [
+      "1panel",
+      "aapanel",
+      "openpanel-co"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cpanel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "craft",
+    "name": "Craft",
+    "solutions": [
+      "docs",
+      "outline"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/craft",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "crisp",
+    "name": "Crisp",
+    "solutions": [
+      "chaskiq",
+      "chatwoot",
+      "cossistant"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/crisp",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "crowdin",
+    "name": "Crowdin",
+    "solutions": [
+      "languine",
+      "lingo",
+      "tolgee",
+      "weblate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/crowdin",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "solutions": [
+      "aider",
+      "cline",
+      "codeedit",
+      "cody",
+      "continue",
+      "forgecode",
+      "kilocode",
+      "pearai",
+      "plandex",
+      "pythagora",
+      "roo-code",
+      "tabby",
+      "void",
+      "zed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cursor",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "customer-io",
+    "name": "Customer Io",
+    "solutions": [
+      "dittofeed",
+      "laudspeaker",
+      "novu",
+      "pushify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/customer-io",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "cyberark",
+    "name": "Cyberark",
+    "solutions": [
+      "jumpserver"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/cyberark",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "solutions": [
+      "bugsink",
+      "checkmk",
+      "gigapipe",
+      "helicone",
+      "highlight",
+      "hyperdx",
+      "kener",
+      "logfire",
+      "logstash",
+      "netdata",
+      "oneuptime",
+      "openllmetry",
+      "openobserve",
+      "openstatus",
+      "projectdiscovery",
+      "sentry",
+      "signoz",
+      "statusnook",
+      "uptrace"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/datadog",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "datagrip",
+    "name": "Datagrip",
+    "solutions": [
+      "beekeeper-studio",
+      "chat2db",
+      "conar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/datagrip",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "davinci-resolve",
+    "name": "Davinci Resolve",
+    "solutions": [
+      "kdenlive",
+      "losslesscut",
+      "opencut",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/davinci-resolve",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "decagon",
+    "name": "Decagon",
+    "solutions": [
+      "botpress",
+      "hexabot",
+      "parlant",
+      "tiledesk",
+      "typebot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/decagon",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "deel",
+    "name": "Deel",
+    "solutions": [
+      "horilla"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/deel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "delve",
+    "name": "Delve",
+    "solutions": [
+      "comp",
+      "openlane",
+      "probo",
+      "verifywise"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/delve",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "desktime",
+    "name": "Desktime",
+    "solutions": [
+      "kimai",
+      "solidtime"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/desktime",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "devin",
+    "name": "Devin",
+    "solutions": [
+      "opencode",
+      "swe-agent"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/devin",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "dia",
+    "name": "Dia",
+    "solutions": [
+      "browser-operator"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/dia",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "digg",
+    "name": "Digg",
+    "solutions": [
+      "lemmy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/digg",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "solutions": [
+      "apache-answer",
+      "bluesky",
+      "cinny",
+      "discourse",
+      "element",
+      "flarum",
+      "mattermost",
+      "revolt-chat",
+      "rocket-chat",
+      "sama",
+      "spacebar",
+      "twake-chat",
+      "wire",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/discord",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "docker-desktop",
+    "name": "Docker Desktop",
+    "solutions": [
+      "dyrector"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/docker-desktop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "docsend",
+    "name": "Docsend",
+    "solutions": [
+      "paperless-home",
+      "papermark"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/docsend",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "docusign",
+    "name": "Docusign",
+    "solutions": [
+      "documenso",
+      "docuseal",
+      "opensign",
+      "wraft"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/docusign",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "docuware",
+    "name": "Docuware",
+    "solutions": [
+      "paperless-home",
+      "papermark"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/docuware",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "doodle",
+    "name": "Doodle",
+    "solutions": [
+      "cal-com",
+      "rallly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/doodle",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "doppler",
+    "name": "Doppler",
+    "solutions": [
+      "bitwarden",
+      "infisical",
+      "keyshade",
+      "phase",
+      "shelve",
+      "vault"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/doppler",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "drata",
+    "name": "Drata",
+    "solutions": [
+      "comp",
+      "openlane",
+      "probo",
+      "verifywise"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/drata",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "solutions": [
+      "filestash",
+      "firefiles",
+      "hoodik",
+      "opencloud",
+      "papra",
+      "peergos",
+      "puter",
+      "seafile",
+      "spacedrive",
+      "twake-drive",
+      "vanguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/dropbox",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "eden-ai",
+    "name": "Eden Ai",
+    "solutions": [
+      "itzam",
+      "langfuse",
+      "litellm",
+      "llm-gateway",
+      "portkey-ai-gateway"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/eden-ai",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "solutions": [
+      "gigapipe",
+      "logstash",
+      "manticore",
+      "meilisearch",
+      "milvus",
+      "onyx",
+      "openobserve",
+      "opensearch",
+      "orama",
+      "qdrant",
+      "quickwit",
+      "swirl",
+      "trieve",
+      "typesense"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/elasticsearch",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "emby",
+    "name": "Emby",
+    "solutions": [
+      "jellyfin"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/emby",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "endless",
+    "name": "Endless",
+    "solutions": [
+      "tersa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/endless",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "eventbrite",
+    "name": "Eventbrite",
+    "solutions": [
+      "hi-events"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/eventbrite",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "solutions": [
+      "cloudmark",
+      "memos",
+      "zen"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/evernote",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "excel",
+    "name": "Excel",
+    "solutions": [
+      "teable"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/excel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "facebook",
+    "name": "Facebook",
+    "solutions": [
+      "bluesky",
+      "mastodon",
+      "pixelfed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/facebook",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fastgen",
+    "name": "Fastgen",
+    "solutions": [
+      "tooljet"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fastgen",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fastspring",
+    "name": "Fastspring",
+    "solutions": [
+      "polar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fastspring",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fathom-analytics",
+    "name": "Fathom Analytics",
+    "solutions": [
+      "matomo",
+      "openwebanalytics",
+      "plausible",
+      "prisme-analytics",
+      "swetrix",
+      "umami"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fathom-analytics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fauna",
+    "name": "Fauna",
+    "solutions": [
+      "convex",
+      "ferretdb",
+      "oceanbase",
+      "supabase",
+      "tidb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fauna",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "featurebase",
+    "name": "Featurebase",
+    "solutions": [
+      "astuto",
+      "clearflask",
+      "eververse",
+      "fider",
+      "logchimp"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/featurebase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "feedzai",
+    "name": "Feedzai",
+    "solutions": [
+      "marble"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/feedzai",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "solutions": [
+      "graphite",
+      "grida",
+      "penpot",
+      "quant-ux"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/figma",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "filmora",
+    "name": "Filmora",
+    "solutions": [
+      "kdenlive",
+      "losslesscut",
+      "opencut",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/filmora",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fin",
+    "name": "Fin",
+    "solutions": [
+      "helper"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fin",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "final-cut-pro",
+    "name": "Final Cut Pro",
+    "solutions": [
+      "kdenlive",
+      "losslesscut",
+      "opencut",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/final-cut-pro",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "solutions": [
+      "appwrite",
+      "bknd",
+      "convex",
+      "encore",
+      "hydra",
+      "instant",
+      "juno",
+      "nhost",
+      "nitric",
+      "ory",
+      "pocketbase",
+      "soketi",
+      "supabase",
+      "turso",
+      "undb",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/firebase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fireflies",
+    "name": "Fireflies",
+    "solutions": [
+      "hyprnote",
+      "meetily"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fireflies",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox",
+    "solutions": [
+      "brave",
+      "flow",
+      "helium",
+      "ladybird",
+      "midori-browser",
+      "zen-browser"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/firefox",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fivetran",
+    "name": "Fivetran",
+    "solutions": [
+      "airbyte",
+      "artie",
+      "cloudquery",
+      "cocoindex",
+      "jitsu",
+      "mage",
+      "prefect"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fivetran",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "flora",
+    "name": "Flora",
+    "solutions": [
+      "tersa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/flora",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "solutions": [
+      "btw",
+      "drupal",
+      "frappe-builder",
+      "grida",
+      "nordcraft",
+      "onlook",
+      "plasmic",
+      "silex",
+      "webstudio",
+      "wordpress"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/framer",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "freshdesk",
+    "name": "Freshdesk",
+    "solutions": [
+      "cossistant",
+      "dittofeed",
+      "frappe-helpdesk",
+      "freescout",
+      "laudspeaker",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/freshdesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "fyxer",
+    "name": "Fyxer",
+    "solutions": [
+      "inboxzero",
+      "zero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/fyxer",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "gather",
+    "name": "Gather",
+    "solutions": [
+      "workadventure"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/gather",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "solutions": [
+      "jan",
+      "zola"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/gemini",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "getscreen-me",
+    "name": "Getscreen Me",
+    "solutions": [
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/getscreen-me",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "gitbook",
+    "name": "Gitbook",
+    "solutions": [
+      "fumadocs",
+      "vrite",
+      "xyd"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/gitbook",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "github",
+    "name": "Github",
+    "solutions": [
+      "gitea",
+      "gitlab",
+      "gogs",
+      "harness"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/github",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "github-actions",
+    "name": "Github Actions",
+    "solutions": [
+      "gitlab",
+      "harness",
+      "hatchet",
+      "semaphore"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/github-actions",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "github-codespaces",
+    "name": "Github Codespaces",
+    "solutions": [
+      "coder",
+      "gitpod"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/github-codespaces",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "glean",
+    "name": "Glean",
+    "solutions": [
+      "onyx"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/glean",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "glide",
+    "name": "Glide",
+    "solutions": [
+      "apitable",
+      "budibase",
+      "rowy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/glide",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "solutions": [
+      "tuta",
+      "twake-mail",
+      "uninbox",
+      "zero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/gmail",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "goodreads",
+    "name": "Goodreads",
+    "solutions": [
+      "bookwyrm"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/goodreads",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-analytics",
+    "name": "Google Analytics",
+    "solutions": [
+      "aptabase",
+      "countly",
+      "databuddy",
+      "fathom",
+      "litlyx",
+      "matomo",
+      "openpanel",
+      "openwebanalytics",
+      "plausible",
+      "posthog",
+      "prisme-analytics",
+      "rybbit",
+      "swetrix",
+      "umami",
+      "vemetric"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-analytics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-chrome",
+    "name": "Google Chrome",
+    "solutions": [
+      "brave"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-chrome",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud",
+    "solutions": [
+      "cozystack"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-cloud",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-cloud-storage",
+    "name": "Google Cloud Storage",
+    "solutions": [
+      "ceph",
+      "garage",
+      "minio",
+      "slatedb",
+      "storj"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-cloud-storage",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "solutions": [
+      "collabora-online"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-docs",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "solutions": [
+      "ente",
+      "filestash",
+      "firefiles",
+      "nextcloud",
+      "opencloud",
+      "papra",
+      "puter",
+      "seafile",
+      "spacedrive",
+      "twake-drive",
+      "vanguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-drive",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-keep",
+    "name": "Google Keep",
+    "solutions": [
+      "anytype",
+      "appflowy",
+      "darkwrite",
+      "joplin",
+      "justnote",
+      "logseq",
+      "notesnook",
+      "opennotas",
+      "reor",
+      "ryot",
+      "standard-notes",
+      "zen"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-keep",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "solutions": [
+      "jitsi",
+      "workadventure"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-meet",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-photos",
+    "name": "Google Photos",
+    "solutions": [
+      "ente",
+      "immich",
+      "piwigo"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-photos",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "solutions": [
+      "baserow",
+      "collabora-online",
+      "cryptpad",
+      "grist",
+      "mathesar",
+      "nocodb",
+      "teable"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-sheets",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "solutions": [
+      "linguist"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-translate",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "solutions": [
+      "cryptpad",
+      "paperless-home",
+      "tuta"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/google-workspace",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "googleforms",
+    "name": "Googleforms",
+    "solutions": [
+      "formbricks",
+      "formizee",
+      "heyform",
+      "ikiform",
+      "limesurvey",
+      "opnform",
+      "palform",
+      "router-so"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/googleforms",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "solutions": [
+      "harper",
+      "languagetool"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/grammarly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "solutions": [
+      "amical",
+      "hyprnote",
+      "meetily"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/granola",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "greptile",
+    "name": "Greptile",
+    "solutions": [
+      "kodus"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/greptile",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "solutions": [
+      "anythingllm",
+      "cherry-studio",
+      "fullmoon",
+      "jan",
+      "librechat",
+      "llmchat",
+      "lobechat",
+      "open-webui",
+      "vt-chat",
+      "zola"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/grok",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hackernews",
+    "name": "Hackernews",
+    "solutions": [
+      "lemmy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hackernews",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "harvest",
+    "name": "Harvest",
+    "solutions": [
+      "kimai",
+      "solidtime",
+      "wakapi"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/harvest",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hasura",
+    "name": "Hasura",
+    "solutions": [
+      "cube",
+      "hive",
+      "nitric",
+      "tailcall",
+      "turso",
+      "wundergraph"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hasura",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hcaptcha",
+    "name": "Hcaptcha",
+    "solutions": [
+      "altcha",
+      "private-captcha",
+      "procaptcha"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hcaptcha",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "helpdesk",
+    "name": "Helpdesk",
+    "solutions": [
+      "frappe-helpdesk",
+      "freescout",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/helpdesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku",
+    "solutions": [
+      "coolify",
+      "dokku",
+      "dokploy",
+      "juno",
+      "stormkit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/heroku",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hightouch",
+    "name": "Hightouch",
+    "solutions": [
+      "artie"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hightouch",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hiver",
+    "name": "Hiver",
+    "solutions": [
+      "frappe-helpdesk",
+      "freescout",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hiver",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hootsuite",
+    "name": "Hootsuite",
+    "solutions": [
+      "mixpost",
+      "postiz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hootsuite",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hotjar",
+    "name": "Hotjar",
+    "solutions": [
+      "fathom",
+      "litlyx",
+      "openreplay",
+      "posthog",
+      "rybbit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hotjar",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "hubspot",
+    "name": "Hubspot",
+    "solutions": [
+      "atomic-crm",
+      "erpnext",
+      "erxes",
+      "espocrm",
+      "ever-gauzy",
+      "frappe-crm",
+      "krayin",
+      "mautic",
+      "odoo",
+      "relaticle",
+      "twenty"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/hubspot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "humanloop",
+    "name": "Humanloop",
+    "solutions": [
+      "agenta",
+      "langfuse"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/humanloop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "ifttt",
+    "name": "Ifttt",
+    "solutions": [
+      "abstra",
+      "activepieces",
+      "automatisch",
+      "hook0",
+      "n8n",
+      "windmill"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/ifttt",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "incident-io",
+    "name": "Incident Io",
+    "solutions": [
+      "cachet",
+      "checkmate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/incident-io",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "insightly",
+    "name": "Insightly",
+    "solutions": [
+      "bigcapital"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/insightly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "solutions": [
+      "pixelfed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/instagram",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "instapaper",
+    "name": "Instapaper",
+    "solutions": [
+      "bookmark-it",
+      "brace-to",
+      "karakeep",
+      "linkwarden",
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/instapaper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "solutions": [
+      "chaskiq",
+      "chatwoot",
+      "cossistant"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/intercom",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "invision",
+    "name": "Invision",
+    "solutions": [
+      "excalidraw",
+      "quant-ux"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/invision",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "invision-community",
+    "name": "Invision Community",
+    "solutions": [
+      "discourse",
+      "flarum",
+      "storyden"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/invision-community",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jace",
+    "name": "Jace",
+    "solutions": [
+      "inboxzero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jace",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jamie-ai",
+    "name": "Jamie Ai",
+    "solutions": [
+      "hyprnote",
+      "meetily"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jamie-ai",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jenkins",
+    "name": "Jenkins",
+    "solutions": [
+      "gitlab",
+      "harness",
+      "hatchet",
+      "semaphore"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jenkins",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jetbrains",
+    "name": "Jetbrains",
+    "solutions": [
+      "codeedit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jetbrains",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jetpero",
+    "name": "Jetpero",
+    "solutions": [
+      "unkey"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jetpero",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jina",
+    "name": "Jina",
+    "solutions": [
+      "crawl4ai",
+      "firecrawl",
+      "qdrant"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jina",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "solutions": [
+      "ever-teams",
+      "fizzy",
+      "kan",
+      "kanba",
+      "kanri",
+      "leantime",
+      "manage",
+      "tracecat"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jira",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "jotform",
+    "name": "Jotform",
+    "solutions": [
+      "formbricks",
+      "formizee",
+      "heyform",
+      "ikiform",
+      "limesurvey",
+      "opnform",
+      "palform",
+      "router-so"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/jotform",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "june",
+    "name": "June",
+    "solutions": [
+      "aptabase",
+      "trench"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/june",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kafka",
+    "name": "Kafka",
+    "solutions": [
+      "automq",
+      "inngest",
+      "temporal"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kafka",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kajabi",
+    "name": "Kajabi",
+    "solutions": [
+      "gumroad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kajabi",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kajabi-communities",
+    "name": "Kajabi Communities",
+    "solutions": [
+      "storyden"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kajabi-communities",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kdb",
+    "name": "Kdb",
+    "solutions": [
+      "influxdb",
+      "questdb",
+      "tdengine",
+      "timescale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kdb",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "keeper",
+    "name": "Keeper",
+    "solutions": [
+      "bitwarden",
+      "cozy",
+      "infisical",
+      "keyshade",
+      "passbolt",
+      "phase",
+      "shelve",
+      "vault"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/keeper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "ketch",
+    "name": "Ketch",
+    "solutions": [
+      "c15t"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/ketch",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro",
+    "solutions": [
+      "aider",
+      "codeedit",
+      "cody",
+      "continue",
+      "kilocode",
+      "pearai",
+      "plandex",
+      "pythagora",
+      "roo-code",
+      "tabby",
+      "void",
+      "zed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kiro",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kissmetrics",
+    "name": "Kissmetrics",
+    "solutions": [
+      "aptabase"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kissmetrics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "knock",
+    "name": "Knock",
+    "solutions": [
+      "novu"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/knock",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kong",
+    "name": "Kong",
+    "solutions": [
+      "gravitee",
+      "tyk",
+      "unkey"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kong",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "kong-ai-gateway",
+    "name": "Kong Ai Gateway",
+    "solutions": [
+      "itzam",
+      "llm-gateway",
+      "portkey-ai-gateway"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/kong-ai-gateway",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "korbit",
+    "name": "Korbit",
+    "solutions": [
+      "kodus"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/korbit",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "landbot",
+    "name": "Landbot",
+    "solutions": [
+      "tiledesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/landbot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "langchain",
+    "name": "Langchain",
+    "solutions": [
+      "agno",
+      "copilotkit",
+      "helicone",
+      "itzam",
+      "laminar",
+      "langfuse",
+      "letta",
+      "litellm",
+      "mem0",
+      "supermemory"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/langchain",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "langsmith",
+    "name": "Langsmith",
+    "solutions": [
+      "agenta",
+      "langfuse"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/langsmith",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "lastpass",
+    "name": "Lastpass",
+    "solutions": [
+      "bitwarden",
+      "cozy",
+      "keepassxc",
+      "passbolt",
+      "phase",
+      "vault"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/lastpass",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "launchdarkly",
+    "name": "Launchdarkly",
+    "solutions": [
+      "abby",
+      "featbit",
+      "featurevisor",
+      "flagsmith",
+      "flipt",
+      "growthbook",
+      "unleash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/launchdarkly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "leetcode",
+    "name": "Leetcode",
+    "solutions": [
+      "techblitz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/leetcode",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "lemon-squeezy",
+    "name": "Lemon Squeezy",
+    "solutions": [
+      "gumroad",
+      "polar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/lemon-squeezy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "solutions": [
+      "ever-teams",
+      "focalboard",
+      "huly",
+      "kaneo",
+      "manage",
+      "openproject",
+      "operately",
+      "orgnise",
+      "plane",
+      "tillywork",
+      "vikunja",
+      "worklenz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/linear",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "linktree",
+    "name": "Linktree",
+    "solutions": [
+      "glow",
+      "linkstack",
+      "linky",
+      "littlelink"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/linktree",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "literal",
+    "name": "Literal",
+    "solutions": [
+      "bookwyrm"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/literal",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "logrocket",
+    "name": "Logrocket",
+    "solutions": [
+      "bugsink",
+      "helicone",
+      "highlight",
+      "logfire",
+      "openllmetry",
+      "openreplay",
+      "sentry"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/logrocket",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "logseq",
+    "name": "Logseq",
+    "solutions": [
+      "anytype",
+      "beaver-notes",
+      "blinko",
+      "docmost",
+      "joplin",
+      "opennotas",
+      "reor",
+      "siyuan",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/logseq",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "logsnag",
+    "name": "Logsnag",
+    "solutions": [
+      "ntfy",
+      "operational"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/logsnag",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "lokalise",
+    "name": "Lokalise",
+    "solutions": [
+      "languine",
+      "lingo",
+      "tolgee",
+      "weblate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/lokalise",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "looker",
+    "name": "Looker",
+    "solutions": [
+      "apache-superset",
+      "chartbrew",
+      "cube",
+      "evidence",
+      "frappe-insights",
+      "grafana",
+      "lightdash",
+      "metabase",
+      "openbb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/looker",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "loom",
+    "name": "Loom",
+    "solutions": [
+      "cap",
+      "kap",
+      "obs-studio",
+      "screenity",
+      "screenvivid",
+      "sharex",
+      "snapify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/loom",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "solutions": [
+      "app-build",
+      "bolt-new",
+      "dropbase",
+      "pythagora",
+      "reflex"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/lovable",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "lucidchart",
+    "name": "Lucidchart",
+    "solutions": [
+      "draw-io",
+      "drawdb",
+      "excalidraw"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/lucidchart",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mackeeper",
+    "name": "Mackeeper",
+    "solutions": [
+      "bleachbit",
+      "pearcleaner"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mackeeper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "magento",
+    "name": "Magento",
+    "solutions": [
+      "alokai",
+      "bagisto",
+      "medusa",
+      "saleor",
+      "shopware",
+      "solidus",
+      "spree-commerce",
+      "vendure",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/magento",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "magicbell",
+    "name": "Magicbell",
+    "solutions": [
+      "novu"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/magicbell",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "solutions": [
+      "billion-mail",
+      "dittofeed",
+      "hyvor-post",
+      "keila",
+      "laudspeaker",
+      "mautic",
+      "plunk",
+      "postal",
+      "sendportal",
+      "sendune",
+      "usesend"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mailchimp",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mailgun",
+    "name": "Mailgun",
+    "solutions": [
+      "doublezero",
+      "hyvor-relay"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mailgun",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "solutions": [
+      "abstra",
+      "activepieces",
+      "appsmith",
+      "automa",
+      "automatisch",
+      "bytechef",
+      "flowise-ai",
+      "kestra",
+      "n8n",
+      "trigger",
+      "windmill"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/make",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "solutions": [
+      "suna"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/manus",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "manychat",
+    "name": "Manychat",
+    "solutions": [
+      "botpress",
+      "chaskiq",
+      "chatwoot",
+      "hexabot",
+      "tiledesk",
+      "typebot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/manychat",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "matillion",
+    "name": "Matillion",
+    "solutions": [
+      "airbyte",
+      "artie",
+      "cocoindex",
+      "jitsu",
+      "prefect"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/matillion",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "medium",
+    "name": "Medium",
+    "solutions": [
+      "comma",
+      "fountain",
+      "ghost",
+      "nucelo",
+      "pagecord",
+      "sigle",
+      "wordpress",
+      "zenblog"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/medium",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mega",
+    "name": "Mega",
+    "solutions": [
+      "filestash",
+      "firefiles",
+      "hoodik",
+      "opencloud",
+      "peergos",
+      "puter",
+      "seafile",
+      "spacedrive",
+      "twake-drive"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mega",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "merge",
+    "name": "Merge",
+    "solutions": [
+      "aci-dev",
+      "nango"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/merge",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "solutions": [
+      "baserow",
+      "collabora-online",
+      "cryptpad",
+      "grist",
+      "papra",
+      "seafile",
+      "teable",
+      "tuta"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-365",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "solutions": [
+      "cozystack"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-azure",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-dev-box",
+    "name": "Microsoft Dev Box",
+    "solutions": [
+      "coder",
+      "gitpod"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-dev-box",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-office",
+    "name": "Microsoft Office",
+    "solutions": [
+      "collabora-online",
+      "cryptpad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-office",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-onedrive",
+    "name": "Microsoft Onedrive",
+    "solutions": [
+      "ente",
+      "filestash",
+      "firefiles",
+      "opencloud",
+      "papra",
+      "puter",
+      "seafile",
+      "spacedrive",
+      "twake-drive",
+      "vanguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-onedrive",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "solutions": [
+      "campfire",
+      "cinny",
+      "colanode",
+      "element",
+      "jitsi",
+      "mattermost",
+      "nextcloud",
+      "rocket-chat",
+      "sama",
+      "spacebar",
+      "twake-chat",
+      "uninbox",
+      "wire",
+      "workadventure",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-teams",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microsoft-visio",
+    "name": "Microsoft Visio",
+    "solutions": [
+      "draw-io",
+      "drawdb",
+      "excalidraw"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microsoft-visio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "microstrategy",
+    "name": "Microstrategy",
+    "solutions": [
+      "frappe-insights",
+      "metabase",
+      "openbb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/microstrategy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mighty-networks",
+    "name": "Mighty Networks",
+    "solutions": [
+      "storyden"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mighty-networks",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "solutions": [
+      "actual",
+      "financial-freedom",
+      "frappe-books",
+      "ghostfolio",
+      "maybe",
+      "midday",
+      "monetr",
+      "wealthfolio",
+      "yaffa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mint",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mintlify",
+    "name": "Mintlify",
+    "solutions": [
+      "fumadocs",
+      "scalar",
+      "vrite",
+      "xyd"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mintlify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "solutions": [
+      "affine",
+      "draw-io",
+      "excalidraw",
+      "penpot",
+      "quant-ux"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/miro",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mixpanel",
+    "name": "Mixpanel",
+    "solutions": [
+      "aptabase",
+      "countly",
+      "databuddy",
+      "fathom",
+      "litlyx",
+      "matomo",
+      "openpanel",
+      "openreplay",
+      "openwebanalytics",
+      "plausible",
+      "posthog",
+      "prisme-analytics",
+      "rybbit",
+      "swetrix",
+      "trench",
+      "umami",
+      "vemetric"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mixpanel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "momentum-dash",
+    "name": "Momentum Dash",
+    "solutions": [
+      "blooft"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/momentum-dash",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "monday",
+    "name": "Monday",
+    "solutions": [
+      "ever-teams",
+      "eververse",
+      "fizzy",
+      "focalboard",
+      "freeter",
+      "huly",
+      "kan",
+      "kanba",
+      "kaneo",
+      "kanri",
+      "leantime",
+      "manage",
+      "openproject",
+      "operately",
+      "orgnise",
+      "plane",
+      "super-productivity",
+      "taiga",
+      "tillywork",
+      "vikunja",
+      "worklenz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/monday",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "mongodb",
+    "name": "Mongodb",
+    "solutions": [
+      "activeloop",
+      "convex",
+      "ferretdb",
+      "influxdb",
+      "memgraph",
+      "oceanbase",
+      "questdb",
+      "tdengine",
+      "tidb",
+      "timescale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/mongodb",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "monologue",
+    "name": "Monologue",
+    "solutions": [
+      "ito",
+      "openwispr",
+      "voiceink",
+      "voicetypr"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/monologue",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "n8n",
+    "name": "N8n",
+    "solutions": [
+      "abstra",
+      "activepieces",
+      "automa",
+      "automatisch",
+      "bytechef",
+      "flowise-ai",
+      "kestra"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/n8n",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "navicat",
+    "name": "Navicat",
+    "solutions": [
+      "beekeeper-studio",
+      "chat2db",
+      "conar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/navicat",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "solutions": [
+      "jellyfin"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/netflix",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "solutions": [
+      "coolify",
+      "dokku",
+      "dokploy",
+      "juno",
+      "stormkit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/netlify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "new-relic",
+    "name": "New Relic",
+    "solutions": [
+      "bugsink",
+      "checkmk",
+      "coroot",
+      "elementary-data",
+      "helicone",
+      "komiser",
+      "logfire",
+      "netdata",
+      "openllmetry",
+      "projectdiscovery"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/new-relic",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "nhost",
+    "name": "Nhost",
+    "solutions": [
+      "bknd",
+      "pocketbase"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/nhost",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "nordvpn",
+    "name": "Nordvpn",
+    "solutions": [
+      "defguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/nordvpn",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "notebooklm",
+    "name": "Notebooklm",
+    "solutions": [
+      "ainee",
+      "open-notebook",
+      "surfsense"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/notebooklm",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "notificationapi",
+    "name": "Notificationapi",
+    "solutions": [
+      "novu"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/notificationapi",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "solutions": [
+      "affine",
+      "anytype",
+      "appflowy",
+      "beaver-notes",
+      "blinko",
+      "colanode",
+      "darkwrite",
+      "docmost",
+      "docs",
+      "justnote",
+      "logseq",
+      "memos",
+      "notesnook",
+      "orgnise",
+      "outline",
+      "reor",
+      "ryot",
+      "siyuan",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/notion",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "nuclino",
+    "name": "Nuclino",
+    "solutions": [
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/nuclino",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "solutions": [
+      "anytype",
+      "appflowy",
+      "beaver-notes",
+      "blinko",
+      "darkwrite",
+      "docmost",
+      "joplin",
+      "justnote",
+      "logseq",
+      "memos",
+      "notesnook",
+      "opennotas",
+      "orgnise",
+      "reor",
+      "siyuan",
+      "standard-notes",
+      "xwiki"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/obsidian",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "octoparse",
+    "name": "Octoparse",
+    "solutions": [
+      "crawl4ai",
+      "firecrawl",
+      "maxun"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/octoparse",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "office-online",
+    "name": "Office Online",
+    "solutions": [
+      "collabora-online"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/office-online",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "okta",
+    "name": "Okta",
+    "solutions": [
+      "cerbos",
+      "defguard",
+      "keycloak",
+      "logto",
+      "permify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/okta",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "omnivore",
+    "name": "Omnivore",
+    "solutions": [
+      "bookmark-it",
+      "brace-to",
+      "faved",
+      "karakeep",
+      "linkwarden",
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/omnivore",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "onenote",
+    "name": "Onenote",
+    "solutions": [
+      "affine",
+      "appflowy",
+      "beaver-notes",
+      "darkwrite",
+      "joplin",
+      "justnote",
+      "memos",
+      "notesnook",
+      "opennotas",
+      "siyuan",
+      "standard-notes",
+      "zen"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/onenote",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "onetrust",
+    "name": "Onetrust",
+    "solutions": [
+      "c15t"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/onetrust",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "openshift-dev-spaces",
+    "name": "Openshift Dev Spaces",
+    "solutions": [
+      "coder",
+      "gitpod"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/openshift-dev-spaces",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "opera",
+    "name": "Opera",
+    "solutions": [
+      "brave"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/opera",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "opsgenie",
+    "name": "Opsgenie",
+    "solutions": [
+      "gatus",
+      "keep",
+      "kener",
+      "oneuptime",
+      "openstatus",
+      "statusnook",
+      "uptime-kuma"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/opsgenie",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "optimizely",
+    "name": "Optimizely",
+    "solutions": [
+      "abby",
+      "featbit",
+      "featurevisor",
+      "flagsmith",
+      "growthbook",
+      "unleash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/optimizely",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "optisigns",
+    "name": "Optisigns",
+    "solutions": [
+      "anthias"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/optisigns",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "orb",
+    "name": "Orb",
+    "solutions": [
+      "autumn",
+      "billabear",
+      "flexprice",
+      "lago",
+      "meteroid",
+      "openmeter"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/orb",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "otter",
+    "name": "Otter",
+    "solutions": [
+      "amical",
+      "hyprnote",
+      "meetily"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/otter",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "outsystems",
+    "name": "Outsystems",
+    "solutions": [
+      "illa",
+      "nocobase",
+      "refine",
+      "tooljet"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/outsystems",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "paddle",
+    "name": "Paddle",
+    "solutions": [
+      "polar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/paddle",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pagerduty",
+    "name": "Pagerduty",
+    "solutions": [
+      "gatus",
+      "keep",
+      "uptime-kuma"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pagerduty",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pandadoc",
+    "name": "Pandadoc",
+    "solutions": [
+      "documenso",
+      "docuseal",
+      "opensign",
+      "wraft"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pandadoc",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "solutions": [
+      "quant-ux"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/paper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "paragraph",
+    "name": "Paragraph",
+    "solutions": [
+      "pagecord",
+      "sigle",
+      "zenblog"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/paragraph",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "partnerstack",
+    "name": "Partnerstack",
+    "solutions": [
+      "dub"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/partnerstack",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "paypal-braintree",
+    "name": "Paypal Braintree",
+    "solutions": [
+      "formance",
+      "hyperswitch"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/paypal-braintree",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "percy",
+    "name": "Percy",
+    "solutions": [
+      "argos",
+      "lostpixel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/percy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "solutions": [
+      "anythingllm",
+      "fullmoon",
+      "khoj",
+      "letta",
+      "librechat",
+      "llmchat",
+      "morphic",
+      "open-webui",
+      "pixlie",
+      "scira",
+      "surfsense",
+      "vt-chat"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/perplexity",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "photoshop",
+    "name": "Photoshop",
+    "solutions": [
+      "gimp",
+      "graphite",
+      "krita"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/photoshop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "phrase",
+    "name": "Phrase",
+    "solutions": [
+      "languine",
+      "lingo",
+      "tolgee",
+      "weblate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/phrase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pinboard",
+    "name": "Pinboard",
+    "solutions": [
+      "bookmark-it",
+      "brace-to",
+      "faved",
+      "karakeep",
+      "linkwarden",
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pinboard",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "solutions": [
+      "activeloop",
+      "laminar",
+      "letta",
+      "mem0",
+      "milvus",
+      "pixlie",
+      "qdrant",
+      "supermemory",
+      "trieve",
+      "typesense",
+      "weaviate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pinecone",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pinot",
+    "name": "Pinot",
+    "solutions": [
+      "influxdb",
+      "questdb",
+      "tdengine",
+      "timescale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pinot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pipedream",
+    "name": "Pipedream",
+    "solutions": [
+      "aci-dev",
+      "cocoindex",
+      "hook0",
+      "mage",
+      "n8n",
+      "nango",
+      "trigger"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pipedream",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pipedrive",
+    "name": "Pipedrive",
+    "solutions": [
+      "atomic-crm",
+      "erxes",
+      "espocrm",
+      "frappe-crm",
+      "krayin",
+      "odoo",
+      "qrev",
+      "relaticle",
+      "twenty"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pipedrive",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "planetscale",
+    "name": "Planetscale",
+    "solutions": [
+      "cratedb",
+      "instant",
+      "neon-postgres",
+      "oceanbase",
+      "supabase",
+      "tidb",
+      "turso"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/planetscale",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "plesk",
+    "name": "Plesk",
+    "solutions": [
+      "1panel",
+      "aapanel",
+      "openpanel-co"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/plesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "plex",
+    "name": "Plex",
+    "solutions": [
+      "jellyfin"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/plex",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pocket",
+    "name": "Pocket",
+    "solutions": [
+      "bookmark-it",
+      "brace-to",
+      "cloudmark",
+      "faved",
+      "karakeep",
+      "linkwarden",
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pocket",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "post-bridge",
+    "name": "Post Bridge",
+    "solutions": [
+      "contentport",
+      "mixpost",
+      "postiz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/post-bridge",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "postel",
+    "name": "Postel",
+    "solutions": [
+      "contentport"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/postel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "postgraphile",
+    "name": "Postgraphile",
+    "solutions": [
+      "wundergraph"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/postgraphile",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "solutions": [
+      "bruno",
+      "firecamp",
+      "gravitee",
+      "hoppscotch",
+      "httpie",
+      "insomnia",
+      "mockoon",
+      "requestly",
+      "scalar",
+      "yaak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/postman",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "postmark",
+    "name": "Postmark",
+    "solutions": [
+      "doublezero",
+      "hyvor-relay"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/postmark",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "power-apps",
+    "name": "Power Apps",
+    "solutions": [
+      "appsmith",
+      "flowise-ai",
+      "illa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/power-apps",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "power-bi",
+    "name": "Power Bi",
+    "solutions": [
+      "apache-superset",
+      "chartbrew",
+      "datalens",
+      "evidence",
+      "frappe-insights",
+      "grafana",
+      "lightdash",
+      "metabase",
+      "openbb",
+      "redash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/power-bi",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "premiere-pro",
+    "name": "Premiere Pro",
+    "solutions": [
+      "kdenlive",
+      "losslesscut",
+      "opencut",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/premiere-pro",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "productboard",
+    "name": "Productboard",
+    "solutions": [
+      "astuto",
+      "changes-page",
+      "clearflask",
+      "eververse",
+      "fider",
+      "logchimp"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/productboard",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pulley",
+    "name": "Pulley",
+    "solutions": [
+      "captable",
+      "flexile",
+      "malak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pulley",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "puppet",
+    "name": "Puppet",
+    "solutions": [
+      "digger",
+      "opentofu",
+      "pulumi",
+      "terrateam"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/puppet",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "pylon",
+    "name": "Pylon",
+    "solutions": [
+      "helper"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/pylon",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "qlik",
+    "name": "Qlik",
+    "solutions": [
+      "datalens",
+      "metabase",
+      "redash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/qlik",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "qoder",
+    "name": "Qoder",
+    "solutions": [
+      "forgecode",
+      "openhands"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/qoder",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "quickbooks",
+    "name": "Quickbooks",
+    "solutions": [
+      "akaunting",
+      "bigcapital",
+      "crater",
+      "frappe-books",
+      "invoice-ninja",
+      "monetr",
+      "wealthfolio",
+      "yaffa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/quickbooks",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "raindrop",
+    "name": "Raindrop",
+    "solutions": [
+      "bookmark-it",
+      "brace-to",
+      "cloudmark",
+      "faved",
+      "karakeep",
+      "linkwarden",
+      "pintree",
+      "wallabag"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/raindrop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "rasa",
+    "name": "Rasa",
+    "solutions": [
+      "botpress",
+      "hexabot",
+      "parlant"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/rasa",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "raycast",
+    "name": "Raycast",
+    "solutions": [
+      "grinta",
+      "sol",
+      "ueli"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/raycast",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "rebrandly",
+    "name": "Rebrandly",
+    "solutions": [
+      "dub",
+      "fli-so",
+      "kutt",
+      "lua-sh",
+      "shlink",
+      "sink",
+      "slugy",
+      "wr-do"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/rebrandly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "recaptcha",
+    "name": "Recaptcha",
+    "solutions": [
+      "altcha",
+      "private-captcha",
+      "procaptcha"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/recaptcha",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "recurly",
+    "name": "Recurly",
+    "solutions": [
+      "autumn",
+      "billabear",
+      "openmeter"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/recurly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "red-hat-ansible",
+    "name": "Red Hat Ansible",
+    "solutions": [
+      "digger",
+      "harness",
+      "opentofu",
+      "pulumi",
+      "terrateam"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/red-hat-ansible",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "solutions": [
+      "lemmy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/reddit",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "solutions": [
+      "dragonfly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/redis",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "redshift",
+    "name": "Redshift",
+    "solutions": [
+      "clickhouse",
+      "cratedb",
+      "databend",
+      "hydra",
+      "titan"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/redshift",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "remote",
+    "name": "Remote",
+    "solutions": [
+      "horilla"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/remote",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "solutions": [
+      "app-build",
+      "bolt-new",
+      "dropbase",
+      "reflex"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/replit",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "rescuetime",
+    "name": "Rescuetime",
+    "solutions": [
+      "activitywatch"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/rescuetime",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "resend",
+    "name": "Resend",
+    "solutions": [
+      "billion-mail",
+      "doublezero",
+      "hyvor-post",
+      "hyvor-relay",
+      "listmonk",
+      "plunk",
+      "postal",
+      "sendportal",
+      "sendune",
+      "usesend"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/resend",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "retool",
+    "name": "Retool",
+    "solutions": [
+      "abstra",
+      "appsmith",
+      "appwrite",
+      "budibase",
+      "evidence",
+      "illa",
+      "kestra",
+      "mathesar",
+      "nocobase",
+      "nocodb",
+      "refine",
+      "rowy",
+      "tooljet",
+      "undb",
+      "windmill"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/retool",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "roam-research",
+    "name": "Roam Research",
+    "solutions": [
+      "memos"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/roam-research",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "rork",
+    "name": "Rork",
+    "solutions": [
+      "reflex"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/rork",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "rube",
+    "name": "Rube",
+    "solutions": [
+      "aci-dev",
+      "nango"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/rube",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "solutions": [
+      "atomic-crm",
+      "erpnext",
+      "espocrm",
+      "frappe-crm",
+      "krayin",
+      "qrev",
+      "relaticle",
+      "twenty"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/salesforce",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sanity",
+    "name": "Sanity",
+    "solutions": [
+      "craft-cms",
+      "directus",
+      "ghost",
+      "keystonejs",
+      "marble-cms",
+      "payload",
+      "processwire",
+      "statamic",
+      "strapi",
+      "tinacms",
+      "twill-cms"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sanity",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sap",
+    "name": "Sap",
+    "solutions": [
+      "erpnext",
+      "ever-gauzy",
+      "odoo"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sap",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "savvycal",
+    "name": "Savvycal",
+    "solutions": [
+      "cal-com",
+      "rallly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/savvycal",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "screen-studio",
+    "name": "Screen Studio",
+    "solutions": [
+      "cap",
+      "kap",
+      "obs-studio",
+      "screenity",
+      "screenvivid",
+      "sharex",
+      "snapify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/screen-studio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "screenflow",
+    "name": "Screenflow",
+    "solutions": [
+      "cap",
+      "kap",
+      "obs-studio",
+      "screenity",
+      "screenvivid",
+      "sharex",
+      "snapify"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/screenflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "screenly",
+    "name": "Screenly",
+    "solutions": [
+      "anthias"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/screenly",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "secureframe",
+    "name": "Secureframe",
+    "solutions": [
+      "comp",
+      "openlane",
+      "probo",
+      "verifywise"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/secureframe",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "segment",
+    "name": "Segment",
+    "solutions": [
+      "artie",
+      "cloudquery",
+      "cocoindex",
+      "cube",
+      "jitsu",
+      "litlyx",
+      "mage",
+      "trench"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/segment",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sellfy",
+    "name": "Sellfy",
+    "solutions": [
+      "alokai",
+      "gumroad",
+      "medusa",
+      "polar",
+      "saleor",
+      "solidus",
+      "spree-commerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sellfy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sendbird",
+    "name": "Sendbird",
+    "solutions": [
+      "helper"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sendbird",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sendgrid",
+    "name": "Sendgrid",
+    "solutions": [
+      "billion-mail",
+      "doublezero",
+      "hyvor-post",
+      "hyvor-relay",
+      "keila",
+      "listmonk",
+      "mautic",
+      "plunk",
+      "postal",
+      "pushify",
+      "sendportal",
+      "sendune",
+      "usesend"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sendgrid",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "seon",
+    "name": "Seon",
+    "solutions": [
+      "marble",
+      "tirreno",
+      "trytrench"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/seon",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "serif",
+    "name": "Serif",
+    "solutions": [
+      "inboxzero"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/serif",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sessions",
+    "name": "Sessions",
+    "solutions": [
+      "cal-com",
+      "rallly"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sessions",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sevalla",
+    "name": "Sevalla",
+    "solutions": [
+      "coolify",
+      "dokku",
+      "dokploy",
+      "stormkit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sevalla",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "shareworks",
+    "name": "Shareworks",
+    "solutions": [
+      "captable",
+      "flexile",
+      "malak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/shareworks",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "shipsy",
+    "name": "Shipsy",
+    "solutions": [
+      "fleetbase"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/shipsy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "solutions": [
+      "alokai",
+      "bagisto",
+      "drupal",
+      "medusa",
+      "saleor",
+      "shopware",
+      "solidus",
+      "spree-commerce",
+      "woocommerce"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/shopify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "signage-space",
+    "name": "Signage Space",
+    "solutions": [
+      "anthias"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/signage-space",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch",
+    "solutions": [
+      "graphite",
+      "penpot",
+      "quant-ux"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sketch",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "skool",
+    "name": "Skool",
+    "solutions": [
+      "classroomio",
+      "courselit",
+      "discourse",
+      "flarum",
+      "learnhouse",
+      "storyden"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/skool",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "skype",
+    "name": "Skype",
+    "solutions": [
+      "element",
+      "nextcloud",
+      "rocket-chat",
+      "spacebar",
+      "twake-chat",
+      "wire"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/skype",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "solutions": [
+      "campfire",
+      "cinny",
+      "colanode",
+      "element",
+      "mattermost",
+      "nextcloud",
+      "revolt-chat",
+      "rocket-chat",
+      "sama",
+      "twake-chat",
+      "wire",
+      "zulip"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/slack",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "solutions": [
+      "activeloop",
+      "clickhouse",
+      "cloudberry-database",
+      "cloudquery",
+      "cratedb",
+      "cube",
+      "databend",
+      "datalens",
+      "timescale",
+      "titan"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/snowflake",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "softr",
+    "name": "Softr",
+    "solutions": [
+      "apitable",
+      "baserow",
+      "budibase",
+      "grist",
+      "mathesar",
+      "nocodb",
+      "nordcraft",
+      "plasmic",
+      "rowy"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/softr",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "soundcloud",
+    "name": "Soundcloud",
+    "solutions": [
+      "navidrome",
+      "nuclear"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/soundcloud",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "splashtop",
+    "name": "Splashtop",
+    "solutions": [
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/splashtop",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "splitwise",
+    "name": "Splitwise",
+    "solutions": [
+      "monetr",
+      "spliit",
+      "splitpro"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/splitwise",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "splunk",
+    "name": "Splunk",
+    "solutions": [
+      "apache-superset",
+      "checkmk",
+      "coroot",
+      "gigapipe",
+      "grafana",
+      "helicone",
+      "hyperdx",
+      "logfire",
+      "logstash",
+      "openllmetry",
+      "openobserve",
+      "projectdiscovery",
+      "redash",
+      "signoz",
+      "tracecat",
+      "uptrace"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/splunk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "solutions": [
+      "navidrome",
+      "nuclear"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/spotify",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "squarespace",
+    "name": "Squarespace",
+    "solutions": [
+      "builder",
+      "onlook",
+      "webiny",
+      "wordpress"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/squarespace",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "statsig",
+    "name": "Statsig",
+    "solutions": [
+      "abby",
+      "featbit",
+      "featurevisor",
+      "flagsmith",
+      "growthbook",
+      "unleash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/statsig",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "statuspage",
+    "name": "Statuspage",
+    "solutions": [
+      "cachet",
+      "checkmate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/statuspage",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "stepzen",
+    "name": "Stepzen",
+    "solutions": [
+      "hive",
+      "wundergraph"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/stepzen",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "streamio",
+    "name": "Streamio",
+    "solutions": [
+      "jellyfin"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/streamio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "solutions": [
+      "gumroad",
+      "polar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/stripe",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "stripe-billing",
+    "name": "Stripe Billing",
+    "solutions": [
+      "autumn",
+      "billabear",
+      "crater",
+      "flexprice",
+      "formance",
+      "hyperswitch",
+      "lago",
+      "meteroid",
+      "openmeter",
+      "paymenter",
+      "trytrench"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/stripe-billing",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "stytch",
+    "name": "Stytch",
+    "solutions": [
+      "logto"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/stytch",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "substack",
+    "name": "Substack",
+    "solutions": [
+      "comma",
+      "fountain",
+      "ghost",
+      "keila",
+      "listmonk",
+      "nucelo",
+      "pagecord",
+      "sigle",
+      "wordpress",
+      "zenblog"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/substack",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "sumsub",
+    "name": "Sumsub",
+    "solutions": [
+      "ballerine",
+      "marble"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/sumsub",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "solutions": [
+      "appwrite",
+      "bknd",
+      "convex",
+      "encore",
+      "hydra",
+      "juno",
+      "milvus",
+      "nhost",
+      "nitric",
+      "pocketbase",
+      "qdrant",
+      "slatedb",
+      "turso",
+      "undb",
+      "weaviate",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/supabase",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "supermetrics",
+    "name": "Supermetrics",
+    "solutions": [
+      "airbyte",
+      "artie",
+      "jitsu",
+      "mage",
+      "prefect"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/supermetrics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "superwhisper",
+    "name": "Superwhisper",
+    "solutions": [
+      "amical",
+      "ito",
+      "openwispr",
+      "voiceink",
+      "voicetypr"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/superwhisper",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "t3-chat",
+    "name": "T3 Chat",
+    "solutions": [
+      "anythingllm",
+      "cherry-studio",
+      "fullmoon",
+      "librechat",
+      "llmchat",
+      "lobechat",
+      "open-webui",
+      "vt-chat"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/t3-chat",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "solutions": [
+      "apache-superset",
+      "chartbrew",
+      "datalens",
+      "evidence",
+      "frappe-insights",
+      "grafana",
+      "hyperdx",
+      "lightdash",
+      "logstash",
+      "metabase",
+      "openbb",
+      "redash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tableau",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tableplus",
+    "name": "Tableplus",
+    "solutions": [
+      "beekeeper-studio",
+      "chat2db",
+      "conar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tableplus",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "taia",
+    "name": "Taia",
+    "solutions": [
+      "languine",
+      "lingo",
+      "tolgee"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/taia",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tally",
+    "name": "Tally",
+    "solutions": [
+      "formbricks",
+      "formizee",
+      "heyform",
+      "ikiform",
+      "limesurvey",
+      "opnform",
+      "router-so"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tally",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tana",
+    "name": "Tana",
+    "solutions": [
+      "blinko",
+      "docs",
+      "logseq",
+      "outline"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tana",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "teachable",
+    "name": "Teachable",
+    "solutions": [
+      "classroomio",
+      "courselit",
+      "learnhouse"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/teachable",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "teamviewer",
+    "name": "Teamviewer",
+    "solutions": [
+      "defguard",
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/teamviewer",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "solutions": [
+      "cinny",
+      "revolt-chat",
+      "spacebar"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/telegram",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "teleport",
+    "name": "Teleport",
+    "solutions": [
+      "jumpserver"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/teleport",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "solutions": [
+      "digger",
+      "nitric",
+      "opentofu",
+      "pulumi",
+      "terrateam"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/terraform",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "testfully",
+    "name": "Testfully",
+    "solutions": [
+      "bruno",
+      "firecamp",
+      "hoppscotch",
+      "httpie",
+      "insomnia",
+      "mockoon",
+      "requestly",
+      "scalar",
+      "yaak"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/testfully",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tggl",
+    "name": "Tggl",
+    "solutions": [
+      "abby",
+      "featbit",
+      "featurevisor",
+      "flagsmith",
+      "flipt",
+      "growthbook",
+      "unleash"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tggl",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "threads",
+    "name": "Threads",
+    "solutions": [
+      "bluesky",
+      "hey",
+      "mastodon"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/threads",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tigergraph",
+    "name": "Tigergraph",
+    "solutions": [
+      "memgraph",
+      "pixlie"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tigergraph",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "timecamp",
+    "name": "Timecamp",
+    "solutions": [
+      "kimai",
+      "solidtime"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/timecamp",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tinyurl",
+    "name": "Tinyurl",
+    "solutions": [
+      "dub",
+      "fli-so",
+      "kutt",
+      "lua-sh",
+      "shlink",
+      "sink",
+      "slugy",
+      "wr-do"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tinyurl",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tl-dv",
+    "name": "Tl Dv",
+    "solutions": [
+      "hyprnote",
+      "meetily"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tl-dv",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "solutions": [
+      "focalboard",
+      "freeter",
+      "huly",
+      "openproject",
+      "operately",
+      "plane",
+      "super-productivity",
+      "taiga",
+      "vikunja"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/todoist",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "toggl",
+    "name": "Toggl",
+    "solutions": [
+      "kimai",
+      "midday",
+      "solidtime",
+      "wakapi"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/toggl",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "trello",
+    "name": "Trello",
+    "solutions": [
+      "fizzy",
+      "freeter",
+      "kan",
+      "kanba",
+      "kaneo",
+      "kanri",
+      "leantime",
+      "super-productivity",
+      "taiga",
+      "tillywork",
+      "worklenz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/trello",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "tresorit",
+    "name": "Tresorit",
+    "solutions": [
+      "cozy",
+      "ente",
+      "filestash",
+      "firefiles",
+      "hoodik",
+      "opencloud",
+      "peergos"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/tresorit",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "twilio",
+    "name": "Twilio",
+    "solutions": [
+      "fonoster",
+      "pushify",
+      "sama",
+      "usesend"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/twilio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "twingate",
+    "name": "Twingate",
+    "solutions": [
+      "firezone",
+      "openvpn",
+      "tailscale"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/twingate",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "twist",
+    "name": "Twist",
+    "solutions": [
+      "campfire",
+      "cinny"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/twist",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "typeform",
+    "name": "Typeform",
+    "solutions": [
+      "formbricks",
+      "formizee",
+      "heyform",
+      "ikiform",
+      "limesurvey",
+      "opnform",
+      "palform",
+      "router-so"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/typeform",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "typefully",
+    "name": "Typefully",
+    "solutions": [
+      "mixpost",
+      "postiz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/typefully",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "typepad",
+    "name": "Typepad",
+    "solutions": [
+      "fountain",
+      "pagecord"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/typepad",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "typingmind",
+    "name": "Typingmind",
+    "solutions": [
+      "5ire",
+      "cherry-studio",
+      "jan",
+      "lobechat"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/typingmind",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "uchat",
+    "name": "Uchat",
+    "solutions": [
+      "parlant"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/uchat",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "udemy",
+    "name": "Udemy",
+    "solutions": [
+      "classroomio",
+      "courselit",
+      "learnhouse",
+      "techblitz"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/udemy",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "umbrel",
+    "name": "Umbrel",
+    "solutions": [
+      "casaos",
+      "cosmos-server",
+      "yunohost"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/umbrel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "solutions": [
+      "godot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/unity",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "unreal-engine",
+    "name": "Unreal Engine",
+    "solutions": [
+      "godot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/unreal-engine",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "upsource",
+    "name": "Upsource",
+    "solutions": [
+      "gitea"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/upsource",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "uptimerobot",
+    "name": "Uptimerobot",
+    "solutions": [
+      "cachet",
+      "checkmate",
+      "gatus",
+      "keep",
+      "kener",
+      "oneuptime",
+      "openstatus",
+      "statusnook",
+      "uptime-kuma"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/uptimerobot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "upvoty",
+    "name": "Upvoty",
+    "solutions": [
+      "changes-page"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/upvoty",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "usercentrics",
+    "name": "Usercentrics",
+    "solutions": [
+      "c15t"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/usercentrics",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "userflow",
+    "name": "Userflow",
+    "solutions": [
+      "usertour"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/userflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "userjot",
+    "name": "Userjot",
+    "solutions": [
+      "changes-page"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/userjot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "usersnap",
+    "name": "Usersnap",
+    "solutions": [
+      "astuto",
+      "clearflask",
+      "fider",
+      "logchimp"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/usersnap",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "v0",
+    "name": "V0",
+    "solutions": [
+      "morphic"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/v0",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "valentina-studio",
+    "name": "Valentina Studio",
+    "solutions": [
+      "beekeeper-studio",
+      "chat2db",
+      "conar",
+      "drawdb"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/valentina-studio",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "vanta",
+    "name": "Vanta",
+    "solutions": [
+      "comp",
+      "openlane",
+      "probo",
+      "verifywise"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/vanta",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "solutions": [
+      "appwrite",
+      "coolify",
+      "dokku",
+      "dokploy",
+      "juno",
+      "stormkit"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/vercel",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "vercel-ai-gateway",
+    "name": "Vercel Ai Gateway",
+    "solutions": [
+      "itzam",
+      "llm-gateway",
+      "portkey-ai-gateway"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/vercel-ai-gateway",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "vertex-ai",
+    "name": "Vertex Ai",
+    "solutions": [
+      "beam",
+      "dify",
+      "mem0"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/vertex-ai",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "virtuozzo",
+    "name": "Virtuozzo",
+    "solutions": [
+      "cozystack"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/virtuozzo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "vmware",
+    "name": "Vmware",
+    "solutions": [
+      "cozystack"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/vmware",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "voiceflow",
+    "name": "Voiceflow",
+    "solutions": [
+      "botpress",
+      "hexabot",
+      "parlant",
+      "tiledesk",
+      "typebot"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/voiceflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "wakatime",
+    "name": "Wakatime",
+    "solutions": [
+      "activitywatch",
+      "wakapi"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/wakatime",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "solutions": [
+      "aider",
+      "cline",
+      "cody",
+      "continue",
+      "forgecode",
+      "kilocode",
+      "opencode",
+      "openhands",
+      "pearai",
+      "plandex",
+      "roo-code",
+      "tabby",
+      "void",
+      "zed"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/warp",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "solutions": [
+      "btw",
+      "builder",
+      "frappe-builder",
+      "grida",
+      "nordcraft",
+      "onlook",
+      "plasmic",
+      "silex",
+      "vvveb-cms",
+      "webiny",
+      "webstudio"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/webflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "weglot",
+    "name": "Weglot",
+    "solutions": [
+      "languine",
+      "lingo",
+      "tolgee",
+      "weblate"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/weglot",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "weights-and-biases",
+    "name": "Weights And Biases",
+    "solutions": [
+      "mlop"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/weights-and-biases",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "wetransfer",
+    "name": "Wetransfer",
+    "solutions": [
+      "hoodik",
+      "palmr",
+      "send"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/wetransfer",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "willow",
+    "name": "Willow",
+    "solutions": [
+      "ito",
+      "openwispr",
+      "voiceink",
+      "voicetypr"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/willow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "windsurf",
+    "name": "Windsurf",
+    "solutions": [
+      "codeedit",
+      "pythagora"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/windsurf",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "wisprflow",
+    "name": "Wisprflow",
+    "solutions": [
+      "amical",
+      "ito",
+      "openwispr",
+      "voiceink",
+      "voicetypr"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/wisprflow",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "wix",
+    "name": "Wix",
+    "solutions": [
+      "btw",
+      "builder",
+      "drupal",
+      "frappe-builder",
+      "grida",
+      "onlook",
+      "plasmic",
+      "silex",
+      "webiny",
+      "webstudio"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/wix",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "woocommerce",
+    "name": "Woocommerce",
+    "solutions": [
+      "bagisto",
+      "medusa",
+      "saleor",
+      "shopware",
+      "spree-commerce",
+      "vendure"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/woocommerce",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "wordpress",
+    "name": "Wordpress",
+    "solutions": [
+      "builder",
+      "comma",
+      "craft-cms",
+      "directus",
+      "drupal",
+      "frappe-builder",
+      "ghost",
+      "keystonejs",
+      "marble-cms",
+      "nucelo",
+      "pagecord",
+      "payload",
+      "processwire",
+      "statamic",
+      "tinacms",
+      "twill-cms",
+      "typemill",
+      "vvveb-cms",
+      "webiny",
+      "zenblog"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/wordpress",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "workato",
+    "name": "Workato",
+    "solutions": [
+      "activepieces",
+      "automatisch",
+      "bytechef",
+      "kestra",
+      "n8n"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/workato",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "workos",
+    "name": "Workos",
+    "solutions": [
+      "better-auth",
+      "cerbos",
+      "hanko",
+      "keycloak",
+      "ory",
+      "permify",
+      "stack-auth",
+      "supertokens",
+      "tesseral",
+      "zitadel"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/workos",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "x-twitter",
+    "name": "X Twitter",
+    "solutions": [
+      "bluesky",
+      "hey",
+      "mastodon"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/x-twitter",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "xero",
+    "name": "Xero",
+    "solutions": [
+      "akaunting",
+      "crater",
+      "frappe-books",
+      "invoice-ninja"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/xero",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "ycode",
+    "name": "Ycode",
+    "solutions": [
+      "nordcraft"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/ycode",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "ynab",
+    "name": "Ynab",
+    "solutions": [
+      "actual",
+      "financial-freedom",
+      "frappe-books",
+      "ghostfolio",
+      "maybe",
+      "midday",
+      "monetr",
+      "wealthfolio",
+      "yaffa"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/ynab",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "yodeck",
+    "name": "Yodeck",
+    "solutions": [
+      "anthias"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/yodeck",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "youform",
+    "name": "Youform",
+    "solutions": [
+      "palform"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/youform",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "youtube",
+    "name": "Youtube",
+    "solutions": [
+      "invidious",
+      "navidrome",
+      "nuclear",
+      "peertube"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/youtube",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zabbix",
+    "name": "Zabbix",
+    "solutions": [
+      "checkmk",
+      "netdata"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zabbix",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "solutions": [
+      "abstra",
+      "activepieces",
+      "automa",
+      "automatisch",
+      "bytechef",
+      "hook0",
+      "kestra",
+      "n8n",
+      "trigger",
+      "windmill"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zapier",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zencoder",
+    "name": "Zencoder",
+    "solutions": [
+      "cline",
+      "opencode",
+      "openhands",
+      "swe-agent"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zencoder",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zendesk",
+    "name": "Zendesk",
+    "solutions": [
+      "chaskiq",
+      "chatwoot",
+      "cossistant",
+      "erxes",
+      "fastgpt",
+      "frappe-helpdesk",
+      "freescout",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zendesk",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zerotier",
+    "name": "Zerotier",
+    "solutions": [
+      "defguard"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zerotier",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zoho",
+    "name": "Zoho",
+    "solutions": [
+      "tuta"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zoho",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zohocrm",
+    "name": "Zohocrm",
+    "solutions": [
+      "qrev"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zohocrm",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "solutions": [
+      "jitsi",
+      "workadventure"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zoom",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zuora",
+    "name": "Zuora",
+    "solutions": [
+      "autumn",
+      "billabear",
+      "lago",
+      "meteroid",
+      "openmeter"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zuora",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  },
+  {
+    "id": "zuplo",
+    "name": "Zuplo",
+    "solutions": [
+      "gravitee",
+      "tyk",
+      "unkey"
+    ],
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/alternatives/zuplo",
+      "fetchedAt": "2025-12-30T11:10:31.657Z"
+    }
+  }
+]

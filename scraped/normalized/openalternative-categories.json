@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "low-code-no-code",
+    "name": "Low-Code/No-Code Platforms40",
+    "parentCategory": "frameworks-platforms",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "project-management-suites",
+    "name": "Project Management Suites17",
+    "parentCategory": "project-work-management",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/project-work-management/project-management-suites",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "paas-deployment-tools",
+    "name": "PaaS & Deployment Tools17",
+    "parentCategory": "build-deployment",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/build-deployment/paas-deployment-tools",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-personal-assistants",
+    "name": "AI Personal Assistants16",
+    "parentCategory": "ai-interaction-interfaces",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-interaction-interfaces/ai-personal-assistants",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-agent-platforms",
+    "name": "AI Agent Platforms16",
+    "parentCategory": "ai-development-platforms",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-development-platforms/ai-agent-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "workflow-orchestration",
+    "name": "Workflow Orchestration Tools15",
+    "parentCategory": "orchestration-scheduling",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/orchestration-scheduling/workflow-orchestration",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "personal-knowledge-management-pkm",
+    "name": "Personal Knowledge Management (PKM) Tools15",
+    "parentCategory": "note-taking-knowledge-management",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/note-taking-knowledge-management/personal-knowledge-management-pkm",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "customer-communication-platforms",
+    "name": "Customer Communication Platforms15",
+    "parentCategory": "marketing-customer-engagement",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/marketing-customer-engagement/customer-communication-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "backend-as-a-service-baas",
+    "name": "Backend-as-a-Service (BaaS) Tools15",
+    "parentCategory": "frameworks-platforms",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/frameworks-platforms/backend-as-a-service-baas",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "web-analytics",
+    "name": "Web Analytics14",
+    "parentCategory": "analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/analytics/web-analytics",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "note-taking",
+    "name": "Note-Taking Tools15",
+    "parentCategory": "note-taking-knowledge-management",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/note-taking-knowledge-management/note-taking",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-chat-interfaces",
+    "name": "AI Chat Interfaces15",
+    "parentCategory": "ai-interaction-interfaces",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-interaction-interfaces/ai-chat-interfaces",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-machine-learning",
+    "name": "AI & Machine Learning",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-development-platforms",
+    "name": "AI Development Platforms",
+    "parentCategory": "ai-machine-learning",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-development-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "machine-learning-infrastructure",
+    "name": "Machine Learning Infrastructure",
+    "parentCategory": "ai-machine-learning",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/machine-learning-infrastructure",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-security-privacy",
+    "name": "AI Security & Privacy",
+    "parentCategory": "ai-machine-learning",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-security-privacy",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-interaction-interfaces",
+    "name": "AI Interaction & Interfaces",
+    "parentCategory": "ai-machine-learning",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/ai-machine-learning/ai-interaction-interfaces",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "business-software",
+    "name": "Business Software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "crm-sales",
+    "name": "CRM & Sales",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/crm-sales",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "erp-operations",
+    "name": "ERP & Operations",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/erp-operations",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "finance-accounting",
+    "name": "Finance & Accounting",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/finance-accounting",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "human-resources-hr",
+    "name": "Human Resources (HR)",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/human-resources-hr",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "marketing-customer-engagement",
+    "name": "Marketing & Customer Engagement",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/marketing-customer-engagement",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "customer-support-success",
+    "name": "Customer Support & Success",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/customer-support-success",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "e-commerce-platforms",
+    "name": "E-commerce Platforms",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/e-commerce-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "project-work-management",
+    "name": "Project & Work Management",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/project-work-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "collaboration-communication",
+    "name": "Collaboration & Communication",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/collaboration-communication",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "scheduling-event-management",
+    "name": "Scheduling & Event Management",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/scheduling-event-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "document-management-e-signatures",
+    "name": "Document Management & E-Signatures",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/document-management-e-signatures",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "forms-surveys",
+    "name": "Forms & Surveys",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/forms-surveys",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "compliance-risk-management",
+    "name": "Compliance & Risk Management",
+    "parentCategory": "business-software",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/business-software/compliance-risk-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "community-social",
+    "name": "Community & Social",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/community-social",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "social-networking",
+    "name": "Social Networking",
+    "parentCategory": "community-social",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/community-social/social-networking",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "community-building-platforms",
+    "name": "Community Building Platforms",
+    "parentCategory": "community-social",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/community-social/community-building-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "collaboration-feedback",
+    "name": "Collaboration & Feedback",
+    "parentCategory": "community-social",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/community-social/collaboration-feedback",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "content-publishing",
+    "name": "Content & Publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "content-management-systems-cms",
+    "name": "Content Management Systems (CMS)",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/content-management-systems-cms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "community-platforms",
+    "name": "Community Platforms",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/community-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "documentation-knowledge-base",
+    "name": "Documentation & Knowledge Base",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/documentation-knowledge-base",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "learning-management-systems-lms",
+    "name": "Learning Management Systems (LMS)",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/learning-management-systems-lms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "digital-asset-management-dam",
+    "name": "Digital Asset Management (DAM)",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/digital-asset-management-dam",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "publishing",
+    "name": "Publishing",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/publishing",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "blogging-personal-sites",
+    "name": "Blogging & Personal Sites",
+    "parentCategory": "content-publishing",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/content-publishing/blogging-personal-sites",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "data-analytics",
+    "name": "Data & Analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "analytics",
+    "name": "Web & Product Analytics",
+    "parentCategory": "data-analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/analytics",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "business-intelligence-reporting",
+    "name": "Business Intelligence & Reporting",
+    "parentCategory": "data-analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/business-intelligence-reporting",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "data-engineering-integration",
+    "name": "Data Engineering & Integration",
+    "parentCategory": "data-analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/data-engineering-integration",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "data-warehousing-processing",
+    "name": "Data Warehousing & Processing",
+    "parentCategory": "data-analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/data-warehousing-processing",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "data-extraction-web-scraping",
+    "name": "Data Extraction & Web Scraping",
+    "parentCategory": "data-analytics",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/data-analytics/data-extraction-web-scraping",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "website-builders",
+    "name": "Website Builders",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/website-builders",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ides-code-editors",
+    "name": "IDEs & Code Editors",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/ides-code-editors",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "frameworks-platforms",
+    "name": "Frameworks & Platforms",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/frameworks-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "api-development-testing",
+    "name": "API Development & Testing",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/api-development-testing",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "testing-quality-assurance",
+    "name": "Testing & Quality Assurance",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/testing-quality-assurance",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "version-control-collaboration",
+    "name": "Version Control & Collaboration",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/version-control-collaboration",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "code-analysis-transformation",
+    "name": "Code Analysis & Transformation",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/code-analysis-transformation",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "build-deployment",
+    "name": "Build & Deployment",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/build-deployment",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "integration-platforms",
+    "name": "Integration Platforms",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/integration-platforms",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "ai-assisted-coding",
+    "name": "AI Assisted Coding",
+    "parentCategory": "developer-tools",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/developer-tools/ai-assisted-coding",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "infrastructure-operations",
+    "name": "Infrastructure & Operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "search-servers",
+    "name": "Search Engines",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/search-servers",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "cloud-infrastructure-management",
+    "name": "Cloud Infrastructure Management",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/cloud-infrastructure-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "server-vm-management",
+    "name": "Server & VM Management",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/server-vm-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "monitoring-observability",
+    "name": "Monitoring & Observability",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/monitoring-observability",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/databases",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "networking-connectivity",
+    "name": "Networking & Connectivity",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/networking-connectivity",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "orchestration-scheduling",
+    "name": "Orchestration & Scheduling",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/orchestration-scheduling",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "messaging-event-streaming",
+    "name": "Messaging & Event Streaming",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/messaging-event-streaming",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "storage-solutions",
+    "name": "Storage Solutions",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/storage-solutions",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "backup-recovery",
+    "name": "Backup & Recovery",
+    "parentCategory": "infrastructure-operations",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/infrastructure-operations/backup-recovery",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "misc",
+    "name": "Miscellaneous",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "design-prototyping",
+    "name": "Design & Prototyping",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/design-prototyping",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "cryptocurrency-blockchain",
+    "name": "Cryptocurrency & Blockchain",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/cryptocurrency-blockchain",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "finance-fintech",
+    "name": "Finance & Fintech",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/finance-fintech",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/gaming",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "internet-of-things-iot",
+    "name": "Internet of Things (IoT)",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/internet-of-things-iot",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "logistics-supply-chain",
+    "name": "Logistics & Supply Chain",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/logistics-supply-chain",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "media-and-streaming",
+    "name": "Media & Streaming",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/media-and-streaming",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "photo-video-editors",
+    "name": "Photo & Video Editors",
+    "parentCategory": "misc",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/misc/photo-video-editors",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "productivity-utilities",
+    "name": "Productivity & Utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "note-taking-knowledge-management",
+    "name": "Note Taking & Knowledge Management",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/note-taking-knowledge-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "password-secret-management",
+    "name": "Password & Secret Management",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/password-secret-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "screen-capture-recording",
+    "name": "Screen Capture & Recording",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/screen-capture-recording",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "file-management-sync",
+    "name": "File Management & Sync",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/file-management-sync",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "email-communication",
+    "name": "Email & Communication",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/email-communication",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "automation",
+    "name": "Automation",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/automation",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "time-task-management",
+    "name": "Time & Task Management",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/time-task-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "personal-finance-management",
+    "name": "Personal Finance Management",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/personal-finance-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "design-visualization",
+    "name": "Design & Visualization",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/design-visualization",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "bookmark-content-management",
+    "name": "Bookmark & Content Management",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/bookmark-content-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "remote-desktop-access",
+    "name": "Remote Desktop & Access",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/remote-desktop-access",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "browsers-extensions",
+    "name": "Browsers & Extensions",
+    "parentCategory": "productivity-utilities",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/productivity-utilities/browsers-extensions",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "security-privacy",
+    "name": "Security & Privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "identity-access-management-iam",
+    "name": "Identity & Access Management (IAM)",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/identity-access-management-iam",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "secrets-management",
+    "name": "Secrets Management",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/secrets-management",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "threat-detection-response",
+    "name": "Threat Detection & Response",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/threat-detection-response",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "network-security",
+    "name": "Network Security",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/network-security",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "data-security-privacy",
+    "name": "Data Security & Privacy",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/data-security-privacy",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "application-security",
+    "name": "Application Security",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/application-security",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  },
+  {
+    "id": "fraud-prevention",
+    "name": "Fraud Prevention",
+    "parentCategory": "security-privacy",
+    "productCount": 0,
+    "source": {
+      "sourceName": "openalternative",
+      "sourceUrl": "https://openalternative.co/categories/security-privacy/fraud-prevention",
+      "fetchedAt": "2025-12-30T11:10:31.655Z"
+    }
+  }
+]

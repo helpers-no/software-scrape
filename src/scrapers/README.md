@@ -62,6 +62,7 @@ Priority levels: **P1** (next up), **P2** (high value), **P3** (medium), **P4** 
 
 | Priority | Source | Folder | Target Personas | Value | Legal Status | Complexity |
 |:--------:|--------|--------|-----------------|-------|--------------|------------|
+| **P1** | [EuroAlternative](https://euroalternative.co) | `euroalternative/` | sovereignty, business, enterprise | 265 European alternatives to US tech. GDPR-focused, country filters. | **Verify** - Check ToS | Low |
 | **P1** | [European Commission OSS](https://code.europa.eu) | `ec-oss/` | sovereignty, enterprise | EU government open-source projects. Official EU endorsement. | **Public data** - EU government resource | Medium |
 | **P1** | [Prism Break](https://prism-break.org) | `prism-break/` | privacy-conscious, self-hoster | Privacy/security focused alternatives. Anti-surveillance focus. | **CC0/GPL-3.0** - Public domain | Low |
 | **P2** | [privacyguides.org](https://privacyguides.org) | `privacyguides/` | privacy-conscious, end-user | Privacy-vetted tools with detailed evaluation criteria. | **CC-BY-SA 4.0** - Legal with attribution | Low |
