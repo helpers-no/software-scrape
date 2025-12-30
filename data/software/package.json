@@ -1,0 +1,12 @@
+{
+  "name": "data-software-validation",
+  "version": "1.0.0",
+  "description": "JSON Schema validation for software output data",
+  "scripts": {
+    "validate": "node validate.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

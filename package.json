@@ -10,6 +10,7 @@
     "catalog:build": "ts-node src/catalog/build-catalog.ts",
     "catalog:output": "ts-node src/catalog/build-output.ts",
     "catalog:validate": "cd catalog && npm run validate",
+    "data:validate": "cd data/software && node validate.js",
     "catalog:check-duplicates": "ts-node src/catalog/check-duplicates.ts",
     "catalog:export-canonical": "ts-node src/catalog/export-canonical.ts",
     "catalog:suggest-canonical": "ts-node src/catalog/suggest-canonical.ts"

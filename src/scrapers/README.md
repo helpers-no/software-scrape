@@ -127,20 +127,33 @@ npm run scrape sill-france
 # Step 2: Build catalog (merges to catalog/ and generates output/)
 npm run catalog:build
 
-# Step 3: Validate against schemas
+# Step 3: Validate catalog against schemas
 npm run catalog:validate
 
-# Step 4: Check for duplicates (add to canonical registry if found)
+# Step 4: Generate Hugo/PWA output (to data/software/)
+npm run catalog:output
+
+# Step 5: Validate output data
+npm run data:validate
+
+# Step 6: Check for duplicates (add to canonical registry if found)
 npm run catalog:check-duplicates
 ```
 
 ### Data Flow
 
 ```
-Scrapers → scraped/normalized/*.json → build-catalog.ts → catalog/*.json → output/*.json
-                                              ↑
-                                    canonical-products.json
-                                    (resolves ID aliases)
+Scrapers → scraped/normalized/*.json → build-catalog.ts → catalog/*.json
+                                              ↑                   │
+                                    canonical-products.json       │
+                                    (resolves ID aliases)         │
+                                                                  ↓
+                                              build-output.ts → data/software/*.json
+                                                                  │
+                                              ├── products.json (enriched with assessments, trust levels)
+                                              ├── products-lite.json (minimal for PWA filtering)
+                                              ├── taxonomies.json (merged with product counts)
+                                              └── vendors.json, alternatives.json, assessments.json, etc.
 ```
 
 For complete architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
@@ -150,9 +163,10 @@ For complete architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
 | Command | Purpose |
 |---------|---------|
 | `npm run scrape` | Run all scrapers |
-| `npm run catalog:build` | Merge scraped data into catalog + generate output |
-| `npm run catalog:output` | Regenerate output only (faster, no re-merge) |
+| `npm run catalog:build` | Merge scraped data into catalog |
+| `npm run catalog:output` | Generate enriched output to `data/software/` |
 | `npm run catalog:validate` | Validate catalog against schemas |
+| `npm run data:validate` | Validate output data against output schemas |
 | `npm run catalog:check-duplicates` | Find potential duplicates |
 | `npm run catalog:suggest-canonical` | Suggest new canonical entries |
 

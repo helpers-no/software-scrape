@@ -147,3 +147,9 @@ scraped/raw/
 
 # my debug stuff
 terchris/
+
+# Data validation node_modules (explicitly ignored)
+data/software/node_modules/
+
+# Output files - generated but can be committed if desired
+# Uncomment to ignore: data/software/*.json

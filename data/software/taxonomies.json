@@ -1,0 +1,793 @@
+{
+  "technical": [
+    {
+      "termCode": "accounting-and-erp",
+      "name": "Accounting and ERP",
+      "description": "Software and hardware for automating business processes and financial record-keeping.",
+      "productCount": 9
+    },
+    {
+      "termCode": "api-gateway",
+      "name": "API Gateway",
+      "description": "Centralized management and routing for client-backend interactions.",
+      "productCount": 45
+    },
+    {
+      "termCode": "automation",
+      "name": "Automation",
+      "description": "Software and hardware for automating tasks and processes.",
+      "productCount": 65
+    },
+    {
+      "termCode": "baas",
+      "name": "Backend as a Service (BaaS)",
+      "description": "Cloud-based infrastructure for simplified application development.",
+      "productCount": 22
+    },
+    {
+      "termCode": "backup",
+      "name": "Backup",
+      "description": "Data protection and recovery solutions for computers.",
+      "productCount": 7
+    },
+    {
+      "termCode": "business-application",
+      "name": "Business Application",
+      "description": "Software and hardware for improved business operations and management.",
+      "productCount": 21
+    },
+    {
+      "termCode": "business-intelligence",
+      "name": "Business Intelligence",
+      "description": "Software and hardware for insightful data analysis and reporting",
+      "productCount": 13
+    },
+    {
+      "termCode": "cdn",
+      "name": "Content Delivery Network",
+      "description": "A globally distributed network for fast content delivery.",
+      "productCount": 16
+    },
+    {
+      "termCode": "cloud-database",
+      "name": "Cloud Database",
+      "description": "Remotely accessible data storage and management system using cloud infrastructure.",
+      "productCount": 4
+    },
+    {
+      "termCode": "cloud-storage",
+      "name": "Cloud Storage",
+      "description": "Online data storage for accessibility and collaboration",
+      "productCount": 45
+    },
+    {
+      "termCode": "collaboration",
+      "name": "Collaboration",
+      "description": "Software and hardware for team communication and information sharing.",
+      "productCount": 56
+    },
+    {
+      "termCode": "container-management",
+      "name": "Container Management",
+      "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
+      "productCount": 18
+    },
+    {
+      "termCode": "content-management-system",
+      "name": "Content Management System",
+      "description": "Software for creating, managing, and publishing digital content.",
+      "productCount": 49
+    },
+    {
+      "termCode": "customer-relationship-management",
+      "name": "Customer Relationship Management",
+      "description": "Software for managing and analyzing customer interactions and data.",
+      "productCount": 23
+    },
+    {
+      "termCode": "data-analytics",
+      "name": "Data Analytics",
+      "description": "Software and hardware for extracting meaningful insights from data.",
+      "productCount": 23
+    },
+    {
+      "termCode": "data-management-platform",
+      "name": "Data Management Platform",
+      "description": "Software and hardware for efficient data storage, processing, and analysis.",
+      "productCount": 24
+    },
+    {
+      "termCode": "database",
+      "name": "Database",
+      "description": "Organized, persistent storage and retrieval of structured data, powering applications.",
+      "productCount": 42
+    },
+    {
+      "termCode": "database-management",
+      "name": "Database Management",
+      "description": "Tools for advanced administration, monitoring, and maintenance of DBMSs.",
+      "productCount": 16
+    },
+    {
+      "termCode": "devops",
+      "name": "DevOps",
+      "description": "Tools and technologies for automating software development and IT operations.",
+      "productCount": 55
+    },
+    {
+      "termCode": "document-management",
+      "name": "Document Management",
+      "description": "Software and hardware for managing digital documents.",
+      "productCount": 14
+    },
+    {
+      "termCode": "e-commerce",
+      "name": "E-commerce",
+      "description": "Software for online buying and selling of goods and services.",
+      "productCount": 14
+    },
+    {
+      "termCode": "e-signature",
+      "name": "E-Signature",
+      "description": "Software for creating and verifying legally-binding digital signatures.",
+      "productCount": 9
+    },
+    {
+      "termCode": "edge-computing",
+      "name": "Edge Computing",
+      "description": "Software and hardware systems enabling local data processing.",
+      "productCount": 2
+    },
+    {
+      "termCode": "email-server",
+      "name": "Email Server",
+      "description": "Software or hardware for managing and delivering emails.",
+      "productCount": 33
+    },
+    {
+      "termCode": "file-management",
+      "name": "File Management",
+      "description": "Software for efficient digital file organization and manipulation",
+      "productCount": 8
+    },
+    {
+      "termCode": "file-sharing",
+      "name": "File Sharing",
+      "description": "Software and hardware for exchanging digital files.",
+      "productCount": 9
+    },
+    {
+      "termCode": "finance",
+      "name": "Finance",
+      "description": "Software and tools for managing money and investments.",
+      "productCount": 5
+    },
+    {
+      "termCode": "identity-and-access-management",
+      "name": "Identity and Access Management",
+      "description": "Secure access control and user management for computer systems.",
+      "productCount": 28
+    },
+    {
+      "termCode": "infrastructure-as-a-service-iaas",
+      "name": "Infrastructure as a Service (IaaS)",
+      "description": "Virtualized computing resources available on demand.",
+      "productCount": 37
+    },
+    {
+      "termCode": "knowledge-management",
+      "name": "Knowledge Management",
+      "description": "Software and systems for creating, organizing, and sharing information and knowledge.",
+      "productCount": 43
+    },
+    {
+      "termCode": "live-video-streaming",
+      "name": "Live Video Streaming",
+      "description": "Real-time video broadcasting over the internet.",
+      "productCount": 2
+    },
+    {
+      "termCode": "low-code-platform",
+      "name": "Low-code Platform",
+      "description": "Visual development tools for rapid application creation.",
+      "productCount": 47
+    },
+    {
+      "termCode": "marketing-automation",
+      "name": "Marketing Automation",
+      "description": "Software and tools that automate repetitive marketing tasks to increase efficiency and effectiveness.",
+      "productCount": 24
+    },
+    {
+      "termCode": "media-management",
+      "name": "Media Management",
+      "description": "Software and hardware for managing and accessing digital media libraries.",
+      "productCount": 3
+    },
+    {
+      "termCode": "media-server",
+      "name": "Media Server",
+      "description": "Software for managing and streaming personal media collections.",
+      "productCount": 5
+    },
+    {
+      "termCode": "messaging",
+      "name": "Messaging",
+      "description": "Software enabling real-time communication and data exchange.",
+      "productCount": 37
+    },
+    {
+      "termCode": "monitoring",
+      "name": "Monitoring",
+      "description": "Real-time tracking of system health, performance, and availability.",
+      "productCount": 52
+    },
+    {
+      "termCode": "network-management",
+      "name": "Network Management",
+      "description": "Tools and technologies for monitoring, configuring, and troubleshooting network infrastructure.",
+      "productCount": 53
+    },
+    {
+      "termCode": "network-monitoring",
+      "name": "Network Monitoring",
+      "description": "Software and hardware for observing and measuring network performance and reliability.",
+      "productCount": 4
+    },
+    {
+      "termCode": "network-security",
+      "name": "Network Security",
+      "description": "Protecting digital assets and maintaining online privacy.",
+      "productCount": 26
+    },
+    {
+      "termCode": "network-testing",
+      "name": "Network Testing",
+      "description": "Software and hardware for assessing network performance and connectivity.",
+      "productCount": 6
+    },
+    {
+      "termCode": "networking",
+      "name": "Networking",
+      "description": "Software and hardware enabling interconnected systems to communicate.",
+      "productCount": 87
+    },
+    {
+      "termCode": "object-storage",
+      "name": "Object Storage",
+      "description": "Scalable storage for unstructured data using objects with metadata.",
+      "productCount": 2
+    },
+    {
+      "termCode": "office-suite",
+      "name": "Office Suite",
+      "description": "Software suite for creating and editing documents, spreadsheets, and presentations.",
+      "productCount": 2
+    },
+    {
+      "termCode": "paas",
+      "name": "Platform as a Service (PaaS)",
+      "description": "Cloud-based environment for application development and deployment.",
+      "productCount": 36
+    },
+    {
+      "termCode": "project-management",
+      "name": "Project Management",
+      "description": "Software and tools for planning and organizing projects.",
+      "productCount": 59
+    },
+    {
+      "termCode": "remote-device-management",
+      "name": "Remote Device Management",
+      "description": "Software and hardware for managing and monitoring remote computers and devices",
+      "productCount": 16
+    },
+    {
+      "termCode": "security",
+      "name": "Security",
+      "description": "Protective software and hardware for digital assets.",
+      "productCount": 32
+    },
+    {
+      "termCode": "server-control-panel",
+      "name": "Server Control Panel",
+      "description": "Software for simplifying and centralizing server administration.",
+      "productCount": 9
+    },
+    {
+      "termCode": "social-media-management",
+      "name": "Social Media Management",
+      "description": "Software and services for efficient social media content creation and scheduling.",
+      "productCount": 3
+    },
+    {
+      "termCode": "social-networking",
+      "name": "Social Networking",
+      "description": "Online spaces for connection, interaction, and community building.",
+      "productCount": 6
+    },
+    {
+      "termCode": "software-development-tool",
+      "name": "Software Development Tool",
+      "description": "Applications and systems for building and maintaining software.",
+      "productCount": 122
+    },
+    {
+      "termCode": "static-site-generator",
+      "name": "Static Site Generator",
+      "description": "Software that creates websites from templates and data.",
+      "productCount": 3
+    },
+    {
+      "termCode": "time-tracking",
+      "name": "Time Tracking",
+      "description": "Software or hardware for monitoring time spent on tasks and projects.",
+      "productCount": 16
+    },
+    {
+      "termCode": "url-shortening",
+      "name": "URL Shortening",
+      "description": "Tools to create shortened and customized URLs for easier sharing.",
+      "productCount": 4
+    },
+    {
+      "termCode": "video-conferencing",
+      "name": "Video Conferencing",
+      "description": "Software and hardware for remote face-to-face communication.",
+      "productCount": 21
+    },
+    {
+      "termCode": "web-analytics",
+      "name": "Web Analytics",
+      "description": "Digital tools for website traffic analysis and user behavior tracking.",
+      "productCount": 47
+    },
+    {
+      "termCode": "wiki-software",
+      "name": "Wiki Software",
+      "description": "Software for collaborative, hyperlinked text editing and knowledge management.",
+      "productCount": 7
+    },
+    {
+      "termCode": "workflow-automation",
+      "name": "Workflow Automation",
+      "description": "Software and systems for automating tasks and improving efficiency.",
+      "productCount": 34
+    }
+  ],
+  "business": [
+    {
+      "termCode": "communication",
+      "name": "Communication",
+      "description": "Email, chat, video and other communication tools",
+      "icon": "message-circle",
+      "productCount": 2
+    },
+    {
+      "termCode": "collaboration",
+      "name": "Collaboration & Documentation",
+      "description": "Wiki, file sharing and collaboration tools",
+      "icon": "files",
+      "productCount": 3
+    },
+    {
+      "termCode": "project",
+      "name": "Project Management",
+      "description": "Task and project management tools",
+      "icon": "kanban",
+      "productCount": 1
+    },
+    {
+      "termCode": "office",
+      "name": "Office Suite",
+      "description": "Word processing, spreadsheets, presentations",
+      "icon": "file-text",
+      "productCount": 0
+    },
+    {
+      "termCode": "finance",
+      "name": "Finance & Accounting",
+      "description": "Invoicing, accounting, payroll",
+      "icon": "calculator",
+      "productCount": 5
+    },
+    {
+      "termCode": "hr",
+      "name": "HR & People",
+      "description": "Employee data, absence, recruitment",
+      "icon": "users",
+      "productCount": 4
+    },
+    {
+      "termCode": "sales",
+      "name": "Sales & CRM",
+      "description": "CRM and sales tools",
+      "icon": "handshake",
+      "productCount": 1
+    },
+    {
+      "termCode": "dev",
+      "name": "Development & IT",
+      "description": "Code, deploy, monitoring",
+      "icon": "code",
+      "productCount": 1
+    },
+    {
+      "termCode": "storage",
+      "name": "Storage & Security",
+      "description": "Backup, access control, security",
+      "icon": "shield",
+      "productCount": 4
+    }
+  ],
+  "platforms": [
+    {
+      "termCode": "windows",
+      "name": "Windows",
+      "description": "Microsoft Windows desktop and server operating systems",
+      "productCount": 661
+    },
+    {
+      "termCode": "online",
+      "name": "Online",
+      "description": "Web-based applications accessible via browser",
+      "productCount": 0
+    },
+    {
+      "termCode": "linux",
+      "name": "Linux",
+      "description": "Linux-based operating systems and distributions",
+      "productCount": 679
+    },
+    {
+      "termCode": "mac",
+      "name": "Mac",
+      "description": "Apple macOS desktop operating system",
+      "productCount": 0
+    },
+    {
+      "termCode": "android",
+      "name": "Android",
+      "description": "Google Android mobile operating system for phones",
+      "productCount": 30
+    },
+    {
+      "termCode": "iphone",
+      "name": "iPhone",
+      "description": "Apple iOS operating system for iPhone",
+      "productCount": 0
+    },
+    {
+      "termCode": "ipad",
+      "name": "iPad",
+      "description": "Apple iPadOS operating system for iPad tablets",
+      "productCount": 0
+    },
+    {
+      "termCode": "android-tablet",
+      "name": "Android Tablet",
+      "description": "Google Android operating system for tablets",
+      "productCount": 0
+    },
+    {
+      "termCode": "flathub",
+      "name": "Flathub",
+      "description": "Flatpak application distribution for Linux",
+      "productCount": 0
+    },
+    {
+      "termCode": "chrome",
+      "name": "Google Chrome",
+      "description": "Chrome browser extension or Chrome OS application",
+      "productCount": 0
+    }
+  ],
+  "developer": [
+    {
+      "termCode": "relational-database",
+      "name": "Relational Database",
+      "description": "SQL databases with ACID transactions (alternatives to Azure SQL, AWS RDS, Cloud SQL)",
+      "productCount": 0
+    },
+    {
+      "termCode": "document-database",
+      "name": "Document Database",
+      "description": "NoSQL databases storing JSON/BSON documents (alternatives to Cosmos DB, DynamoDB, MongoDB Atlas)",
+      "productCount": 0
+    },
+    {
+      "termCode": "graph-database",
+      "name": "Graph Database",
+      "description": "Databases optimized for connected data and relationships (alternatives to Neptune, Cosmos Gremlin)",
+      "productCount": 0
+    },
+    {
+      "termCode": "key-value-store",
+      "name": "Key-Value Store",
+      "description": "High-performance caching and session storage (alternatives to ElastiCache, MemoryDB, Azure Cache)",
+      "productCount": 0
+    },
+    {
+      "termCode": "time-series-database",
+      "name": "Time Series Database",
+      "description": "Databases optimized for time-stamped data (alternatives to Timestream, InfluxDB Cloud)",
+      "productCount": 0
+    },
+    {
+      "termCode": "vector-database",
+      "name": "Vector Database",
+      "description": "Databases for AI/ML embeddings and similarity search (alternatives to Pinecone, Weaviate Cloud)",
+      "productCount": 0
+    },
+    {
+      "termCode": "search-engine",
+      "name": "Search Engine",
+      "description": "Full-text search and indexing (alternatives to Algolia, AWS OpenSearch, Azure Cognitive Search)",
+      "productCount": 0
+    },
+    {
+      "termCode": "message-queue",
+      "name": "Message Queue",
+      "description": "Asynchronous messaging and task queues (alternatives to SQS, Azure Service Bus, Cloud Tasks)",
+      "productCount": 0
+    },
+    {
+      "termCode": "event-streaming",
+      "name": "Event Streaming",
+      "description": "Real-time event streaming platforms (alternatives to Kinesis, Event Hubs, Confluent Cloud)",
+      "productCount": 0
+    },
+    {
+      "termCode": "pubsub",
+      "name": "Pub/Sub Messaging",
+      "description": "Publish-subscribe messaging systems (alternatives to Google Pub/Sub, SNS, Azure Event Grid)",
+      "productCount": 0
+    },
+    {
+      "termCode": "serverless-functions",
+      "name": "Serverless Functions",
+      "description": "Function-as-a-Service platforms (alternatives to Lambda, Azure Functions, Cloud Functions)",
+      "productCount": 0
+    },
+    {
+      "termCode": "container-orchestration",
+      "name": "Container Orchestration",
+      "description": "Container scheduling and management (alternatives to EKS, AKS, GKE)",
+      "productCount": 0
+    },
+    {
+      "termCode": "container-registry",
+      "name": "Container Registry",
+      "description": "Docker/OCI image storage and distribution (alternatives to ECR, ACR, GCR)",
+      "productCount": 0
+    },
+    {
+      "termCode": "container-runtime",
+      "name": "Container Runtime",
+      "description": "Container execution environments (Docker, containerd, Podman)",
+      "productCount": 0
+    },
+    {
+      "termCode": "object-storage",
+      "name": "Object Storage",
+      "description": "S3-compatible blob storage (alternatives to S3, Azure Blob, Cloud Storage)",
+      "productCount": 0
+    },
+    {
+      "termCode": "block-storage",
+      "name": "Block Storage",
+      "description": "Persistent volume storage for VMs/containers (alternatives to EBS, Azure Disk, Persistent Disk)",
+      "productCount": 0
+    },
+    {
+      "termCode": "file-storage",
+      "name": "File Storage",
+      "description": "Network file systems and NAS (alternatives to EFS, Azure Files, Filestore)",
+      "productCount": 0
+    },
+    {
+      "termCode": "api-gateway",
+      "name": "API Gateway",
+      "description": "API management and routing (alternatives to AWS API Gateway, Azure API Management, Apigee)",
+      "productCount": 0
+    },
+    {
+      "termCode": "service-mesh",
+      "name": "Service Mesh",
+      "description": "Microservice networking and observability (Istio, Linkerd, Consul Connect)",
+      "productCount": 0
+    },
+    {
+      "termCode": "load-balancer",
+      "name": "Load Balancer",
+      "description": "Traffic distribution and reverse proxy (alternatives to ALB/NLB, Azure LB, Cloud Load Balancing)",
+      "productCount": 0
+    },
+    {
+      "termCode": "dns",
+      "name": "DNS",
+      "description": "Domain name system and traffic management (alternatives to Route 53, Azure DNS, Cloud DNS)",
+      "productCount": 0
+    },
+    {
+      "termCode": "vpn",
+      "name": "VPN",
+      "description": "Virtual private networks and secure tunnels (alternatives to AWS VPN, Azure VPN Gateway)",
+      "productCount": 0
+    },
+    {
+      "termCode": "secrets-management",
+      "name": "Secrets Management",
+      "description": "Secure storage for credentials and keys (alternatives to Secrets Manager, Key Vault, Secret Manager)",
+      "productCount": 0
+    },
+    {
+      "termCode": "identity-provider",
+      "name": "Identity Provider",
+      "description": "Authentication and SSO (alternatives to Cognito, Azure AD B2C, Auth0)",
+      "productCount": 0
+    },
+    {
+      "termCode": "certificate-management",
+      "name": "Certificate Management",
+      "description": "TLS/SSL certificate issuance and management (alternatives to ACM, Azure Certificates)",
+      "productCount": 0
+    },
+    {
+      "termCode": "waf",
+      "name": "Web Application Firewall",
+      "description": "Application-layer security (alternatives to AWS WAF, Azure WAF, Cloud Armor)",
+      "productCount": 0
+    },
+    {
+      "termCode": "metrics-monitoring",
+      "name": "Metrics & Monitoring",
+      "description": "Infrastructure and application metrics (alternatives to CloudWatch, Azure Monitor, Datadog)",
+      "productCount": 0
+    },
+    {
+      "termCode": "log-management",
+      "name": "Log Management",
+      "description": "Centralized logging and analysis (alternatives to CloudWatch Logs, Azure Log Analytics, Splunk)",
+      "productCount": 0
+    },
+    {
+      "termCode": "distributed-tracing",
+      "name": "Distributed Tracing",
+      "description": "Request tracing across services (alternatives to X-Ray, Azure App Insights, Jaeger)",
+      "productCount": 0
+    },
+    {
+      "termCode": "alerting",
+      "name": "Alerting & On-Call",
+      "description": "Incident management and notifications (alternatives to PagerDuty, Opsgenie)",
+      "productCount": 0
+    },
+    {
+      "termCode": "ci-cd",
+      "name": "CI/CD Pipeline",
+      "description": "Continuous integration and deployment (alternatives to CodePipeline, Azure DevOps, GitHub Actions)",
+      "productCount": 0
+    },
+    {
+      "termCode": "gitops",
+      "name": "GitOps",
+      "description": "Git-based infrastructure and deployment (ArgoCD, Flux, alternatives to AWS App Mesh)",
+      "productCount": 0
+    },
+    {
+      "termCode": "infrastructure-as-code",
+      "name": "Infrastructure as Code",
+      "description": "Declarative infrastructure provisioning (Terraform, Pulumi, alternatives to CloudFormation, ARM)",
+      "productCount": 0
+    },
+    {
+      "termCode": "artifact-repository",
+      "name": "Artifact Repository",
+      "description": "Package and artifact storage (alternatives to CodeArtifact, Azure Artifacts, Artifactory)",
+      "productCount": 0
+    },
+    {
+      "termCode": "source-control",
+      "name": "Source Control",
+      "description": "Git hosting and collaboration (alternatives to CodeCommit, Azure Repos, GitHub)",
+      "productCount": 0
+    },
+    {
+      "termCode": "email-api",
+      "name": "Email API",
+      "description": "Transactional email sending (alternatives to SES, SendGrid, Mailgun)",
+      "productCount": 0
+    },
+    {
+      "termCode": "sms-api",
+      "name": "SMS API",
+      "description": "SMS and voice messaging APIs (alternatives to SNS, Twilio)",
+      "productCount": 0
+    },
+    {
+      "termCode": "push-notifications",
+      "name": "Push Notifications",
+      "description": "Mobile and web push notifications (alternatives to SNS, Firebase Cloud Messaging)",
+      "productCount": 0
+    },
+    {
+      "termCode": "realtime-websocket",
+      "name": "Realtime & WebSocket",
+      "description": "Real-time communication and WebSocket servers (alternatives to Pusher, Ably, AWS IoT)",
+      "productCount": 0
+    },
+    {
+      "termCode": "ml-platform",
+      "name": "ML Platform",
+      "description": "Machine learning training and deployment (alternatives to SageMaker, Azure ML, Vertex AI)",
+      "productCount": 0
+    },
+    {
+      "termCode": "llm-inference",
+      "name": "LLM Inference",
+      "description": "Large language model hosting and inference (alternatives to Bedrock, Azure OpenAI)",
+      "productCount": 0
+    },
+    {
+      "termCode": "feature-store",
+      "name": "Feature Store",
+      "description": "ML feature management and serving (alternatives to SageMaker Feature Store)",
+      "productCount": 0
+    },
+    {
+      "termCode": "workflow-orchestration",
+      "name": "Workflow Orchestration",
+      "description": "Data pipeline and workflow scheduling (alternatives to Step Functions, Airflow managed)",
+      "productCount": 0
+    },
+    {
+      "termCode": "etl",
+      "name": "ETL & Data Integration",
+      "description": "Extract, transform, load pipelines (alternatives to Glue, Data Factory, Dataflow)",
+      "productCount": 0
+    },
+    {
+      "termCode": "data-warehouse",
+      "name": "Data Warehouse",
+      "description": "Analytical data storage and querying (alternatives to Redshift, Synapse, BigQuery)",
+      "productCount": 0
+    },
+    {
+      "termCode": "data-lake",
+      "name": "Data Lake",
+      "description": "Large-scale data storage and processing (alternatives to S3+Athena, ADLS+Synapse)",
+      "productCount": 0
+    },
+    {
+      "termCode": "cron-scheduler",
+      "name": "Cron & Job Scheduler",
+      "description": "Scheduled task execution (alternatives to EventBridge Scheduler, Cloud Scheduler)",
+      "productCount": 0
+    },
+    {
+      "termCode": "backend-framework",
+      "name": "Backend Framework",
+      "description": "Server-side application frameworks (Express, FastAPI, Spring Boot)",
+      "productCount": 0
+    },
+    {
+      "termCode": "frontend-framework",
+      "name": "Frontend Framework",
+      "description": "Client-side UI frameworks (React, Vue, Angular, Svelte)",
+      "productCount": 0
+    },
+    {
+      "termCode": "orm",
+      "name": "ORM & Database Client",
+      "description": "Database abstraction and query builders (Prisma, TypeORM, SQLAlchemy)",
+      "productCount": 0
+    },
+    {
+      "termCode": "testing-framework",
+      "name": "Testing Framework",
+      "description": "Unit, integration, and E2E testing (Jest, Pytest, Playwright)",
+      "productCount": 0
+    }
+  ]
+}
