@@ -1,6 +1,6 @@
 # Schema Consistency Plan: Semantic Types with Unified Metadata
 
-**Status:** Proposed
+**Status:** Implemented
 **Created:** 2025-12-30
 **Updated:** 2025-12-30
 **Decision:** Keep semantic types (`DefinedTermSet` vs `ItemList`), add consistent metadata to all files
@@ -264,18 +264,18 @@ References:
 
 ## Approval
 
-- [ ] User approves keeping separate types (DefinedTermSet vs ItemList)
-- [ ] User approves skipping `numberOfItems` for DefinedTermSet files
-- [ ] User approves proposed metadata values
+- [x] User approves keeping separate types (DefinedTermSet vs ItemList)
+- [x] User approves skipping `numberOfItems` for DefinedTermSet files
+- [x] User approves proposed metadata values
 
 ---
 
 ## Post-Migration Checklist
 
-- [ ] All 10 catalog files have `name` property
-- [ ] All 10 catalog files have `description` property
-- [ ] All 4 ItemList files have `numberOfItems` property
-- [ ] All 6 DefinedTermSet files keep `hasDefinedTerm` (unchanged)
-- [ ] Schema validation passes (10/10)
-- [ ] Build succeeds without errors
-- [ ] Documentation updated
+- [x] All 10 catalog files have `name` property
+- [x] All 10 catalog files have `description` property
+- [x] All 4 ItemList files have `numberOfItems` property
+- [x] All 6 DefinedTermSet files keep `hasDefinedTerm` (unchanged)
+- [x] Schema validation passes (10/10)
+- [x] Build succeeds without errors
+- [x] Documentation updated

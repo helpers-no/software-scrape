@@ -38,23 +38,38 @@ All data files use [Schema.org](https://schema.org) vocabulary for field naming 
 
 ### JSON-LD Wrapper
 
-**Products, Vendors, Alternatives, Assessments:**
+**Products, Vendors, Alternatives, Assessments (ItemList):**
 ```json
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "name": "Software Products",
+  "description": "Catalog of open source and privacy-focused software products",
+  "numberOfItems": 4087,
   "itemListElement": [...]
 }
 ```
 
-**Taxonomies:**
+**Taxonomies, Tags, Personas (DefinedTermSet):**
 ```json
 {
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
+  "name": "Technical Categories",
+  "description": "Technical software categories for developers and IT operations",
   "hasDefinedTerm": [...]
 }
 ```
+
+### Root Metadata Properties
+
+All catalog files include these root-level metadata properties:
+
+| Property | ItemList | DefinedTermSet | Description |
+|----------|----------|----------------|-------------|
+| `name` | Yes | Yes | Human-readable name for the collection |
+| `description` | Yes | Yes | Description of what the collection contains |
+| `numberOfItems` | Yes | No | Count of items (Schema.org standard for ItemList) |
 
 ## Validation
 

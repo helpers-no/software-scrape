@@ -1,6 +1,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "name": "Software Products",
+  "description": "Catalog of open source and privacy-focused software products",
+  "numberOfItems": 4087,
   "itemListElement": [
     {
       "@type": "SoftwareApplication",

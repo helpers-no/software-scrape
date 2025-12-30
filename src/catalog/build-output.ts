@@ -312,6 +312,8 @@ function buildOutput(): void {
   fs.writeFileSync(OUTPUT_PRODUCTS_FULL, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Products (Full)',
+    description: 'Enriched catalog with vendor details and bidirectional alternatives',
     numberOfItems: enrichedProducts.length,
     itemListElement: enrichedProducts,
   }, null, 2));

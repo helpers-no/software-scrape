@@ -2119,6 +2119,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_PRODUCTS, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Products',
+    description: 'Catalog of open source and privacy-focused software products',
+    numberOfItems: finalProducts.length,
     itemListElement: finalProducts,
   }, null, 2));
   console.log(`  ✓ software-products.json: ${finalProducts.length} products`);
@@ -2126,6 +2129,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_VENDORS, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Vendors',
+    description: 'Organizations that develop or maintain software products',
+    numberOfItems: finalVendors.length,
     itemListElement: finalVendors,
   }, null, 2));
   console.log(`  ✓ software-vendors.json: ${finalVendors.length} vendors`);
@@ -2133,6 +2139,9 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_ALTERNATIVES, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Alternatives',
+    description: 'Mappings between proprietary software and open source alternatives',
+    numberOfItems: finalAlternatives.length,
     itemListElement: finalAlternatives,
   }, null, 2));
   console.log(`  ✓ software-alternatives.json: ${finalAlternatives.length} alternatives`);
@@ -2140,6 +2149,8 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_TAXONOMY_TECHNICAL, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'DefinedTermSet',
+    name: 'Technical Categories',
+    description: 'Technical software categories for developers and IT operations',
     hasDefinedTerm: finalCategories,
   }, null, 2));
   console.log(`  ✓ software-taxonomy-technical.json: ${finalCategories.length} categories`);
@@ -2270,6 +2281,8 @@ function buildCatalog() {
   fs.writeFileSync(OUTPUT_PRODUCTS_FULL, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    name: 'Software Products (Full)',
+    description: 'Enriched catalog with vendor details and bidirectional alternatives',
     numberOfItems: enrichedProducts.length,
     itemListElement: enrichedProducts,
   }, null, 2));

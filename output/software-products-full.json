@@ -1,6 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "name": "Software Products (Full)",
+  "description": "Enriched catalog with vendor details and bidirectional alternatives",
   "numberOfItems": 4087,
   "itemListElement": [
     {

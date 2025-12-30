@@ -1,6 +1,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
+  "name": "Software Alternatives",
+  "description": "Mappings between proprietary software and open source alternatives",
+  "numberOfItems": 1544,
   "itemListElement": [
     {
       "identifier": "0-finance",
