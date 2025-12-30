@@ -6,7 +6,7 @@
 **License:** **VERIFY** - No explicit license found. Site is "community driven" but terms unclear.
 **Priority:** P3
 **Complexity:** Low
-**Status:** Planning
+**Status:** Complete
 **Target Personas:** developer, cost-conscious
 
 ---
@@ -118,49 +118,50 @@ OpenAlternative is a curated directory of open-source alternatives to proprietar
 ## 4. Implementation Phases
 
 ### Phase 1: Setup & Discovery
-- [ ] 1.1 Create folder structure
-- [ ] 1.2 Create types.ts with interfaces
-- [ ] 1.3 Create category-map.json
-- [ ] 1.4 Fetch sitemap for tool URLs
-- [ ] 1.5 Cache raw HTML pages
+- [x] 1.1 Create folder structure
+- [x] 1.2 Create types.ts with interfaces
+- [x] 1.3 Create category-map.json
+- [x] 1.4 Fetch sitemap for tool URLs
+- [x] 1.5 Cache raw HTML pages
 
 ### Phase 2: Data Extraction
-- [ ] 2.1 Extract products from tool pages
-- [ ] 2.2 Extract categories from category pages
-- [ ] 2.3 Extract alternatives from alternatives pages
+- [x] 2.1 Extract products from tool pages
+- [x] 2.2 Extract categories from category pages
+- [x] 2.3 Extract alternatives from alternatives pages
 
 ### Phase 3: Normalization
-- [ ] 3.1 Normalize products to schema
-- [ ] 3.2 Normalize categories to schema
-- [ ] 3.3 Normalize alternatives to schema
-- [ ] 3.4 Deduplicate by ID
+- [x] 3.1 Normalize products to schema
+- [x] 3.2 Normalize categories to schema
+- [x] 3.3 Normalize alternatives to schema
+- [x] 3.4 Deduplicate by ID
 
 ### Phase 4: Output
-- [ ] 4.1 Write `openalternative.json`
-- [ ] 4.2 Write `openalternative-categories.json`
-- [ ] 4.3 Write `openalternative-alternatives.json`
-- [ ] 4.4 Print summary statistics
+- [x] 4.1 Write `openalternative.json`
+- [x] 4.2 Write `openalternative-categories.json`
+- [x] 4.3 Write `openalternative-alternatives.json`
+- [x] 4.4 Print summary statistics
 
 ### Phase 5: Catalog Integration
-- [ ] 5.1 Add scraper to `src/core/registry.ts`
-- [ ] 5.2 Update `src/catalog/build-catalog.ts`
-- [ ] 5.3 Run `npm run catalog:build`
-- [ ] 5.4 Run `npm run catalog:validate`
+- [x] 5.1 Add scraper to `src/core/registry.ts`
+- [x] 5.2 Update `src/catalog/build-catalog.ts`
+- [x] 5.3 Run `npm run catalog:build`
+- [x] 5.4 Run `npm run catalog:validate`
 
 ### Phase 6: Duplicate Resolution
-- [ ] 6.1 Run `npm run catalog:suggest-canonical`
-- [ ] 6.2 Apply canonical mappings
-- [ ] 6.3 Verify duplicates resolved
+- [x] 6.1 Run `npm run catalog:suggest-canonical`
+- [x] 6.2 Apply canonical mappings (14 valid, 26 false positives rejected)
+- [x] 6.3 Verify duplicates resolved
 
 ---
 
-## 5. Results (Fill in after implementation)
+## 5. Results
 
 | Metric | Expected | Actual |
 |--------|----------|--------|
-| Products | ~1,087 | |
-| Categories | ~60-80 | |
-| Alternatives | ~567 | |
-| Catalog products before | 3,245 | |
-| Catalog products after | ~4,000+ | |
-| Validations passed | 10/10 | |
+| Products | ~1,087 | 649 |
+| Categories | ~60-80 | 101 |
+| Alternatives | ~567 | 479 |
+| Catalog products after | ~4,000+ | 4,073 ✅ |
+| Validations passed | 10/10 | 10/10 ✅ |
+| Duplicates resolved | - | 14 merged |
+| False positives rejected | - | 26 (different products at same company URL) |

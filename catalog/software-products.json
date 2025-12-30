@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Products",
   "description": "Catalog of open source and privacy-focused software products",
-  "numberOfItems": 4087,
+  "numberOfItems": 4073,
   "itemListElement": [
     {
       "@type": "SoftwareApplication",
@@ -3957,41 +3957,6 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "amazon-aurora",
-      "name": "Amazon Aurora",
-      "description": "RDBMS",
-      "descriptionSource": {
-        "sourceName": "cloud-service-map",
-        "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-        "license": "public-docs",
-        "fetchedAt": "2025-12-29T17:20:36.959Z"
-      },
-      "url": "https://aws.amazon.com/",
-      "manufacturer": "aws",
-      "isOpenSource": false,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "technical": [
-          "database"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.959Z"
-        }
-      ],
-      "maturity": {
-        "level": 3,
-        "source": {
-          "name": "cloud-provider",
-          "level": "GA"
-        }
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
       "identifier": "amazon-aurora-zero-etl-integration-with-amazon-redshift",
       "name": "Amazon Aurora zero-ETL integration with Amazon Redshift",
       "description": "Stream data processing",
@@ -5095,36 +5060,6 @@
       "identifier": "amazon-guard-duty",
       "name": "Amazon Guard Duty",
       "description": "Security and risk management",
-      "descriptionSource": {
-        "sourceName": "cloud-service-map",
-        "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-        "license": "public-docs",
-        "fetchedAt": "2025-12-29T17:20:36.959Z"
-      },
-      "url": "https://aws.amazon.com/",
-      "manufacturer": "aws",
-      "isOpenSource": false,
-      "dateModified": "2025-12-29",
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.959Z"
-        }
-      ],
-      "maturity": {
-        "level": 3,
-        "source": {
-          "name": "cloud-provider",
-          "level": "GA"
-        }
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "amazon-kendra",
-      "name": "Amazon Kendra",
-      "description": "Search as a service",
       "descriptionSource": {
         "sourceName": "cloud-service-map",
         "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
@@ -11828,22 +11763,42 @@
     {
       "@type": "SoftwareApplication",
       "identifier": "aws-aurora",
-      "name": "Aws Aurora",
-      "description": "Proprietary software. See alternatives for open-source options.",
+      "name": "Amazon Aurora",
+      "description": "RDBMS",
       "descriptionSource": {
-        "sourceName": "generated",
-        "license": "none"
+        "sourceName": "cloud-service-map",
+        "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+        "license": "public-docs",
+        "fetchedAt": "2025-12-29T17:20:36.959Z"
       },
-      "manufacturer": "aws-aurora",
+      "url": "https://aws.amazon.com/",
+      "manufacturer": "aws",
       "isOpenSource": false,
-      "dateModified": "2025-12-30",
+      "dateModified": "2025-12-29",
+      "applicationCategory": {
+        "technical": [
+          "database"
+        ]
+      },
       "sources": [
+        {
+          "sourceName": "cloud-service-map",
+          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+          "fetchedAt": "2025-12-29T17:20:36.959Z"
+        },
         {
           "sourceName": "openalternative-alternatives",
           "sourceUrl": "https://openalternative.co/alternatives/aws-aurora",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
-      ]
+      ],
+      "maturity": {
+        "level": 3,
+        "source": {
+          "name": "cloud-provider",
+          "level": "GA"
+        }
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -13295,22 +13250,37 @@
     {
       "@type": "SoftwareApplication",
       "identifier": "aws-kendra",
-      "name": "Aws Kendra",
-      "description": "Proprietary software. See alternatives for open-source options.",
+      "name": "Amazon Kendra",
+      "description": "Search as a service",
       "descriptionSource": {
-        "sourceName": "generated",
-        "license": "none"
+        "sourceName": "cloud-service-map",
+        "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+        "license": "public-docs",
+        "fetchedAt": "2025-12-29T17:20:36.959Z"
       },
-      "manufacturer": "aws-kendra",
+      "url": "https://aws.amazon.com/",
+      "manufacturer": "aws",
       "isOpenSource": false,
-      "dateModified": "2025-12-30",
+      "dateModified": "2025-12-29",
       "sources": [
+        {
+          "sourceName": "cloud-service-map",
+          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+          "fetchedAt": "2025-12-29T17:20:36.959Z"
+        },
         {
           "sourceName": "openalternative-alternatives",
           "sourceUrl": "https://openalternative.co/alternatives/aws-kendra",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
-      ]
+      ],
+      "maturity": {
+        "level": 3,
+        "source": {
+          "name": "cloud-provider",
+          "level": "GA"
+        }
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -52466,6 +52436,11 @@
           "sourceUrl": "https://openalternative.co/gimp",
           "rawId": "gimp",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "repository": {
@@ -53610,50 +53585,6 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "glow",
-      "name": "Linky",
-      "description": "Build a dynamic link-in-bio page with a drag-and-drop editor. Integrate platforms to showcase live content and connect with your audience.",
-      "descriptionSource": {
-        "sourceName": "openalternative",
-        "sourceUrl": "https://openalternative.co/glow",
-        "license": "verify",
-        "fetchedAt": "2025-12-30T08:58:20.289Z"
-      },
-      "url": "https://lin.ky",
-      "manufacturer": "lin",
-      "isOpenSource": true,
-      "dateModified": "2025-12-30",
-      "applicationCategory": {
-        "technical": [
-          "link-management-shorteners",
-          "website-builders"
-        ],
-        "platforms": [
-          "windows",
-          "macos",
-          "linux",
-          "web"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/glow",
-          "rawId": "glow",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/trylinky/linky",
-        "stars": 747,
-        "forks": 70,
-        "lastCommitDate": "2025-12-02",
-        "firstCommitDate": "2023-12-01",
-        "statsUpdatedAt": "2025-12-30T11:10:31.657Z"
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
       "identifier": "glpi",
       "name": "GLPI",
       "description": "GLPI is a powerful, Open Source IT service management software for managing helpdesks and IT assets.",
@@ -53830,36 +53761,6 @@
         "license": "verify",
         "fetchedAt": "2025-12-29T10:34:56.175Z"
       }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "gnu-image-manipulation-program-gimp",
-      "name": "GNU Image Manipulation Program (GIMP)",
-      "description": "GNU Image Manipulation Program (short: GIMP) is one of the longest-running and best-supported free open graphics apps. It offers Photoshop-style raster graphics and photo editing for Windows, Mac and Linux.",
-      "descriptionSource": {
-        "sourceName": "switching.software",
-        "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
-        "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2025-12-29T12:54:05.607Z"
-      },
-      "url": "https://gimp.org/",
-      "manufacturer": "gimp",
-      "isOpenSource": false,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "platforms": [
-          "windows",
-          "macos",
-          "linux"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "switching.software",
-          "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
-          "fetchedAt": "2025-12-29T12:54:05.607Z"
-        }
-      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -55210,6 +55111,11 @@
           "sourceName": "euro-stack-alternatives",
           "sourceUrl": "https://euro-stack.com/alternatives/google-forms",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "openalternative-alternatives",
+          "sourceUrl": "https://openalternative.co/alternatives/googleforms",
+          "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
       "descriptionSource": {
@@ -55607,26 +55513,6 @@
         "sourceName": "generated",
         "license": "none"
       }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "googleforms",
-      "name": "Googleforms",
-      "description": "Proprietary software. See alternatives for open-source options.",
-      "descriptionSource": {
-        "sourceName": "generated",
-        "license": "none"
-      },
-      "manufacturer": "googleforms",
-      "isOpenSource": false,
-      "dateModified": "2025-12-30",
-      "sources": [
-        {
-          "sourceName": "openalternative-alternatives",
-          "sourceUrl": "https://openalternative.co/alternatives/googleforms",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -56173,7 +56059,8 @@
       "dateModified": "2025-12-30",
       "applicationCategory": {
         "technical": [
-          "api-infrastructure"
+          "api-infrastructure",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -56188,6 +56075,11 @@
           "sourceUrl": "https://openalternative.co/gravitee",
           "rawId": "gravitee",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "cncf-landscape",
+          "sourceUrl": "https://landscape.cncf.io/?item=orchestration-management--api-gateway--gravitee-io",
+          "fetchedAt": "2025-12-29T21:27:27.520Z"
         }
       ],
       "repository": {
@@ -56240,37 +56132,6 @@
         "sourceUrl": "https://euro-stack.com/solutions/gravitee-community-edition",
         "license": "verify",
         "fetchedAt": "2025-12-29T10:34:56.175Z"
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "gravitee-io",
-      "name": "Gravitee.io",
-      "description": "",
-      "descriptionSource": {
-        "sourceName": "cncf-landscape",
-        "sourceUrl": "https://landscape.cncf.io",
-        "license": "CC-BY-4.0",
-        "fetchedAt": "2025-12-29T15:29:24.146Z"
-      },
-      "url": "https://gravitee.io",
-      "manufacturer": "gravitee",
-      "isOpenSource": true,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "technical": [
-          "api-gateway"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "cncf-landscape",
-          "sourceUrl": "https://landscape.cncf.io/?item=orchestration-management--api-gateway--gravitee-io",
-          "fetchedAt": "2025-12-29T21:27:27.520Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/gravitee-io/gravitee-api-management"
       }
     },
     {
@@ -75384,7 +75245,7 @@
       "description": "Build a dynamic link-in-bio page with a drag-and-drop editor. Integrate platforms to showcase live content and connect with your audience.",
       "descriptionSource": {
         "sourceName": "openalternative",
-        "sourceUrl": "https://openalternative.co/linky",
+        "sourceUrl": "https://openalternative.co/glow",
         "license": "verify",
         "fetchedAt": "2025-12-30T08:58:20.289Z"
       },
@@ -75407,8 +75268,8 @@
       "sources": [
         {
           "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/linky",
-          "rawId": "linky",
+          "sourceUrl": "https://openalternative.co/glow",
+          "rawId": "glow",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
@@ -88562,6 +88423,12 @@
           "sourceUrl": "https://openalternative.co/odoo",
           "rawId": "odoo",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "euro-stack",
+          "sourceUrl": "https://euro-stack.com/solutions/odoo-software",
+          "rawId": "odoo-software",
+          "fetchedAt": "2025-12-29T10:34:56.175Z"
         }
       ],
       "repository": {
@@ -88577,38 +88444,6 @@
         "odoo",
         "odoo-apps"
       ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "odoo-software",
-      "name": "Odoo Software",
-      "description": "Odoo is an all-in-one business management platform that simplifies operations, improves collaboration, and boosts productivity.",
-      "url": "https://www.odoo.com/",
-      "manufacturer": "odoo",
-      "isOpenSource": true,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "technical": [
-          "business-application"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "euro-stack",
-          "sourceUrl": "https://euro-stack.com/solutions/odoo-software",
-          "rawId": "odoo-software",
-          "fetchedAt": "2025-12-29T10:34:56.175Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/NEEDS_REPOSITORY_URL"
-      },
-      "descriptionSource": {
-        "sourceName": "euro-stack",
-        "sourceUrl": "https://euro-stack.com/solutions/odoo-software",
-        "license": "verify",
-        "fetchedAt": "2025-12-29T10:34:56.175Z"
-      }
     },
     {
       "@type": "SoftwareApplication",
@@ -92173,7 +92008,8 @@
         "technical": [
           "server-control-panel",
           "web-analytics",
-          "product-analytics"
+          "product-analytics",
+          "control-panels"
         ],
         "platforms": [
           "windows",
@@ -92210,48 +92046,7 @@
         "alternative",
         "webanalytics",
         "productanalytics",
-        "agpl-3"
-      ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "openpanel-co",
-      "name": "OpenPanel",
-      "description": "A user-friendly, open-source control panel for effortless server administration, designed for both beginners and experts.",
-      "descriptionSource": {
-        "sourceName": "openalternative",
-        "sourceUrl": "https://openalternative.co/openpanel-co",
-        "license": "verify",
-        "fetchedAt": "2025-12-30T08:58:20.289Z"
-      },
-      "url": "https://openpanel.com",
-      "manufacturer": "openpanel",
-      "isOpenSource": true,
-      "dateModified": "2025-12-30",
-      "applicationCategory": {
-        "technical": [
-          "control-panels"
-        ],
-        "platforms": [
-          "windows",
-          "macos",
-          "linux",
-          "web"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/openpanel-co",
-          "rawId": "openpanel-co",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/stefanpejcic/openpanel",
-        "statsUpdatedAt": "2025-12-30T11:10:31.657Z"
-      },
-      "tags": [
+        "agpl-3",
         "docker",
         "hosting",
         "control-panel",
@@ -94597,38 +94392,6 @@
         "license": "verify",
         "fetchedAt": "2025-12-29T10:34:56.176Z"
       }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "osm-editors",
-      "name": "OSM Editors",
-      "description": "If you want/need to add new businesses, highways, playgrounds or anything else to OSM,\nthere are many options: From websites to mobile apps to dedicated desktop apps.",
-      "descriptionSource": {
-        "sourceName": "switching.software",
-        "sourceUrl": "https://switching.software/replace/google-maps/",
-        "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2025-12-29T12:54:05.607Z"
-      },
-      "url": "https://www.openstreetmap.org/",
-      "manufacturer": "openstreetmap",
-      "isOpenSource": false,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "platforms": [
-          "windows",
-          "macos",
-          "linux",
-          "android",
-          "ios"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "switching.software",
-          "sourceUrl": "https://switching.software/replace/google-maps/",
-          "fetchedAt": "2025-12-29T12:54:05.607Z"
-        }
-      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -109096,38 +108859,6 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "scenarichain-server",
-      "name": "SCENARIchain-server",
-      "description": "SCENARIchain-server is an Open Source platform for efficient document creation, publication, and distribution.",
-      "url": "https://scenari.software/en/",
-      "manufacturer": "scenari",
-      "isOpenSource": true,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "technical": [
-          "content-management-system"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "euro-stack",
-          "sourceUrl": "https://euro-stack.com/solutions/scenarichain-server",
-          "rawId": "scenarichain-server",
-          "fetchedAt": "2025-12-29T10:34:56.176Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/NEEDS_REPOSITORY_URL"
-      },
-      "descriptionSource": {
-        "sourceName": "euro-stack",
-        "sourceUrl": "https://euro-stack.com/solutions/scenarichain-server",
-        "license": "verify",
-        "fetchedAt": "2025-12-29T10:34:56.176Z"
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
       "identifier": "schemahero",
       "name": "SchemaHero",
       "description": "",
@@ -116527,6 +116258,11 @@
           "sourceUrl": "https://openalternative.co/spliit",
           "rawId": "spliit",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "switching.software",
+          "sourceUrl": "https://switching.software/replace/splitwise/",
+          "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
       "repository": {
@@ -116546,34 +116282,6 @@
         "splitwise",
         "template",
         "tricount"
-      ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "spliit-app",
-      "name": "spliit.app",
-      "description": "spliit.app is an ad- and account-free, free and open source web\napplication to track shared expenses in groups without limits for\ntransactions. Please note that all server side database entries are not encrypted.",
-      "descriptionSource": {
-        "sourceName": "switching.software",
-        "sourceUrl": "https://switching.software/replace/splitwise/",
-        "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2025-12-29T12:54:05.607Z"
-      },
-      "url": "https://spliit.app/",
-      "manufacturer": "spliit",
-      "isOpenSource": true,
-      "dateModified": "2025-12-29",
-      "sources": [
-        {
-          "sourceName": "switching.software",
-          "sourceUrl": "https://switching.software/replace/splitwise/",
-          "fetchedAt": "2025-12-29T12:54:05.607Z"
-        },
-        {
-          "sourceName": "switching.software",
-          "sourceUrl": "https://switching.software/replace/tricount/",
-          "fetchedAt": "2025-12-29T12:54:05.607Z"
-        }
       ]
     },
     {
@@ -119737,6 +119445,12 @@
           "sourceUrl": "https://openalternative.co/supertokens",
           "rawId": "supertokens",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "euro-stack",
+          "sourceUrl": "https://euro-stack.com/solutions/supertokens-core",
+          "rawId": "supertokens-core",
+          "fetchedAt": "2025-12-29T10:34:56.176Z"
         }
       ],
       "repository": {
@@ -119755,38 +119469,6 @@
         "signin",
         "supertokens"
       ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "supertokens-core",
-      "name": "SuperTokens Core",
-      "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito",
-      "url": "https://supertokens.com/",
-      "manufacturer": "supertokens",
-      "isOpenSource": true,
-      "dateModified": "2025-12-29",
-      "applicationCategory": {
-        "technical": [
-          "identity-and-access-management"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "euro-stack",
-          "sourceUrl": "https://euro-stack.com/solutions/supertokens-core",
-          "rawId": "supertokens-core",
-          "fetchedAt": "2025-12-29T10:34:56.176Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/NEEDS_REPOSITORY_URL"
-      },
-      "descriptionSource": {
-        "sourceName": "euro-stack",
-        "sourceUrl": "https://euro-stack.com/solutions/supertokens-core",
-        "license": "verify",
-        "fetchedAt": "2025-12-29T10:34:56.176Z"
-      }
     },
     {
       "@type": "SoftwareApplication",
@@ -126048,7 +125730,9 @@
         "technical": [
           "product-analytics",
           "event-streaming-platforms",
-          "stream-processing"
+          "stream-processing",
+          "financial-risk-management",
+          "financial-fraud-detection"
         ],
         "platforms": [
           "windows",
@@ -126067,7 +125751,11 @@
       ],
       "repository": {
         "url": "https://github.com/FrigadeHQ/trench",
-        "statsUpdatedAt": "2025-12-30T11:10:31.657Z"
+        "statsUpdatedAt": "2025-12-30T11:10:31.657Z",
+        "stars": 214,
+        "forks": 19,
+        "lastCommitDate": "2023-12-01",
+        "firstCommitDate": "2022-12-01"
       },
       "tags": [
         "nodejs",
@@ -126078,7 +125766,11 @@
         "clickhouse-database",
         "clickhouse-server",
         "kafka-engine",
-        "tracking-events"
+        "tracking-events",
+        "typescript",
+        "fraud-prevention",
+        "rule-engine",
+        "agpl-3"
       ]
     },
     {
@@ -126623,56 +126315,6 @@
         "license": "verify",
         "fetchedAt": "2025-12-29T10:34:56.176Z"
       }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "trytrench",
-      "name": "Trench",
-      "description": "Optimize Stripe Radar rules, enhance data insights, and improve fraud detection with advanced analytics and real-time monitoring.",
-      "descriptionSource": {
-        "sourceName": "openalternative",
-        "sourceUrl": "https://openalternative.co/trytrench",
-        "license": "verify",
-        "fetchedAt": "2025-12-30T08:58:20.289Z"
-      },
-      "url": "https://trytrench.com",
-      "manufacturer": "trytrench",
-      "isOpenSource": true,
-      "dateModified": "2025-12-30",
-      "applicationCategory": {
-        "technical": [
-          "financial-risk-management",
-          "financial-fraud-detection"
-        ],
-        "platforms": [
-          "windows",
-          "macos",
-          "linux",
-          "web"
-        ]
-      },
-      "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/trytrench",
-          "rawId": "trytrench",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/trytrench/trench",
-        "stars": 214,
-        "forks": 19,
-        "lastCommitDate": "2023-12-01",
-        "firstCommitDate": "2022-12-01",
-        "statsUpdatedAt": "2025-12-30T11:10:31.657Z"
-      },
-      "tags": [
-        "typescript",
-        "fraud-prevention",
-        "rule-engine",
-        "agpl-3"
-      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -138221,6 +137863,11 @@
           "sourceName": "euro-stack-alternatives",
           "sourceUrl": "https://euro-stack.com/alternatives/zoho-crm",
           "fetchedAt": "2025-12-29T10:36:37.266Z"
+        },
+        {
+          "sourceName": "openalternative-alternatives",
+          "sourceUrl": "https://openalternative.co/alternatives/zohocrm",
+          "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
       "descriptionSource": {
@@ -138247,26 +137894,6 @@
         "sourceName": "generated",
         "license": "none"
       }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "identifier": "zohocrm",
-      "name": "Zohocrm",
-      "description": "Proprietary software. See alternatives for open-source options.",
-      "descriptionSource": {
-        "sourceName": "generated",
-        "license": "none"
-      },
-      "manufacturer": "zohocrm",
-      "isOpenSource": false,
-      "dateModified": "2025-12-30",
-      "sources": [
-        {
-          "sourceName": "openalternative-alternatives",
-          "sourceUrl": "https://openalternative.co/alternatives/zohocrm",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ]
     },
     {
       "@type": "SoftwareApplication",

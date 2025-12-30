@@ -81,6 +81,16 @@
       "aliases": ["amazon-s3"],
       "note": "AWS naming convention"
     },
+    "aws-aurora": {
+      "name": "AWS Aurora",
+      "aliases": ["amazon-aurora"],
+      "note": "AWS naming convention"
+    },
+    "aws-kendra": {
+      "name": "AWS Kendra",
+      "aliases": ["amazon-kendra"],
+      "note": "AWS naming convention"
+    },
     "azure": {
       "name": "Microsoft Azure",
       "aliases": ["microsoft-azure"],
@@ -226,7 +236,13 @@
     },
     "gimp": {
       "name": "GIMP",
-      "aliases": []
+      "aliases": ["gnu-image-manipulation-program-gimp"],
+      "note": "GIMP is the common abbreviation"
+    },
+    "gravitee": {
+      "name": "Gravitee",
+      "aliases": ["gravitee-io"],
+      "note": "gravitee is simpler canonical ID"
     },
     "gitlab-ci": {
       "name": "GitLab CI",
@@ -254,7 +270,8 @@
     },
     "google-forms": {
       "name": "Google Forms",
-      "aliases": []
+      "aliases": ["googleforms"],
+      "note": "google-forms follows Google naming pattern"
     },
     "google-maps": {
       "name": "Google Maps",
@@ -340,6 +357,11 @@
       "name": "Lemmy",
       "aliases": []
     },
+    "linky": {
+      "name": "Linky",
+      "aliases": ["glow"],
+      "note": "glow was incorrectly named, actual product is Linky"
+    },
     "libreoffice": {
       "name": "LibreOffice",
       "aliases": []
@@ -385,8 +407,18 @@
     },
     "openstreetmap": {
       "name": "OpenStreetMap",
-      "aliases": ["osm"],
+      "aliases": ["osm", "osm-editors"],
       "note": "OSM is the common abbreviation"
+    },
+    "openpanel": {
+      "name": "OpenPanel",
+      "aliases": ["openpanel-co"],
+      "note": "openpanel is simpler canonical ID"
+    },
+    "odoo": {
+      "name": "Odoo",
+      "aliases": ["odoo-software"],
+      "note": "odoo is simpler canonical ID"
     },
     "owncloud": {
       "name": "ownCloud",
@@ -444,6 +476,11 @@
       "aliases": ["saltstack"],
       "note": "SaltStack rebranded to Salt Project"
     },
+    "scenarichain": {
+      "name": "SCENARIchain",
+      "aliases": ["scenarichain-server"],
+      "note": "scenarichain is simpler canonical ID"
+    },
     "searx": {
       "name": "searx",
       "aliases": []
@@ -461,6 +498,16 @@
       "aliases": ["sogo-open-source"],
       "note": "Open Source suffix is same product"
     },
+    "spliit": {
+      "name": "Spliit",
+      "aliases": ["spliit-app"],
+      "note": "spliit is simpler canonical ID"
+    },
+    "supertokens": {
+      "name": "SuperTokens",
+      "aliases": ["supertokens-core"],
+      "note": "supertokens is simpler canonical ID"
+    },
     "simplenote": {
       "name": "Simplenote",
       "aliases": []
@@ -477,6 +524,11 @@
       "name": "Thunderbird",
       "aliases": ["mozilla-thunderbird"],
       "note": "Thunderbird is the common name"
+    },
+    "trench": {
+      "name": "Trench",
+      "aliases": ["trytrench"],
+      "note": "trench is the product name"
     },
     "tutanota": {
       "name": "Tutanota",
@@ -500,6 +552,11 @@
     "writefreely": {
       "name": "WriteFreely",
       "aliases": []
+    },
+    "zoho-crm": {
+      "name": "Zoho CRM",
+      "aliases": ["zohocrm"],
+      "note": "zoho-crm follows Zoho naming pattern"
     }
   }
 }

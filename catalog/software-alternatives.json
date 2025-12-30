@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Alternatives",
   "description": "Mappings between proprietary software and open source alternatives",
-  "numberOfItems": 1544,
+  "numberOfItems": 1545,
   "itemListElement": [
     {
       "identifier": "0-finance",
@@ -85,7 +85,8 @@
       "identifier": "aapanel",
       "isSimilarTo": [
         "1panel",
-        "openpanel-co"
+        "openpanel-co",
+        "openpanel"
       ],
       "sources": [
         {
@@ -465,7 +466,8 @@
       "identifier": "adobe-photoshop",
       "isSimilarTo": [
         "gnu-image-manipulation-program-gimp",
-        "krita"
+        "krita",
+        "gimp"
       ],
       "sources": [
         {
@@ -474,7 +476,7 @@
           "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "adobe-premiere-pro",
@@ -838,7 +840,8 @@
       "isSimilarTo": [
         "amazon-aurora",
         "azure-cosmos-db-for-postgresql",
-        "azure-sql-database"
+        "azure-sql-database",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -988,7 +991,8 @@
         "azure-ai-language",
         "azure-ai-search",
         "vertex-ai-rag-engine",
-        "vertex-ai-search"
+        "vertex-ai-search",
+        "aws-kendra"
       ],
       "sources": [
         {
@@ -1220,7 +1224,8 @@
         "bigtable",
         "datastore",
         "firestore",
-        "spanner"
+        "spanner",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -1579,7 +1584,8 @@
         "amazon-neptune",
         "azure-cosmos-db",
         "azure-sql-database",
-        "spanner"
+        "spanner",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -1701,7 +1707,8 @@
         "memgraph",
         "neon-postgres",
         "oceanbase",
-        "pixlie"
+        "pixlie",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -1913,7 +1920,8 @@
         "azure-database-for-mysql",
         "azure-database-for-postgresql",
         "azure-sql-database",
-        "cloud-sql"
+        "cloud-sql",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -3275,13 +3283,30 @@
         "ferretdb",
         "neon-postgres",
         "supabase",
-        "tidb"
+        "tidb",
+        "alloydb-for-postgresql",
+        "amazon-dynamodb",
+        "amazon-keyspaces",
+        "amazon-neptune",
+        "amazon-relational-database-service-rds",
+        "azure-cosmos-db",
+        "azure-cosmos-db-for-postgresql",
+        "azure-database-for-mysql",
+        "azure-database-for-postgresql",
+        "azure-sql-database",
+        "cloud-sql",
+        "spanner"
       ],
       "sources": [
         {
           "sourceName": "openalternative",
           "sourceUrl": "https://openalternative.co/alternatives/aws-aurora",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "cloud-service-map",
+          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+          "fetchedAt": "2025-12-29T17:20:36.965Z"
         }
       ],
       "dateModified": "2025-12-30"
@@ -4089,13 +4114,21 @@
         "onyx",
         "opensearch",
         "swirl",
-        "typesense"
+        "typesense",
+        "amazon-bedrock-knowledge-bases",
+        "azure-ai-search",
+        "vertex-ai-search"
       ],
       "sources": [
         {
           "sourceName": "openalternative",
           "sourceUrl": "https://openalternative.co/alternatives/aws-kendra",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
+        },
+        {
+          "sourceName": "cloud-service-map",
+          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+          "fetchedAt": "2025-12-29T17:20:36.965Z"
         }
       ],
       "dateModified": "2025-12-30"
@@ -5184,7 +5217,8 @@
         "amazon-personalize",
         "dynamics-365-commerce",
         "vertex-ai-search",
-        "vertex-ai-search-for-retail"
+        "vertex-ai-search-for-retail",
+        "aws-kendra"
       ],
       "sources": [
         {
@@ -5650,7 +5684,8 @@
         "bigtable",
         "datastore",
         "firestore",
-        "spanner"
+        "spanner",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -5666,7 +5701,8 @@
       "isSimilarTo": [
         "alloydb-for-postgresql",
         "amazon-aurora",
-        "azure-sql-database"
+        "azure-sql-database",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -5775,7 +5811,8 @@
         "amazon-relational-database-service-rds",
         "azure-database-for-postgresql",
         "azure-sql-database",
-        "cloud-sql"
+        "cloud-sql",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -5793,7 +5830,8 @@
         "amazon-relational-database-service-rds",
         "azure-database-for-mysql",
         "azure-sql-database",
-        "cloud-sql"
+        "cloud-sql",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -6834,7 +6872,8 @@
         "azure-database-for-mysql",
         "azure-database-for-postgresql",
         "cloud-sql",
-        "spanner"
+        "spanner",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -9484,7 +9523,8 @@
         "amazon-relational-database-service-rds",
         "azure-database-for-mysql",
         "azure-database-for-postgresql",
-        "azure-sql-database"
+        "azure-sql-database",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -10525,7 +10565,8 @@
       "isSimilarTo": [
         "1panel",
         "aapanel",
-        "openpanel-co"
+        "openpanel-co",
+        "openpanel"
       ],
       "sources": [
         {
@@ -11684,7 +11725,8 @@
         "odoo-software",
         "ofbiz",
         "sics-pc",
-        "suitecrm"
+        "suitecrm",
+        "odoo"
       ],
       "sources": [
         {
@@ -11693,7 +11735,7 @@
           "fetchedAt": "2025-12-29T19:40:33.793Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "dynamics-365-commerce",
@@ -14398,7 +14440,12 @@
         "survs",
         "typeform",
         "cryptpad",
-        "nextcloud-forms"
+        "nextcloud-forms",
+        "formbricks",
+        "formizee",
+        "ikiform",
+        "palform",
+        "router-so"
       ],
       "sources": [
         {
@@ -14410,6 +14457,11 @@
           "sourceName": "switching.software",
           "sourceUrl": "https://switching.software/replace/google-forms/",
           "fetchedAt": "2025-12-29T12:54:05.607Z"
+        },
+        {
+          "sourceName": "openalternative",
+          "sourceUrl": "https://openalternative.co/alternatives/googleforms",
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -14779,7 +14831,8 @@
         "z-push",
         "zimbra-core",
         "paperless-home",
-        "tuta"
+        "tuta",
+        "scenarichain"
       ],
       "sources": [
         {
@@ -14793,7 +14846,7 @@
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "googleforms",
@@ -17261,7 +17314,8 @@
       "isSimilarTo": [
         "linkstack",
         "littlelink",
-        "glow"
+        "glow",
+        "linky"
       ],
       "sources": [
         {
@@ -18439,7 +18493,8 @@
         "papra",
         "seafile",
         "teable",
-        "tuta"
+        "tuta",
+        "scenarichain"
       ],
       "sources": [
         {
@@ -18453,7 +18508,7 @@
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "microsoft-cloud-for-sovereignty",
@@ -20489,7 +20544,8 @@
         "idurar-erp-crm",
         "libreerp",
         "odoo-software",
-        "ofbiz"
+        "ofbiz",
+        "odoo"
       ],
       "sources": [
         {
@@ -20498,7 +20554,7 @@
           "fetchedAt": "2025-12-29T19:40:33.793Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "orb",
@@ -21331,7 +21387,8 @@
       "isSimilarTo": [
         "1panel",
         "aapanel",
-        "openpanel-co"
+        "openpanel-co",
+        "openpanel"
       ],
       "sources": [
         {
@@ -22850,7 +22907,8 @@
         "krayin",
         "qrev",
         "relaticle",
-        "twenty"
+        "twenty",
+        "odoo"
       ],
       "sources": [
         {
@@ -22864,7 +22922,7 @@
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "sama",
@@ -23427,7 +23485,8 @@
       "isSimilarTo": [
         "marble",
         "tirreno",
-        "trytrench"
+        "trytrench",
+        "trench"
       ],
       "sources": [
         {
@@ -24254,7 +24313,8 @@
         "amazon-keyspaces",
         "amazon-neptune",
         "azure-cosmos-db",
-        "azure-sql-database"
+        "azure-sql-database",
+        "aws-aurora"
       ],
       "sources": [
         {
@@ -24768,7 +24828,8 @@
         "meteroid",
         "openmeter",
         "paymenter",
-        "trytrench"
+        "trytrench",
+        "trench"
       ],
       "sources": [
         {
@@ -25767,6 +25828,20 @@
       "dateModified": "2025-12-29"
     },
     {
+      "identifier": "trench",
+      "isSimilarTo": [
+        "marble"
+      ],
+      "sources": [
+        {
+          "sourceName": "openalternative-similarTo",
+          "sourceUrl": "https://openalternative.co/trytrench",
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
+        }
+      ],
+      "dateModified": "2025-12-30"
+    },
+    {
       "identifier": "tresorit",
       "isSimilarTo": [
         "cozy",
@@ -25789,7 +25864,8 @@
     {
       "identifier": "tricount",
       "isSimilarTo": [
-        "spliit-app"
+        "spliit-app",
+        "spliit"
       ],
       "sources": [
         {
@@ -25798,7 +25874,7 @@
           "fetchedAt": "2025-12-29T12:54:05.607Z"
         }
       ],
-      "dateModified": "2025-12-29"
+      "dateModified": "2025-12-30"
     },
     {
       "identifier": "trigger",
@@ -26651,7 +26727,8 @@
       "isSimilarTo": [
         "amazon-bedrock-knowledge-bases",
         "amazon-kendra",
-        "azure-ai-search"
+        "azure-ai-search",
+        "aws-kendra"
       ],
       "sources": [
         {
@@ -28153,13 +28230,19 @@
         "dolibarr-erp-crm",
         "dolibarr",
         "espocrm",
-        "suitecrm"
+        "suitecrm",
+        "qrev"
       ],
       "sources": [
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoho-crm",
           "fetchedAt": "2025-12-29T19:40:33.793Z"
+        },
+        {
+          "sourceName": "openalternative",
+          "sourceUrl": "https://openalternative.co/alternatives/zohocrm",
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
         }
       ],
       "dateModified": "2025-12-29"
