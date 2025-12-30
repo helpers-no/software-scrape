@@ -1002,6 +1002,7 @@ function transformCloudServiceMapProduct(product: CloudServiceMapProduct): Catal
     url: product.homepage,
     manufacturer: vendorId,
     isOpenSource: false, // Cloud services are not open source
+    selfHostable: false, // Cloud services run on provider infrastructure
     // Cloud services from major providers are production-ready
     maturity: {
       level: 3,
