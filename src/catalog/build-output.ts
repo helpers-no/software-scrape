@@ -2,7 +2,7 @@
  * Build Output - Generate publishing-ready output files
  *
  * Reads from: catalog/*.json (software-products, vendors, alternatives)
- * Writes to: output/software-products-full.json
+ * Writes to: data/software/*.json
  *
  * This script creates the enriched Schema.org aligned output with:
  * - Embedded vendor information
@@ -18,7 +18,6 @@ import { loadCanonicalLookup } from '../core/canonical-lookup';
 
 // === PATHS ===
 const CATALOG_DIR = path.join(__dirname, '../../catalog');
-const OUTPUT_DIR = path.join(__dirname, '../../output');
 
 // Input files
 const PRODUCTS_FILE = path.join(CATALOG_DIR, 'software-products.json');
@@ -37,9 +36,6 @@ const TAXONOMY_FILES = {
 
 // Output directory (for Hugo/PWA consumption)
 const DATA_SOFTWARE_DIR = path.join(__dirname, '../../data/software');
-
-// Legacy output file (will be removed after migration)
-const OUTPUT_PRODUCTS_FULL = path.join(OUTPUT_DIR, 'software-products-full.json');
 
 // === TYPES ===
 
@@ -545,13 +541,10 @@ function buildOutput(): void {
     process.exit(1);
   }
 
-  // Ensure output directories exist
+  // Ensure output directory exists
   if (!fs.existsSync(DATA_SOFTWARE_DIR)) {
     fs.mkdirSync(DATA_SOFTWARE_DIR, { recursive: true });
     console.log(`  Created output directory: ${DATA_SOFTWARE_DIR}`);
-  }
-  if (!fs.existsSync(OUTPUT_DIR)) {
-    fs.mkdirSync(OUTPUT_DIR, { recursive: true });
   }
 
   // Write products.json to data/software/
@@ -566,9 +559,6 @@ function buildOutput(): void {
 
   const productsFile = path.join(DATA_SOFTWARE_DIR, 'products.json');
   fs.writeFileSync(productsFile, JSON.stringify(productsOutput, null, 2));
-
-  // Also write legacy output (to be removed in Phase 10)
-  fs.writeFileSync(OUTPUT_PRODUCTS_FULL, JSON.stringify(productsOutput, null, 2));
 
   // Generate products-lite.json (minimal data for PWA fast loading)
   const liteProducts = enrichedProducts.map(p => {

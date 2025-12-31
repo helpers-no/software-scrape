@@ -64,7 +64,6 @@
       "identifier": "3dfx-interactive",
       "name": "3dfx Interactive",
       "addressCountry": "US",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -289,7 +288,6 @@
       "identifier": "adobe-analytics",
       "name": "Adobe Analytics",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -298,7 +296,6 @@
       "identifier": "adobe-commerce",
       "name": "Adobe Commerce",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -325,7 +322,6 @@
       "identifier": "adobe-lightroom",
       "name": "Adobe Lightroom",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -541,7 +537,6 @@
       "identifier": "airplane",
       "name": "Airplane",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -577,7 +572,6 @@
       "identifier": "akamai",
       "name": "Akamai",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -882,7 +876,6 @@
       "identifier": "amazon-codecatalyst",
       "name": "Amazon Codecatalyst",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -891,7 +884,6 @@
       "identifier": "amazon-goodreads",
       "name": "Amazon Goodreads",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -900,7 +892,6 @@
       "identifier": "amazon-sqs",
       "name": "Amazon Sqs",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -909,7 +900,6 @@
       "identifier": "amazon-timestream",
       "name": "Amazon Timestream",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1224,7 +1214,6 @@
       "identifier": "appflow",
       "name": "Appflow",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1251,7 +1240,6 @@
       "identifier": "apple-airdrop",
       "name": "Apple Airdrop",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1278,7 +1266,6 @@
       "identifier": "apple-notes",
       "name": "Apple Notes",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1458,7 +1445,6 @@
       "identifier": "arcgis-online",
       "name": "Arcgis Online",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1862,7 +1848,6 @@
       "identifier": "aws-cloudfront",
       "name": "Aws Cloudfront",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1871,7 +1856,6 @@
       "identifier": "aws-cognito",
       "name": "Aws Cognito",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1880,7 +1864,6 @@
       "identifier": "aws-elastic-beanstalk",
       "name": "Aws Elastic Beanstalk",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1889,7 +1872,6 @@
       "identifier": "aws-guardduty",
       "name": "Aws Guardduty",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1907,7 +1889,6 @@
       "identifier": "aws-route53",
       "name": "Aws Route53",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1952,7 +1933,6 @@
       "identifier": "azure-app-service",
       "name": "Azure App Service",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1961,7 +1941,6 @@
       "identifier": "azure-blob-storage",
       "name": "Azure Blob Storage",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -1970,7 +1949,6 @@
       "identifier": "azure-devops",
       "name": "Azure Devops",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3418,7 +3396,6 @@
       "identifier": "chatgpt",
       "name": "Chatgpt",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3634,7 +3611,6 @@
       "identifier": "cisco-secure-access",
       "name": "Cisco Secure Access",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3643,7 +3619,6 @@
       "identifier": "cisco-webex",
       "name": "Cisco Webex",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3723,7 +3698,6 @@
       "identifier": "claude-code",
       "name": "Claude Code",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3957,7 +3931,6 @@
       "identifier": "cloudflare-analytics",
       "name": "Cloudflare Analytics",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3975,7 +3948,6 @@
       "identifier": "cloudflare-r2",
       "name": "Cloudflare R2",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -3984,7 +3956,6 @@
       "identifier": "cloudflare-turnstile",
       "name": "Cloudflare Turnstile",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -4577,7 +4548,6 @@
       "identifier": "constant-contact",
       "name": "Constant Contact",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5198,7 +5168,6 @@
       "identifier": "customer-io",
       "name": "Customer Io",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5378,7 +5347,6 @@
       "identifier": "datadog",
       "name": "Datadog",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5450,7 +5418,6 @@
       "identifier": "davinci-resolve",
       "name": "Davinci Resolve",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5486,7 +5453,6 @@
       "identifier": "decagon",
       "name": "Decagon",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5675,7 +5641,6 @@
       "identifier": "devin",
       "name": "Devin",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -5980,7 +5945,6 @@
       "identifier": "docsend",
       "name": "Docsend",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -6196,7 +6160,6 @@
       "identifier": "drata",
       "name": "Drata",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -6339,7 +6302,6 @@
       "identifier": "dynalist-inc",
       "name": "Dynalist Inc.",
       "addressCountry": "CA",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -6456,7 +6418,6 @@
       "identifier": "eden-ai",
       "name": "Eden Ai",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -7005,7 +6966,6 @@
       "identifier": "evernote-corporation",
       "name": "Evernote Corporation",
       "addressCountry": "US",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -7059,7 +7019,6 @@
       "identifier": "excel",
       "name": "Excel",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -7158,7 +7117,6 @@
       "identifier": "facebook-messenger",
       "name": "Facebook Messenger",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -7266,7 +7224,6 @@
       "identifier": "fauna",
       "name": "Fauna",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -7311,7 +7268,6 @@
       "identifier": "featurebase",
       "name": "Featurebase",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8310,7 +8266,6 @@
       "identifier": "gcp-dns",
       "name": "Gcp Dns",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8319,7 +8274,6 @@
       "identifier": "gcp-functions",
       "name": "Gcp Functions",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8328,7 +8282,6 @@
       "identifier": "gcp-sql",
       "name": "Gcp Sql",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8615,7 +8568,6 @@
       "identifier": "getscreen-me",
       "name": "Getscreen Me",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8804,7 +8756,6 @@
       "identifier": "github-actions",
       "name": "Github Actions",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -8822,7 +8773,6 @@
       "identifier": "gitlab-ci",
       "name": "Gitlab Ci",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9020,7 +8970,6 @@
       "identifier": "godaddy",
       "name": "Godaddy",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9164,7 +9113,6 @@
       "identifier": "google-cloud-identity",
       "name": "Google Cloud Identity",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9191,7 +9139,6 @@
       "identifier": "google-domains",
       "name": "Google Domains",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9236,7 +9183,6 @@
       "identifier": "google-keep",
       "name": "Google Keep",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9290,7 +9236,6 @@
       "identifier": "google-recaptcha",
       "name": "Google Recaptcha",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -9317,7 +9262,6 @@
       "identifier": "google-translate",
       "name": "Google Translate",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -10568,7 +10512,6 @@
       "identifier": "incident-io",
       "name": "Incident Io",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -11081,7 +11024,6 @@
       "identifier": "jace",
       "name": "Jace",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -11629,7 +11571,6 @@
       "identifier": "kajabi-communities",
       "name": "Kajabi Communities",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -12034,7 +11975,6 @@
       "identifier": "kiro",
       "name": "Kiro",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -12187,7 +12127,6 @@
       "identifier": "kong-ai-gateway",
       "name": "Kong Ai Gateway",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -12853,7 +12792,6 @@
       "identifier": "langsmith",
       "name": "Langsmith",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -12979,7 +12917,6 @@
       "identifier": "leetcode",
       "name": "Leetcode",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -13708,7 +13645,6 @@
       "identifier": "loom",
       "name": "Loom",
       "addressCountry": "US",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -13807,7 +13743,6 @@
       "identifier": "luke-pulverenti",
       "name": "Luke Pulverenti",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14095,7 +14030,6 @@
       "identifier": "manageengine-opmanager",
       "name": "Manageengine Opmanager",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14158,7 +14092,6 @@
       "identifier": "manychat",
       "name": "Manychat",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14230,7 +14163,6 @@
       "identifier": "marketo",
       "name": "Marketo",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14527,7 +14459,6 @@
       "identifier": "merge",
       "name": "Merge",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14706,7 +14637,6 @@
       "identifier": "microsoft-dev-box",
       "name": "Microsoft Dev Box",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14715,7 +14645,6 @@
       "identifier": "microsoft-office",
       "name": "Microsoft Office",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -14886,7 +14815,6 @@
       "identifier": "mint-software-inc",
       "name": "Mint Software, Inc.",
       "addressCountry": "US",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -15372,7 +15300,6 @@
       "identifier": "namecheap",
       "name": "Namecheap",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -15579,7 +15506,6 @@
       "identifier": "new-relic",
       "name": "New Relic",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -15777,7 +15703,6 @@
       "identifier": "nordvpn",
       "name": "Nordvpn",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -16199,7 +16124,6 @@
       "identifier": "onenote",
       "name": "Onenote",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -16838,7 +16762,6 @@
       "identifier": "openshift-dev-spaces",
       "name": "Openshift Dev Spaces",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -17153,7 +17076,6 @@
       "identifier": "oracle-netsuite",
       "name": "Oracle Netsuite",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -17729,7 +17651,6 @@
       "identifier": "paypal-braintree",
       "name": "Paypal Braintree",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -17783,7 +17704,6 @@
       "identifier": "percy",
       "name": "Percy",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -17926,7 +17846,6 @@
       "identifier": "phpbb-limited",
       "name": "phpBB Limited",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18016,7 +17935,6 @@
       "identifier": "pingdom",
       "name": "Pingdom",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18043,7 +17961,6 @@
       "identifier": "pinot",
       "name": "Pinot",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18232,7 +18149,6 @@
       "identifier": "plausible-analytics",
       "name": "Plausible Analytics",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18457,7 +18373,6 @@
       "identifier": "postel",
       "name": "Postel",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18618,7 +18533,6 @@
       "identifier": "premiere-pro",
       "name": "Premiere Pro",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -18888,7 +18802,6 @@
       "identifier": "prtg-network-monitor",
       "name": "Prtg Network Monitor",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -19059,7 +18972,6 @@
       "identifier": "q28771536",
       "name": "Q28771536",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -19077,7 +18989,6 @@
       "identifier": "q7454826",
       "name": "Q7454826",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -19185,7 +19096,6 @@
       "identifier": "qualtrics",
       "name": "Qualtrics",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -19608,7 +19518,6 @@
       "identifier": "red-hat-ansible",
       "name": "Red Hat Ansible",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -20272,7 +20181,6 @@
       "identifier": "savvycal",
       "name": "Savvycal",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -20937,7 +20845,6 @@
       "identifier": "sharepoint",
       "name": "Sharepoint",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -20946,7 +20853,6 @@
       "identifier": "shareworks",
       "name": "Shareworks",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -21663,7 +21569,6 @@
       "identifier": "solarwinds",
       "name": "Solarwinds",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -21672,7 +21577,6 @@
       "identifier": "solarwinds-network-performance-monitor",
       "name": "Solarwinds Network Performance Monitor",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -21960,7 +21864,6 @@
       "identifier": "splitwise-inc",
       "name": "Splitwise, Inc.",
       "addressCountry": "US",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -22374,7 +22277,6 @@
       "identifier": "stepzen",
       "name": "Stepzen",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -22491,7 +22393,6 @@
       "identifier": "stripe-billing",
       "name": "Stripe Billing",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -22778,7 +22679,6 @@
       "identifier": "switching.software",
       "name": "Switching.software",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -23021,7 +22921,6 @@
       "identifier": "tana",
       "name": "Tana",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -23840,7 +23739,6 @@
       "identifier": "tl-dv",
       "name": "Tl Dv",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24011,7 +23909,6 @@
       "identifier": "trapdoor",
       "name": "Trapdoor",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24352,7 +24249,6 @@
       "identifier": "twitter",
       "name": "Twitter",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24603,7 +24499,6 @@
       "identifier": "unknown",
       "name": "Unknown",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24621,7 +24516,6 @@
       "identifier": "unreal-engine",
       "name": "Unreal Engine",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24693,7 +24587,6 @@
       "identifier": "upsource",
       "name": "Upsource",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -24909,7 +24802,6 @@
       "identifier": "valentina-studio",
       "name": "Valentina Studio",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -25080,7 +24972,6 @@
       "identifier": "vercel-ai-gateway",
       "name": "Vercel Ai Gateway",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -25267,7 +25158,6 @@
       "identifier": "vmware-vsphere",
       "name": "Vmware Vsphere",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -25600,7 +25490,6 @@
       "identifier": "webflow-inc",
       "name": "Webflow Inc.",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -25663,7 +25552,6 @@
       "identifier": "weglot",
       "name": "Weglot",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -25672,7 +25560,6 @@
       "identifier": "weights-and-biases",
       "name": "Weights And Biases",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -26058,7 +25945,6 @@
       "identifier": "x-twitter",
       "name": "X Twitter",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },
@@ -26121,7 +26007,6 @@
       "identifier": "xray-test-management-for-jira",
       "name": "Xray Test Management For Jira",
       "addressCountry": "XX",
-      "url": "",
       "_needs_review": true,
       "dateModified": "2025-12-31"
     },

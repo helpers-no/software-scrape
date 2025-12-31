@@ -8,8 +8,8 @@ const path = require("path");
 const ajv = new Ajv({ allErrors: true, strict: false });
 addFormats(ajv);
 
-// Schema directory is in output/schemas relative to project root
-const schemaDir = path.join(__dirname, "../../output/schemas");
+// Schema directory is in schemas/ relative to this file (data/software/)
+const schemaDir = path.join(__dirname, "schemas");
 const dataDir = __dirname;
 
 // Define schema-to-data mappings
@@ -54,7 +54,7 @@ function formatErrors(errors) {
     .join("\n");
 }
 
-console.log("Validating data/software files against output schemas...\n");
+console.log("Validating data/software files against schemas...\n");
 
 let hasErrors = false;
 const results = [];
