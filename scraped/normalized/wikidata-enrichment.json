@@ -1,0 +1,2663 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Wikidata Enrichment",
+  "description": "Product data enriched from Wikidata",
+  "generatedAt": "2025-12-31T08:56:17.689Z",
+  "numberOfItems": 254,
+  "stats": {
+    "total": 254,
+    "enriched": 254,
+    "failed": 0,
+    "withUrl": 176,
+    "withDescription": 250,
+    "withManufacturer": 81,
+    "withCountry": 23
+  },
+  "itemListElement": [
+    {
+      "identifier": "adobe-acrobat",
+      "wikidataId": "Q207902",
+      "name": "Adobe Acrobat",
+      "fetchedAt": "2025-12-30T20:54:41.060Z",
+      "description": "set of application software to view, edit and manage files in Portable Document Format (PDF)",
+      "url": "https://www.adobe.com/acrobat.html",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Adobe",
+        "wikidataId": "Q11463",
+        "url": "https://www.adobe.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T20:54:41.060Z"
+      }
+    },
+    {
+      "identifier": "adobe-after-effects",
+      "wikidataId": "Q83380",
+      "name": "Adobe After Effects",
+      "fetchedAt": "2025-12-30T20:54:44.254Z",
+      "description": "digital motion graphics and compositing software",
+      "url": "https://www.adobe.com/products/aftereffects",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Adobe",
+        "wikidataId": "Q11463",
+        "url": "https://www.adobe.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T20:54:44.254Z"
+      }
+    },
+    {
+      "identifier": "adobe-illustrator",
+      "wikidataId": "Q215016",
+      "name": "Adobe Illustrator",
+      "fetchedAt": "2025-12-30T20:55:53.226Z",
+      "description": "vector graphics editor developed and marketed by Adobe Systems",
+      "url": "https://www.adobe.com/products/illustrator.html",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Adobe",
+        "wikidataId": "Q11463",
+        "url": "https://www.adobe.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T20:55:53.226Z"
+      }
+    },
+    {
+      "identifier": "adobe-indesign",
+      "wikidataId": "Q218924",
+      "name": "Adobe InDesign",
+      "fetchedAt": "2025-12-30T20:55:55.912Z",
+      "description": "desktop publishing application",
+      "url": "http://www.adobe.com/products/indesign/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Adobe",
+        "wikidataId": "Q11463",
+        "url": "https://www.adobe.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T20:55:55.912Z"
+      }
+    },
+    {
+      "identifier": "adobe-premiere-pro",
+      "wikidataId": "Q360424",
+      "name": "Adobe Premiere Pro",
+      "fetchedAt": "2025-12-30T20:58:05.298Z",
+      "description": "professional timeline-based video editing, special effects, and visual effects software developed by Adobe",
+      "url": "http://adobe.com/products/premiere",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Adobe",
+        "wikidataId": "Q11463",
+        "url": "https://www.adobe.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T20:58:05.298Z"
+      }
+    },
+    {
+      "identifier": "adobe-sign",
+      "wikidataId": "Q5332650",
+      "name": "Adobe Sign",
+      "fetchedAt": "2025-12-30T20:58:08.031Z",
+      "description": "E-signatures & digital signing software",
+      "url": "https://www.adobe.com/au/sign.html"
+    },
+    {
+      "identifier": "affinity-photo",
+      "wikidataId": "Q23302620",
+      "name": "Affinity Photo",
+      "fetchedAt": "2025-12-30T20:58:09.507Z",
+      "description": "photo editing software",
+      "url": "https://affinity.serif.com/de/photo/",
+      "manufacturer": {
+        "name": "Q7454826",
+        "wikidataId": "Q7454826"
+      }
+    },
+    {
+      "identifier": "airplane",
+      "wikidataId": "Q1176641",
+      "name": "Airplane",
+      "fetchedAt": "2025-12-30T20:58:12.239Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "airtable",
+      "wikidataId": "Q23016614",
+      "name": "Airtable",
+      "fetchedAt": "2025-12-30T20:58:13.970Z",
+      "description": "cloud collaboration service",
+      "url": "https://airtable.com"
+    },
+    {
+      "identifier": "akeneo",
+      "wikidataId": "Q21125716",
+      "name": "Akeneo",
+      "fetchedAt": "2025-12-30T20:58:48.887Z",
+      "description": "content management system software",
+      "url": "http://www.akeneo.com",
+      "license": "Open Software License",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "alfred",
+      "wikidataId": "Q4722181",
+      "name": "Alfred",
+      "fetchedAt": "2025-12-30T20:58:50.617Z",
+      "description": "application launcher and productivity application for macOS",
+      "url": "https://www.alfredapp.com/"
+    },
+    {
+      "identifier": "alfresco",
+      "wikidataId": "Q946976",
+      "name": "Alfresco",
+      "fetchedAt": "2025-12-30T20:58:52.457Z",
+      "description": "open-source content-management system",
+      "url": "http://www.alfresco.com/",
+      "license": "GNU Lesser General Public License, version 3.0",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "amazon-timestream",
+      "wikidataId": "Q110658259",
+      "name": "Amazon Timestream",
+      "fetchedAt": "2025-12-30T21:01:40.972Z",
+      "description": "time series database offered by Amazon Web Services"
+    },
+    {
+      "identifier": "amplitude",
+      "wikidataId": "Q102218017",
+      "name": "Amplitude",
+      "fetchedAt": "2025-12-30T21:01:42.550Z",
+      "description": "2016 video game remake",
+      "url": "https://www.amplitude-game.com",
+      "manufacturer": {
+        "name": "Harmonix Music Systems",
+        "wikidataId": "Q2607531",
+        "url": "https://www.harmonixmusic.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:01:42.550Z"
+      }
+    },
+    {
+      "identifier": "arc",
+      "wikidataId": "Q120176610",
+      "name": "Arc",
+      "fetchedAt": "2025-12-30T21:08:58.473Z",
+      "description": "web browser designed by The Browser Company of New York",
+      "url": "https://arc.net/",
+      "manufacturer": {
+        "name": "The Browser Company",
+        "wikidataId": "Q120964522",
+        "url": "https://thebrowser.company",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:08:58.473Z"
+      }
+    },
+    {
+      "identifier": "arcgis-online",
+      "wikidataId": "Q124101822",
+      "name": "ArcGIS Online",
+      "fetchedAt": "2025-12-30T21:09:01.362Z",
+      "description": "cloud-based product by ESRI providing a instance of a web mapping platform",
+      "manufacturer": {
+        "name": "Esri",
+        "wikidataId": "Q1045778",
+        "url": "https://www.esri.com",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:09:01.362Z"
+      }
+    },
+    {
+      "identifier": "asana",
+      "wikidataId": "Q4468073",
+      "name": "Asana",
+      "fetchedAt": "2025-12-30T21:09:04.521Z",
+      "description": "project management software",
+      "url": "https://asana.com",
+      "license": "proprietary license",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "atlas",
+      "wikidataId": "Q65227402",
+      "name": "Atlas",
+      "fetchedAt": "2025-12-30T21:09:06.560Z",
+      "description": "2018 video game",
+      "url": "http://playatlas.com"
+    },
+    {
+      "identifier": "audible",
+      "wikidataId": "Q366651",
+      "name": "Audible",
+      "fetchedAt": "2025-12-30T21:09:45.173Z",
+      "description": "Amazon-owned seller and producer of spoken online audio content",
+      "url": "https://www.audible.com"
+    },
+    {
+      "identifier": "auth0",
+      "wikidataId": "Q56072164",
+      "name": "Auth0",
+      "fetchedAt": "2025-12-30T21:09:47.712Z",
+      "description": "Identity-as-a-Service company",
+      "url": "https://auth0.com/"
+    },
+    {
+      "identifier": "axiom",
+      "wikidataId": "Q509474",
+      "name": "Axiom",
+      "fetchedAt": "2025-12-30T21:14:40.758Z",
+      "description": "computer algebra system",
+      "url": "http://www.axiom-developer.org",
+      "license": "BSD licenses",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "azure",
+      "wikidataId": "Q122822027",
+      "name": "Azure",
+      "fetchedAt": "2025-12-30T21:14:42.844Z",
+      "description": "2020 video game"
+    },
+    {
+      "identifier": "bandicam",
+      "wikidataId": "Q4854593",
+      "name": "Bandicam",
+      "fetchedAt": "2025-12-30T21:15:52.575Z",
+      "description": "screen capture and screen recording software",
+      "url": "https://bandicam.com",
+      "license": "shareware",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "bench",
+      "wikidataId": "Q622346",
+      "name": "Bench",
+      "fetchedAt": "2025-12-30T21:17:01.106Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "bigcommerce",
+      "wikidataId": "Q20313312",
+      "name": "Bigcommerce",
+      "fetchedAt": "2025-12-30T21:17:37.009Z",
+      "description": "e-commerce company",
+      "url": "http://www.bigcommerce.com"
+    },
+    {
+      "identifier": "bitbucket",
+      "wikidataId": "Q2493781",
+      "name": "Bitbucket",
+      "fetchedAt": "2025-12-30T21:18:39.084Z",
+      "description": "web-based hosting service for software development projects",
+      "url": "https://bitbucket.org/",
+      "manufacturer": {
+        "name": "Atlassian",
+        "wikidataId": "Q757307",
+        "url": "https://www.atlassian.com/",
+        "country": "AU",
+        "fetchedAt": "2025-12-30T21:18:39.084Z"
+      }
+    },
+    {
+      "identifier": "bitly",
+      "wikidataId": "Q21079",
+      "name": "Bitly",
+      "fetchedAt": "2025-12-30T21:18:41.843Z",
+      "description": "link management platform",
+      "url": "https://bitly.com/"
+    },
+    {
+      "identifier": "blackboard",
+      "wikidataId": "Q4922601",
+      "name": "Blackboard",
+      "fetchedAt": "2025-12-30T21:18:43.781Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "bloomberg-terminal",
+      "wikidataId": "Q2349604",
+      "name": "Bloomberg Terminal",
+      "fetchedAt": "2025-12-30T21:18:45.780Z",
+      "description": "computer software terminal made by Bloomberg LP",
+      "url": "https://www.bloomberg.com/professional/"
+    },
+    {
+      "identifier": "bluehost",
+      "wikidataId": "Q4930366",
+      "name": "Bluehost",
+      "fetchedAt": "2025-12-30T21:18:47.913Z",
+      "description": "web hosting company",
+      "url": "http://bluehost.com/"
+    },
+    {
+      "identifier": "box",
+      "wikidataId": "Q61974703",
+      "name": "Box",
+      "fetchedAt": "2025-12-30T21:19:22.729Z",
+      "description": "Online Cloud Content Management Service",
+      "url": "https://box.com/"
+    },
+    {
+      "identifier": "boxcryptor",
+      "wikidataId": "Q15789574",
+      "name": "Boxcryptor",
+      "fetchedAt": "2025-12-30T21:19:25.232Z",
+      "description": "file encryption software",
+      "url": "https://www.boxcryptor.com/",
+      "license": "proprietary license",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "buffer",
+      "wikidataId": "Q15633715",
+      "name": "Buffer",
+      "fetchedAt": "2025-12-30T21:20:00.177Z",
+      "description": "software application for the web and mobile, designed to manage accounts in multiple social networks",
+      "url": "https://buffer.com/"
+    },
+    {
+      "identifier": "canny",
+      "wikidataId": "Q1033496",
+      "name": "Canny",
+      "fetchedAt": "2025-12-30T21:23:22.045Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "canva",
+      "wikidataId": "Q23498528",
+      "name": "Canva",
+      "fetchedAt": "2025-12-30T21:23:23.636Z",
+      "description": "online graphic design platform",
+      "url": "https://www.canva.com/"
+    },
+    {
+      "identifier": "canvas",
+      "wikidataId": "Q38110550",
+      "name": "Canvas",
+      "fetchedAt": "2025-12-30T21:23:25.156Z",
+      "url": "https://usecanvas.com",
+      "license": "Apache Software License 2.0",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "carrd",
+      "wikidataId": "Q106036503",
+      "name": "Carrd",
+      "fetchedAt": "2025-12-30T21:24:00.214Z",
+      "description": "single-page web hosting service",
+      "url": "https://carrd.co"
+    },
+    {
+      "identifier": "carta",
+      "wikidataId": "Q1174156",
+      "name": "Carta",
+      "fetchedAt": "2025-12-30T21:24:01.854Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "change.org",
+      "wikidataId": "Q3090589",
+      "name": "Change.org",
+      "fetchedAt": "2025-12-30T21:24:36.695Z",
+      "description": "American petition website",
+      "url": "https://www.change.org/?met=mg&lang=es-ES"
+    },
+    {
+      "identifier": "chatbot",
+      "wikidataId": "Q5087507",
+      "name": "Chatbot",
+      "fetchedAt": "2025-12-30T21:27:20.466Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "chromatic",
+      "wikidataId": "Q122378383",
+      "name": "Chromatic",
+      "fetchedAt": "2025-12-30T21:27:55.204Z",
+      "description": "2022 video game"
+    },
+    {
+      "identifier": "circle",
+      "wikidataId": "Q122373926",
+      "name": "Circle",
+      "fetchedAt": "2025-12-30T21:27:57.069Z",
+      "description": "2020 video game"
+    },
+    {
+      "identifier": "cisco",
+      "wikidataId": "Q294021",
+      "name": "Cisco",
+      "fetchedAt": "2025-12-30T21:27:59.421Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "claude",
+      "wikidataId": "Q118876059",
+      "name": "Claude",
+      "fetchedAt": "2025-12-30T21:29:08.056Z",
+      "description": "large language model family developed by Anthropic",
+      "url": "https://claude.ai/",
+      "manufacturer": {
+        "name": "Anthropic",
+        "wikidataId": "Q116758847",
+        "url": "https://www.anthropic.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:29:08.056Z"
+      }
+    },
+    {
+      "identifier": "clerk",
+      "wikidataId": "Q1100586",
+      "name": "Clerk",
+      "fetchedAt": "2025-12-30T21:30:17.755Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "clockify",
+      "wikidataId": "Q52887764",
+      "name": "Clockify",
+      "fetchedAt": "2025-12-30T21:30:52.790Z",
+      "description": "web-based time tracking tool"
+    },
+    {
+      "identifier": "close",
+      "wikidataId": "Q420328",
+      "name": "Close",
+      "fetchedAt": "2025-12-30T21:30:54.733Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "coda",
+      "wikidataId": "Q1105496",
+      "name": "Coda",
+      "fetchedAt": "2025-12-30T21:34:16.625Z",
+      "description": "Web development software developed by Panic",
+      "url": "http://www.panic.com/coda",
+      "manufacturer": {
+        "name": "Panic",
+        "wikidataId": "Q7131061",
+        "url": "https://panic.com",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:34:16.625Z"
+      }
+    },
+    {
+      "identifier": "comet",
+      "wikidataId": "Q135264718",
+      "name": "Comet",
+      "fetchedAt": "2025-12-30T21:35:28.213Z",
+      "description": "AI-powered web browser",
+      "url": "https://comet.perplexity.ai",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Perplexity AI",
+        "wikidataId": "Q124333951",
+        "url": "https://www.perplexity.ai",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:35:28.213Z"
+      }
+    },
+    {
+      "identifier": "confluence",
+      "wikidataId": "Q1125400",
+      "name": "Confluence",
+      "fetchedAt": "2025-12-30T21:36:07.219Z",
+      "description": "collaboration software",
+      "url": "https://www.atlassian.com/software/confluence",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Atlassian",
+        "wikidataId": "Q757307",
+        "url": "https://www.atlassian.com/",
+        "country": "AU",
+        "fetchedAt": "2025-12-30T21:36:07.219Z"
+      }
+    },
+    {
+      "identifier": "contentful",
+      "wikidataId": "Q18348837",
+      "name": "Contentful",
+      "fetchedAt": "2025-12-30T21:36:44.885Z",
+      "description": "headless CMS",
+      "url": "https://www.contentful.com"
+    },
+    {
+      "identifier": "copper",
+      "wikidataId": "Q5168687",
+      "name": "Copper",
+      "fetchedAt": "2025-12-30T21:49:17.283Z",
+      "description": "comic strip by Kazu Kibuishi",
+      "url": "http://www.boltcity.com/copper/"
+    },
+    {
+      "identifier": "cora",
+      "wikidataId": "Q648855",
+      "name": "Cora",
+      "fetchedAt": "2025-12-30T21:49:19.400Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "courier",
+      "wikidataId": "Q5178135",
+      "name": "Courier",
+      "fetchedAt": "2025-12-30T21:49:55.718Z",
+      "description": "email client software",
+      "url": "http://www.rosecitysoftware.com/courier/"
+    },
+    {
+      "identifier": "coursera",
+      "wikidataId": "Q499962",
+      "name": "Coursera",
+      "fetchedAt": "2025-12-30T21:49:57.674Z",
+      "description": "online education technology company",
+      "url": "https://www.coursera.org"
+    },
+    {
+      "identifier": "craft",
+      "wikidataId": "Q122899434",
+      "name": "Craft",
+      "fetchedAt": "2025-12-30T21:51:06.822Z",
+      "description": "2014 video game",
+      "url": "http://www.michaelfogleman.com/craft/",
+      "license": "MIT License",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "crowdin",
+      "wikidataId": "Q18175559",
+      "name": "Crowdin",
+      "fetchedAt": "2025-12-30T21:52:09.288Z",
+      "description": "localization platform for content localization and translation",
+      "url": "https://crowdin.com/"
+    },
+    {
+      "identifier": "cursor",
+      "wikidataId": "Q5195327",
+      "name": "Cursor",
+      "fetchedAt": "2025-12-30T21:52:10.817Z",
+      "description": "1978-1982 disk magazine",
+      "country": "US"
+    },
+    {
+      "identifier": "customer-io",
+      "wikidataId": "Q17987594",
+      "name": "Customer",
+      "fetchedAt": "2025-12-30T21:52:12.401Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "deel",
+      "wikidataId": "Q5250005",
+      "name": "Deel",
+      "fetchedAt": "2025-12-30T21:55:00.841Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "delve",
+      "wikidataId": "Q122374283",
+      "name": "Delve",
+      "fetchedAt": "2025-12-30T21:55:02.546Z",
+      "description": "2018 video game",
+      "url": "http://www.delvethegame.com"
+    },
+    {
+      "identifier": "devin",
+      "wikidataId": "Q359041",
+      "name": "Devin",
+      "fetchedAt": "2025-12-30T21:55:04.355Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "dia",
+      "wikidataId": "Q958908",
+      "name": "Dia",
+      "fetchedAt": "2025-12-30T21:55:05.980Z",
+      "description": "diagramming software",
+      "url": "https://wiki.gnome.org/Apps/Dia",
+      "license": "GNU General Public License, version 2.0",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "GNU Project",
+        "wikidataId": "Q7598",
+        "url": "https://gnu.org",
+        "fetchedAt": "2025-12-30T21:55:05.980Z"
+      }
+    },
+    {
+      "identifier": "digg",
+      "wikidataId": "Q270478",
+      "name": "Digg",
+      "fetchedAt": "2025-12-30T21:55:09.437Z",
+      "description": "social media website",
+      "url": "https://digg.com/"
+    },
+    {
+      "identifier": "discord",
+      "wikidataId": "Q22907849",
+      "name": "Discord",
+      "fetchedAt": "2025-12-30T21:56:17.735Z",
+      "description": "instant messaging and VoIP software",
+      "url": "https://discord.gg",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Discord Inc.",
+        "wikidataId": "Q30753174",
+        "url": "https://discordapp.com/company",
+        "country": "US",
+        "fetchedAt": "2025-12-30T21:56:17.735Z"
+      }
+    },
+    {
+      "identifier": "disqus",
+      "wikidataId": "Q473503",
+      "name": "Disqus",
+      "fetchedAt": "2025-12-30T21:56:21.208Z",
+      "description": "website comment hosting service",
+      "url": "https://disqus.com",
+      "license": "all rights reserved",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "doodle",
+      "wikidataId": "Q413612",
+      "name": "Doodle",
+      "fetchedAt": "2025-12-30T22:06:32.714Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "doppler",
+      "wikidataId": "Q278252",
+      "name": "Doppler",
+      "fetchedAt": "2025-12-30T22:06:35.001Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "dropbox",
+      "wikidataId": "Q142539",
+      "name": "Dropbox",
+      "fetchedAt": "2025-12-30T22:08:16.552Z",
+      "description": "cloud storage and file synchronization service",
+      "url": "https://www.dropbox.com",
+      "manufacturer": {
+        "name": "Dropbox Inc.",
+        "wikidataId": "Q15589464",
+        "url": "http://www.dropbox.com",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:08:16.552Z"
+      }
+    },
+    {
+      "identifier": "dynamics-365",
+      "wikidataId": "Q27556059",
+      "name": "Microsoft Dynamics 365",
+      "fetchedAt": "2025-12-30T22:08:19.383Z",
+      "description": "enterprise resource planning software from Microsoft",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/",
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:08:19.383Z"
+      }
+    },
+    {
+      "identifier": "easychair",
+      "wikidataId": "Q1278323",
+      "name": "EasyChair",
+      "fetchedAt": "2025-12-30T22:08:22.246Z",
+      "description": "academic conference management website",
+      "url": "https://easychair.org/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Andrei Voronkov",
+        "wikidataId": "Q502611",
+        "url": "http://voronkov.com/",
+        "fetchedAt": "2025-12-30T22:08:22.246Z"
+      }
+    },
+    {
+      "identifier": "emby",
+      "wikidataId": "Q28956428",
+      "name": "Emby",
+      "fetchedAt": "2025-12-30T22:08:58.314Z",
+      "description": "software",
+      "url": "https://emby.media/",
+      "license": "GNU General Public License",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "Luke Pulverenti",
+        "wikidataId": "Q119983036",
+        "fetchedAt": "2025-12-30T22:08:58.314Z"
+      }
+    },
+    {
+      "identifier": "endless",
+      "wikidataId": "Q1944969",
+      "name": "Endless",
+      "fetchedAt": "2025-12-30T22:09:01.049Z",
+      "description": "1985 video game",
+      "country": "NL",
+      "manufacturer": {
+        "name": "Radarsoft",
+        "wikidataId": "Q1821429",
+        "url": "http://radarsoft.nl/",
+        "country": "NL",
+        "fetchedAt": "2025-12-30T22:09:01.049Z"
+      }
+    },
+    {
+      "identifier": "endnote",
+      "wikidataId": "Q1340244",
+      "name": "EndNote",
+      "fetchedAt": "2025-12-30T22:09:04.831Z",
+      "description": "reference manager",
+      "url": "https://endnote.com/",
+      "manufacturer": {
+        "name": "Clarivate",
+        "wikidataId": "Q27991358",
+        "url": "https://clarivate.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:09:04.831Z"
+      }
+    },
+    {
+      "identifier": "evernote",
+      "wikidataId": "Q430526",
+      "name": "Evernote",
+      "fetchedAt": "2025-12-30T22:10:47.390Z",
+      "description": "note-taking and task-management application developed by the Evernote Corporation",
+      "url": "https://evernote.com",
+      "country": "US",
+      "manufacturer": {
+        "name": "Evernote Corporation",
+        "wikidataId": "Q56300483",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:10:47.390Z"
+      }
+    },
+    {
+      "identifier": "excel",
+      "wikidataId": "Q297874",
+      "name": "Excel",
+      "fetchedAt": "2025-12-30T22:10:50.429Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "facebook",
+      "wikidataId": "Q355",
+      "name": "Facebook",
+      "fetchedAt": "2025-12-30T22:10:53.088Z",
+      "description": "American online social media and social networking service",
+      "url": "https://www.facebook.com",
+      "country": "US"
+    },
+    {
+      "identifier": "fathom-analytics",
+      "wikidataId": "Q113576688",
+      "name": "Fathom Analytics",
+      "fetchedAt": "2025-12-30T22:13:08.464Z",
+      "description": "web analytics software",
+      "url": "https://usefathom.com/"
+    },
+    {
+      "identifier": "fauna",
+      "wikidataId": "Q265447",
+      "name": "Fauna",
+      "fetchedAt": "2025-12-30T22:13:10.200Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "figma",
+      "wikidataId": "Q96186334",
+      "name": "Figma",
+      "fetchedAt": "2025-12-30T22:14:18.644Z",
+      "description": "online vector graphics editor and prototyping tool",
+      "url": "https://figma.com"
+    },
+    {
+      "identifier": "filmora",
+      "wikidataId": "Q22127585",
+      "name": "Filmora",
+      "fetchedAt": "2025-12-30T22:14:20.285Z",
+      "description": "timeline-based video editing software application. it is owned by wondershare company. this software is good to use when doing simple video editing.",
+      "url": "https://filmora.wondershare.net",
+      "license": "proprietary license",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "fin",
+      "wikidataId": "Q15710636",
+      "name": "Fin",
+      "fetchedAt": "2025-12-30T22:14:21.770Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "final-cut-pro",
+      "wikidataId": "Q9587",
+      "name": "Final Cut Pro",
+      "fetchedAt": "2025-12-30T22:14:24.236Z",
+      "description": "Non-linear video editing software developed by Apple, Inc.",
+      "url": "http://www.apple.com/finalcutpro/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Apple Inc.",
+        "wikidataId": "Q312",
+        "url": "https://apple.com",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:14:24.236Z"
+      }
+    },
+    {
+      "identifier": "firebase",
+      "wikidataId": "Q18150728",
+      "name": "Firebase",
+      "fetchedAt": "2025-12-30T22:14:26.950Z",
+      "description": "cloud services provider and app development platform",
+      "url": "https://firebase.google.com/"
+    },
+    {
+      "identifier": "fireflies",
+      "wikidataId": "Q124065833",
+      "name": "Fireflies",
+      "fetchedAt": "2025-12-30T22:14:28.728Z",
+      "description": "2015 video game",
+      "url": "https://www.reddit.com/r/phanomgames"
+    },
+    {
+      "identifier": "flora",
+      "wikidataId": "Q122385604",
+      "name": "Flora",
+      "fetchedAt": "2025-12-30T22:15:04.543Z",
+      "description": "2017 video game",
+      "url": "http://playflora.com"
+    },
+    {
+      "identifier": "freshbooks",
+      "wikidataId": "Q5502916",
+      "name": "FreshBooks",
+      "fetchedAt": "2025-12-30T22:15:42.600Z",
+      "description": "cloud-based accounting software service",
+      "url": "https://www.freshbooks.com/"
+    },
+    {
+      "identifier": "freshservice",
+      "wikidataId": "Q137427374",
+      "name": "Freshservice",
+      "fetchedAt": "2025-12-30T22:16:17.362Z",
+      "description": "IT service management software"
+    },
+    {
+      "identifier": "gather",
+      "wikidataId": "Q111852099",
+      "name": "Gather",
+      "fetchedAt": "2025-12-30T22:16:52.147Z",
+      "description": "virtual meetup platform",
+      "url": "https://www.gather.town/"
+    },
+    {
+      "identifier": "gemini",
+      "wikidataId": "Q123688361",
+      "name": "Gemini",
+      "fetchedAt": "2025-12-30T22:22:23.333Z",
+      "description": "family of language models by Google DeepMind",
+      "url": "https://deepmind.google/technologies/gemini/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google DeepMind",
+        "wikidataId": "Q15733006",
+        "url": "https://deepmind.google/",
+        "country": "GB",
+        "fetchedAt": "2025-12-30T22:22:23.333Z"
+      }
+    },
+    {
+      "identifier": "github",
+      "wikidataId": "Q82066181",
+      "name": "GitHub",
+      "fetchedAt": "2025-12-30T22:23:38.451Z",
+      "description": "mobile app",
+      "manufacturer": {
+        "name": "Q28771536",
+        "wikidataId": "Q28771536"
+      }
+    },
+    {
+      "identifier": "glean",
+      "wikidataId": "Q19922848",
+      "name": "Glean",
+      "fetchedAt": "2025-12-30T22:24:47.151Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "glide",
+      "wikidataId": "Q1323676",
+      "name": "Glide",
+      "fetchedAt": "2025-12-30T22:24:51.127Z",
+      "description": "free software",
+      "url": "https://glide.sourceforge.net/",
+      "license": "GNU General Public License",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "3dfx Interactive",
+        "wikidataId": "Q229698",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:24:51.127Z"
+      }
+    },
+    {
+      "identifier": "gmail",
+      "wikidataId": "Q99068929",
+      "name": "Gmail",
+      "fetchedAt": "2025-12-30T22:24:54.051Z",
+      "description": "mobile app",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:24:54.051Z"
+      }
+    },
+    {
+      "identifier": "goodreads",
+      "wikidataId": "Q2359213",
+      "name": "Goodreads",
+      "fetchedAt": "2025-12-30T22:26:02.880Z",
+      "description": "social book catalog website (2006-)",
+      "url": "https://www.goodreads.com"
+    },
+    {
+      "identifier": "google-analytics",
+      "wikidataId": "Q220577",
+      "name": "Google Analytics",
+      "fetchedAt": "2025-12-30T22:26:04.623Z",
+      "description": "web analytics service offered by Google",
+      "url": "https://marketingplatform.google.com/about/analytics/",
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:04.623Z"
+      }
+    },
+    {
+      "identifier": "google-calendar",
+      "wikidataId": "Q125492784",
+      "name": "Google Calendar",
+      "fetchedAt": "2025-12-30T22:26:07.446Z",
+      "description": "mobile app",
+      "url": "https://calendar.google.com/calendar/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:07.446Z"
+      }
+    },
+    {
+      "identifier": "google-chat",
+      "wikidataId": "Q125499801",
+      "name": "Google Chat",
+      "fetchedAt": "2025-12-30T22:26:10.248Z",
+      "description": "mobile app",
+      "url": "https://chat.google.com/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:10.248Z"
+      }
+    },
+    {
+      "identifier": "google-chrome",
+      "wikidataId": "Q5583814",
+      "name": "Google Chrome",
+      "fetchedAt": "2025-12-30T22:26:14.529Z",
+      "description": "mobile browser developed by Google",
+      "url": "https://www.google.com/intl/en/chrome/android/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:14.529Z"
+      }
+    },
+    {
+      "identifier": "google-cloud",
+      "wikidataId": "Q125850907",
+      "name": "Google Cloud",
+      "fetchedAt": "2025-12-30T22:26:18.312Z",
+      "description": "mobile app",
+      "url": "https://cloud.google.com/cloud-console/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:18.312Z"
+      }
+    },
+    {
+      "identifier": "google-docs",
+      "wikidataId": "Q125464341",
+      "name": "Google Docs",
+      "fetchedAt": "2025-12-30T22:26:54.197Z",
+      "description": "mobile app",
+      "url": "https://www.docs.google.com/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:26:54.197Z"
+      }
+    },
+    {
+      "identifier": "google-drive",
+      "wikidataId": "Q125851182",
+      "name": "Google Drive",
+      "fetchedAt": "2025-12-30T22:27:30.844Z",
+      "description": "mobile app",
+      "url": "https://www.drive.google.com/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:27:30.844Z"
+      }
+    },
+    {
+      "identifier": "google-fonts",
+      "wikidataId": "Q14799884",
+      "name": "Google Fonts",
+      "fetchedAt": "2025-12-30T22:27:33.464Z",
+      "description": "free webfont embedding service",
+      "url": "https://fonts.google.com/"
+    },
+    {
+      "identifier": "google-forms",
+      "wikidataId": "Q47014869",
+      "name": "Google Forms",
+      "fetchedAt": "2025-12-30T22:27:35.262Z",
+      "description": "cloud-based survey software",
+      "url": "https://forms.google.com/",
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:27:35.262Z"
+      }
+    },
+    {
+      "identifier": "google-hangouts",
+      "wikidataId": "Q13231451",
+      "name": "Google Hangouts",
+      "fetchedAt": "2025-12-30T22:27:37.963Z",
+      "description": "communication software by Google",
+      "url": "https://hangouts.google.com/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:27:37.963Z"
+      }
+    },
+    {
+      "identifier": "google-maps",
+      "wikidataId": "Q4558504",
+      "name": "Google Maps",
+      "fetchedAt": "2025-12-30T22:28:13.760Z",
+      "description": "mobile app by Google",
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:28:13.760Z"
+      }
+    },
+    {
+      "identifier": "google-meet",
+      "wikidataId": "Q56669074",
+      "name": "Google Meet",
+      "fetchedAt": "2025-12-30T22:28:17.586Z",
+      "description": "video-communication app",
+      "url": "https://meet.google.com/",
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:28:17.586Z"
+      }
+    },
+    {
+      "identifier": "google-news",
+      "wikidataId": "Q12020",
+      "name": "Google News",
+      "fetchedAt": "2025-12-30T22:29:20.676Z",
+      "description": "news aggregator and app developed by Google",
+      "url": "https://news.google.com"
+    },
+    {
+      "identifier": "google-photos",
+      "wikidataId": "Q125499816",
+      "name": "Google Photos",
+      "fetchedAt": "2025-12-30T22:29:23.014Z",
+      "description": "mobile app",
+      "url": "https://photos.google.com/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:29:23.014Z"
+      }
+    },
+    {
+      "identifier": "google-play",
+      "wikidataId": "Q79576",
+      "name": "Google Play",
+      "fetchedAt": "2025-12-30T22:29:25.890Z",
+      "description": "digital software distribution platform from Google",
+      "url": "https://play.google.com/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:29:25.890Z"
+      }
+    },
+    {
+      "identifier": "google-search",
+      "wikidataId": "Q9366",
+      "name": "Google Search",
+      "fetchedAt": "2025-12-30T22:30:34.983Z",
+      "description": "search engine by Google LLC",
+      "url": "https://search.google/"
+    },
+    {
+      "identifier": "google-sheets",
+      "wikidataId": "Q125492695",
+      "name": "Google Sheets",
+      "fetchedAt": "2025-12-30T22:30:36.856Z",
+      "description": "mobile app",
+      "url": "https://www.google.com/sheets/about/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:30:36.856Z"
+      }
+    },
+    {
+      "identifier": "google-workspace",
+      "wikidataId": "Q509284",
+      "name": "Google Workspace",
+      "fetchedAt": "2025-12-30T22:31:42.905Z",
+      "description": "email, cloud storage, collaboration tools, hardware, administration, social media and other business apps",
+      "url": "https://workspace.google.com/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:31:42.905Z"
+      }
+    },
+    {
+      "identifier": "grammarly",
+      "wikidataId": "Q16840770",
+      "name": "Grammarly",
+      "fetchedAt": "2025-12-30T22:34:20.786Z",
+      "description": "Online grammar, spell checking and plagiarism detection platform",
+      "url": "https://www.grammarly.com/"
+    },
+    {
+      "identifier": "granola",
+      "wikidataId": "Q3775749",
+      "name": "Granola",
+      "fetchedAt": "2025-12-30T22:34:23.883Z",
+      "description": "power management software",
+      "url": "http://grano.la"
+    },
+    {
+      "identifier": "grok",
+      "wikidataId": "Q123361035",
+      "name": "Grok",
+      "fetchedAt": "2025-12-30T22:35:00.211Z",
+      "description": "chatbot developed by xAI",
+      "url": "https://grok.com",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "xAI",
+        "wikidataId": "Q120599684",
+        "url": "https://x.ai",
+        "country": "US",
+        "fetchedAt": "2025-12-30T22:35:00.211Z"
+      }
+    },
+    {
+      "identifier": "harvest",
+      "wikidataId": "Q5676747",
+      "name": "Harvest",
+      "fetchedAt": "2025-12-30T22:35:36.687Z",
+      "description": "web-based time tracking software",
+      "url": "https://www.getharvest.com/"
+    },
+    {
+      "identifier": "imgur",
+      "wikidataId": "Q355022",
+      "name": "Imgur",
+      "fetchedAt": "2025-12-30T23:04:20.201Z",
+      "description": "American online image sharing and image hosting service",
+      "url": "https://imgur.com/"
+    },
+    {
+      "identifier": "incident-io",
+      "wikidataId": "Q1174821",
+      "name": "Incident",
+      "fetchedAt": "2025-12-30T23:04:56.132Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "instagram",
+      "wikidataId": "Q209330",
+      "name": "Instagram",
+      "fetchedAt": "2025-12-30T23:05:32.783Z",
+      "description": "photo and video sharing social network owned by Meta Platforms",
+      "url": "https://www.instagram.com/",
+      "license": "proprietary license",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "instapaper",
+      "wikidataId": "Q4022396",
+      "name": "Instapaper",
+      "fetchedAt": "2025-12-30T23:05:35.491Z",
+      "description": "\"read later\" web service and app",
+      "url": "http://www.instapaper.com/"
+    },
+    {
+      "identifier": "intercom",
+      "wikidataId": "Q48965215",
+      "name": "Intercom",
+      "fetchedAt": "2025-12-30T23:05:37.196Z",
+      "description": "American software company",
+      "url": "http://www.intercom.com/"
+    },
+    {
+      "identifier": "invision",
+      "wikidataId": "Q16797809",
+      "name": "Invision",
+      "fetchedAt": "2025-12-30T23:05:39.237Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "invision-community",
+      "wikidataId": "Q1422888",
+      "name": "Invision Community",
+      "fetchedAt": "2025-12-30T23:05:40.794Z",
+      "description": "forum software written in PHP",
+      "url": "https://invisioncommunity.com/"
+    },
+    {
+      "identifier": "jace",
+      "wikidataId": "Q135873475",
+      "name": "Jace",
+      "fetchedAt": "2025-12-30T23:05:42.488Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "jina",
+      "wikidataId": "Q1209341",
+      "name": "Jina",
+      "fetchedAt": "2025-12-30T23:07:24.128Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "jira",
+      "wikidataId": "Q1359246",
+      "name": "Jira",
+      "fetchedAt": "2025-12-30T23:07:27.518Z",
+      "description": "issue-tracking product developed by Atlassian",
+      "url": "https://fr.atlassian.com/software/jira",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Atlassian",
+        "wikidataId": "Q757307",
+        "url": "https://www.atlassian.com/",
+        "country": "AU",
+        "fetchedAt": "2025-12-30T23:07:27.518Z"
+      }
+    },
+    {
+      "identifier": "joomla",
+      "wikidataId": "Q13167",
+      "name": "Joomla",
+      "fetchedAt": "2025-12-30T23:07:30.928Z",
+      "description": "web-based Content Management System (CMS)",
+      "url": "https://www.joomla.org",
+      "license": "GNU General Public License, version 2.0 or later",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "Open Source Matters",
+        "wikidataId": "Q56759875",
+        "url": "https://www.opensourcematters.org/",
+        "fetchedAt": "2025-12-30T23:07:30.928Z"
+      }
+    },
+    {
+      "identifier": "june",
+      "wikidataId": "Q363961",
+      "name": "June",
+      "fetchedAt": "2025-12-30T23:08:07.414Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "keeper",
+      "wikidataId": "Q22906104",
+      "name": "Keeper",
+      "fetchedAt": "2025-12-30T23:10:49.716Z",
+      "description": "password management software",
+      "url": "https://keepersecurity.com/"
+    },
+    {
+      "identifier": "ketch",
+      "wikidataId": "Q15823408",
+      "name": "Ketch",
+      "fetchedAt": "2025-12-30T23:10:51.399Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "kiro",
+      "wikidataId": "Q85861123",
+      "name": "Kiro",
+      "fetchedAt": "2025-12-30T23:11:26.296Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "kissmetrics",
+      "wikidataId": "Q22906166",
+      "name": "Kissmetrics",
+      "fetchedAt": "2025-12-30T23:11:28.478Z",
+      "url": "https://www.kissmetrics.io/"
+    },
+    {
+      "identifier": "knock",
+      "wikidataId": "Q418562",
+      "name": "Knock",
+      "fetchedAt": "2025-12-30T23:11:30.326Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "korbit",
+      "wikidataId": "Q131306977",
+      "name": "Korbit",
+      "fetchedAt": "2025-12-30T23:12:06.528Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "linear",
+      "wikidataId": "Q1826396",
+      "name": "Linear",
+      "fetchedAt": "2025-12-30T23:15:27.969Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "linkedin",
+      "wikidataId": "Q213660",
+      "name": "LinkedIn",
+      "fetchedAt": "2025-12-30T23:15:30.030Z",
+      "description": "American social networking website for people in professional occupations",
+      "url": "https://www.linkedin.com"
+    },
+    {
+      "identifier": "linktree",
+      "wikidataId": "Q96177589",
+      "name": "Linktree",
+      "fetchedAt": "2025-12-30T23:15:31.814Z",
+      "description": "Australian social media landing page service",
+      "url": "https://linktr.ee"
+    },
+    {
+      "identifier": "literal",
+      "wikidataId": "Q6531897",
+      "name": "Literal",
+      "fetchedAt": "2025-12-30T23:15:33.840Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "loom",
+      "wikidataId": "Q131738271",
+      "name": "Loom",
+      "fetchedAt": "2025-12-30T23:18:16.186Z",
+      "description": "screen recorder",
+      "url": "https://loom.com",
+      "manufacturer": {
+        "name": "Loom",
+        "wikidataId": "Q113987996",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:18:16.186Z"
+      }
+    },
+    {
+      "identifier": "lovable",
+      "wikidataId": "Q136259417",
+      "name": "Lovable",
+      "fetchedAt": "2025-12-30T23:18:19.504Z",
+      "description": "AI based software to generate application code"
+    },
+    {
+      "identifier": "m-files",
+      "wikidataId": "Q3841137",
+      "name": "M-Files",
+      "fetchedAt": "2025-12-30T23:18:54.311Z",
+      "description": "software",
+      "url": "https://www.m-files.com/m-files-platform/",
+      "manufacturer": {
+        "name": "M-Files",
+        "wikidataId": "Q23870466",
+        "url": "https://www.m-files.com/",
+        "country": "FI",
+        "fetchedAt": "2025-12-30T23:18:54.311Z"
+      }
+    },
+    {
+      "identifier": "mac-os",
+      "wikidataId": "Q14116",
+      "name": "macOS",
+      "fetchedAt": "2025-12-30T23:18:57.771Z",
+      "description": "operating system for Apple computers",
+      "url": "https://www.apple.com/os/macos/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Apple Inc.",
+        "wikidataId": "Q312",
+        "url": "https://apple.com",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:18:57.771Z"
+      }
+    },
+    {
+      "identifier": "magento",
+      "wikidataId": "Q1884012",
+      "name": "Magento",
+      "fetchedAt": "2025-12-30T23:19:34.824Z",
+      "description": "open-source e-commerce platform",
+      "url": "https://business.adobe.com/products/magento/magento-commerce.html",
+      "license": "Academic Free License",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "mailchimp",
+      "wikidataId": "Q6735673",
+      "name": "Mailchimp",
+      "fetchedAt": "2025-12-30T23:21:10.597Z",
+      "description": "email marketing service",
+      "url": "https://mailchimp.com/de/"
+    },
+    {
+      "identifier": "mailgun",
+      "wikidataId": "Q105539224",
+      "name": "Mailgun",
+      "fetchedAt": "2025-12-30T23:21:12.561Z",
+      "description": "API-based email delivery service",
+      "url": "https://mailgun.com"
+    },
+    {
+      "identifier": "make",
+      "wikidataId": "Q3437564",
+      "name": "Make",
+      "fetchedAt": "2025-12-30T23:21:14.176Z",
+      "description": "American DIY magazine (2005-)",
+      "url": "https://makezine.com/",
+      "country": "US"
+    },
+    {
+      "identifier": "manageengine",
+      "wikidataId": "Q1888559",
+      "name": "ManageEngine",
+      "fetchedAt": "2025-12-30T23:21:16.207Z",
+      "description": "software",
+      "url": "http://www.manageengine.com"
+    },
+    {
+      "identifier": "manus",
+      "wikidataId": "Q133102805",
+      "name": "Manus",
+      "fetchedAt": "2025-12-30T23:22:23.258Z",
+      "description": "AI agent",
+      "url": "https://manus.im/"
+    },
+    {
+      "identifier": "marketo",
+      "wikidataId": "Q91148920",
+      "name": "Marketo",
+      "fetchedAt": "2025-12-30T23:23:33.116Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "medium",
+      "wikidataId": "Q16186120",
+      "name": "Medium",
+      "fetchedAt": "2025-12-30T23:24:08.065Z",
+      "description": "online publishing platform",
+      "url": "https://medium.com"
+    },
+    {
+      "identifier": "mega",
+      "wikidataId": "Q2580273",
+      "name": "Mega",
+      "fetchedAt": "2025-12-30T23:26:45.335Z",
+      "description": "cloud storage and file hosting service",
+      "url": "https://mega.io/",
+      "license": "2-clause BSD License",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "merge",
+      "wikidataId": "Q6819091",
+      "name": "Merge",
+      "fetchedAt": "2025-12-30T23:26:49.819Z",
+      "description": "software"
+    },
+    {
+      "identifier": "microsoft-365",
+      "wikidataId": "Q775811",
+      "name": "Microsoft 365",
+      "fetchedAt": "2025-12-30T23:44:14.533Z",
+      "description": "subscription to a range of office software products from Microsoft",
+      "url": "https://www.microsoft.com/fr-fr/microsoft-365",
+      "license": "Microsoft end-user license agreement",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:44:14.533Z"
+      }
+    },
+    {
+      "identifier": "microsoft-onenote",
+      "wikidataId": "Q706480",
+      "name": "Microsoft OneNote",
+      "fetchedAt": "2025-12-30T23:45:25.118Z",
+      "description": "free-form note-taking app for personal computers and smartphones",
+      "url": "https://products.office.com/onenote",
+      "license": "freeware",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:45:25.118Z"
+      }
+    },
+    {
+      "identifier": "microsoft-teams",
+      "wikidataId": "Q28406404",
+      "name": "Microsoft Teams",
+      "fetchedAt": "2025-12-30T23:45:27.941Z",
+      "description": "team collaboration and videoconferencing application developed by Microsoft",
+      "url": "https://teams.microsoft.com",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:45:27.941Z"
+      }
+    },
+    {
+      "identifier": "microsoft-translator",
+      "wikidataId": "Q21490961",
+      "name": "Microsoft Translator",
+      "fetchedAt": "2025-12-30T23:45:30.818Z",
+      "description": "multilingual machine translation cloud service provided by Microsoft",
+      "url": "https://translator.microsoft.com"
+    },
+    {
+      "identifier": "microsoft-visio",
+      "wikidataId": "Q194978",
+      "name": "Microsoft Visio",
+      "fetchedAt": "2025-12-30T23:45:32.579Z",
+      "description": "diagramming and vector graphics software application",
+      "url": "https://www.microsoft.com/el-gr/microsoft-365/visio/flowchart-software/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-30T23:45:32.579Z"
+      }
+    },
+    {
+      "identifier": "minecraft",
+      "wikidataId": "Q49740",
+      "name": "Minecraft",
+      "fetchedAt": "2025-12-31T00:03:58.022Z",
+      "description": "2011 video game",
+      "url": "https://minecraft.net",
+      "country": "SE",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T00:03:58.022Z"
+      }
+    },
+    {
+      "identifier": "mint",
+      "wikidataId": "Q1421368",
+      "name": "Mint",
+      "fetchedAt": "2025-12-31T00:04:03.383Z",
+      "description": "web-based personal financial management service",
+      "url": "https://www.mint.com",
+      "manufacturer": {
+        "name": "Mint Software, Inc.",
+        "wikidataId": "Q123932158",
+        "country": "US",
+        "fetchedAt": "2025-12-31T00:04:03.383Z"
+      }
+    },
+    {
+      "identifier": "miro",
+      "wikidataId": "Q1141869",
+      "name": "Miro",
+      "fetchedAt": "2025-12-31T00:18:47.074Z",
+      "description": "Internet television software",
+      "url": "http://www.getmiro.com/",
+      "license": "GNU General Public License",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "Participatory Culture Foundation",
+        "wikidataId": "Q1572021",
+        "url": "https://www.pculture.org/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T00:18:47.074Z"
+      }
+    },
+    {
+      "identifier": "monday",
+      "wikidataId": "Q1183810",
+      "name": "Monday",
+      "fetchedAt": "2025-12-31T00:19:57.197Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "monologue",
+      "wikidataId": "Q6901704",
+      "name": "Monologue",
+      "fetchedAt": "2025-12-31T00:20:00.765Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "navicat",
+      "wikidataId": "Q1070693",
+      "name": "Navicat",
+      "fetchedAt": "2025-12-31T00:20:36.485Z",
+      "description": "SQL database managament software",
+      "url": "http://www.navicat.com/"
+    },
+    {
+      "identifier": "netflix",
+      "wikidataId": "Q907311",
+      "name": "Netflix",
+      "fetchedAt": "2025-12-31T00:20:38.105Z",
+      "description": "American subscription video on-demand over-the-top streaming service",
+      "url": "https://www.netflix.com/",
+      "country": "US"
+    },
+    {
+      "identifier": "notion",
+      "wikidataId": "Q60747998",
+      "name": "Notion",
+      "fetchedAt": "2025-12-31T00:22:54.682Z",
+      "description": "productivity software",
+      "url": "https://www.notion.com",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Notion",
+        "wikidataId": "Q89269703",
+        "url": "https://www.notion.so/",
+        "fetchedAt": "2025-12-31T00:22:54.682Z"
+      }
+    },
+    {
+      "identifier": "obsidian",
+      "wikidataId": "Q103994532",
+      "name": "Obsidian",
+      "fetchedAt": "2025-12-31T00:22:58.329Z",
+      "description": "knowledge base and note-taking software",
+      "url": "https://obsidian.md",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Dynalist Inc.",
+        "wikidataId": "Q126888878",
+        "country": "CA",
+        "fetchedAt": "2025-12-31T00:22:58.329Z"
+      }
+    },
+    {
+      "identifier": "office-online",
+      "wikidataId": "Q2499854",
+      "name": "Office Online",
+      "fetchedAt": "2025-12-31T00:23:35.619Z",
+      "description": "online office suite offered by Microsoft",
+      "url": "https://products.office.com/office-online"
+    },
+    {
+      "identifier": "okta",
+      "wikidataId": "Q1529333",
+      "name": "Okta",
+      "fetchedAt": "2025-12-30T20:52:27.078Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "omnivore",
+      "wikidataId": "Q121842016",
+      "name": "Omnivore",
+      "fetchedAt": "2025-12-31T00:23:37.400Z",
+      "description": "read-it-later application",
+      "url": "https://omnivore.app",
+      "license": "Q27017232",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "onedrive",
+      "wikidataId": "Q864889",
+      "name": "Microsoft OneDrive",
+      "fetchedAt": "2025-12-31T00:23:39.725Z",
+      "description": "cloud storage and file synchronization service from Microsoft",
+      "url": "https://onedrive.live.com/",
+      "manufacturer": {
+        "name": "Microsoft",
+        "wikidataId": "Q2283",
+        "url": "https://www.microsoft.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T00:23:39.725Z"
+      }
+    },
+    {
+      "identifier": "opera",
+      "wikidataId": "Q41242",
+      "name": "Opera",
+      "fetchedAt": "2025-12-31T00:25:22.130Z",
+      "description": "web browser developed by Opera Software",
+      "url": "https://www.opera.com",
+      "manufacturer": {
+        "name": "Opera",
+        "wikidataId": "Q215639",
+        "url": "https://www.opera.com/",
+        "country": "NO",
+        "fetchedAt": "2025-12-31T00:25:22.130Z"
+      }
+    },
+    {
+      "identifier": "orb",
+      "wikidataId": "Q3355177",
+      "name": "Orb",
+      "fetchedAt": "2025-12-31T00:59:48.403Z",
+      "description": "software for remotely accessing personal digital media files",
+      "url": "http://www.orb.com/"
+    },
+    {
+      "identifier": "otter",
+      "wikidataId": "Q25210840",
+      "name": "Otter",
+      "fetchedAt": "2025-12-31T00:59:50.605Z",
+      "description": "infrastructure automation tool",
+      "url": "https://inedo.com/otter",
+      "manufacturer": {
+        "name": "Inedo",
+        "wikidataId": "Q24061877",
+        "url": "https://inedo.com/",
+        "fetchedAt": "2025-12-31T00:59:50.605Z"
+      }
+    },
+    {
+      "identifier": "paddle",
+      "wikidataId": "Q1751550",
+      "name": "Paddle",
+      "fetchedAt": "2025-12-31T01:00:29.170Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "paper",
+      "wikidataId": "Q126084455",
+      "name": "Paper",
+      "fetchedAt": "2025-12-31T01:04:28.498Z",
+      "description": "Your team's collaborative workspace Paper is a free product from Dropbox Paper is more than a doc---it's a workspace that brings creation and coordina"
+    },
+    {
+      "identifier": "patreon",
+      "wikidataId": "Q15861362",
+      "name": "Patreon",
+      "fetchedAt": "2025-12-31T01:22:19.566Z",
+      "description": "American crowdfunding platform",
+      "url": "https://www.patreon.com/"
+    },
+    {
+      "identifier": "paypal",
+      "wikidataId": "Q483959",
+      "name": "PayPal",
+      "fetchedAt": "2025-12-31T01:22:21.728Z",
+      "description": "American worldwide online payments system",
+      "url": "https://www.paypal.com/"
+    },
+    {
+      "identifier": "percy",
+      "wikidataId": "Q233235",
+      "name": "Percy",
+      "fetchedAt": "2025-12-31T01:22:57.583Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "perplexity",
+      "wikidataId": "Q123403392",
+      "name": "Perplexity",
+      "fetchedAt": "2025-12-31T01:23:00.757Z",
+      "description": "chatbot search engine",
+      "url": "https://www.perplexity.ai/",
+      "manufacturer": {
+        "name": "Perplexity AI",
+        "wikidataId": "Q124333951",
+        "url": "https://www.perplexity.ai",
+        "country": "US",
+        "fetchedAt": "2025-12-31T01:23:00.757Z"
+      }
+    },
+    {
+      "identifier": "photobucket",
+      "wikidataId": "Q840895",
+      "name": "Photobucket",
+      "fetchedAt": "2025-12-31T01:23:03.696Z",
+      "description": "American photo storage and image hosting website",
+      "url": "http://photobucket.com"
+    },
+    {
+      "identifier": "photoshop",
+      "wikidataId": "Q7187905",
+      "name": "Photoshop",
+      "fetchedAt": "2025-12-31T01:23:05.673Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "phpbb",
+      "wikidataId": "Q14270",
+      "name": "phpBB",
+      "fetchedAt": "2025-12-31T01:23:07.398Z",
+      "description": "open-source Internet forum package written in PHP",
+      "url": "https://www.phpbb.com/",
+      "license": "GNU General Public License, version 2.0",
+      "isOpenSource": true,
+      "manufacturer": {
+        "name": "phpBB Limited",
+        "wikidataId": "Q10277359",
+        "fetchedAt": "2025-12-31T01:23:07.398Z"
+      }
+    },
+    {
+      "identifier": "pinboard",
+      "wikidataId": "Q7194874",
+      "name": "Pinboard",
+      "fetchedAt": "2025-12-31T01:39:36.898Z",
+      "description": "social bookmarking service",
+      "url": "http://pinboard.in/"
+    },
+    {
+      "identifier": "pingdom",
+      "wikidataId": "Q65043860",
+      "name": "Pingdom",
+      "fetchedAt": "2025-12-31T01:40:46.302Z",
+      "description": "Swedish website monitoring software company"
+    },
+    {
+      "identifier": "pinot",
+      "wikidataId": "Q122454",
+      "name": "Pinot",
+      "fetchedAt": "2025-12-31T01:40:48.033Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "pipedream",
+      "wikidataId": "Q111605113",
+      "name": "Pipedream",
+      "fetchedAt": "2025-12-31T01:40:50.066Z",
+      "description": "malware framework for attacking industrial control systems"
+    },
+    {
+      "identifier": "plesk",
+      "wikidataId": "Q2099390",
+      "name": "Plesk",
+      "fetchedAt": "2025-12-31T01:57:42.341Z",
+      "description": "web hosting and data center automation software",
+      "url": "https://www.plesk.com/"
+    },
+    {
+      "identifier": "plex",
+      "wikidataId": "Q7204887",
+      "name": "Plex",
+      "fetchedAt": "2025-12-31T01:57:44.308Z",
+      "description": "streaming media service",
+      "url": "https://plex.tv/",
+      "license": "GNU General Public License, version 2.0 or later",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "pocket",
+      "wikidataId": "Q3916680",
+      "name": "Pocket",
+      "fetchedAt": "2025-12-31T01:58:11.052Z",
+      "description": "service for saving web pages and other online media for later consumption",
+      "url": "https://getpocket.com/",
+      "manufacturer": {
+        "name": "Mozilla Corporation",
+        "wikidataId": "Q169925",
+        "url": "https://www.mozilla.org",
+        "country": "US",
+        "fetchedAt": "2025-12-31T01:58:11.052Z"
+      }
+    },
+    {
+      "identifier": "postel",
+      "wikidataId": "Q114165",
+      "name": "Postel",
+      "fetchedAt": "2025-12-31T01:58:48.498Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "pulley",
+      "wikidataId": "Q15841220",
+      "name": "Pulley",
+      "fetchedAt": "2025-12-31T02:57:29.410Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "pylon",
+      "wikidataId": "Q2119636",
+      "name": "Pylon",
+      "fetchedAt": "2025-12-31T02:57:32.210Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "qlik-sense",
+      "wikidataId": "Q58194319",
+      "name": "Qlik Sense",
+      "fetchedAt": "2025-12-31T02:58:08.820Z",
+      "description": "data analytics platform developed by Qlik",
+      "url": "https://www.qlik.com/us/products/qlik-sense",
+      "manufacturer": {
+        "name": "Qlik",
+        "wikidataId": "Q923062",
+        "url": "https://www.qlik.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T02:58:08.820Z"
+      }
+    },
+    {
+      "identifier": "rasa",
+      "wikidataId": "Q397319",
+      "name": "Rasa",
+      "fetchedAt": "2025-12-31T03:06:56.724Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "raycast",
+      "wikidataId": "Q124372806",
+      "name": "Raycast",
+      "fetchedAt": "2025-12-31T03:07:08.090Z",
+      "description": "application launcher and productivity application for macOS",
+      "url": "https://www.raycast.com/"
+    },
+    {
+      "identifier": "reddit",
+      "wikidataId": "Q1136",
+      "name": "Reddit",
+      "fetchedAt": "2025-12-31T03:40:42.613Z",
+      "description": "American social news aggregation website and discussion portal",
+      "url": "https://www.reddit.com/",
+      "license": "Common Public Attribution License",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "redshift",
+      "wikidataId": "Q7306255",
+      "name": "Redshift",
+      "fetchedAt": "2025-12-31T03:40:48.908Z",
+      "description": "application that adjusts the computer display's color temperature",
+      "url": "http://jonls.dk/redshift/",
+      "license": "GNU General Public License, version 3.0",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "remote",
+      "wikidataId": "Q7312074",
+      "name": "Remote",
+      "fetchedAt": "2025-12-31T03:40:55.074Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "replit",
+      "wikidataId": "Q60768699",
+      "name": "Replit",
+      "fetchedAt": "2025-12-31T03:40:58.913Z",
+      "description": "Online IDE",
+      "url": "https://replit.com/"
+    },
+    {
+      "identifier": "retool",
+      "wikidataId": "Q124070675",
+      "name": "Retool",
+      "fetchedAt": "2025-12-31T03:42:09.298Z",
+      "description": "2016 video game",
+      "url": "http://hut90.com/retool/"
+    },
+    {
+      "identifier": "roam-research",
+      "wikidataId": "Q98066309",
+      "name": "Roam Research",
+      "fetchedAt": "2025-12-31T03:58:53.455Z",
+      "description": "knowledge management software",
+      "url": "https://roamresearch.com"
+    },
+    {
+      "identifier": "rork",
+      "wikidataId": "Q134598162",
+      "name": "Rork",
+      "fetchedAt": "2025-12-31T03:58:56.051Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "rube",
+      "wikidataId": "Q17325960",
+      "name": "Rube",
+      "fetchedAt": "2025-12-31T03:58:58.924Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "salesforce",
+      "wikidataId": "Q115602131",
+      "name": "Salesforce",
+      "fetchedAt": "2025-12-31T03:59:01.688Z",
+      "description": "Suite of cloud-based applications, including CRM, sales, artificial intelligence, analytics, and API software.",
+      "url": "https://www.salesforce.com/products/",
+      "manufacturer": {
+        "name": "Salesforce",
+        "wikidataId": "Q941127",
+        "url": "https://www.salesforce.com",
+        "country": "US",
+        "fetchedAt": "2025-12-31T03:59:01.688Z"
+      }
+    },
+    {
+      "identifier": "sanity",
+      "wikidataId": "Q56242360",
+      "name": "Sanity",
+      "fetchedAt": "2025-12-31T03:59:07.223Z",
+      "description": "Headless CMS",
+      "url": "https://www.sanity.io/"
+    },
+    {
+      "identifier": "segment",
+      "wikidataId": "Q258480",
+      "name": "Segment",
+      "fetchedAt": "2025-12-31T04:42:03.887Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "seon",
+      "wikidataId": "Q3511007",
+      "name": "Seon",
+      "fetchedAt": "2025-12-31T04:59:54.588Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "serif",
+      "wikidataId": "Q7454825",
+      "name": "Serif",
+      "fetchedAt": "2025-12-31T04:59:57.909Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "sessions",
+      "wikidataId": "Q450164",
+      "name": "Sessions",
+      "fetchedAt": "2025-12-31T05:08:31.679Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "sharepoint",
+      "wikidataId": "Q110262516",
+      "name": "SharePoint",
+      "fetchedAt": "2025-12-31T05:09:09.056Z",
+      "description": "Stack Exchange site for SharePoint enthusiasts"
+    },
+    {
+      "identifier": "skype",
+      "wikidataId": "Q40984",
+      "name": "Skype",
+      "fetchedAt": "2025-12-31T05:49:40.107Z",
+      "description": "former telecommunications software service",
+      "url": "https://www.skype.com/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Skype Technologies",
+        "wikidataId": "Q246125",
+        "url": "https://www.skype.com",
+        "country": "LU",
+        "fetchedAt": "2025-12-31T05:49:40.107Z"
+      }
+    },
+    {
+      "identifier": "slack",
+      "wikidataId": "Q17130715",
+      "name": "Slack",
+      "fetchedAt": "2025-12-31T05:49:44.636Z",
+      "description": "web-based instant messaging service",
+      "url": "https://slack.com",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Slack Technologies",
+        "wikidataId": "Q7808625",
+        "url": "http://slack.com",
+        "country": "US",
+        "fetchedAt": "2025-12-31T05:49:44.636Z"
+      }
+    },
+    {
+      "identifier": "speedtest.net",
+      "wikidataId": "Q7575658",
+      "name": "Speedtest.net",
+      "fetchedAt": "2025-12-31T06:05:22.617Z",
+      "description": "Web service that provides analysis of Internet access parameters",
+      "url": "https://www.speedtest.net/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Ookla",
+        "wikidataId": "Q86753573",
+        "url": "https://www.ookla.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T06:05:22.617Z"
+      }
+    },
+    {
+      "identifier": "splashtop",
+      "wikidataId": "Q780726",
+      "name": "Splashtop",
+      "fetchedAt": "2025-12-31T06:05:27.013Z",
+      "description": "Linux distribution",
+      "url": "https://splashtop.com",
+      "license": "proprietary license",
+      "isOpenSource": false
+    },
+    {
+      "identifier": "splitwise",
+      "wikidataId": "Q108471235",
+      "name": "Splitwise",
+      "fetchedAt": "2025-12-31T06:05:29.814Z",
+      "description": "mobile app to split expenses",
+      "url": "https://www.splitwise.com",
+      "manufacturer": {
+        "name": "Splitwise, Inc.",
+        "wikidataId": "Q108471263",
+        "country": "US",
+        "fetchedAt": "2025-12-31T06:05:29.814Z"
+      }
+    },
+    {
+      "identifier": "spotify",
+      "wikidataId": "Q689141",
+      "name": "Spotify",
+      "fetchedAt": "2025-12-31T06:05:33.138Z",
+      "description": "Swedish audio streaming service",
+      "url": "https://www.spotify.com",
+      "country": "SE",
+      "manufacturer": {
+        "name": "Spotify Technology",
+        "wikidataId": "Q60269744",
+        "url": "https://investors.spotify.com/home/default.aspx",
+        "country": "LU",
+        "fetchedAt": "2025-12-31T06:05:33.138Z"
+      }
+    },
+    {
+      "identifier": "square",
+      "wikidataId": "Q2755328",
+      "name": "Square",
+      "fetchedAt": "2025-12-31T06:05:37.782Z",
+      "description": "block cipher invented by Joan Daemen and Vincent Rijmen",
+      "url": "http://www.esat.kuleuven.ac.be/~rijmen/square/"
+    },
+    {
+      "identifier": "squarespace",
+      "wikidataId": "Q7582097",
+      "name": "Squarespace",
+      "fetchedAt": "2025-12-31T06:05:41.313Z",
+      "description": "web hosting service; publicly traded American company",
+      "url": "https://www.squarespace.com"
+    },
+    {
+      "identifier": "steam",
+      "wikidataId": "Q136765161",
+      "name": "Steam",
+      "fetchedAt": "2025-12-31T06:26:01.547Z",
+      "description": "mobile version of Steam application for Android",
+      "url": "https://store.steampowered.com/mobile",
+      "manufacturer": {
+        "name": "Valve Corporation",
+        "wikidataId": "Q193559",
+        "url": "https://www.valvesoftware.com",
+        "country": "US",
+        "fetchedAt": "2025-12-31T06:26:01.547Z"
+      }
+    },
+    {
+      "identifier": "stripe",
+      "wikidataId": "Q342029",
+      "name": "Stripe",
+      "fetchedAt": "2025-12-31T06:43:02.654Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "substack",
+      "wikidataId": "Q63435709",
+      "name": "Substack",
+      "fetchedAt": "2025-12-31T06:44:14.484Z",
+      "description": "publishing platform",
+      "url": "https://substack.com"
+    },
+    {
+      "identifier": "surveymonkey",
+      "wikidataId": "Q162852",
+      "name": "SurveyMonkey",
+      "fetchedAt": "2025-12-31T07:02:09.069Z",
+      "description": "Global online survey, forms and feedback SaaS platform used by businesses, researchers (and students) and individuals",
+      "url": "https://www.surveymonkey.com/"
+    },
+    {
+      "identifier": "tableau",
+      "wikidataId": "Q343131",
+      "name": "Tableau",
+      "fetchedAt": "2025-12-31T07:27:37.393Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "taia",
+      "wikidataId": "Q3513955",
+      "name": "Taia",
+      "fetchedAt": "2025-12-31T07:28:13.076Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "tally",
+      "wikidataId": "Q1547430",
+      "name": "Tally",
+      "fetchedAt": "2025-12-31T07:28:16.217Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "tana",
+      "wikidataId": "Q224344",
+      "name": "Tana",
+      "fetchedAt": "2025-12-31T07:28:18.316Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "telegram",
+      "wikidataId": "Q25502975",
+      "name": "Telegram",
+      "fetchedAt": "2025-12-31T07:45:10.790Z",
+      "description": "Croatian news website",
+      "url": "https://www.telegram.hr/"
+    },
+    {
+      "identifier": "threads",
+      "wikidataId": "Q120797914",
+      "name": "Threads",
+      "fetchedAt": "2025-12-31T08:10:51.816Z",
+      "description": "social media app",
+      "url": "https://www.threads.net/",
+      "country": "US",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Meta",
+        "wikidataId": "Q380",
+        "url": "https://www.meta.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T08:10:51.816Z"
+      }
+    },
+    {
+      "identifier": "todoist",
+      "wikidataId": "Q7812817",
+      "name": "Todoist",
+      "fetchedAt": "2025-12-31T08:28:46.166Z",
+      "description": "project management software",
+      "url": "https://todoist.com",
+      "manufacturer": {
+        "name": "Doist",
+        "wikidataId": "Q16249122",
+        "url": "http://doist.io",
+        "fetchedAt": "2025-12-31T08:28:46.166Z"
+      }
+    },
+    {
+      "identifier": "trello",
+      "wikidataId": "Q7838011",
+      "name": "Trello",
+      "fetchedAt": "2025-12-31T08:29:22.331Z",
+      "description": "software application; owned since 2017 by Atlassian.com",
+      "url": "https://trello.com/",
+      "license": "proprietary license",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Atlassian",
+        "wikidataId": "Q757307",
+        "url": "https://www.atlassian.com/",
+        "country": "AU",
+        "fetchedAt": "2025-12-31T08:29:22.331Z"
+      }
+    },
+    {
+      "identifier": "tricount",
+      "wikidataId": "Q86662057",
+      "name": "Tricount",
+      "fetchedAt": "2025-12-31T08:29:26.186Z",
+      "url": "https://www.tricount.com/en/"
+    },
+    {
+      "identifier": "twilio",
+      "wikidataId": "Q7858039",
+      "name": "Twilio",
+      "fetchedAt": "2025-12-31T08:29:27.806Z",
+      "description": "US technology company",
+      "url": "http://www.authy.com"
+    },
+    {
+      "identifier": "twist",
+      "wikidataId": "Q7858459",
+      "name": "Twist",
+      "fetchedAt": "2025-12-31T08:30:02.664Z",
+      "description": "software for test automation and functional testing",
+      "url": "http://www.thoughtworks-studios.com/agile-test-automation",
+      "manufacturer": {
+        "name": "ThoughtWorks",
+        "wikidataId": "Q10382234",
+        "url": "http://www.thoughtworks.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T08:30:02.664Z"
+      }
+    },
+    {
+      "identifier": "udemy",
+      "wikidataId": "Q7877165",
+      "name": "Udemy",
+      "fetchedAt": "2025-12-31T08:34:11.721Z",
+      "description": "online learning platform",
+      "url": "https://www.udemy.com/"
+    },
+    {
+      "identifier": "unity",
+      "wikidataId": "Q381140",
+      "name": "Unity",
+      "fetchedAt": "2025-12-31T08:34:48.024Z",
+      "description": "Ubuntu graphical user interface developed and maintained by Canonical and UBports",
+      "url": "https://unityd.org/",
+      "license": "GNU Lesser General Public License, version 3.0",
+      "isOpenSource": true
+    },
+    {
+      "identifier": "v0",
+      "wikidataId": "Q1903993",
+      "name": "V0",
+      "fetchedAt": "2025-12-31T08:39:20.745Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "vanta",
+      "wikidataId": "Q7915194",
+      "name": "Vanta",
+      "fetchedAt": "2025-12-31T08:40:56.255Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "warp",
+      "wikidataId": "Q4018234",
+      "name": "Warp",
+      "fetchedAt": "2025-12-31T08:44:26.170Z",
+      "description": "2012 video game",
+      "url": "https://www.ea.com/warp",
+      "country": "CA",
+      "manufacturer": {
+        "name": "Trapdoor",
+        "wikidataId": "Q7835553",
+        "fetchedAt": "2025-12-31T08:44:26.170Z"
+      }
+    },
+    {
+      "identifier": "webflow",
+      "wikidataId": "Q20160951",
+      "name": "Webflow",
+      "fetchedAt": "2025-12-31T08:44:29.784Z",
+      "description": "website development tool",
+      "url": "https://webflow.com",
+      "manufacturer": {
+        "name": "Webflow Inc.",
+        "wikidataId": "Q114688252",
+        "fetchedAt": "2025-12-31T08:44:29.784Z"
+      }
+    },
+    {
+      "identifier": "wetransfer",
+      "wikidataId": "Q15142862",
+      "name": "WeTransfer",
+      "fetchedAt": "2025-12-31T08:45:39.274Z",
+      "description": "cloud-based file transfer service",
+      "url": "http://wetransfer.com/",
+      "country": "NL"
+    },
+    {
+      "identifier": "willow",
+      "wikidataId": "Q113309016",
+      "name": "Willow",
+      "fetchedAt": "2025-12-31T08:46:14.362Z",
+      "description": "social media landing page service",
+      "url": "https://wlo.link/"
+    },
+    {
+      "identifier": "windows",
+      "wikidataId": "Q253494",
+      "name": "Windows",
+      "fetchedAt": "2025-12-31T08:46:18.093Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "wix",
+      "wikidataId": "Q2586995",
+      "name": "Wix",
+      "fetchedAt": "2025-12-31T08:47:30.499Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "wp-engine",
+      "wikidataId": "Q19903819",
+      "name": "WP Engine",
+      "fetchedAt": "2025-12-31T08:49:40.154Z",
+      "description": "WordPress hosting and technology company",
+      "url": "https://wpengine.com"
+    },
+    {
+      "identifier": "xero",
+      "wikidataId": "Q8043794",
+      "name": "Xero",
+      "fetchedAt": "2025-12-31T08:50:15.017Z",
+      "description": "Accounting software company",
+      "url": "https://www.xero.com/"
+    },
+    {
+      "identifier": "youtube",
+      "wikidataId": "Q41697543",
+      "name": "YouTube",
+      "fetchedAt": "2025-12-31T08:53:36.595Z",
+      "description": "mobile app",
+      "url": "https://m.youtube.com",
+      "country": "US",
+      "license": "end-user license agreement",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Google",
+        "wikidataId": "Q95",
+        "url": "https://about.google/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T08:53:36.595Z"
+      }
+    },
+    {
+      "identifier": "zapier",
+      "wikidataId": "Q27150165",
+      "name": "Zapier",
+      "fetchedAt": "2025-12-31T08:53:40.782Z",
+      "description": "software company based in California",
+      "url": "http://zapier.com"
+    },
+    {
+      "identifier": "zephyr",
+      "wikidataId": "Q22909895",
+      "name": "Zephyr",
+      "fetchedAt": "2025-12-31T08:54:50.169Z",
+      "description": "free real-time operating system",
+      "url": "https://www.zephyrproject.org",
+      "license": "Apache Software License 2.0",
+      "isOpenSource": false,
+      "manufacturer": {
+        "name": "Linux Foundation",
+        "wikidataId": "Q858851",
+        "url": "https://www.linuxfoundation.org/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T08:54:50.169Z"
+      }
+    },
+    {
+      "identifier": "zoho",
+      "wikidataId": "Q24194957",
+      "name": "Zoho",
+      "fetchedAt": "2025-12-31T08:55:28.583Z",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "zoho-crm",
+      "wikidataId": "Q135558078",
+      "name": "Zoho CRM",
+      "fetchedAt": "2025-12-31T08:55:30.300Z",
+      "description": "customer relationship management software"
+    },
+    {
+      "identifier": "zoho-mail",
+      "wikidataId": "Q24192975",
+      "name": "Zoho Mail",
+      "fetchedAt": "2025-12-31T08:55:35.050Z",
+      "url": "https://www.zoho.com/"
+    },
+    {
+      "identifier": "zoom",
+      "wikidataId": "Q94979732",
+      "name": "Zoom",
+      "fetchedAt": "2025-12-31T08:55:36.845Z",
+      "description": "social networking app",
+      "url": "https://www.zoom.com/",
+      "manufacturer": {
+        "name": "Zoom Video Communications",
+        "wikidataId": "Q17460900",
+        "url": "https://www.zoom.com/",
+        "country": "US",
+        "fetchedAt": "2025-12-31T08:55:36.845Z"
+      }
+    },
+    {
+      "identifier": "zuora",
+      "wikidataId": "Q8075320",
+      "name": "Zuora",
+      "fetchedAt": "2025-12-31T08:55:41.961Z",
+      "description": "American enterprise software company",
+      "url": "https://zuora.com/"
+    }
+  ]
+}

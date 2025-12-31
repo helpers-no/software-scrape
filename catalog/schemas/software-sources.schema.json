@@ -5,17 +5,33 @@
     "description": "Registry of data sources with trust levels, publisher info, and scraper status",
     "type": "object",
     "properties": {
-        "@context": { "type": "string", "const": "https://schema.org" },
-        "@type": { "type": "string", "const": "ItemList" },
-        "name": { "type": "string" },
-        "description": { "type": "string" },
-        "numberOfItems": { "type": "integer", "minimum": 0 },
+        "@context": {
+            "type": "string",
+            "const": "https://schema.org"
+        },
+        "@type": {
+            "type": "string",
+            "const": "ItemList"
+        },
+        "name": {
+            "type": "string"
+        },
+        "description": {
+            "type": "string"
+        },
+        "numberOfItems": {
+            "type": "integer",
+            "minimum": 0
+        },
         "itemListElement": {
             "type": "array",
             "items": {
                 "type": "object",
                 "properties": {
-                    "@type": { "type": "string", "const": "DataCatalog" },
+                    "@type": {
+                        "type": "string",
+                        "const": "DataCatalog"
+                    },
                     "identifier": {
                         "type": "string",
                         "pattern": "^[a-z0-9-]+$",
@@ -40,7 +56,13 @@
                         "properties": {
                             "@type": {
                                 "type": "string",
-                                "enum": ["GovernmentOrganization", "NonProfit", "Corporation", "Organization", "Project"],
+                                "enum": [
+                                    "GovernmentOrganization",
+                                    "NonProfit",
+                                    "Corporation",
+                                    "Organization",
+                                    "Project"
+                                ],
                                 "description": "Type of publisher organization"
                             },
                             "name": {
@@ -53,8 +75,8 @@
                             },
                             "addressCountry": {
                                 "type": "string",
-                                "pattern": "^[A-Z]{2}$",
-                                "description": "ISO 3166-1 alpha-2 country code"
+                                "pattern": "^([A-Z]{2}|XX|EU)$",
+                                "description": "ISO 3166-1 alpha-2 country code, XX for unknown, EU for European Union"
                             },
                             "url": {
                                 "type": "string",
@@ -66,7 +88,11 @@
                                 "description": "Parent organization name if applicable"
                             }
                         },
-                        "required": ["@type", "name", "addressCountry"]
+                        "required": [
+                            "@type",
+                            "name",
+                            "addressCountry"
+                        ]
                     },
                     "trustLevel": {
                         "type": "integer",
@@ -76,7 +102,13 @@
                     },
                     "trustLabel": {
                         "type": "string",
-                        "enum": ["government-vetted", "foundation-backed", "expert-curated", "community-curated", "aggregator"],
+                        "enum": [
+                            "government-vetted",
+                            "foundation-backed",
+                            "expert-curated",
+                            "community-curated",
+                            "aggregator"
+                        ],
                         "description": "Human-readable trust category"
                     },
                     "license": {
@@ -85,12 +117,23 @@
                     },
                     "dataFormat": {
                         "type": "string",
-                        "enum": ["json-api", "html", "yaml", "csv", "markdown", "mixed"],
+                        "enum": [
+                            "json-api",
+                            "html",
+                            "yaml",
+                            "csv",
+                            "markdown",
+                            "mixed"
+                        ],
                         "description": "Primary data format"
                     },
                     "status": {
                         "type": "string",
-                        "enum": ["implemented", "planned", "deprecated"],
+                        "enum": [
+                            "implemented",
+                            "planned",
+                            "deprecated"
+                        ],
                         "description": "Scraper implementation status"
                     },
                     "priority": {
@@ -105,15 +148,23 @@
                     },
                     "targetPersonas": {
                         "type": "array",
-                        "items": { "type": "string" },
+                        "items": {
+                            "type": "string"
+                        },
                         "description": "Target user personas from software-personas.json"
                     },
                     "outputs": {
                         "type": "object",
                         "properties": {
-                            "products": { "type": "boolean" },
-                            "categories": { "type": "boolean" },
-                            "alternatives": { "type": "boolean" }
+                            "products": {
+                                "type": "boolean"
+                            },
+                            "categories": {
+                                "type": "boolean"
+                            },
+                            "alternatives": {
+                                "type": "boolean"
+                            }
                         },
                         "description": "What data types this source provides"
                     },
@@ -141,9 +192,23 @@
                         "description": "When this source entry was last updated"
                     }
                 },
-                "required": ["identifier", "name", "url", "publisher", "trustLevel", "trustLabel", "status", "dateModified"]
+                "required": [
+                    "identifier",
+                    "name",
+                    "url",
+                    "publisher",
+                    "trustLevel",
+                    "trustLabel",
+                    "status",
+                    "dateModified"
+                ]
             }
         }
     },
-    "required": ["@context", "@type", "name", "itemListElement"]
+    "required": [
+        "@context",
+        "@type",
+        "name",
+        "itemListElement"
+    ]
 }

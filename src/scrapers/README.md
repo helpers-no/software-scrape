@@ -169,6 +169,41 @@ For complete architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
 | `npm run data:validate` | Validate output data against output schemas |
 | `npm run catalog:check-duplicates` | Find potential duplicates |
 | `npm run catalog:suggest-canonical` | Suggest new canonical entries |
+| `npm run catalog:export-stubs` | Export stub products needing enrichment |
+| `npm run catalog:generate-vendors` | Auto-generate missing vendors |
+| `npm run scrape:wikidata` | Enrich stub products from Wikidata |
+| `npm run scrape:homepage-meta` | Enrich stub products from homepage meta |
+
+### Weekly Update Workflow
+
+All scripts are **idempotent** and can be re-run safely. For weekly updates:
+
+```bash
+# 1. Run primary scrapers (fetch latest data from sources)
+npm run scrape:euro-stack
+npm run scrape:openalternative
+# ... other scrapers
+
+# 2. Build catalog (merges all scraped data)
+npm run catalog:build
+
+# 3. Run enrichment scrapers (only processes new/changed products)
+npm run scrape:wikidata          # ~10 min, resumes from last run
+npm run scrape:homepage-meta     # ~10 min, resumes from last run
+
+# 4. Rebuild catalog with enrichments
+npm run catalog:build
+
+# 5. Generate missing vendors
+npm run catalog:generate-vendors
+
+# 6. Generate output and validate
+npm run catalog:output
+npm run catalog:validate
+npm run data:validate
+```
+
+**Note:** Enrichment scrapers skip already-processed products, so subsequent runs are fast.
 
 ---
 

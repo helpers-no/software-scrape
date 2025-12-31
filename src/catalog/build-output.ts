@@ -14,6 +14,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
+import { loadCanonicalLookup } from '../core/canonical-lookup';
 
 // === PATHS ===
 const CATALOG_DIR = path.join(__dirname, '../../catalog');
@@ -294,15 +295,21 @@ function buildOutput(): void {
   // Build lookup maps
   console.log('\nBuilding lookup maps...');
 
+  // Load canonical lookup for ID mapping
+  const canonicalLookup = loadCanonicalLookup();
+  const mapProductId = (id: string) => canonicalLookup.resolve(id);
+
   const vendorLookup = new Map<string, CatalogVendor>();
   for (const vendor of vendors) {
     vendorLookup.set(vendor.identifier, vendor);
   }
 
-  // Build assessment lookup (by product identifier)
+  // Build assessment lookup (by product identifier, with canonical mapping)
   const assessmentLookup = new Map<string, CatalogAssessment>();
   for (const assessment of assessments) {
-    assessmentLookup.set(assessment.itemReviewed, assessment);
+    const mappedId = mapProductId(assessment.itemReviewed);
+    assessment.itemReviewed = mappedId;
+    assessmentLookup.set(mappedId, assessment);
   }
   console.log(`  - Assessment lookup: ${assessmentLookup.size} products with assessments`);
 
@@ -313,25 +320,29 @@ function buildOutput(): void {
   }
   console.log(`  - Source lookup: ${sourceLookup.size} sources registered`);
 
-  // Build bidirectional alternatives lookup
+  // Build bidirectional alternatives lookup (with canonical mapping)
   // isSimilarTo: products that this product can replace
   // isAlternativeFor: products that list this as alternative
   const isSimilarToMap = new Map<string, Set<string>>();
   const isAlternativeForMap = new Map<string, Set<string>>();
 
   for (const alt of alternatives) {
+    // Map identifier and isSimilarTo to canonical IDs
+    const mappedIdentifier = mapProductId(alt.identifier);
+    const mappedSimilarTo = alt.isSimilarTo.map(mapProductId);
+
     // isAlternativeFor: the identifier has these as alternatives
-    if (!isAlternativeForMap.has(alt.identifier)) {
-      isAlternativeForMap.set(alt.identifier, new Set());
+    if (!isAlternativeForMap.has(mappedIdentifier)) {
+      isAlternativeForMap.set(mappedIdentifier, new Set());
     }
-    for (const altId of alt.isSimilarTo) {
-      isAlternativeForMap.get(alt.identifier)!.add(altId);
+    for (const altId of mappedSimilarTo) {
+      isAlternativeForMap.get(mappedIdentifier)!.add(altId);
 
       // isSimilarTo: each alternative can replace the identifier
       if (!isSimilarToMap.has(altId)) {
         isSimilarToMap.set(altId, new Set());
       }
-      isSimilarToMap.get(altId)!.add(alt.identifier);
+      isSimilarToMap.get(altId)!.add(mappedIdentifier);
     }
   }
 

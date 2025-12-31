@@ -13,7 +13,12 @@
     "data:validate": "cd data/software && node validate.js",
     "catalog:check-duplicates": "ts-node src/catalog/check-duplicates.ts",
     "catalog:export-canonical": "ts-node src/catalog/export-canonical.ts",
-    "catalog:suggest-canonical": "ts-node src/catalog/suggest-canonical.ts"
+    "catalog:suggest-canonical": "ts-node src/catalog/suggest-canonical.ts",
+    "catalog:export-stubs": "ts-node src/catalog/export-stubs.ts",
+    "scrape:wikidata": "ts-node src/scrapers/wikidata/index.ts",
+    "scrape:homepage-meta": "ts-node src/scrapers/homepage-meta/index.ts",
+    "scrape:alternativeto": "ts-node src/scrapers/alternativeto/index.ts",
+    "catalog:generate-vendors": "ts-node src/catalog/generate-vendors.ts"
   },
   "keywords": [],
   "author": "",

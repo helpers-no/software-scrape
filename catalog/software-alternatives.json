@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Alternatives",
   "description": "Mappings between proprietary software and open source alternatives",
-  "numberOfItems": 1545,
+  "numberOfItems": 1530,
   "itemListElement": [
     {
       "identifier": "0-finance",
@@ -85,7 +85,7 @@
       "identifier": "aapanel",
       "isSimilarTo": [
         "1panel",
-        "openpanel-co",
+        "openpanel",
         "openpanel"
       ],
       "sources": [
@@ -196,9 +196,9 @@
       "identifier": "access-management",
       "isSimilarTo": [
         "access-management-iam",
-        "amazon-identity",
+        "aws-identity",
         "azure-identity-management",
-        "identity",
+        "identity-platform",
         "aws-identity",
         "identity-platform"
       ],
@@ -215,9 +215,9 @@
       "identifier": "access-management-iam",
       "isSimilarTo": [
         "access-management",
-        "amazon-identity",
+        "aws-identity",
         "azure-identity-management",
-        "identity",
+        "identity-platform",
         "aws-identity",
         "identity-platform"
       ],
@@ -465,7 +465,7 @@
     {
       "identifier": "adobe-photoshop",
       "isSimilarTo": [
-        "gnu-image-manipulation-program-gimp",
+        "gimp",
         "krita",
         "gimp"
       ],
@@ -807,7 +807,7 @@
       "identifier": "algolia",
       "isSimilarTo": [
         "apache-solr",
-        "elasticsearch-8",
+        "elasticsearch",
         "meilisearch",
         "tantivy",
         "typesense",
@@ -838,7 +838,7 @@
     {
       "identifier": "alloydb-for-postgresql",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "azure-cosmos-db-for-postgresql",
         "azure-sql-database",
         "aws-aurora"
@@ -896,51 +896,10 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "amazon-appflow",
-      "isSimilarTo": [
-        "application-integration",
-        "azure-logic-apps",
-        "integration-connectors"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "amazon-athena",
       "isSimilarTo": [
         "bigquery",
         "microsoft-fabric"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
-      "identifier": "amazon-aurora",
-      "isSimilarTo": [
-        "alloydb-for-postgresql",
-        "amazon-dynamodb",
-        "amazon-keyspaces",
-        "amazon-neptune",
-        "amazon-relational-database-service-rds",
-        "azure-cosmos-db",
-        "azure-cosmos-db-for-postgresql",
-        "azure-database-for-mysql",
-        "azure-database-for-postgresql",
-        "azure-sql-database",
-        "cloud-sql",
-        "spanner"
       ],
       "sources": [
         {
@@ -987,7 +946,7 @@
     {
       "identifier": "amazon-bedrock-knowledge-bases",
       "isSimilarTo": [
-        "amazon-kendra",
+        "aws-kendra",
         "azure-ai-language",
         "azure-ai-search",
         "vertex-ai-rag-engine",
@@ -1117,42 +1076,10 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "amazon-cognito",
-      "isSimilarTo": [
-        "azure-active-directory-b2c",
-        "azure-app-service-authentication-easy-auth",
-        "firebase-authentication",
-        "identity-platform"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "amazon-comprehend",
       "isSimilarTo": [
         "azure-text-analytics",
         "natural-language-ai"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
-      "identifier": "amazon-connect",
-      "isSimilarTo": [
-        "customer-engagement-suite-with-google-ai",
-        "microsoft-dynamics-365-contact-center"
       ],
       "sources": [
         {
@@ -1215,7 +1142,7 @@
     {
       "identifier": "amazon-dynamodb",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-documentdb",
         "amazon-keyspaces",
         "amazon-neptune",
@@ -1241,20 +1168,6 @@
       "isSimilarTo": [
         "azure-m-series-mv3-family",
         "memory-optimized-machine-family"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
-      "identifier": "amazon-ec2-instance-connect",
-      "isSimilarTo": [
-        "os-login"
       ],
       "sources": [
         {
@@ -1430,26 +1343,6 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "amazon-eventbridge",
-      "isSimilarTo": [
-        "amazon-simple-notification-service-sns",
-        "amazon-simple-queue-service-sqs",
-        "azure-logic-apps",
-        "azure-queue-storage",
-        "azure-service-bus",
-        "cloud-scheduler",
-        "cloud-tasks"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "amazon-fraud-detector",
       "isSimilarTo": [
         "anti-money-laundering-ai-aml-ai"
@@ -1544,42 +1437,9 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "amazon-identity",
-      "isSimilarTo": [
-        "access-management",
-        "access-management-iam",
-        "azure-identity-management",
-        "identity"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
-      "identifier": "amazon-kendra",
-      "isSimilarTo": [
-        "amazon-bedrock-knowledge-bases",
-        "azure-ai-search",
-        "vertex-ai-search"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "amazon-keyspaces",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-dynamodb",
         "amazon-neptune",
         "azure-cosmos-db",
@@ -1698,7 +1558,7 @@
     {
       "identifier": "amazon-neptune",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-dynamodb",
         "amazon-keyspaces",
         "azure-cosmos-db",
@@ -1916,7 +1776,7 @@
     {
       "identifier": "amazon-relational-database-service-rds",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "azure-database-for-mysql",
         "azure-database-for-postgresql",
         "azure-sql-database",
@@ -1971,7 +1831,7 @@
       "identifier": "amazon-simple-notification-service-sns",
       "isSimilarTo": [
         "amazon-device-messaging-adm",
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "amazon-simple-queue-service-sqs",
         "azure-notification-hubs",
         "azure-queue-storage",
@@ -1993,7 +1853,7 @@
     {
       "identifier": "amazon-simple-queue-service-sqs",
       "isSimilarTo": [
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "amazon-simple-notification-service-sns",
         "azure-queue-storage",
         "azure-service-bus",
@@ -2543,7 +2403,7 @@
     {
       "identifier": "application-integration",
       "isSimilarTo": [
-        "amazon-appflow",
+        "aws-appflow",
         "azure-logic-apps",
         "integration-connectors",
         "aws-appflow"
@@ -2912,7 +2772,7 @@
         "ocm-organizational-credential-manager",
         "pocket-id",
         "quasr",
-        "supertokens-core",
+        "supertokens",
         "teleport",
         "uniqkey",
         "vereign-seal",
@@ -3182,11 +3042,11 @@
     {
       "identifier": "aws-appflow",
       "isSimilarTo": [
-        "azure-data-factory",
-        "bigquery-data-transfer-service",
         "application-integration",
         "azure-logic-apps",
-        "integration-connectors"
+        "integration-connectors",
+        "azure-data-factory",
+        "bigquery-data-transfer-service"
       ],
       "sources": [
         {
@@ -3280,10 +3140,6 @@
     {
       "identifier": "aws-aurora",
       "isSimilarTo": [
-        "ferretdb",
-        "neon-postgres",
-        "supabase",
-        "tidb",
         "alloydb-for-postgresql",
         "amazon-dynamodb",
         "amazon-keyspaces",
@@ -3295,21 +3151,25 @@
         "azure-database-for-postgresql",
         "azure-sql-database",
         "cloud-sql",
-        "spanner"
+        "spanner",
+        "ferretdb",
+        "neon-postgres",
+        "supabase",
+        "tidb"
       ],
       "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/alternatives/aws-aurora",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        },
         {
           "sourceName": "cloud-service-map",
           "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
           "fetchedAt": "2025-12-29T17:20:36.965Z"
+        },
+        {
+          "sourceName": "openalternative",
+          "sourceUrl": "https://openalternative.co/alternatives/aws-aurora",
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
         }
       ],
-      "dateModified": "2025-12-30"
+      "dateModified": "2025-12-29"
     },
     {
       "identifier": "aws-backup",
@@ -3484,21 +3344,6 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "aws-code-commit",
-      "isSimilarTo": [
-        "azure-repos",
-        "cloud-source-repositories"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "aws-codeartifact",
       "isSimilarTo": [
         "amazon-elastic-container-registry-ecr",
@@ -3537,8 +3382,8 @@
       "identifier": "aws-codecommit",
       "isSimilarTo": [
         "azure-repos",
-        "secure-source-manager",
-        "cloud-source-repositories"
+        "cloud-source-repositories",
+        "secure-source-manager"
       ],
       "sources": [
         {
@@ -3590,15 +3435,15 @@
     {
       "identifier": "aws-cognito",
       "isSimilarTo": [
+        "azure-active-directory-b2c",
+        "azure-app-service-authentication-easy-auth",
+        "firebase-authentication",
+        "identity-platform",
         "authman",
         "logto",
         "pocket-id",
         "quasr",
         "zitadel",
-        "azure-active-directory-b2c",
-        "azure-app-service-authentication-easy-auth",
-        "firebase-authentication",
-        "identity-platform",
         "better-auth",
         "cerbos",
         "hanko",
@@ -3610,19 +3455,19 @@
       ],
       "sources": [
         {
-          "sourceName": "euro-stack",
-          "sourceUrl": "https://euro-stack.com/alternatives/aws-cognito",
-          "fetchedAt": "2025-12-29T19:40:33.793Z"
-        },
-        {
           "sourceName": "cloud-service-map",
           "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
           "fetchedAt": "2025-12-29T17:20:36.965Z"
         },
         {
+          "sourceName": "euro-stack",
+          "sourceUrl": "https://euro-stack.com/alternatives/aws-cognito",
+          "fetchedAt": "2025-12-29T19:40:33.793Z"
+        },
+        {
           "sourceName": "openalternative",
           "sourceUrl": "https://openalternative.co/alternatives/aws-cognito",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
         }
       ],
       "dateModified": "2025-12-29"
@@ -3653,10 +3498,10 @@
     {
       "identifier": "aws-connect",
       "isSimilarTo": [
-        "google-cloud-contact-center-as-a-service-ccaas",
-        "microsoft-dynamics-contact-center",
         "customer-engagement-suite-with-google-ai",
-        "microsoft-dynamics-365-contact-center"
+        "microsoft-dynamics-365-contact-center",
+        "google-cloud-contact-center-as-a-service-ccaas",
+        "microsoft-dynamics-contact-center"
       ],
       "sources": [
         {
@@ -3844,9 +3689,9 @@
     {
       "identifier": "aws-ec2-instance-connect",
       "isSimilarTo": [
+        "os-login",
         "azure-bastion",
-        "ssh-in-browser",
-        "os-login"
+        "ssh-in-browser"
       ],
       "sources": [
         {
@@ -3900,15 +3745,15 @@
     {
       "identifier": "aws-eventbridge",
       "isSimilarTo": [
-        "azure-event-grid",
-        "eventarc",
         "amazon-simple-notification-service-sns",
         "amazon-simple-queue-service-sqs",
         "azure-logic-apps",
         "azure-queue-storage",
         "azure-service-bus",
         "cloud-scheduler",
-        "cloud-tasks"
+        "cloud-tasks",
+        "azure-event-grid",
+        "eventarc"
       ],
       "sources": [
         {
@@ -4072,14 +3917,13 @@
     {
       "identifier": "aws-identity",
       "isSimilarTo": [
-        "access-management-roles-anywhere",
-        "workload-identity-federation",
-        "workload-identity-federation-in-microsoft-entra-workload-id",
         "access-management",
         "access-management-iam",
         "azure-identity-management",
-        "identity",
-        "identity-platform"
+        "identity-platform",
+        "access-management-roles-anywhere",
+        "workload-identity-federation",
+        "workload-identity-federation-in-microsoft-entra-workload-id"
       ],
       "sources": [
         {
@@ -4108,30 +3952,30 @@
     {
       "identifier": "aws-kendra",
       "isSimilarTo": [
+        "amazon-bedrock-knowledge-bases",
+        "azure-ai-search",
+        "vertex-ai-search",
         "elasticsearch",
         "manticore",
         "meilisearch",
         "onyx",
         "opensearch",
         "swirl",
-        "typesense",
-        "amazon-bedrock-knowledge-bases",
-        "azure-ai-search",
-        "vertex-ai-search"
+        "typesense"
       ],
       "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/alternatives/aws-kendra",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        },
         {
           "sourceName": "cloud-service-map",
           "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
           "fetchedAt": "2025-12-29T17:20:36.965Z"
+        },
+        {
+          "sourceName": "openalternative",
+          "sourceUrl": "https://openalternative.co/alternatives/aws-kendra",
+          "fetchedAt": "2025-12-30T11:10:31.657Z"
         }
       ],
-      "dateModified": "2025-12-30"
+      "dateModified": "2025-12-29"
     },
     {
       "identifier": "aws-key-management-service-kms",
@@ -5104,7 +4948,7 @@
     {
       "identifier": "azure-active-directory-b2c",
       "isSimilarTo": [
-        "amazon-cognito",
+        "aws-cognito",
         "identity-platform",
         "aws-cognito"
       ],
@@ -5212,7 +5056,7 @@
       "isSimilarTo": [
         "amazon-bedrock-knowledge-bases",
         "amazon-cloud-search",
-        "amazon-kendra",
+        "aws-kendra",
         "amazon-lex-for-retail",
         "amazon-personalize",
         "dynamics-365-commerce",
@@ -5333,7 +5177,7 @@
     {
       "identifier": "azure-app-service-authentication-easy-auth",
       "isSimilarTo": [
-        "amazon-cognito",
+        "aws-cognito",
         "firebase-authentication",
         "aws-cognito"
       ],
@@ -5675,7 +5519,7 @@
     {
       "identifier": "azure-cosmos-db",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-documentdb",
         "amazon-dynamodb",
         "amazon-keyspaces",
@@ -5700,7 +5544,7 @@
       "identifier": "azure-cosmos-db-for-postgresql",
       "isSimilarTo": [
         "alloydb-for-postgresql",
-        "amazon-aurora",
+        "aws-aurora",
         "azure-sql-database",
         "aws-aurora"
       ],
@@ -5807,7 +5651,7 @@
     {
       "identifier": "azure-database-for-mysql",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-relational-database-service-rds",
         "azure-database-for-postgresql",
         "azure-sql-database",
@@ -5826,7 +5670,7 @@
     {
       "identifier": "azure-database-for-postgresql",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-relational-database-service-rds",
         "azure-database-for-mysql",
         "azure-sql-database",
@@ -6143,8 +5987,8 @@
       "isSimilarTo": [
         "access-management",
         "access-management-iam",
-        "amazon-identity",
-        "identity",
+        "aws-identity",
+        "identity-platform",
         "aws-identity",
         "identity-platform"
       ],
@@ -6226,8 +6070,8 @@
     {
       "identifier": "azure-logic-apps",
       "isSimilarTo": [
-        "amazon-appflow",
-        "amazon-eventbridge",
+        "aws-appflow",
+        "aws-eventbridge",
         "application-integration",
         "aws-step-functions",
         "cloud-scheduler",
@@ -6695,7 +6539,7 @@
     {
       "identifier": "azure-queue-storage",
       "isSimilarTo": [
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "amazon-simple-notification-service-sns",
         "amazon-simple-queue-service-sqs",
         "azure-service-bus",
@@ -6714,7 +6558,7 @@
     {
       "identifier": "azure-repos",
       "isSimilarTo": [
-        "aws-code-commit",
+        "aws-codecommit",
         "aws-codecommit",
         "cloud-source-repositories",
         "secure-source-manager"
@@ -6794,7 +6638,7 @@
     {
       "identifier": "azure-service-bus",
       "isSimilarTo": [
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "amazon-simple-notification-service-sns",
         "amazon-simple-queue-service-sqs",
         "azure-queue-storage",
@@ -6862,7 +6706,7 @@
       "identifier": "azure-sql-database",
       "isSimilarTo": [
         "alloydb-for-postgresql",
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-dynamodb",
         "amazon-keyspaces",
         "amazon-neptune",
@@ -9458,7 +9302,7 @@
     {
       "identifier": "cloud-scheduler",
       "isSimilarTo": [
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "azure-logic-apps",
         "aws-eventbridge"
       ],
@@ -9503,7 +9347,7 @@
     {
       "identifier": "cloud-source-repositories",
       "isSimilarTo": [
-        "aws-code-commit",
+        "aws-codecommit",
         "azure-repos",
         "aws-codecommit"
       ],
@@ -9519,7 +9363,7 @@
     {
       "identifier": "cloud-sql",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-relational-database-service-rds",
         "azure-database-for-mysql",
         "azure-database-for-postgresql",
@@ -9582,7 +9426,7 @@
     {
       "identifier": "cloud-tasks",
       "isSimilarTo": [
-        "amazon-eventbridge",
+        "aws-eventbridge",
         "amazon-simple-notification-service-sns",
         "amazon-simple-queue-service-sqs",
         "azure-queue-storage",
@@ -10565,7 +10409,7 @@
       "isSimilarTo": [
         "1panel",
         "aapanel",
-        "openpanel-co",
+        "openpanel",
         "openpanel"
       ],
       "sources": [
@@ -10752,7 +10596,7 @@
     {
       "identifier": "customer-engagement-suite-with-google-ai",
       "isSimilarTo": [
-        "amazon-connect",
+        "aws-connect",
         "microsoft-dynamics-365-contact-center",
         "aws-connect"
       ],
@@ -10923,7 +10767,7 @@
         "phpsysinfo",
         "pingping",
         "prometheus",
-        "promotheus",
+        "prometheus",
         "quickwit",
         "scrutiny",
         "semonto",
@@ -11312,9 +11156,9 @@
         "apprise",
         "nextcloud-social",
         "relatedchat",
-        "rocketchat",
+        "rocket-chat",
         "zulip",
-        "element-matrix",
+        "element",
         "mumble",
         "element",
         "rocket-chat",
@@ -11716,13 +11560,13 @@
       "isSimilarTo": [
         "abilian-crm",
         "civicrm-on-drupal",
-        "dolibarr-erp-crm",
+        "dolibarr",
         "dolibarr",
         "erp5",
         "espocrm",
         "idurar-erp-crm",
         "libreerp",
-        "odoo-software",
+        "odoo",
         "ofbiz",
         "sics-pc",
         "suitecrm",
@@ -11799,7 +11643,7 @@
         "netdata",
         "oneuptime",
         "prometheus",
-        "promotheus",
+        "prometheus",
         "semonto",
         "victoriametrics",
         "zabbix"
@@ -12316,7 +12160,7 @@
       "identifier": "facebook-messenger",
       "isSimilarTo": [
         "signal",
-        "element-matrix",
+        "element",
         "snikket",
         "xmpp",
         "delta-chat",
@@ -12655,7 +12499,7 @@
     {
       "identifier": "firebase-authentication",
       "isSimilarTo": [
-        "amazon-cognito",
+        "aws-cognito",
         "azure-app-service-authentication-easy-auth",
         "aws-cognito"
       ],
@@ -13869,21 +13713,6 @@
       "dateModified": "2025-12-30"
     },
     {
-      "identifier": "glow",
-      "isSimilarTo": [
-        "linkstack",
-        "littlelink"
-      ],
-      "sources": [
-        {
-          "sourceName": "openalternative-similarTo",
-          "sourceUrl": "https://openalternative.co/glow",
-          "fetchedAt": "2025-12-30T10:58:48.296Z"
-        }
-      ],
-      "dateModified": "2025-12-30"
-    },
-    {
       "identifier": "gmail",
       "isSimilarTo": [
         "tuta",
@@ -14077,7 +13906,7 @@
         "mostlymatter",
         "opentouch-message-center",
         "prose",
-        "rocketchat",
+        "rocket-chat",
         "threema-work",
         "threemaeducation",
         "wire",
@@ -14543,7 +14372,7 @@
         "navigation-orientation-websites-based-on-osm",
         "openstreetmap-based-mobile-apps",
         "custom-maps-with-osm",
-        "osm-editors"
+        "openstreetmap"
       ],
       "sources": [
         {
@@ -14816,9 +14645,9 @@
         "postfix-admin",
         "postfix",
         "raidboxes-emails",
-        "scenarichain-server",
+        "scenarichain",
         "seeweb-mail",
-        "sogo-open-source",
+        "sogo",
         "sogo",
         "sogomail",
         "stackfield",
@@ -14843,27 +14672,6 @@
         {
           "sourceName": "openalternative",
           "sourceUrl": "https://openalternative.co/alternatives/google-workspace",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ],
-      "dateModified": "2025-12-30"
-    },
-    {
-      "identifier": "googleforms",
-      "isSimilarTo": [
-        "formbricks",
-        "formizee",
-        "heyform",
-        "ikiform",
-        "limesurvey",
-        "opnform",
-        "palform",
-        "router-so"
-      ],
-      "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/alternatives/googleforms",
           "fetchedAt": "2025-12-30T08:58:20.289Z"
         }
       ],
@@ -15751,24 +15559,6 @@
       "dateModified": "2025-12-29"
     },
     {
-      "identifier": "identity",
-      "isSimilarTo": [
-        "access-management",
-        "access-management-iam",
-        "amazon-identity",
-        "azure-identity-management",
-        "aws-identity"
-      ],
-      "sources": [
-        {
-          "sourceName": "cloud-service-map",
-          "sourceUrl": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
-          "fetchedAt": "2025-12-29T17:20:36.965Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "identity-aware-proxy-iap",
       "isSimilarTo": [
         "application-proxy",
@@ -15803,13 +15593,14 @@
     {
       "identifier": "identity-platform",
       "isSimilarTo": [
-        "amazon-cognito",
-        "azure-active-directory-b2c",
-        "aws-cognito",
         "access-management",
         "access-management-iam",
         "aws-identity",
-        "azure-identity-management"
+        "azure-identity-management",
+        "aws-identity",
+        "aws-cognito",
+        "azure-active-directory-b2c",
+        "aws-cognito"
       ],
       "sources": [
         {
@@ -16118,7 +15909,7 @@
     {
       "identifier": "integration-connectors",
       "isSimilarTo": [
-        "amazon-appflow",
+        "aws-appflow",
         "application-integration",
         "azure-logic-apps",
         "aws-appflow"
@@ -17295,7 +17086,7 @@
     {
       "identifier": "linktree",
       "isSimilarTo": [
-        "glow",
+        "linky",
         "linkstack",
         "linky",
         "littlelink"
@@ -17314,13 +17105,13 @@
       "isSimilarTo": [
         "linkstack",
         "littlelink",
-        "glow",
+        "linky",
         "linky"
       ],
       "sources": [
         {
           "sourceName": "openalternative-similarTo",
-          "sourceUrl": "https://openalternative.co/linky",
+          "sourceUrl": "https://openalternative.co/glow",
           "fetchedAt": "2025-12-30T10:58:48.296Z"
         }
       ],
@@ -18481,9 +18272,9 @@
         "postfix-admin",
         "postfix",
         "raidboxes-emails",
-        "scenarichain-server",
+        "scenarichain",
         "seeweb-mail",
-        "sogo-open-source",
+        "sogo",
         "sogo",
         "stackspin",
         "stalwart-mail-server",
@@ -18590,7 +18381,7 @@
     {
       "identifier": "microsoft-dynamics-365-contact-center",
       "isSimilarTo": [
-        "amazon-connect",
+        "aws-connect",
         "customer-engagement-suite-with-google-ai",
         "aws-connect"
       ],
@@ -18803,7 +18594,7 @@
         "rainbow-office",
         "relatedchat",
         "rocket-chat",
-        "rocketchat",
+        "rocket-chat",
         "screego",
         "sip-thor",
         "spreed",
@@ -18998,7 +18789,7 @@
         "agentj",
         "cleanmail",
         "proxmox-mail-gateway",
-        "rspamd-web-ui",
+        "rspamd",
         "rspamd"
       ],
       "sources": [
@@ -19354,77 +19145,6 @@
       "dateModified": "2025-12-30"
     },
     {
-      "identifier": "ms-teams",
-      "isSimilarTo": [
-        "abilian-sbe",
-        "agora",
-        "alfaview",
-        "apprise",
-        "calendar-online",
-        "citadel-team",
-        "clickmeeting",
-        "conferencing",
-        "digital-samba",
-        "element-call",
-        "exo-digital-workplace",
-        "fleep",
-        "galene",
-        "ginlo-business",
-        "hostpoint-meet",
-        "humhub",
-        "infomaniak-kchat",
-        "jamespot",
-        "jangouts",
-        "matterbridge",
-        "mattermost",
-        "mostlymatter",
-        "netframe",
-        "nextcloud-social",
-        "nuclino",
-        "omnipcx-enterprise-communication-server",
-        "opentalk",
-        "opentouch-enterprise-cloud",
-        "opentouch-message-center",
-        "private-discuss",
-        "prose",
-        "rainbow-business-communication",
-        "rainbow-office",
-        "relatedchat",
-        "rocket-chat",
-        "rocketchat",
-        "screego",
-        "sip-thor",
-        "spreed",
-        "stackfield",
-        "sylk-suite",
-        "threema-work",
-        "threemaeducation",
-        "threemaonprem",
-        "tracim",
-        "w-sweet",
-        "whaller",
-        "whereby",
-        "wire",
-        "zulip",
-        "jami",
-        "jitsi-meet",
-        "bigbluebutton"
-      ],
-      "sources": [
-        {
-          "sourceName": "euro-stack",
-          "sourceUrl": "https://euro-stack.com/alternatives/microsoft-teams",
-          "fetchedAt": "2025-12-29T10:36:37.266Z"
-        },
-        {
-          "sourceName": "switching.software",
-          "sourceUrl": "https://switching.software/replace/microsoft-teams/",
-          "fetchedAt": "2025-12-29T12:54:05.607Z"
-        }
-      ],
-      "dateModified": "2025-12-29"
-    },
-    {
       "identifier": "n8n",
       "isSimilarTo": [
         "abstra",
@@ -19650,7 +19370,7 @@
         "netdata",
         "oneuptime",
         "prometheus",
-        "promotheus",
+        "prometheus",
         "semonto",
         "signoz",
         "tianji",
@@ -20543,7 +20263,7 @@
         "erp5",
         "idurar-erp-crm",
         "libreerp",
-        "odoo-software",
+        "odoo",
         "ofbiz",
         "odoo"
       ],
@@ -20608,7 +20328,7 @@
     {
       "identifier": "os-login",
       "isSimilarTo": [
-        "amazon-ec2-instance-connect",
+        "aws-ec2-instance-connect",
         "aws-ec2-instance-connect"
       ],
       "sources": [
@@ -21387,7 +21107,7 @@
       "isSimilarTo": [
         "1panel",
         "aapanel",
-        "openpanel-co",
+        "openpanel",
         "openpanel"
       ],
       "sources": [
@@ -22893,12 +22613,12 @@
         "abilian-crm",
         "apache-answer",
         "civicrm-on-drupal",
-        "dolibarr-erp-crm",
+        "dolibarr",
         "dolibarr",
         "dreamdata",
         "espocrm",
         "idurar-erp-crm",
-        "odoo-software",
+        "odoo",
         "sics-pc",
         "suitecrm",
         "atomic-crm",
@@ -23485,7 +23205,7 @@
       "isSimilarTo": [
         "marble",
         "tirreno",
-        "trytrench",
+        "trench",
         "trench"
       ],
       "sources": [
@@ -24022,7 +23742,7 @@
         "rainbow-business-communication",
         "rainbow-office",
         "relatedchat",
-        "rocketchat",
+        "rocket-chat",
         "stackfield",
         "stackspin",
         "threema-work",
@@ -24033,7 +23753,7 @@
         "whaller",
         "wire",
         "zulip",
-        "element-matrix",
+        "element",
         "element",
         "rocket-chat",
         "campfire",
@@ -24308,7 +24028,7 @@
     {
       "identifier": "spanner",
       "isSimilarTo": [
-        "amazon-aurora",
+        "aws-aurora",
         "amazon-dynamodb",
         "amazon-keyspaces",
         "amazon-neptune",
@@ -24404,7 +24124,7 @@
     {
       "identifier": "splitwise",
       "isSimilarTo": [
-        "spliit-app",
+        "spliit",
         "monetr",
         "spliit",
         "splitpro"
@@ -24438,7 +24158,7 @@
         "loki",
         "nagios",
         "opensearch",
-        "promotheus",
+        "prometheus",
         "quickwit",
         "rsyslog",
         "syslog-ng",
@@ -24828,7 +24548,7 @@
         "meteroid",
         "openmeter",
         "paymenter",
-        "trytrench",
+        "trench",
         "trench"
       ],
       "sources": [
@@ -25864,7 +25584,7 @@
     {
       "identifier": "tricount",
       "isSimilarTo": [
-        "spliit-app",
+        "spliit",
         "spliit"
       ],
       "sources": [
@@ -25886,20 +25606,6 @@
         {
           "sourceName": "openalternative-similarTo",
           "sourceUrl": "https://openalternative.co/trigger",
-          "fetchedAt": "2025-12-30T10:58:48.296Z"
-        }
-      ],
-      "dateModified": "2025-12-30"
-    },
-    {
-      "identifier": "trytrench",
-      "isSimilarTo": [
-        "marble"
-      ],
-      "sources": [
-        {
-          "sourceName": "openalternative-similarTo",
-          "sourceUrl": "https://openalternative.co/trytrench",
           "fetchedAt": "2025-12-30T10:58:48.296Z"
         }
       ],
@@ -26726,7 +26432,7 @@
       "identifier": "vertex-ai-search",
       "isSimilarTo": [
         "amazon-bedrock-knowledge-bases",
-        "amazon-kendra",
+        "aws-kendra",
         "azure-ai-search",
         "aws-kendra"
       ],
@@ -27299,7 +27005,7 @@
       "identifier": "whatsapp",
       "isSimilarTo": [
         "signal",
-        "element-matrix",
+        "element",
         "snikket",
         "xmpp",
         "delta-chat",
@@ -28227,7 +27933,7 @@
       "isSimilarTo": [
         "abilian-crm",
         "dokos",
-        "dolibarr-erp-crm",
+        "dolibarr",
         "dolibarr",
         "espocrm",
         "suitecrm",
@@ -28273,20 +27979,6 @@
         }
       ],
       "dateModified": "2025-12-29"
-    },
-    {
-      "identifier": "zohocrm",
-      "isSimilarTo": [
-        "qrev"
-      ],
-      "sources": [
-        {
-          "sourceName": "openalternative",
-          "sourceUrl": "https://openalternative.co/alternatives/zohocrm",
-          "fetchedAt": "2025-12-30T08:58:20.289Z"
-        }
-      ],
-      "dateModified": "2025-12-30"
     },
     {
       "identifier": "zola",

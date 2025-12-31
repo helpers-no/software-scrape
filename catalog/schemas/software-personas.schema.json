@@ -1,0 +1,157 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "software-personas.schema.json",
+    "title": "Software Catalog User Personas",
+    "description": "Schema for defining user personas and their filtering criteria for the software catalog",
+    "type": "object",
+    "properties": {
+        "@context": {
+            "type": "string",
+            "const": "https://schema.org"
+        },
+        "@type": {
+            "type": "string",
+            "const": "DefinedTermSet"
+        },
+        "name": {
+            "type": "string",
+            "description": "Name of the persona collection"
+        },
+        "description": {
+            "type": "string",
+            "description": "Description of what this persona collection is for"
+        },
+        "hasDefinedTerm": {
+            "type": "array",
+            "description": "Array of user persona definitions",
+            "items": {
+                "$ref": "#/definitions/Persona"
+            }
+        }
+    },
+    "required": ["@context", "@type", "name", "hasDefinedTerm"],
+    "definitions": {
+        "Persona": {
+            "type": "object",
+            "description": "A user persona with filtering preferences",
+            "properties": {
+                "@type": {
+                    "type": "string",
+                    "const": "DefinedTerm"
+                },
+                "termCode": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*$",
+                    "description": "Unique identifier for the persona (kebab-case)"
+                },
+                "name": {
+                    "type": "string",
+                    "description": "Display name of the persona"
+                },
+                "description": {
+                    "type": "string",
+                    "description": "What this persona is looking for"
+                },
+                "icon": {
+                    "type": "string",
+                    "description": "Icon identifier (e.g., for Lucide, Heroicons, or similar icon libraries)",
+                    "enum": [
+                        "code",
+                        "briefcase",
+                        "server",
+                        "shield",
+                        "home",
+                        "flag",
+                        "building",
+                        "piggy-bank",
+                        "user",
+                        "globe",
+                        "lock",
+                        "database",
+                        "cloud",
+                        "terminal"
+                    ]
+                },
+                "taxonomy": {
+                    "type": ["string", "null"],
+                    "description": "Reference to a taxonomy JSON file for this persona, or null if using shared taxonomy"
+                },
+                "filterCriteria": {
+                    "$ref": "#/definitions/FilterCriteria"
+                },
+                "exampleQueries": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Example search queries this persona might use"
+                },
+                "dateModified": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "When this persona definition was last updated"
+                }
+            },
+            "required": ["@type", "termCode", "name", "description", "icon", "filterCriteria", "dateModified"]
+        },
+        "FilterCriteria": {
+            "type": "object",
+            "description": "Criteria for filtering and ranking software for this persona",
+            "properties": {
+                "requireTags": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Tags that MUST be present (AND logic)"
+                },
+                "preferTags": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Tags that boost relevance if present (soft filter)"
+                },
+                "excludeTags": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Tags that disqualify software (NOT logic)"
+                },
+                "preferCategories": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Categories to prioritize in results"
+                },
+                "preferPlatforms": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "enum": ["web", "linux", "windows", "mac", "android", "ios", "docker", "kubernetes"]
+                    },
+                    "description": "Platforms this persona prefers"
+                },
+                "preferManufacturerCountry": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "pattern": "^[A-Z]{2}$"
+                    },
+                    "description": "ISO 3166-1 alpha-2 country codes for preferred manufacturer locations"
+                },
+                "requireFields": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": ["boolean", "string", "number"]
+                    },
+                    "description": "Field values that must match (e.g., {\"selfHostable\": true})"
+                },
+                "requireAssessment": {
+                    "type": "boolean",
+                    "description": "Whether software must have a sovereignty/risk assessment"
+                },
+                "showFields": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Fields to prominently display for this persona"
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}

@@ -45,6 +45,10 @@ const OPENALTERNATIVE_PRODUCTS = path.join(NORMALIZED_DIR, 'openalternative.json
 const OPENALTERNATIVE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
 const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../scrapers/openalternative/openalternative-category-map.json');
 
+// Enrichment files (for stub products)
+const WIKIDATA_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
+const HOMEPAGE_META_ENRICHMENT = path.join(NORMALIZED_DIR, 'homepage-meta.json');
+
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
 const OUTPUT_VENDORS = path.join(CATALOG_DIR, 'software-vendors.json');
@@ -170,6 +174,35 @@ interface CloudServiceMapAlternative {
     sourceUrl: string;
     fetchedAt: string;
   };
+}
+
+// Enrichment data types (from wikidata and homepage-meta scrapers)
+interface WikidataEnrichment {
+  identifier: string;
+  wikidataId: string;
+  name: string;
+  description?: string;
+  url?: string;
+  country?: string;
+  license?: string;
+  isOpenSource?: boolean;
+  manufacturer?: {
+    wikidataId?: string;
+    name: string;
+    country?: string;
+    url?: string;
+  };
+  fetchedAt: string;
+}
+
+interface HomepageMetaEnrichment {
+  identifier: string;
+  url: string;
+  title?: string;
+  description?: string;
+  ogDescription?: string;
+  ogImage?: string;
+  fetchedAt: string;
 }
 
 // Software catalog format (Schema.org aligned)
@@ -1702,6 +1735,129 @@ function buildCatalog() {
   }
   console.log(`  - Added proprietary stubs from OpenAlternative: ${addedProprietaryFromOpenAlternative}`);
 
+  // === APPLY ENRICHMENTS (Wikidata + Homepage Meta) ===
+  console.log('\nApplying enrichments to stub products...');
+
+  // Load Wikidata enrichments
+  let wikidataEnrichments: WikidataEnrichment[] = [];
+  if (fs.existsSync(WIKIDATA_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(WIKIDATA_ENRICHMENT, 'utf-8'));
+    wikidataEnrichments = data.itemListElement || [];
+    console.log(`  - Loaded ${wikidataEnrichments.length} Wikidata enrichments`);
+  }
+
+  // Load Homepage Meta enrichments
+  let homepageMetaEnrichments: HomepageMetaEnrichment[] = [];
+  if (fs.existsSync(HOMEPAGE_META_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(HOMEPAGE_META_ENRICHMENT, 'utf-8'));
+    homepageMetaEnrichments = data.itemListElement || [];
+    console.log(`  - Loaded ${homepageMetaEnrichments.length} Homepage Meta enrichments`);
+  }
+
+  // Build enrichment lookup maps
+  const wikidataLookup = new Map<string, WikidataEnrichment>();
+  for (const e of wikidataEnrichments) {
+    wikidataLookup.set(e.identifier, e);
+  }
+
+  const homepageMetaLookup = new Map<string, HomepageMetaEnrichment>();
+  for (const e of homepageMetaEnrichments) {
+    homepageMetaLookup.set(e.identifier, e);
+  }
+
+  // Apply enrichments to products (priority: Wikidata > Homepage Meta)
+  let enrichedWithWikidata = 0;
+  let enrichedWithHomepageMeta = 0;
+  let enrichedUrl = 0;
+  let enrichedDescription = 0;
+
+  for (const [identifier, product] of productMap) {
+    const wikidata = wikidataLookup.get(identifier);
+    const homepage = homepageMetaLookup.get(identifier);
+
+    let wasEnriched = false;
+
+    // Enrich URL (only if product doesn't have one)
+    if (!product.url) {
+      if (wikidata?.url) {
+        product.url = wikidata.url;
+        enrichedUrl++;
+        wasEnriched = true;
+      } else if (homepage?.url) {
+        product.url = homepage.url;
+        enrichedUrl++;
+        wasEnriched = true;
+      }
+    }
+
+    // Enrich description (only if product has placeholder/stub description)
+    const isStubDescription = product.description?.startsWith('Proprietary software') ||
+                              product.description?.startsWith('Non-EU product') ||
+                              !product.description;
+
+    if (isStubDescription) {
+      if (wikidata?.description) {
+        product.description = wikidata.description;
+        product.descriptionSource = {
+          sourceName: 'wikidata',
+          sourceUrl: `https://www.wikidata.org/wiki/${wikidata.wikidataId}`,
+          license: 'CC0',
+          fetchedAt: wikidata.fetchedAt,
+        };
+        enrichedDescription++;
+        wasEnriched = true;
+      } else if (homepage?.description || homepage?.ogDescription) {
+        product.description = homepage.description || homepage.ogDescription || '';
+        product.descriptionSource = {
+          sourceName: 'homepage-meta',
+          sourceUrl: homepage.url,
+          license: 'verify',
+          fetchedAt: homepage.fetchedAt,
+        };
+        enrichedDescription++;
+        wasEnriched = true;
+      }
+    }
+
+    // Update isOpenSource from Wikidata
+    if (wikidata?.isOpenSource === true) {
+      product.isOpenSource = true;
+    }
+
+    // Add Wikidata as source
+    if (wikidata && wasEnriched) {
+      product.sources = product.sources || [];
+      const hasWikidataSource = product.sources.some(s => s.sourceName === 'wikidata');
+      if (!hasWikidataSource) {
+        product.sources.push({
+          sourceName: 'wikidata',
+          sourceUrl: `https://www.wikidata.org/wiki/${wikidata.wikidataId}`,
+          fetchedAt: wikidata.fetchedAt,
+        });
+        enrichedWithWikidata++;
+      }
+    }
+
+    // Add homepage-meta as source
+    if (homepage && wasEnriched && !wikidata) {
+      product.sources = product.sources || [];
+      const hasHomepageSource = product.sources.some(s => s.sourceName === 'homepage-meta');
+      if (!hasHomepageSource) {
+        product.sources.push({
+          sourceName: 'homepage-meta',
+          sourceUrl: homepage.url,
+          fetchedAt: homepage.fetchedAt,
+        });
+        enrichedWithHomepageMeta++;
+      }
+    }
+  }
+
+  console.log(`  - Enriched with Wikidata: ${enrichedWithWikidata}`);
+  console.log(`  - Enriched with Homepage Meta: ${enrichedWithHomepageMeta}`);
+  console.log(`  - URLs added: ${enrichedUrl}`);
+  console.log(`  - Descriptions added: ${enrichedDescription}`);
+
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
 
@@ -1849,13 +2005,53 @@ function buildCatalog() {
   }
   console.log(`  - Generated new from OpenAlternative: ${generatedFromOpenAlternative}`);
 
+  // Generate/update vendors from Wikidata manufacturer data
+  let generatedFromWikidata = 0;
+  for (const wikidata of wikidataEnrichments) {
+    if (!wikidata.manufacturer) continue;
+
+    const vendorId = wikidata.manufacturer.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const existing = vendorMap.get(vendorId);
+
+    if (!existing) {
+      const vendor: CatalogVendor = {
+        '@type': 'Organization',
+        identifier: vendorId,
+        name: wikidata.manufacturer.name,
+        addressCountry: wikidata.manufacturer.country || 'XX',
+        url: wikidata.manufacturer.url || '',
+        _needs_review: true,
+        dateModified: TODAY,
+      };
+      vendorMap.set(vendorId, vendor);
+      generatedFromWikidata++;
+    } else if (existing._needs_review) {
+      // Update existing vendor with better data from Wikidata
+      if (wikidata.manufacturer.country && existing.addressCountry === 'XX') {
+        existing.addressCountry = wikidata.manufacturer.country;
+      }
+      if (wikidata.manufacturer.url && !existing.url) {
+        existing.url = wikidata.manufacturer.url;
+      }
+      existing.dateModified = TODAY;
+    }
+  }
+  console.log(`  - Generated new from Wikidata: ${generatedFromWikidata}`);
+
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');
 
   const alternativeMap = new Map<string, CatalogAlternative>();
 
-  // First, add existing alternatives (deduplicate sources)
+  // First, add existing alternatives (deduplicate sources and apply canonical mapping)
   for (const alt of existingAlternatives) {
+    // Map identifier to canonical
+    const mappedId = mapProductId(alt.identifier);
+    alt.identifier = mappedId;
+
+    // Map isSimilarTo to canonical IDs
+    alt.isSimilarTo = alt.isSimilarTo.map(mapProductId);
+
     // Deduplicate sources by sourceName
     const seenSources = new Set<string>();
     alt.sources = alt.sources.filter(s => {
@@ -1863,7 +2059,18 @@ function buildCatalog() {
       seenSources.add(s.sourceName);
       return true;
     });
-    alternativeMap.set(alt.identifier, alt);
+
+    // Merge if canonical ID already exists
+    const existing = alternativeMap.get(mappedId);
+    if (existing) {
+      const existingSet = new Set(existing.isSimilarTo);
+      const newAlts = alt.isSimilarTo.filter(id => !existingSet.has(id));
+      if (newAlts.length > 0) {
+        existing.isSimilarTo = [...existing.isSimilarTo, ...newAlts];
+      }
+    } else {
+      alternativeMap.set(mappedId, alt);
+    }
   }
   const existingAltCount = alternativeMap.size;
 

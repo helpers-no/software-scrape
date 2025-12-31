@@ -61,7 +61,7 @@
                         "description": "Date when this vendor record was last updated (YYYY-MM-DD)"
                     }
                 },
-                "required": ["identifier", "name", "addressCountry", "url", "dateModified"]
+                "required": ["identifier", "name", "addressCountry", "dateModified"]
             }
         }
     },

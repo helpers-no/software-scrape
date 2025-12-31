@@ -12,9 +12,23 @@
       "icon": "code",
       "taxonomy": "software-taxonomy-developer.json",
       "filterCriteria": {
-        "preferTags": ["open-source", "self-hosted", "api", "sdk"],
-        "preferCategories": ["database", "messaging", "compute", "devops"],
-        "showFields": ["repository", "applicationCategory.platforms", "isOpenSource"]
+        "preferTags": [
+          "open-source",
+          "self-hosted",
+          "api",
+          "sdk"
+        ],
+        "preferCategories": [
+          "database",
+          "messaging",
+          "compute",
+          "devops"
+        ],
+        "showFields": [
+          "repository",
+          "applicationCategory.platforms",
+          "isOpenSource"
+        ]
       },
       "exampleQueries": [
         "Alternative to AWS Lambda",
@@ -31,9 +45,25 @@
       "icon": "briefcase",
       "taxonomy": "software-taxonomy-business.json",
       "filterCriteria": {
-        "preferTags": ["saas", "collaboration", "productivity"],
-        "preferCategories": ["communication", "collaboration", "project", "office", "finance", "hr", "sales"],
-        "showFields": ["url", "manufacturer", "applicationCategory.business"]
+        "preferTags": [
+          "saas",
+          "collaboration",
+          "productivity"
+        ],
+        "preferCategories": [
+          "communication",
+          "collaboration",
+          "project",
+          "office",
+          "finance",
+          "hr",
+          "sales"
+        ],
+        "showFields": [
+          "url",
+          "manufacturer",
+          "applicationCategory.business"
+        ]
       },
       "exampleQueries": [
         "Alternative to Slack",
@@ -50,9 +80,24 @@
       "icon": "server",
       "taxonomy": "software-taxonomy-technical.json",
       "filterCriteria": {
-        "preferTags": ["self-hosted", "enterprise", "monitoring", "security"],
-        "preferCategories": ["monitoring", "security", "networking", "backup", "identity-and-access-management"],
-        "showFields": ["selfHostable", "applicationCategory.platforms", "manufacturer"]
+        "preferTags": [
+          "self-hosted",
+          "enterprise",
+          "monitoring",
+          "security"
+        ],
+        "preferCategories": [
+          "monitoring",
+          "security",
+          "networking",
+          "backup",
+          "identity-and-access-management"
+        ],
+        "showFields": [
+          "selfHostable",
+          "applicationCategory.platforms",
+          "manufacturer"
+        ]
       },
       "exampleQueries": [
         "On-premise monitoring solution",
@@ -69,10 +114,26 @@
       "icon": "shield",
       "taxonomy": null,
       "filterCriteria": {
-        "requireTags": ["privacy-focused"],
-        "preferTags": ["open-source", "self-hosted", "no-tracking", "end-to-end-encrypted", "gdpr-compliant"],
-        "excludeTags": ["ads", "tracking", "data-collection"],
-        "showFields": ["isOpenSource", "selfHostable", "descriptionSource"]
+        "requireTags": [
+          "privacy-focused"
+        ],
+        "preferTags": [
+          "open-source",
+          "self-hosted",
+          "no-tracking",
+          "end-to-end-encrypted",
+          "gdpr-compliant"
+        ],
+        "excludeTags": [
+          "ads",
+          "tracking",
+          "data-collection"
+        ],
+        "showFields": [
+          "isOpenSource",
+          "selfHostable",
+          "descriptionSource"
+        ]
       },
       "exampleQueries": [
         "Privacy-friendly alternative to Google",
@@ -89,10 +150,23 @@
       "icon": "home",
       "taxonomy": null,
       "filterCriteria": {
-        "requireTags": ["self-hosted"],
-        "preferTags": ["docker", "kubernetes", "helm", "open-source"],
-        "requireFields": {"selfHostable": true},
-        "showFields": ["repository", "applicationCategory.platforms", "selfHostable"]
+        "requireTags": [
+          "self-hosted"
+        ],
+        "preferTags": [
+          "docker",
+          "kubernetes",
+          "helm",
+          "open-source"
+        ],
+        "requireFields": {
+          "selfHostable": true
+        },
+        "showFields": [
+          "repository",
+          "applicationCategory.platforms",
+          "selfHostable"
+        ]
       },
       "exampleQueries": [
         "Self-hosted Dropbox alternative",
@@ -109,9 +183,44 @@
       "icon": "flag",
       "taxonomy": null,
       "filterCriteria": {
-        "preferTags": ["eu-based", "gdpr-compliant", "data-residency"],
-        "preferManufacturerCountry": ["AT", "BE", "BG", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "NL", "NO", "PL", "PT", "RO", "SE", "SI", "SK", "CH"],
-        "showFields": ["manufacturer", "manufacturer.addressCountry"]
+        "preferTags": [
+          "eu-based",
+          "gdpr-compliant",
+          "data-residency"
+        ],
+        "preferManufacturerCountry": [
+          "AT",
+          "BE",
+          "BG",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CH"
+        ],
+        "showFields": [
+          "manufacturer",
+          "manufacturer.addressCountry"
+        ]
       },
       "exampleQueries": [
         "European cloud provider",
@@ -128,9 +237,19 @@
       "icon": "building",
       "taxonomy": null,
       "filterCriteria": {
-        "preferTags": ["enterprise", "sla", "support", "compliance"],
+        "preferTags": [
+          "enterprise",
+          "sla",
+          "support",
+          "compliance"
+        ],
         "requireAssessment": true,
-        "showFields": ["manufacturer", "dataPortability", "sources", "sourceCount"]
+        "showFields": [
+          "manufacturer",
+          "dataPortability",
+          "sources",
+          "sourceCount"
+        ]
       },
       "exampleQueries": [
         "Enterprise-ready Kubernetes platform",
@@ -147,9 +266,19 @@
       "icon": "piggy-bank",
       "taxonomy": null,
       "filterCriteria": {
-        "preferTags": ["open-source", "free-tier", "self-hosted"],
-        "requireFields": {"isOpenSource": true},
-        "showFields": ["isOpenSource", "selfHostable", "repository"]
+        "preferTags": [
+          "open-source",
+          "free-tier",
+          "self-hosted"
+        ],
+        "requireFields": {
+          "isOpenSource": true
+        },
+        "showFields": [
+          "isOpenSource",
+          "selfHostable",
+          "repository"
+        ]
       },
       "exampleQueries": [
         "Free alternative to Jira",
@@ -166,10 +295,26 @@
       "icon": "user",
       "taxonomy": "software-taxonomy-business.json",
       "filterCriteria": {
-        "preferTags": ["easy-to-use", "mobile", "web"],
-        "preferCategories": ["communication", "collaboration", "office", "storage"],
-        "preferPlatforms": ["web", "android", "ios"],
-        "showFields": ["url", "applicationCategory.platforms"]
+        "preferTags": [
+          "easy-to-use",
+          "mobile",
+          "web"
+        ],
+        "preferCategories": [
+          "communication",
+          "collaboration",
+          "office",
+          "storage"
+        ],
+        "preferPlatforms": [
+          "web",
+          "android",
+          "ios"
+        ],
+        "showFields": [
+          "url",
+          "applicationCategory.platforms"
+        ]
       },
       "exampleQueries": [
         "Alternative to Gmail",
@@ -177,6 +322,38 @@
         "Simple note-taking app"
       ],
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "government",
+      "name": "Public Sector",
+      "description": "Government and public administration seeking compliant, vetted software",
+      "icon": "building",
+      "taxonomy": null,
+      "filterCriteria": {
+        "preferTags": [
+          "government-vetted",
+          "gdpr-compliant",
+          "accessible"
+        ],
+        "preferCategories": [
+          "identity-and-access-management",
+          "document-management",
+          "communication"
+        ],
+        "requireAssessment": true,
+        "showFields": [
+          "manufacturer",
+          "manufacturer.addressCountry",
+          "sources"
+        ]
+      },
+      "exampleQueries": [
+        "Government-approved video conferencing",
+        "Public sector document management",
+        "Accessible citizen portal software"
+      ],
+      "dateModified": "2025-01-01"
     }
   ]
 }

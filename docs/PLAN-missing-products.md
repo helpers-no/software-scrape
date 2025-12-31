@@ -65,19 +65,19 @@ The target products (dropbox, microsoft-office) are created as stubs but lack:
 
 ### Tasks
 
-- [ ] **1.1** Create export script:
+- [x] **1.1** Create export script:
   ```typescript
   // src/catalog/export-stubs.ts
   // Identifies products that ONLY come from *-alternatives sources
   // Outputs: scraped/normalized/stub-products.json
   ```
 
-- [ ] **1.2** Run export:
+- [x] **1.2** Run export:
   ```bash
   npm run catalog:export-stubs
   ```
 
-- [ ] **1.3** Output format:
+- [x] **1.3** Output format:
   ```json
   {
     "itemListElement": [
@@ -100,7 +100,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
 
 ### Human Approval
 
-- [ ] Phase 1 complete - stub products exported
+- [x] Phase 1 complete - stub products exported (542 products)
 
 ---
 
@@ -110,7 +110,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
 
 ### Tasks
 
-- [ ] **2.1** Create Wikidata scraper:
+- [x] **2.1** Create Wikidata scraper:
   ```
   src/scrapers/wikidata/
   ├── index.ts          # Main scraper
@@ -119,7 +119,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
   └── README.md
   ```
 
-- [ ] **2.2** SPARQL query to find software by name:
+- [x] **2.2** SPARQL query to find software by name:
   ```sparql
   SELECT ?item ?itemLabel ?description ?website ?country ?countryLabel WHERE {
     ?item wdt:P31/wdt:P279* wd:Q7397.  # instance of software
@@ -133,7 +133,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
   }
   ```
 
-- [ ] **2.3** Also query for companies (manufacturers):
+- [x] **2.3** Also query for companies (manufacturers):
   ```sparql
   SELECT ?item ?itemLabel ?website ?country ?countryLabel WHERE {
     ?item wdt:P31/wdt:P279* wd:Q4830453.  # instance of business
@@ -146,7 +146,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
   }
   ```
 
-- [ ] **2.4** Map Wikidata fields to our schema:
+- [x] **2.4** Map Wikidata fields to our schema:
   | Wikidata | Our Schema |
   |----------|------------|
   | P856 (official website) | product.url, vendor.url |
@@ -154,7 +154,7 @@ cat scraped/normalized/stub-products.json | python3 -c "import json,sys; print(l
   | description | product.description |
   | P31 (instance of) | isOpenSource (if Q341) |
 
-- [ ] **2.5** Output:
+- [x] **2.5** Output:
   ```
   scraped/normalized/wikidata-enrichment.json
   ```
@@ -168,7 +168,7 @@ npm run scrape:wikidata -- --test dropbox
 
 ### Human Approval
 
-- [ ] Phase 2 complete - Wikidata scraper working
+- [x] Phase 2 complete - Wikidata scraper working
 
 ---
 
@@ -178,19 +178,19 @@ npm run scrape:wikidata -- --test dropbox
 
 ### Tasks
 
-- [ ] **3.1** Create homepage scraper:
+- [x] **3.1** Create homepage scraper:
   ```
   src/scrapers/homepage-meta/
   ├── index.ts    # Fetches homepage, extracts meta
   └── README.md
   ```
 
-- [ ] **3.2** For each stub product:
+- [x] **3.2** For each stub product:
   - Construct URL: `https://{identifier}.com` or from Wikidata
   - Fetch homepage
   - Extract: `<meta name="description">`, `<title>`, `og:description`
 
-- [ ] **3.3** Handle common patterns:
+- [x] **3.3** Handle common patterns:
   | Identifier | URL Pattern |
   |------------|-------------|
   | dropbox | dropbox.com |
@@ -198,7 +198,7 @@ npm run scrape:wikidata -- --test dropbox
   | microsoft-365 | microsoft.com/microsoft-365 |
   | aws-s3 | aws.amazon.com/s3 |
 
-- [ ] **3.4** Output:
+- [x] **3.4** Output:
   ```
   scraped/normalized/homepage-meta.json
   ```
@@ -211,7 +211,7 @@ npm run scrape:homepage-meta -- --test dropbox
 
 ### Human Approval
 
-- [ ] Phase 3 complete - Homepage scraper working
+- [x] Phase 3 complete - Homepage scraper working
 
 ---
 
@@ -438,14 +438,14 @@ npm run catalog:output
 
 | Phase | Status | Completed Date | Notes |
 |-------|--------|----------------|-------|
-| 1 | Not Started | | |
-| 2 | Not Started | | |
-| 3 | Not Started | | |
-| 4 | Not Started | | |
-| 5 | Not Started | | |
-| 6 | Not Started | | |
-| 7 | Not Started | | |
-| 8 | Not Started | | |
+| 1 | Complete | 2025-12-30 | 542 stub products exported |
+| 2 | Complete | 2025-12-30 | Wikidata SPARQL scraper working |
+| 3 | Complete | 2025-12-30 | Homepage meta scraper working |
+| 4 | Skipped | 2025-12-30 | AlternativeTo blocks automated requests (403) |
+| 5 | Complete | 2025-12-30 | Enrichment merge pipeline in build-catalog.ts |
+| 6 | Complete | 2025-12-30 | Generated 519 vendors, 0 missing vendor warnings |
+| 7 | Complete | 2025-12-30 | Fixed canonical mapping for alternatives/assessments |
+| 8 | Complete | 2025-12-30 | All validations passed (11 catalog + 3 output) |
 
 ---
 

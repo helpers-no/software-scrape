@@ -1761,7 +1761,7 @@
       "identifier": "alfresco",
       "name": "Alfresco",
       "manufacturer": "alfresco",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -7816,7 +7816,7 @@
       "identifier": "axiom",
       "name": "Axiom",
       "manufacturer": "axiom",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -12445,6 +12445,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-management"
@@ -18352,7 +18353,7 @@
       "identifier": "craft",
       "name": "Craft",
       "manufacturer": "craft",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -20396,7 +20397,7 @@
       "identifier": "dia",
       "name": "Dia",
       "manufacturer": "dia",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -22844,7 +22845,7 @@
       "identifier": "emby",
       "name": "Emby",
       "manufacturer": "emby",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -28326,7 +28327,7 @@
       "identifier": "glide",
       "name": "Glide",
       "manufacturer": "glide",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -28916,6 +28917,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ci-cd"
@@ -28964,6 +28966,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue"
@@ -29059,6 +29062,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions"
@@ -29107,6 +29111,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry"
@@ -29208,6 +29213,7 @@
         "cncf-landscape",
         "cloud-service-map"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration"
@@ -29255,6 +29261,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage"
@@ -29347,7 +29354,8 @@
       "maxSourceTrustLevel": 4,
       "vettedBy": [
         "cncf-landscape"
-      ]
+      ],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-translate",
@@ -34610,7 +34618,7 @@
       "identifier": "joomla",
       "name": "Joomla",
       "manufacturer": "joomla",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -40168,7 +40176,8 @@
       "maxSourceTrustLevel": 4,
       "vettedBy": [
         "cncf-landscape"
-      ]
+      ],
+      "vendorCountry": "US"
     },
     {
       "identifier": "llm-gateway",
@@ -40756,7 +40765,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "losslesscut",
@@ -41106,7 +41116,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "FI"
     },
     {
       "identifier": "m3",
@@ -42450,7 +42461,7 @@
       "identifier": "mega",
       "name": "Mega",
       "manufacturer": "mega",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -43414,8 +43425,8 @@
       "name": "Microsoft Teams",
       "manufacturer": "ms-teams",
       "isOpenSource": false,
-      "riskLevel": null,
-      "assessmentMethod": "none",
+      "riskLevel": 2,
+      "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
       "vettedBy": []
     },
@@ -43902,7 +43913,7 @@
       "identifier": "miro",
       "name": "Miro",
       "manufacturer": "miro",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -49580,7 +49591,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "NO"
     },
     {
       "identifier": "operately",
@@ -52082,7 +52094,7 @@
       "identifier": "phpbb",
       "name": "phpBB",
       "manufacturer": "phpbb",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -52856,7 +52868,7 @@
       "identifier": "plex",
       "name": "Plex",
       "manufacturer": "plex",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -55049,7 +55061,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "qlik-sense",
@@ -56255,7 +56268,7 @@
       "identifier": "redshift",
       "name": "Redshift",
       "manufacturer": "redshift",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
@@ -68639,7 +68652,7 @@
       "identifier": "unity",
       "name": "Unity",
       "manufacturer": "unity",
-      "isOpenSource": false,
+      "isOpenSource": true,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
