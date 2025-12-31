@@ -124,7 +124,7 @@ When merging products from multiple sources, prefer descriptions from higher tru
 # Step 1: Run scraper (outputs to scraped/normalized/)
 npm run scrape sill-france
 
-# Step 2: Build catalog (merges to catalog/ and generates output/)
+# Step 2: Build catalog (merges to catalog/)
 npm run catalog:build
 
 # Step 3: Validate catalog against schemas

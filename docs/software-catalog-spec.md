@@ -136,8 +136,11 @@ catalog/
     ├── software-taxonomy.schema.json
     └── framework.schema.json
 
-output/
-└── software-products-full.json       # Enriched output with vendors merged
+data/software/                            # Deliverable output for Hugo/PWA
+├── products.json                         # Enriched with vendor details, alternatives
+├── products-lite.json                    # Minimal data for PWA filtering
+├── taxonomies.json                       # Merged taxonomies with product counts
+└── schemas/                              # Output validation schemas
 
 scraped/
 ├── raw/                              # Cached HTML from scrapers
@@ -518,7 +521,7 @@ Alternatives are stored in a **separate file** (`software-alternatives.json`), e
 
 ### 8.2 Bidirectional Relationships
 
-The enriched output (`output/software-products-full.json`) includes:
+The enriched output (`data/software/products.json`) includes:
 
 - `isSimilarTo`: Products this can replace
 - `isAlternativeFor`: Products that list this as alternative
@@ -547,7 +550,7 @@ const altTo = alternatives.filter(a => a.isSimilarTo.includes('whereby'));
 
 ## 9. Enriched Output
 
-The build process generates `output/software-products-full.json` with:
+The build process (`npm run catalog:output`) generates `data/software/products.json` with:
 
 1. **Vendor details merged inline** as full `Organization` objects
 2. **Bidirectional alternatives** calculated from alternatives file

@@ -84,18 +84,17 @@ This document explains how data flows through the software-scrape system, from s
 │  └─────────────────────┘  └─────────────────────┘  └─────────────────────┘                  │
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
                                             │
-                                            │ (also created by catalog:build)
+                                            │ npm run catalog:output
                                             ▼
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                    output/                                                   │
+│                               data/software/                                                 │
+│                        (Deliverable output for Hugo/PWA)                                     │
 │                                                                                              │
 │  ┌─────────────────────────────────────────────────────────────────────────────────────┐    │
-│  │ software-products-full.json                                                          │    │
-│  │                                                                                      │    │
-│  │ Enriched Schema.org output with:                                                     │    │
-│  │ - Embedded vendor information                                                        │    │
-│  │ - Bidirectional alternatives (isSimilarTo, isAlternativeFor)                         │    │
-│  │ - Source count (popularity signal)                                                   │    │
+│  │ products.json           - Enriched with vendor details, risk scores, alternatives    │    │
+│  │ products-lite.json      - Minimal data for PWA search/filtering                      │    │
+│  │ taxonomies.json         - Merged taxonomies with product counts                      │    │
+│  │ vendors.json, alternatives.json, assessments.json, tags.json, personas.json, etc.    │    │
 │  └─────────────────────────────────────────────────────────────────────────────────────┘    │
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -120,14 +119,17 @@ software-scrape/
 ├── scraped/
 │   ├── raw/                         # Raw HTML/YAML from sources (cached)
 │   └── normalized/                  # Normalized JSON per scraper
-├── catalog/                         # Curated catalog files
+├── catalog/                         # Source of truth (internal)
 │   ├── canonical-products.json      # Single source of truth for ID mappings
 │   ├── software-products.json       # Product catalog
 │   ├── software-vendors.json        # Vendor catalog
 │   ├── software-alternatives.json   # Alternative mappings
 │   └── schemas/                     # JSON schemas for validation
-└── output/                          # Publishing-ready output
-    └── software-products-full.json  # Enriched Schema.org output
+└── data/software/                   # Deliverable output (for Hugo/PWA)
+    ├── products.json                # Enriched products with vendor details
+    ├── products-lite.json           # Minimal data for PWA filtering
+    ├── taxonomies.json              # Merged taxonomies with counts
+    └── schemas/                     # Output validation schemas
 ```
 
 ## Scripts
@@ -135,9 +137,10 @@ software-scrape/
 | Script | Command | Purpose |
 |--------|---------|---------|
 | Scrapers | `npm run scrape` | Fetch data from all sources → `scraped/normalized/*.json` |
-| Build Catalog | `npm run catalog:build` | Merge all sources → `catalog/*.json` and `output/*.json` |
-| Build Output | `npm run catalog:output` | Regenerate `output/*.json` from catalog (without re-merging) |
-| Validate | `npm run catalog:validate` | Validate catalog files against schemas |
+| Build Catalog | `npm run catalog:build` | Merge all sources → `catalog/*.json` |
+| Build Output | `npm run catalog:output` | Generate deliverable → `data/software/*.json` |
+| Validate Catalog | `npm run catalog:validate` | Validate catalog files against schemas |
+| Validate Output | `npm run data:validate` | Validate output files against schemas |
 | Check Duplicates | `npm run catalog:check-duplicates` | Find potential duplicates (read-only, prints to console) |
 | Suggest Canonical | `npm run catalog:suggest-canonical` | Suggest new entries for canonical registry (see below) |
 | Export Canonical | `npm run catalog:export-canonical` | Bootstrap initial canonical-products.json (refuses if file exists) |
@@ -334,7 +337,7 @@ Different data sources provide different fields. This table shows which optional
 
 ## Output Files
 
-### catalog/ (for maintenance)
+### catalog/ (source of truth)
 
 These files are version-controlled and can be manually edited:
 
@@ -342,9 +345,16 @@ These files are version-controlled and can be manually edited:
 - `software-vendors.json` - Vendor information (some need review)
 - `software-alternatives.json` - Which products can replace which
 - `software-taxonomy-*.json` - Category taxonomies
+- `software-assessments.json` - Risk/sovereignty assessments
+- `software-sources.json` - Data source registry
 
-### output/ (for publishing)
+### data/software/ (deliverable)
 
-These files are auto-generated and ready for external consumption:
+These files are auto-generated and ready for Hugo/PWA consumption:
 
-- `software-products-full.json` - Enriched Schema.org format with embedded vendors and bidirectional alternatives
+- `products.json` - Enriched with vendor details, risk scores, bidirectional alternatives
+- `products-lite.json` - Minimal data for PWA search/filtering (~1.6 MB)
+- `taxonomies.json` - Merged taxonomies with product counts per category
+- `vendors.json`, `alternatives.json`, etc. - Copies for self-contained delivery
+
+See [FOLDER-STRUCTURE.md](./FOLDER-STRUCTURE.md) for detailed documentation.

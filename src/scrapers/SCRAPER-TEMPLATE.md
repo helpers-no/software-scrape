@@ -255,11 +255,15 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 # Run scraper
 npm run scrape {source-name}
 
-# Rebuild catalog (merges all sources + generates output/)
+# Rebuild catalog (merges all sources)
 npm run catalog:build
+
+# Generate deliverable output
+npm run catalog:output
 
 # Validate
 npm run catalog:validate
+npm run data:validate
 
 # Check for duplicates and suggest mappings
 npm run catalog:suggest-canonical

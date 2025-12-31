@@ -1,35 +1,42 @@
 # Catalog
 
-JSON Schema definitions and catalog data for the software catalog using **Schema.org vocabulary**. This is the canonical schema that defines the data structure for products, vendors, assessments, taxonomies, and frameworks.
+JSON Schema definitions and catalog data for the software catalog using **Schema.org vocabulary**. This is the **source of truth** that defines the canonical data structure for products, vendors, assessments, taxonomies, and frameworks.
 
 **This folder is the output location for `npm run catalog:build`**, which merges normalized scraper data into the catalog files.
+
+For the deliverable output consumed by Hugo/PWA, see `data/software/`. For the full folder structure explanation, see [docs/FOLDER-STRUCTURE.md](../docs/FOLDER-STRUCTURE.md).
 
 ## Structure
 
 ```
 catalog/
-├── schema/                              # JSON Schema definitions
+├── schemas/                             # JSON Schema definitions
 │   ├── software-products.schema.json    # Product definitions (SoftwareApplication)
 │   ├── software-vendors.schema.json     # Vendor registry (Organization)
 │   ├── software-assessments.schema.json # Risk/sovereignty assessments (Review)
 │   ├── software-alternatives.schema.json # Alternative relationships
 │   ├── software-taxonomy.schema.json    # Category taxonomies (DefinedTermSet)
+│   ├── software-sources.schema.json     # Data source registry
+│   ├── software-personas.schema.json    # Target personas
+│   ├── canonical-products.schema.json   # ID alias mappings
 │   └── framework.schema.json            # Assessment frameworks (EU-CSF, NDSI)
 │
-├── software-products.json               # Product catalog (3,245 products)
-├── software-vendors.json                # Vendor registry (1,940 vendors)
+├── software-products.json               # Product catalog (~4,000 products)
+├── software-vendors.json                # Vendor registry (~3,000 vendors)
 ├── software-assessments.json            # Risk/sovereignty assessments
-├── software-alternatives.json           # Alternative relationships (789 mappings)
+├── software-alternatives.json           # Alternative relationships (~1,500 mappings)
 ├── software-taxonomy-business.json      # Business use categories
 ├── software-taxonomy-technical.json     # Technical categories
 ├── software-taxonomy-platforms.json     # Platform/OS categories
+├── software-taxonomy-developer.json     # Developer tool categories
+├── software-tags.json                   # Cross-cutting tags
+├── software-personas.json               # Target personas
+├── software-sources.json                # Data source registry
+├── canonical-products.json              # ID alias mappings
 │
 ├── validate.js                          # Validation script
 ├── package.json                         # Dependencies
 └── README.md                            # This file
-
-output/
-└── software-products-full.json          # Enriched output with vendors merged
 ```
 
 ## Schema.org Alignment
@@ -200,12 +207,15 @@ Defines assessment frameworks with scoring scales, risk levels, and weighted dim
 
 ## Enriched Output
 
-The build process generates `output/software-products-full.json` with:
+The `npm run catalog:output` command generates `data/software/products.json` with:
 
-- Vendor details merged inline as full `Organization` objects
+- Vendor details merged inline (vendorName, vendorCountry, vendorUrl)
 - Bidirectional alternatives: `isSimilarTo` (can replace) + `isAlternativeFor` (has alternatives)
-- `sourceCount` - number of catalogs the product appears in (popularity signal)
+- Risk assessment fields: `riskLevel`, `riskScore`, `assessmentMethod`
+- Source attribution: `sourceCount`, `maxSourceTrustLevel`, `sourceAttribution[]`
 - Full Schema.org JSON-LD structure
+
+It also generates `data/software/products-lite.json` (minimal data for PWA filtering) and `data/software/taxonomies.json` (merged taxonomies with product counts).
 
 Example enriched product:
 ```json

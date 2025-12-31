@@ -1,8 +1,12 @@
 # Implementation Plan: Hugo Data Output
 
+> **Status: COMPLETED** (2025-12-30)
+>
+> This plan has been fully implemented. The `output/` folder has been removed and replaced by `data/software/`. Schemas now reside in `data/software/schemas/`.
+
 **Requirement Document:** [REQ-hugo-data-output.md](./REQ-hugo-data-output.md)
 
-**Goal:** Update `build-output.ts` to generate enriched output files for Hugo/PWA consumption in `data/software/`, matching the schemas in `output/schemas/`.
+**Goal:** Update `build-output.ts` to generate enriched output files for Hugo/PWA consumption in `data/software/`, with schemas in `data/software/schemas/`.
 
 ---
 
