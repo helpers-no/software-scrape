@@ -8,6 +8,17 @@ const path = require("path");
 const ajv = new Ajv({ allErrors: true, strict: false });
 addFormats(ajv);
 
+// Discover taxonomy files dynamically
+function discoverTaxonomyFiles() {
+  const files = fs.readdirSync(__dirname);
+  return files
+    .filter((f) => f.match(/^software-taxonomy-.+\.json$/))
+    .map((f) => ({
+      schema: "schemas/software-taxonomy.schema.json",
+      data: f,
+    }));
+}
+
 // Define schema-to-data mappings
 const validations = [
   {
@@ -22,22 +33,8 @@ const validations = [
     schema: "schemas/software-assessments.schema.json",
     data: "software-assessments.json",
   },
-  {
-    schema: "schemas/software-taxonomy.schema.json",
-    data: "software-taxonomy-business.json",
-  },
-  {
-    schema: "schemas/software-taxonomy.schema.json",
-    data: "software-taxonomy-technical.json",
-  },
-  {
-    schema: "schemas/software-taxonomy.schema.json",
-    data: "software-taxonomy-platforms.json",
-  },
-  {
-    schema: "schemas/software-taxonomy.schema.json",
-    data: "software-taxonomy-developer.json",
-  },
+  // Dynamically discovered taxonomy files
+  ...discoverTaxonomyFiles(),
   {
     schema: "schemas/software-taxonomy.schema.json",
     data: "software-personas.json",

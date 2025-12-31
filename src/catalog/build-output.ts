@@ -26,13 +26,27 @@ const ALTERNATIVES_FILE = path.join(CATALOG_DIR, 'software-alternatives.json');
 const ASSESSMENTS_FILE = path.join(CATALOG_DIR, 'software-assessments.json');
 const SOURCES_FILE = path.join(CATALOG_DIR, 'software-sources.json');
 
-// Taxonomy files
-const TAXONOMY_FILES = {
-  technical: path.join(CATALOG_DIR, 'software-taxonomy-technical.json'),
-  business: path.join(CATALOG_DIR, 'software-taxonomy-business.json'),
-  platforms: path.join(CATALOG_DIR, 'software-taxonomy-platforms.json'),
-  developer: path.join(CATALOG_DIR, 'software-taxonomy-developer.json'),
-};
+/**
+ * Dynamically discover all taxonomy files
+ * Pattern: software-taxonomy-{name}.json → taxonomy key: {name}
+ */
+function discoverTaxonomyFiles(): Record<string, string> {
+  const files = fs.readdirSync(CATALOG_DIR);
+  const taxonomyFiles: Record<string, string> = {};
+
+  for (const file of files) {
+    const match = file.match(/^software-taxonomy-(.+)\.json$/);
+    if (match) {
+      const taxonomyName = match[1]; // e.g., "technical", "business", "publiccode"
+      taxonomyFiles[taxonomyName] = path.join(CATALOG_DIR, file);
+    }
+  }
+
+  return taxonomyFiles;
+}
+
+// Taxonomy files (discovered dynamically to support new taxonomies)
+const TAXONOMY_FILES = discoverTaxonomyFiles();
 
 // Output directory (for Hugo/PWA consumption)
 const DATA_SOFTWARE_DIR = path.join(__dirname, '../../data/software');
@@ -624,22 +638,25 @@ function buildOutput(): void {
 
   // Generate taxonomies.json (merged with product counts)
   console.log('\nGenerating taxonomies.json...');
+  console.log(`  Discovered ${Object.keys(TAXONOMY_FILES).length} taxonomies: ${Object.keys(TAXONOMY_FILES).join(', ')}`);
 
-  // Build category counts from enriched products
-  const categoryCounts: Record<string, Record<string, number>> = {
-    technical: {},
-    business: {},
-    platforms: {},
-    developer: {},
-  };
+  // Build category counts from enriched products (dynamic based on discovered taxonomies)
+  const categoryCounts: Record<string, Record<string, number>> = {};
+
+  // Initialize counts for all discovered taxonomies
+  for (const taxonomyName of Object.keys(TAXONOMY_FILES)) {
+    categoryCounts[taxonomyName] = {};
+  }
 
   for (const product of enrichedProducts) {
     if (product.applicationCategory) {
       for (const [taxonomy, categories] of Object.entries(product.applicationCategory)) {
-        if (categoryCounts[taxonomy]) {
-          for (const cat of categories) {
-            categoryCounts[taxonomy][cat] = (categoryCounts[taxonomy][cat] || 0) + 1;
-          }
+        // Initialize taxonomy if not already (handles taxonomies in products not yet discovered)
+        if (!categoryCounts[taxonomy]) {
+          categoryCounts[taxonomy] = {};
+        }
+        for (const cat of categories) {
+          categoryCounts[taxonomy][cat] = (categoryCounts[taxonomy][cat] || 0) + 1;
         }
       }
     }

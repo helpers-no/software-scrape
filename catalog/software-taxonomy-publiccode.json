@@ -1,0 +1,751 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "publiccode.yml Categories",
+  "description": "Software categories from the publiccode.yml standard (v0.5.0) used by EU government catalogues",
+  "sameAs": "https://yml.publiccode.tools/schema.core.html#categories",
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "termCode": "accounting",
+      "name": "Accounting",
+      "description": "Financial record-keeping and bookkeeping software",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "agile-project-management",
+      "name": "Agile Project Management",
+      "description": "Tools for agile methodologies like Scrum and Kanban",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "applicant-tracking",
+      "name": "Applicant Tracking",
+      "description": "Recruitment and candidate management systems",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "application-development",
+      "name": "Application Development",
+      "description": "Tools for building software applications",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "appointment-scheduling",
+      "name": "Appointment Scheduling",
+      "description": "Booking and calendar management systems",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "backup",
+      "name": "Backup",
+      "description": "Data backup and recovery solutions",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "billing-and-invoicing",
+      "name": "Billing and Invoicing",
+      "description": "Invoice generation and payment processing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "blog",
+      "name": "Blog",
+      "description": "Blogging platforms and content publishing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "budgeting",
+      "name": "Budgeting",
+      "description": "Budget planning and financial forecasting",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "business-intelligence",
+      "name": "Business Intelligence",
+      "description": "Data analysis and reporting for business decisions",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "business-process-management",
+      "name": "Business Process Management",
+      "description": "Workflow design and process automation",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "cad",
+      "name": "CAD",
+      "description": "Computer-aided design and engineering",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "call-center-management",
+      "name": "Call Center Management",
+      "description": "Contact center and telephony management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "cloud-management",
+      "name": "Cloud Management",
+      "description": "Cloud infrastructure orchestration and governance",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "collaboration",
+      "name": "Collaboration",
+      "description": "Team collaboration and group work tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "communications",
+      "name": "Communications",
+      "description": "Email, messaging, and communication platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "compliance-management",
+      "name": "Compliance Management",
+      "description": "Regulatory compliance and audit management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "contact-management",
+      "name": "Contact Management",
+      "description": "Contact databases and relationship tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "content-management",
+      "name": "Content Management",
+      "description": "Content management systems and digital publishing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "crm",
+      "name": "CRM",
+      "description": "Customer relationship management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "customer-service-and-support",
+      "name": "Customer Service and Support",
+      "description": "Help desk and customer support platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "data-analytics",
+      "name": "Data Analytics",
+      "description": "Data analysis and visualization tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "data-collection",
+      "name": "Data Collection",
+      "description": "Surveys, forms, and data gathering tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "data-visualization",
+      "name": "Data Visualization",
+      "description": "Charts, dashboards, and visual reporting",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "design",
+      "name": "Design",
+      "description": "Graphic design and creative tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "design-system",
+      "name": "Design System",
+      "description": "UI component libraries and design tokens",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "digital-asset-management",
+      "name": "Digital Asset Management",
+      "description": "Media libraries and asset organization",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "digital-citizenship",
+      "name": "Digital Citizenship",
+      "description": "Citizen services and e-government portals",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "document-management",
+      "name": "Document Management",
+      "description": "Document storage, versioning, and workflow",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "donor-management",
+      "name": "Donor Management",
+      "description": "Donor tracking and fundraising CRM",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "e-commerce",
+      "name": "E-commerce",
+      "description": "Online shopping and e-commerce platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "e-signature",
+      "name": "E-signature",
+      "description": "Electronic signature and document signing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "educational-content",
+      "name": "Educational Content",
+      "description": "E-learning content creation and delivery",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "email-management",
+      "name": "Email Management",
+      "description": "Email clients and inbox management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "email-marketing",
+      "name": "Email Marketing",
+      "description": "Email campaigns and newsletter management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "employee-management",
+      "name": "Employee Management",
+      "description": "HR and workforce management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "enterprise-project-management",
+      "name": "Enterprise Project Management",
+      "description": "Portfolio and program management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "enterprise-social-networking",
+      "name": "Enterprise Social Networking",
+      "description": "Internal social networks and collaboration",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "erp",
+      "name": "ERP",
+      "description": "Enterprise resource planning systems",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "event-management",
+      "name": "Event Management",
+      "description": "Event planning and registration",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "facility-management",
+      "name": "Facility Management",
+      "description": "Building and facility operations",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "feedback-and-reviews-management",
+      "name": "Feedback and Reviews Management",
+      "description": "Customer feedback and review collection",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "financial-reporting",
+      "name": "Financial Reporting",
+      "description": "Financial statements and reporting",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "fleet-management",
+      "name": "Fleet Management",
+      "description": "Vehicle and fleet tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "fundraising",
+      "name": "Fundraising",
+      "description": "Donation and fundraising campaigns",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "gamification",
+      "name": "Gamification",
+      "description": "Game mechanics for engagement",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "geographic-information-systems",
+      "name": "Geographic Information Systems",
+      "description": "GIS and mapping software",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "grant-management",
+      "name": "Grant Management",
+      "description": "Grant applications and funding management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "graphic-design",
+      "name": "Graphic Design",
+      "description": "Image editing and graphic creation",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "help-desk",
+      "name": "Help Desk",
+      "description": "IT support and ticketing systems",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "hr",
+      "name": "HR",
+      "description": "Human resources management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "ide",
+      "name": "IDE",
+      "description": "Integrated development environments",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "identity-management",
+      "name": "Identity Management",
+      "description": "Authentication and identity providers",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "instant-messaging",
+      "name": "Instant Messaging",
+      "description": "Chat and real-time messaging",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "integrated-library-system",
+      "name": "Integrated Library System",
+      "description": "Library management and cataloging",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "inventory-management",
+      "name": "Inventory Management",
+      "description": "Stock and inventory tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "it-asset-management",
+      "name": "IT Asset Management",
+      "description": "IT asset tracking and lifecycle management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "it-development",
+      "name": "IT Development",
+      "description": "Software development tools and platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "it-management",
+      "name": "IT Management",
+      "description": "IT operations and infrastructure management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "it-security",
+      "name": "IT Security",
+      "description": "Cybersecurity and threat protection",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "it-service-management",
+      "name": "IT Service Management",
+      "description": "ITSM and service desk platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "knowledge-management",
+      "name": "Knowledge Management",
+      "description": "Knowledge bases and wikis",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "learning-management-system",
+      "name": "Learning Management System",
+      "description": "LMS and e-learning platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "marketing",
+      "name": "Marketing",
+      "description": "Marketing automation and campaigns",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "mind-mapping",
+      "name": "Mind Mapping",
+      "description": "Visual thinking and brainstorming tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "mobile-marketing",
+      "name": "Mobile Marketing",
+      "description": "Mobile advertising and engagement",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "mobile-payment",
+      "name": "Mobile Payment",
+      "description": "Mobile payments and digital wallets",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "network-management",
+      "name": "Network Management",
+      "description": "Network monitoring and administration",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "office",
+      "name": "Office",
+      "description": "Office productivity suites",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "online-booking",
+      "name": "Online Booking",
+      "description": "Reservation and booking systems",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "online-community",
+      "name": "Online Community",
+      "description": "Community forums and social platforms",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "payment-gateway",
+      "name": "Payment Gateway",
+      "description": "Payment processing and gateways",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "payroll",
+      "name": "Payroll",
+      "description": "Payroll processing and management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "predictive-analysis",
+      "name": "Predictive Analysis",
+      "description": "Predictive analytics and forecasting",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "procurement",
+      "name": "Procurement",
+      "description": "Purchasing and procurement management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "productivity-suite",
+      "name": "Productivity Suite",
+      "description": "Integrated productivity applications",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "project-collaboration",
+      "name": "Project Collaboration",
+      "description": "Project-focused collaboration tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "project-management",
+      "name": "Project Management",
+      "description": "Project planning and task management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "property-management",
+      "name": "Property Management",
+      "description": "Real estate and property management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "real-estate-management",
+      "name": "Real Estate Management",
+      "description": "Real estate transactions and listings",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "regulations-and-directives",
+      "name": "Regulations and Directives",
+      "description": "Regulatory tracking and compliance",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "remote-support",
+      "name": "Remote Support",
+      "description": "Remote desktop and technical support",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "resource-management",
+      "name": "Resource Management",
+      "description": "Resource allocation and scheduling",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "sales-management",
+      "name": "Sales Management",
+      "description": "Sales pipeline and opportunity tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "seo",
+      "name": "SEO",
+      "description": "Search engine optimization tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "service-desk",
+      "name": "Service Desk",
+      "description": "IT service desk and ticketing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "social-media-management",
+      "name": "Social Media Management",
+      "description": "Social media scheduling and analytics",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "survey",
+      "name": "Survey",
+      "description": "Survey creation and analysis",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "talent-management",
+      "name": "Talent Management",
+      "description": "Talent acquisition and development",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "task-management",
+      "name": "Task Management",
+      "description": "Task tracking and to-do lists",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "taxes-management",
+      "name": "Taxes Management",
+      "description": "Tax preparation and filing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "test-management",
+      "name": "Test Management",
+      "description": "QA and test case management",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "time-management",
+      "name": "Time Management",
+      "description": "Time tracking and productivity",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "time-tracking",
+      "name": "Time Tracking",
+      "description": "Work hours and timesheet tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "translation",
+      "name": "Translation",
+      "description": "Translation and localization tools",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "video-conferencing",
+      "name": "Video Conferencing",
+      "description": "Video meetings and webinars",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "video-editing",
+      "name": "Video Editing",
+      "description": "Video editing and production",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "visitor-management",
+      "name": "Visitor Management",
+      "description": "Visitor check-in and tracking",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "voip",
+      "name": "VoIP",
+      "description": "Voice over IP and telephony",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "warehouse-management",
+      "name": "Warehouse Management",
+      "description": "Warehouse operations and logistics",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "web-collaboration",
+      "name": "Web Collaboration",
+      "description": "Online collaboration and co-editing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "web-conferencing",
+      "name": "Web Conferencing",
+      "description": "Online meetings and screen sharing",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "website-builder",
+      "name": "Website Builder",
+      "description": "Website creation and hosting",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "whistleblowing",
+      "name": "Whistleblowing",
+      "description": "Whistleblower reporting and protection",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "workflow-management",
+      "name": "Workflow Management",
+      "description": "Workflow automation and orchestration",
+      "dateModified": "2025-12-31"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "other",
+      "name": "Other",
+      "description": "Other categories not listed above",
+      "dateModified": "2025-12-31"
+    }
+  ]
+}
