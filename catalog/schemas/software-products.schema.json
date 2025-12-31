@@ -110,13 +110,35 @@
                     },
                     "applicationCategory": {
                         "type": "object",
-                        "additionalProperties": {
-                            "type": "array",
-                            "items": {
-                                "type": "string"
+                        "description": "Multi-taxonomy category assignments. Keys are taxonomy names, values are arrays of termCodes.",
+                        "properties": {
+                            "technical": {
+                                "type": "array",
+                                "items": { "type": "string" },
+                                "description": "Categories from software-taxonomy-technical.json"
+                            },
+                            "developer": {
+                                "type": "array",
+                                "items": { "type": "string" },
+                                "description": "Categories from software-taxonomy-developer.json"
+                            },
+                            "business": {
+                                "type": "array",
+                                "items": { "type": "string" },
+                                "description": "Categories from software-taxonomy-business.json"
+                            },
+                            "platforms": {
+                                "type": "array",
+                                "items": { "type": "string" },
+                                "description": "Categories from software-taxonomy-platforms.json"
+                            },
+                            "publiccode": {
+                                "type": "array",
+                                "items": { "type": "string" },
+                                "description": "Categories from software-taxonomy-publiccode.json (government sources only)"
                             }
                         },
-                        "description": "Taxonomy category assignments (business, technical, platforms)"
+                        "additionalProperties": false
                     },
                     "isOpenSource": {
                         "type": "boolean",

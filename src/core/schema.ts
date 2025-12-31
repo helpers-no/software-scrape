@@ -5,12 +5,25 @@ export interface SourceProvenance {
   fetchedAt?: string; // ISO timestamp
 }
 
+/**
+ * Multi-taxonomy category structure.
+ * Products can have categories in multiple taxonomies.
+ * publiccode is only set for products from government sources (SILL, opencode.de).
+ */
+export interface ApplicationCategory {
+  technical?: string[];   // From software-taxonomy-technical.json
+  developer?: string[];   // From software-taxonomy-developer.json
+  business?: string[];    // From software-taxonomy-business.json
+  platforms?: string[];   // From software-taxonomy-platforms.json
+  publiccode?: string[];  // From software-taxonomy-publiccode.json (government sources only)
+}
+
 export interface Software {
   id: string; // canonical id (e.g., slug)
   name: string;
   description?: string;
   homepage?: string;
-  categories: string[];
+  applicationCategory: ApplicationCategory;  // Multi-taxonomy categories
   tags?: string[];
   sources: SourceProvenance[];
   createdAt?: string;
@@ -36,7 +49,16 @@ export const SoftwareJsonSchema = {
     name: { type: 'string' },
     description: { type: 'string' },
     homepage: { type: 'string', format: 'uri' },
-    categories: { type: 'array', items: { type: 'string' } },
+    applicationCategory: {
+      type: 'object',
+      properties: {
+        technical: { type: 'array', items: { type: 'string' } },
+        developer: { type: 'array', items: { type: 'string' } },
+        business: { type: 'array', items: { type: 'string' } },
+        platforms: { type: 'array', items: { type: 'string' } },
+        publiccode: { type: 'array', items: { type: 'string' } }
+      }
+    },
     tags: { type: 'array', items: { type: 'string' } },
     sources: {
       type: 'array',
@@ -52,5 +74,5 @@ export const SoftwareJsonSchema = {
       }
     }
   },
-  required: ['id', 'name', 'categories', 'sources']
+  required: ['id', 'name', 'applicationCategory', 'sources']
 } as const;

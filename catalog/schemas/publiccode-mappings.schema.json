@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "publiccode-mappings.schema.json",
+  "title": "Publiccode Category Mappings",
+  "description": "Maps publiccode.yml categories to other taxonomies. Used when ingesting government sources (SILL, opencode.de, etc.) that use the publiccode.yml standard.",
+  "type": "object",
+  "required": ["$schema", "mappings"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "JSON Schema reference"
+    },
+    "$comment": {
+      "type": "string",
+      "description": "Human-readable comment about this file"
+    },
+    "mappings": {
+      "type": "object",
+      "description": "Mappings keyed by publiccode category termCode",
+      "additionalProperties": {
+        "type": "object",
+        "description": "Maps this publiccode category to other taxonomy categories",
+        "additionalProperties": false,
+        "properties": {
+          "technical": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "termCodes in software-taxonomy-technical.json"
+          },
+          "developer": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "termCodes in software-taxonomy-developer.json"
+          },
+          "business": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "termCodes in software-taxonomy-business.json"
+          },
+          "platforms": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "termCodes in software-taxonomy-platforms.json"
+          }
+        }
+      }
+    }
+  }
+}

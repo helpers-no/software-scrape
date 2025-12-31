@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "canonical-categories.schema.json",
+  "title": "Canonical Categories",
+  "description": "Maps source category aliases to canonical taxonomy categories. Never maps TO publiccode taxonomy.",
+  "type": "object",
+  "required": ["$schema", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "JSON Schema reference"
+    },
+    "$comment": {
+      "type": "string",
+      "description": "Human-readable comment about this file"
+    },
+    "categories": {
+      "type": "object",
+      "description": "Category definitions keyed by canonical ID",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "mappings", "aliases"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Human-readable category name"
+          },
+          "mappings": {
+            "type": "object",
+            "description": "Maps to taxonomy termCodes. Keys are taxonomy names (technical, developer, business, platforms). Never includes publiccode.",
+            "additionalProperties": false,
+            "properties": {
+              "technical": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "termCodes in software-taxonomy-technical.json"
+              },
+              "developer": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "termCodes in software-taxonomy-developer.json"
+              },
+              "business": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "termCodes in software-taxonomy-business.json"
+              },
+              "platforms": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "termCodes in software-taxonomy-platforms.json"
+              }
+            }
+          },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Source category names/slugs that map to this canonical category"
+          },
+          "note": {
+            "type": "string",
+            "description": "Optional note about this mapping"
+          }
+        }
+      }
+    }
+  }
+}

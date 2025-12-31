@@ -51,6 +51,14 @@ const validations = [
     schema: "schemas/software-sources.schema.json",
     data: "software-sources.json",
   },
+  {
+    schema: "schemas/canonical-categories.schema.json",
+    data: "canonical-categories.json",
+  },
+  {
+    schema: "schemas/publiccode-mappings.schema.json",
+    data: "publiccode-mappings.json",
+  },
 ];
 
 const baseDir = __dirname;

@@ -1,0 +1,387 @@
+{
+  "$schema": "./schemas/publiccode-mappings.schema.json",
+  "$comment": "Maps publiccode.yml categories to other taxonomies. Used when ingesting government sources. Products keep their publiccode categories AND get derived categories in other taxonomies.",
+  "mappings": {
+    "accounting": {
+      "technical": ["accounting-and-erp"],
+      "business": ["finance"]
+    },
+    "agile-project-management": {
+      "technical": ["project-management"],
+      "business": ["project-management"]
+    },
+    "applicant-tracking": {
+      "technical": ["business-application"],
+      "business": ["hr"]
+    },
+    "application-development": {
+      "technical": ["software-development-tool"],
+      "developer": ["backend-framework", "frontend-framework"]
+    },
+    "appointment-scheduling": {
+      "technical": ["collaboration"],
+      "business": ["productivity"]
+    },
+    "backup": {
+      "technical": ["backup"]
+    },
+    "billing-and-invoicing": {
+      "technical": ["finance"],
+      "business": ["finance"]
+    },
+    "blog": {
+      "technical": ["content-management-system"]
+    },
+    "budgeting": {
+      "technical": ["finance"],
+      "business": ["finance"]
+    },
+    "business-intelligence": {
+      "technical": ["business-intelligence"],
+      "business": ["analytics"]
+    },
+    "business-process-management": {
+      "technical": ["workflow-automation"],
+      "business": ["operations"]
+    },
+    "cad": {
+      "technical": ["software-development-tool"]
+    },
+    "call-center-management": {
+      "technical": ["messaging"],
+      "business": ["customer-service"]
+    },
+    "cloud-management": {
+      "technical": ["devops"],
+      "developer": ["infrastructure-as-code"]
+    },
+    "collaboration": {
+      "technical": ["collaboration"],
+      "business": ["collaboration"]
+    },
+    "communications": {
+      "technical": ["messaging"],
+      "business": ["collaboration"]
+    },
+    "compliance-management": {
+      "technical": ["security"],
+      "business": ["compliance"]
+    },
+    "contact-management": {
+      "technical": ["customer-relationship-management"],
+      "business": ["sales"]
+    },
+    "content-management": {
+      "technical": ["content-management-system"],
+      "business": ["content-management"]
+    },
+    "crm": {
+      "technical": ["customer-relationship-management"],
+      "business": ["sales"]
+    },
+    "customer-service-and-support": {
+      "technical": ["messaging"],
+      "business": ["customer-service"]
+    },
+    "data-analytics": {
+      "technical": ["data-analytics"],
+      "business": ["analytics"]
+    },
+    "data-collection": {
+      "technical": ["data-analytics"],
+      "business": ["analytics"]
+    },
+    "data-visualization": {
+      "technical": ["data-analytics", "business-intelligence"],
+      "business": ["analytics"]
+    },
+    "design": {
+      "technical": ["software-development-tool"]
+    },
+    "design-system": {
+      "technical": ["software-development-tool"]
+    },
+    "digital-asset-management": {
+      "technical": ["media-management"]
+    },
+    "digital-citizenship": {
+      "technical": ["identity-and-access-management"]
+    },
+    "document-management": {
+      "technical": ["document-management"],
+      "business": ["storage"]
+    },
+    "donor-management": {
+      "technical": ["customer-relationship-management"]
+    },
+    "e-commerce": {
+      "technical": ["e-commerce"],
+      "business": ["sales"]
+    },
+    "e-signature": {
+      "technical": ["e-signature"]
+    },
+    "educational-content": {
+      "technical": ["knowledge-management"]
+    },
+    "email-management": {
+      "technical": ["email-server"]
+    },
+    "email-marketing": {
+      "technical": ["marketing-automation"],
+      "business": ["marketing"]
+    },
+    "employee-management": {
+      "technical": ["business-application"],
+      "business": ["hr"]
+    },
+    "enterprise-project-management": {
+      "technical": ["project-management"],
+      "business": ["project-management"]
+    },
+    "enterprise-social-networking": {
+      "technical": ["social-networking"],
+      "business": ["collaboration"]
+    },
+    "erp": {
+      "technical": ["accounting-and-erp"],
+      "business": ["finance"]
+    },
+    "event-management": {
+      "technical": ["business-application"]
+    },
+    "facility-management": {
+      "technical": ["business-application"]
+    },
+    "feedback-and-reviews-management": {
+      "technical": ["business-application"],
+      "business": ["customer-service"]
+    },
+    "financial-reporting": {
+      "technical": ["business-intelligence"],
+      "business": ["finance"]
+    },
+    "fleet-management": {
+      "technical": ["business-application"]
+    },
+    "fundraising": {
+      "technical": ["business-application"]
+    },
+    "gamification": {
+      "technical": ["business-application"]
+    },
+    "geographic-information-systems": {
+      "technical": ["data-analytics"]
+    },
+    "grant-management": {
+      "technical": ["business-application"],
+      "business": ["finance"]
+    },
+    "graphic-design": {
+      "technical": ["software-development-tool"]
+    },
+    "help-desk": {
+      "technical": ["messaging"],
+      "business": ["customer-service"]
+    },
+    "hr": {
+      "technical": ["business-application"],
+      "business": ["hr"]
+    },
+    "ide": {
+      "technical": ["software-development-tool"]
+    },
+    "identity-management": {
+      "technical": ["identity-and-access-management"]
+    },
+    "instant-messaging": {
+      "technical": ["messaging"],
+      "business": ["collaboration"]
+    },
+    "integrated-library-system": {
+      "technical": ["business-application"]
+    },
+    "inventory-management": {
+      "technical": ["business-application"],
+      "business": ["operations"]
+    },
+    "it-asset-management": {
+      "technical": ["business-application"]
+    },
+    "it-development": {
+      "technical": ["software-development-tool"],
+      "developer": ["ci-cd"]
+    },
+    "it-management": {
+      "technical": ["monitoring"],
+      "developer": ["metrics-monitoring"]
+    },
+    "it-security": {
+      "technical": ["security"],
+      "developer": ["secrets-management"]
+    },
+    "it-service-management": {
+      "technical": ["monitoring"]
+    },
+    "knowledge-management": {
+      "technical": ["knowledge-management"]
+    },
+    "learning-management-system": {
+      "technical": ["knowledge-management"]
+    },
+    "marketing": {
+      "technical": ["marketing-automation"],
+      "business": ["marketing"]
+    },
+    "mind-mapping": {
+      "technical": ["knowledge-management"]
+    },
+    "mobile-marketing": {
+      "technical": ["marketing-automation"],
+      "business": ["marketing"]
+    },
+    "mobile-payment": {
+      "technical": ["finance"]
+    },
+    "network-management": {
+      "technical": ["networking"],
+      "developer": ["service-mesh"]
+    },
+    "office": {
+      "technical": ["office-suite"],
+      "business": ["productivity"]
+    },
+    "online-booking": {
+      "technical": ["collaboration"]
+    },
+    "online-community": {
+      "technical": ["social-networking"],
+      "business": ["collaboration"]
+    },
+    "other": {},
+    "payment-gateway": {
+      "technical": ["finance"]
+    },
+    "payroll": {
+      "technical": ["finance"],
+      "business": ["hr"]
+    },
+    "predictive-analysis": {
+      "technical": ["data-analytics"],
+      "developer": ["ml-platform"]
+    },
+    "procurement": {
+      "technical": ["business-application"],
+      "business": ["finance"]
+    },
+    "productivity-suite": {
+      "technical": ["office-suite"],
+      "business": ["productivity"]
+    },
+    "project-collaboration": {
+      "technical": ["collaboration"],
+      "business": ["project-management"]
+    },
+    "project-management": {
+      "technical": ["project-management"],
+      "business": ["project-management"]
+    },
+    "property-management": {
+      "technical": ["business-application"]
+    },
+    "real-estate-management": {
+      "technical": ["business-application"]
+    },
+    "regulations-and-directives": {
+      "technical": ["business-application"],
+      "business": ["compliance"]
+    },
+    "remote-support": {
+      "technical": ["collaboration"],
+      "business": ["customer-service"]
+    },
+    "resource-management": {
+      "technical": ["project-management"]
+    },
+    "sales-management": {
+      "technical": ["customer-relationship-management"],
+      "business": ["sales"]
+    },
+    "seo": {
+      "technical": ["marketing-automation"],
+      "business": ["marketing"]
+    },
+    "service-desk": {
+      "technical": ["messaging"],
+      "business": ["customer-service"]
+    },
+    "social-media-management": {
+      "technical": ["social-media-management"],
+      "business": ["marketing"]
+    },
+    "survey": {
+      "technical": ["business-application"]
+    },
+    "talent-management": {
+      "technical": ["business-application"],
+      "business": ["hr"]
+    },
+    "task-management": {
+      "technical": ["project-management"]
+    },
+    "taxes-management": {
+      "technical": ["finance"],
+      "business": ["finance"]
+    },
+    "test-management": {
+      "technical": ["software-development-tool"],
+      "developer": ["testing-framework"]
+    },
+    "time-management": {
+      "technical": ["time-tracking"]
+    },
+    "time-tracking": {
+      "technical": ["time-tracking"]
+    },
+    "translation": {
+      "technical": ["business-application"]
+    },
+    "video-conferencing": {
+      "technical": ["video-conferencing"],
+      "business": ["collaboration"]
+    },
+    "video-editing": {
+      "technical": ["media-management"]
+    },
+    "visitor-management": {
+      "technical": ["business-application"]
+    },
+    "voip": {
+      "technical": ["messaging"],
+      "business": ["collaboration"]
+    },
+    "warehouse-management": {
+      "technical": ["business-application"],
+      "business": ["operations"]
+    },
+    "web-collaboration": {
+      "technical": ["collaboration"],
+      "business": ["collaboration"]
+    },
+    "web-conferencing": {
+      "technical": ["video-conferencing"],
+      "business": ["collaboration"]
+    },
+    "website-builder": {
+      "technical": ["content-management-system"]
+    },
+    "whistleblowing": {
+      "technical": ["business-application"],
+      "business": ["compliance"]
+    },
+    "workflow-management": {
+      "technical": ["workflow-automation"],
+      "business": ["operations"]
+    }
+  }
+}
