@@ -45,6 +45,10 @@ const OPENALTERNATIVE_PRODUCTS = path.join(NORMALIZED_DIR, 'openalternative.json
 const OPENALTERNATIVE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
 const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../scrapers/openalternative/openalternative-category-map.json');
 
+// SILL France input files
+const SILL_FRANCE_PRODUCTS = path.join(NORMALIZED_DIR, 'sill-france.json');
+const SILL_FRANCE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'sill-france-alternatives.json');
+
 // Enrichment files (for stub products)
 const WIKIDATA_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 const HOMEPAGE_META_ENRICHMENT = path.join(NORMALIZED_DIR, 'homepage-meta.json');
@@ -1173,6 +1177,24 @@ function buildCatalog() {
     console.log(`  - OpenAlternative alternatives: ${openAlternativeAlternatives.length}`);
   }
 
+  // Load SILL France data (if available)
+  let sillFranceProducts: EuroStackProduct[] = [];
+  let sillFranceAlternatives: EuroStackAlternative[] = [];
+
+  if (fs.existsSync(SILL_FRANCE_PRODUCTS)) {
+    sillFranceProducts = JSON.parse(
+      fs.readFileSync(SILL_FRANCE_PRODUCTS, 'utf-8')
+    );
+    console.log(`  - SILL France products: ${sillFranceProducts.length}`);
+  }
+
+  if (fs.existsSync(SILL_FRANCE_ALTERNATIVES)) {
+    sillFranceAlternatives = JSON.parse(
+      fs.readFileSync(SILL_FRANCE_ALTERNATIVES, 'utf-8')
+    );
+    console.log(`  - SILL France alternatives: ${sillFranceAlternatives.length}`);
+  }
+
   // === LOAD EXISTING CATALOG FILES ===
   console.log('\nLoading existing catalog files...');
 
@@ -1734,6 +1756,145 @@ function buildCatalog() {
     }
   }
   console.log(`  - Added proprietary stubs from OpenAlternative: ${addedProprietaryFromOpenAlternative}`);
+
+  // Transform and add SILL France products (merge if already exists)
+  // SILL is a P1 government source with trust level 5, so we prioritize their data
+  let addedFromSillFrance = 0;
+  let mergedFromSillFrance = 0;
+  for (const sillProduct of sillFranceProducts) {
+    const mappedId = mapProductId(sillProduct.id);
+    const existing = productMap.get(mappedId);
+
+    if (existing) {
+      // Merge: add sill-france as additional source if not present
+      const hasSource = existing.sources?.some(s => s.sourceName === 'sill-france');
+      if (!hasSource && sillProduct.sources[0]) {
+        existing.sources = existing.sources || [];
+        existing.sources.push({
+          sourceName: 'sill-france',
+          sourceUrl: sillProduct.sources[0].sourceUrl,
+          fetchedAt: sillProduct.sources[0].fetchedAt,
+        });
+      }
+
+      // Update selfHostable if sill-france has it
+      if (sillProduct.tags?.includes('self-hosted')) {
+        existing.selfHostable = true;
+      }
+
+      // Merge categories (applicationCategory format)
+      const appCat = (sillProduct as { applicationCategory?: { technical?: string[]; platforms?: string[] } }).applicationCategory;
+      if (appCat?.technical && appCat.technical.length > 0) {
+        existing.applicationCategory = existing.applicationCategory || {};
+        const existingTech = existing.applicationCategory.technical || [];
+        const newCats = appCat.technical.filter(c => !existingTech.includes(c));
+        if (newCats.length > 0) {
+          existing.applicationCategory.technical = [...existingTech, ...newCats];
+        }
+      }
+
+      // Merge platforms
+      if (appCat?.platforms && appCat.platforms.length > 0) {
+        existing.applicationCategory = existing.applicationCategory || {};
+        const existingPlatforms = existing.applicationCategory.platforms || [];
+        const newPlatforms = appCat.platforms.filter(p => !existingPlatforms.includes(p));
+        if (newPlatforms.length > 0) {
+          existing.applicationCategory.platforms = [...existingPlatforms, ...newPlatforms];
+        }
+      }
+
+      // Add repository if not present
+      const repo = (sillProduct as { repository?: string }).repository;
+      if (repo && !existing.repository) {
+        existing.repository = { url: repo };
+      }
+
+      mergedFromSillFrance++;
+    } else {
+      // Create new product from SILL France
+      const appCat = (sillProduct as { applicationCategory?: { technical?: string[]; platforms?: string[] } }).applicationCategory;
+      const repo = (sillProduct as { repository?: string }).repository;
+
+      const catalogProduct: CatalogProduct = {
+        '@type': 'SoftwareApplication',
+        identifier: mappedId,
+        name: sillProduct.name,
+        description: sillProduct.description || `Open-source software recommended by the French government.`,
+        descriptionSource: {
+          sourceName: 'sill-france',
+          sourceUrl: sillProduct.sources[0]?.sourceUrl,
+          license: 'Etalab-2.0',
+          fetchedAt: sillProduct.sources[0]?.fetchedAt,
+        },
+        url: sillProduct.homepage,
+        manufacturer: sillProduct.homepage ? extractVendorId(sillProduct.homepage) : mappedId,
+        isOpenSource: true, // All SILL products are open source
+        selfHostable: sillProduct.tags?.includes('self-hosted') || undefined,
+        dateModified: TODAY,
+        sources: [{
+          sourceName: 'sill-france',
+          sourceUrl: sillProduct.sources[0]?.sourceUrl || 'https://code.gouv.fr/sill/',
+          fetchedAt: sillProduct.sources[0]?.fetchedAt,
+        }],
+      };
+
+      // Add applicationCategory
+      if (appCat) {
+        catalogProduct.applicationCategory = {};
+        if (appCat.technical?.length) {
+          catalogProduct.applicationCategory.technical = appCat.technical;
+        }
+        if (appCat.platforms?.length) {
+          catalogProduct.applicationCategory.platforms = appCat.platforms;
+        }
+      }
+
+      // Add repository
+      if (repo) {
+        catalogProduct.repository = { url: repo };
+      }
+
+      // Add tags
+      if (sillProduct.tags?.length) {
+        catalogProduct.tags = sillProduct.tags.filter(t => t !== 'open-source' && t !== 'self-hosted');
+      }
+
+      productMap.set(mappedId, catalogProduct);
+      addedFromSillFrance++;
+    }
+  }
+  console.log(`  - Added from SILL France: ${addedFromSillFrance}`);
+  console.log(`  - Merged from SILL France: ${mergedFromSillFrance}`);
+
+  // Add proprietary stubs from SILL France alternatives
+  let addedProprietaryFromSillFrance = 0;
+  for (const sillAlt of sillFranceAlternatives) {
+    const mappedId = mapProductId(sillAlt.id);
+    if (!productMap.has(mappedId)) {
+      // Create stub product for the proprietary software being replaced
+      const stubProduct: CatalogProduct = {
+        '@type': 'SoftwareApplication',
+        identifier: mappedId,
+        name: sillAlt.name,
+        description: `Proprietary software. See alternatives for government-approved open-source options.`,
+        descriptionSource: {
+          sourceName: 'generated',
+          license: 'none',
+        },
+        manufacturer: mappedId,
+        isOpenSource: false,
+        dateModified: TODAY,
+        sources: [{
+          sourceName: 'sill-france-alternatives',
+          sourceUrl: sillAlt.source.sourceUrl,
+          fetchedAt: sillAlt.source.fetchedAt,
+        }],
+      };
+      productMap.set(mappedId, stubProduct);
+      addedProprietaryFromSillFrance++;
+    }
+  }
+  console.log(`  - Added proprietary stubs from SILL France: ${addedProprietaryFromSillFrance}`);
 
   // === APPLY ENRICHMENTS (Wikidata + Homepage Meta) ===
   console.log('\nApplying enrichments to stub products...');

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "project-management-collaboration",
+    "name": "Project Management & Collaboration",
+    "productCount": 16,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "web-applications",
+    "name": "Web Applications",
+    "productCount": 45,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "web-servers",
+    "name": "Web Servers",
+    "productCount": 5,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "testing-ci-cd",
+    "name": "Testing & CI/CD",
+    "productCount": 26,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "other-development-tools",
+    "name": "Other Development Tools",
+    "productCount": 17,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "productCount": 15,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "security-privacy",
+    "name": "Security & Privacy",
+    "productCount": 14,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "desktop-applications",
+    "name": "Desktop Applications",
+    "productCount": 18,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "name": "Miscellaneous",
+    "productCount": 13,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "ides-text-editors",
+    "name": "IDEs & Text Editors",
+    "productCount": 8,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "operating-systems",
+    "name": "Operating Systems",
+    "productCount": 7,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "web-browsers-extensions",
+    "name": "Web Browsers & Extensions",
+    "productCount": 5,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "api-management-networking",
+    "name": "API Management & Networking",
+    "productCount": 10,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "virtualization-containers",
+    "name": "Virtualization & Containers",
+    "productCount": 13,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "content-management-systems",
+    "name": "Content Management Systems",
+    "productCount": 8,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "office-productivity",
+    "name": "Office & Productivity",
+    "productCount": 10,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "version-control",
+    "name": "Version Control",
+    "productCount": 3,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "email-clients-servers",
+    "name": "Email Clients & Servers",
+    "productCount": 7,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "programming-languages",
+    "name": "Programming Languages",
+    "productCount": 7,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "web-frameworks",
+    "name": "Web Frameworks",
+    "productCount": 6,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "geospatial",
+    "name": "GeoSpatial",
+    "productCount": 7,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "configuration-management",
+    "name": "Configuration Management",
+    "productCount": 1,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "monitoring-logging",
+    "name": "Monitoring & Logging",
+    "productCount": 1,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  },
+  {
+    "id": "e-learning-education",
+    "name": "E-Learning & Education",
+    "productCount": 8,
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.098Z"
+    }
+  }
+]

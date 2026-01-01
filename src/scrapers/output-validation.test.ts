@@ -23,6 +23,7 @@ const SCRAPERS: { file: string; sourceName: string }[] = [
   { file: 'cncf-landscape', sourceName: 'cncf-landscape' },
   { file: 'cloud-service-map', sourceName: 'cloud-service-map' },
   { file: 'switching-software', sourceName: 'switching.software' },
+  { file: 'sill-france', sourceName: 'sill-france' },
 ];
 
 // Valid taxonomy keys

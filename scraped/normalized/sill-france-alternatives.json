@@ -1,0 +1,6428 @@
+[
+  {
+    "id": "winrar",
+    "name": "WinRAR",
+    "wikidataId": "Q242747",
+    "solutions": [
+      "7zip"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "compress",
+    "name": "compress",
+    "wikidataId": "Q291486",
+    "solutions": [
+      "7zip"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "powerarchiver",
+    "name": "PowerArchiver",
+    "wikidataId": "Q29318",
+    "solutions": [
+      "7zip"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "winzip",
+    "name": "WinZip",
+    "wikidataId": "Q688317",
+    "solutions": [
+      "7zip"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openshot-video-editor",
+    "name": "OpenShot Video Editor",
+    "wikidataId": "Q769346",
+    "solutions": [
+      "avidemux",
+      "shotcut",
+      "do-doc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ibm-general-parallel-file-system",
+    "name": "IBM General Parallel File System",
+    "wikidataId": "Q2389927",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "datacore",
+    "name": "DataCore",
+    "wikidataId": "Q44076893",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dell-emc-unity",
+    "name": "Dell EMC Unity",
+    "wikidataId": "Q48976942",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "emc-isilon",
+    "name": "EMC Isilon",
+    "wikidataId": "Q5323381",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "netapp",
+    "name": "NetApp",
+    "wikidataId": "Q727883",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "glusterfs",
+    "name": "GlusterFS",
+    "wikidataId": "Q830550",
+    "solutions": [
+      "ceph"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mozilla-firefox",
+    "name": "Mozilla Firefox",
+    "wikidataId": "Q698",
+    "solutions": [
+      "chromium"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opensvc",
+    "name": "OpenSVC",
+    "wikidataId": "Q100588070",
+    "solutions": [
+      "docker"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pacemaker",
+    "name": "Pacemaker",
+    "wikidataId": "Q2045329",
+    "solutions": [
+      "docker",
+      "opensvc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "wikidataId": "Q22661306",
+    "solutions": [
+      "docker",
+      "rancher",
+      "opensvc",
+      "lxc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "lxc",
+    "name": "LXC",
+    "wikidataId": "Q2597211",
+    "solutions": [
+      "docker",
+      "kubernetes"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "corosync",
+    "name": "Corosync",
+    "wikidataId": "Q5172336",
+    "solutions": [
+      "docker",
+      "opensvc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "docker-compose",
+    "name": "Docker Compose",
+    "wikidataId": "Q66317867",
+    "solutions": [
+      "docker",
+      "kubernetes"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "wikidataId": "Q13166",
+    "solutions": [
+      "drupal",
+      "jekyll",
+      "typo3",
+      "spip",
+      "gitlanding",
+      "joomla",
+      "phpboost",
+      "wagtail"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "spip",
+    "name": "SPIP",
+    "wikidataId": "Q1536426",
+    "solutions": [
+      "drupal",
+      "wordpress",
+      "jekyll",
+      "typo3",
+      "gitlanding",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jekyll",
+    "name": "Jekyll",
+    "wikidataId": "Q17067385",
+    "solutions": [
+      "drupal",
+      "wordpress",
+      "typo3",
+      "spip",
+      "gitlanding",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "typo3",
+    "name": "TYPO3",
+    "wikidataId": "Q618512",
+    "solutions": [
+      "drupal",
+      "wordpress",
+      "jekyll",
+      "spip",
+      "gitlanding",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-emacs",
+    "name": "GNU Emacs",
+    "wikidataId": "Q1252773",
+    "solutions": [
+      "eclipse-ide",
+      "notepad",
+      "vscodium",
+      "pycharm-community-edition",
+      "vim",
+      "neovim",
+      "gnu-nano",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "notepad",
+    "name": "Notepad++",
+    "wikidataId": "Q2033",
+    "solutions": [
+      "eclipse-ide",
+      "vscodium",
+      "gnu-emacs",
+      "pycharm-community-edition",
+      "vim",
+      "vi",
+      "helix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pycharm-community",
+    "name": "PyCharm Community",
+    "wikidataId": "Q50557308",
+    "solutions": [
+      "eclipse-ide",
+      "notepad",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "graylog2",
+    "name": "Graylog2",
+    "wikidataId": "Q104417945",
+    "solutions": [
+      "elasticsearch",
+      "wazuh",
+      "loki-grafana-loki",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opensearch",
+    "name": "OpenSearch",
+    "wikidataId": "Q106497646",
+    "solutions": [
+      "elasticsearch",
+      "wazuh",
+      "loki-grafana-loki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "algolia",
+    "name": "Algolia",
+    "wikidataId": "Q17150241",
+    "solutions": [
+      "elasticsearch",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "splunk",
+    "name": "Splunk",
+    "wikidataId": "Q1835753",
+    "solutions": [
+      "elasticsearch",
+      "wazuh",
+      "loki-grafana-loki",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "azure-cognitive-search",
+    "name": "Azure Cognitive Search",
+    "wikidataId": "Q25000548",
+    "solutions": [
+      "elasticsearch",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apache-solr",
+    "name": "Apache Solr",
+    "wikidataId": "Q2858103",
+    "solutions": [
+      "elasticsearch",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "wikidataId": "Q129793",
+    "solutions": [
+      "gimp",
+      "nomacs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "affinity-photo",
+    "name": "Affinity Photo",
+    "wikidataId": "Q23302620",
+    "solutions": [
+      "gimp"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "forgejo",
+    "name": "Forgejo",
+    "wikidataId": "Q115962387",
+    "solutions": [
+      "gitlab-community-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gitea",
+    "name": "Gitea",
+    "wikidataId": "Q28714270",
+    "solutions": [
+      "gitlab-community-edition",
+      "forgejo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "wikidataId": "Q364",
+    "solutions": [
+      "gitlab-community-edition",
+      "gitea",
+      "forgejo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "itsm-ng",
+    "name": "ITSM-NG",
+    "wikidataId": "Q123496398",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "wikidataId": "Q1359246",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker",
+      "itsm-ng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mantis-bug-tracker",
+    "name": "Mantis Bug Tracker",
+    "wikidataId": "Q1421571",
+    "solutions": [
+      "glpi",
+      "zammad"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "glpi",
+    "name": "GLPi",
+    "wikidataId": "Q3104570",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker",
+      "zammad",
+      "itsm-ng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zammad",
+    "name": "Zammad",
+    "wikidataId": "Q71389626",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "trac",
+    "name": "Trac",
+    "wikidataId": "Q765385",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker",
+      "itsm-ng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "remedy",
+    "name": "Remedy",
+    "wikidataId": "Q847559",
+    "solutions": [
+      "glpi",
+      "mantis-bug-tracker",
+      "itsm-ng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bigbluebutton",
+    "name": "BigBlueButton",
+    "wikidataId": "Q4904858",
+    "solutions": [
+      "jitsi-meet",
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sogo",
+    "name": "SOGo",
+    "wikidataId": "Q1523357",
+    "solutions": [
+      "roundcube",
+      "zimbra-core",
+      "bluemind",
+      "open-xchange"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zimbra",
+    "name": "Zimbra",
+    "wikidataId": "Q203485",
+    "solutions": [
+      "roundcube",
+      "sogo",
+      "bluemind",
+      "open-xchange"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "testng",
+    "name": "TestNG",
+    "wikidataId": "Q4385601",
+    "solutions": [
+      "junit"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "wikidataId": "Q43399271",
+    "solutions": [
+      "kibana"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "wikidataId": "Q15206305",
+    "solutions": [
+      "kubernetes",
+      "lxc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "esri",
+    "name": "Esri",
+    "wikidataId": "Q1045778",
+    "solutions": [
+      "libreoffice",
+      "mes-adresses",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "baserow",
+    "name": "Baserow",
+    "wikidataId": "Q107454027",
+    "solutions": [
+      "libreoffice",
+      "grist",
+      "constellation-logiciel",
+      "nocobase",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-office",
+    "name": "Microsoft Office",
+    "wikidataId": "Q11255",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "onlyoffice",
+      "groff",
+      "collabora-mobile",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-word",
+    "name": "Microsoft Word",
+    "wikidataId": "Q11261",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "groff",
+      "optimoffice",
+      "constellation-logiciel",
+      "docs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-powerpoint",
+    "name": "Microsoft PowerPoint",
+    "wikidataId": "Q11266",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "groff",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-excel",
+    "name": "Microsoft Excel",
+    "wikidataId": "Q11272",
+    "solutions": [
+      "libreoffice",
+      "r",
+      "python",
+      "groff",
+      "mes-adresses",
+      "optimoffice",
+      "grist",
+      "openrefine",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "stata",
+    "name": "Stata",
+    "wikidataId": "Q1204300",
+    "solutions": [
+      "libreoffice",
+      "r",
+      "python",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mes-adresses",
+    "name": "Mes Adresses",
+    "wikidataId": "Q123012596",
+    "solutions": [
+      "libreoffice",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nocodb",
+    "name": "NocoDB",
+    "wikidataId": "Q123282449",
+    "solutions": [
+      "libreoffice",
+      "grist",
+      "constellation-logiciel",
+      "nocobase",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "grist",
+    "name": "Grist",
+    "wikidataId": "Q123573961",
+    "solutions": [
+      "libreoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "qgis",
+    "name": "QGIS",
+    "wikidataId": "Q1329181",
+    "solutions": [
+      "libreoffice",
+      "mes-adresses",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "abiword",
+    "name": "AbiWord",
+    "wikidataId": "Q136775",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "groff",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sas",
+    "name": "SAS",
+    "wikidataId": "Q2003932",
+    "solutions": [
+      "libreoffice",
+      "r",
+      "python",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "wikidataId": "Q206904",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "wikidataId": "Q23016614",
+    "solutions": [
+      "libreoffice",
+      "grist",
+      "constellation-logiciel",
+      "nocobase"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "wikidataId": "Q28865",
+    "solutions": [
+      "libreoffice",
+      "r",
+      "optimoffice",
+      "constellation-logiciel",
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "groff",
+    "name": "groff",
+    "wikidataId": "Q288684",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "libreoffice-online",
+    "name": "LibreOffice Online",
+    "wikidataId": "Q30584920",
+    "solutions": [
+      "libreoffice",
+      "python",
+      "groff",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "wikidataId": "Q46261310",
+    "solutions": [
+      "libreoffice",
+      "grist",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-access",
+    "name": "Microsoft Access",
+    "wikidataId": "Q80689",
+    "solutions": [
+      "libreoffice",
+      "grist",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "xwiki",
+    "name": "XWiki",
+    "wikidataId": "Q526699",
+    "solutions": [
+      "mediawiki",
+      "bookstack",
+      "dokuwiki",
+      "wiki-js",
+      "yeswiki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "chromium",
+    "name": "Chromium",
+    "wikidataId": "Q48524",
+    "solutions": [
+      "mozilla-firefox-extended-support-release"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "wikidataId": "Q28406404",
+    "solutions": [
+      "nextcloud",
+      "gal-ne",
+      "linphone",
+      "la-suite-meet"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "owncloud",
+    "name": "ownCloud",
+    "wikidataId": "Q290284",
+    "solutions": [
+      "nextcloud",
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "deno",
+    "name": "Deno",
+    "wikidataId": "Q65070939",
+    "solutions": [
+      "nodejs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "calepin",
+    "name": "calepin",
+    "wikidataId": "Q3687564",
+    "solutions": [
+      "notepad"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "wikidataId": "Q82268",
+    "solutions": [
+      "notepad",
+      "vscodium",
+      "gnu-emacs",
+      "pycharm-community-edition",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "xcp-ng",
+    "name": "XCP-ng",
+    "wikidataId": "Q111827639",
+    "solutions": [
+      "opennebula-community-edition",
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hyper-v",
+    "name": "Hyper-V",
+    "wikidataId": "Q11278",
+    "solutions": [
+      "opennebula-community-edition",
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vmware",
+    "name": "VMware",
+    "wikidataId": "Q11407",
+    "solutions": [
+      "opennebula-community-edition",
+      "openstack",
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openstack",
+    "name": "OpenStack",
+    "wikidataId": "Q1470293",
+    "solutions": [
+      "opennebula-community-edition",
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vmware-esxi",
+    "name": "VMware ESXi",
+    "wikidataId": "Q179116",
+    "solutions": [
+      "opennebula-community-edition",
+      "proxmox-virtual-environment",
+      "terraform"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "proxmox-virtual-environment",
+    "name": "Proxmox Virtual Environment",
+    "wikidataId": "Q344376",
+    "solutions": [
+      "opennebula-community-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vmware-vsphere",
+    "name": "VMware vSphere",
+    "wikidataId": "Q7881459",
+    "solutions": [
+      "opennebula-community-edition",
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "penpot",
+    "name": "Penpot",
+    "wikidataId": "Q111586053",
+    "solutions": [
+      "pencil-project"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "wikidataId": "Q1165204",
+    "solutions": [
+      "postgresql",
+      "apache-couchdb",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "oracle-database",
+    "name": "Oracle Database",
+    "wikidataId": "Q185524",
+    "solutions": [
+      "postgresql",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ibm-db2",
+    "name": "IBM Db2",
+    "wikidataId": "Q431195",
+    "solutions": [
+      "postgresql",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mariadb",
+    "name": "MariaDB",
+    "wikidataId": "Q787177",
+    "solutions": [
+      "postgresql",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "wikidataId": "Q850",
+    "solutions": [
+      "postgresql",
+      "openrefine",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "redmine",
+    "name": "Redmine",
+    "wikidataId": "Q1149365",
+    "solutions": [
+      "projectlibre",
+      "projeqtor",
+      "ganttproject",
+      "openproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openproject",
+    "name": "OpenProject",
+    "wikidataId": "Q14468709",
+    "solutions": [
+      "projectlibre",
+      "projeqtor",
+      "ganttproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ganttproject",
+    "name": "GanttProject",
+    "wikidataId": "Q1493695",
+    "solutions": [
+      "projectlibre",
+      "projeqtor",
+      "openproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "projeqtor",
+    "name": "ProjeQtOr",
+    "wikidataId": "Q17501773",
+    "solutions": [
+      "projectlibre",
+      "redmine",
+      "ganttproject",
+      "dolibarr",
+      "openproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dolibarr",
+    "name": "Dolibarr",
+    "wikidataId": "Q2076540",
+    "solutions": [
+      "projectlibre",
+      "projeqtor",
+      "ganttproject",
+      "openproject",
+      "civicrm",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-project",
+    "name": "Microsoft Project",
+    "wikidataId": "Q80336",
+    "solutions": [
+      "projectlibre",
+      "projeqtor",
+      "ganttproject",
+      "openproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "geoserver",
+    "name": "GeoServer",
+    "wikidataId": "Q1502779",
+    "solutions": [
+      "qgis"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "geoconcept",
+    "name": "GeoConcept",
+    "wikidataId": "Q3100999",
+    "solutions": [
+      "qgis"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "arcgis-server",
+    "name": "ArcGIS Server",
+    "wikidataId": "Q4784987",
+    "solutions": [
+      "qgis"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "arcgis",
+    "name": "ArcGIS",
+    "wikidataId": "Q513297",
+    "solutions": [
+      "qgis",
+      "magrit"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "projectlibre",
+    "name": "ProjectLibre",
+    "wikidataId": "Q580985",
+    "solutions": [
+      "redmine",
+      "projeqtor",
+      "ganttproject",
+      "dolibarr",
+      "openproject"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-outlook",
+    "name": "Microsoft Outlook",
+    "wikidataId": "Q80911",
+    "solutions": [
+      "mozilla-thunderbird"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zed-encrypted-container",
+    "name": "Zed! encrypted container",
+    "wikidataId": "Q105853470",
+    "solutions": [
+      "veracrypt"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "truecrypt",
+    "name": "TrueCrypt",
+    "wikidataId": "Q542836",
+    "solutions": [
+      "veracrypt"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "intellij-idea",
+    "name": "IntelliJ IDEA",
+    "wikidataId": "Q1206660",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vim",
+    "name": "Vim",
+    "wikidataId": "Q131382",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "neovim",
+      "gnu-nano",
+      "vi",
+      "helix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "atom",
+    "name": "Atom",
+    "wikidataId": "Q16766305",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-dreamweaver",
+    "name": "Adobe Dreamweaver",
+    "wikidataId": "Q192324",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sublime-text",
+    "name": "Sublime Text",
+    "wikidataId": "Q267193",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi",
+      "helix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "wikidataId": "Q28975246",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-nano",
+    "name": "GNU nano",
+    "wikidataId": "Q306101",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "neovim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "webstorm",
+    "name": "WebStorm",
+    "wikidataId": "Q4053021",
+    "solutions": [
+      "vscodium",
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "drupal",
+    "name": "Drupal",
+    "wikidataId": "Q170855",
+    "solutions": [
+      "wordpress",
+      "jekyll",
+      "typo3",
+      "spip",
+      "gitlanding",
+      "joomla",
+      "phpboost",
+      "wagtail"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "roundcube",
+    "name": "Roundcube",
+    "wikidataId": "Q1769269",
+    "solutions": [
+      "sogo",
+      "zimbra-core",
+      "open-xchange"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "wikidataId": "Q111967621",
+    "solutions": [
+      "gnu-emacs",
+      "vim",
+      "vi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vi",
+    "name": "Vi",
+    "wikidataId": "Q214743",
+    "solutions": [
+      "gnu-emacs",
+      "vim",
+      "gnu-nano"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wordpad",
+    "name": "WordPad",
+    "wikidataId": "Q29482",
+    "solutions": [
+      "gnu-emacs",
+      "vim"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "uptime-kuma",
+    "name": "Uptime Kuma",
+    "wikidataId": "Q118611125",
+    "solutions": [
+      "cachet",
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opennebula",
+    "name": "OpenNebula",
+    "wikidataId": "Q1164484",
+    "solutions": [
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "wikidataId": "Q28957072",
+    "solutions": [
+      "proxmox-virtual-environment"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vitam-program",
+    "name": "Vitam Program",
+    "wikidataId": "Q65130365",
+    "solutions": [
+      "archifiltre"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "clipchamp",
+    "name": "Clipchamp",
+    "wikidataId": "Q106615404",
+    "solutions": [
+      "openshot",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-premiere-elements",
+    "name": "Adobe Premiere Elements",
+    "wikidataId": "Q360419",
+    "solutions": [
+      "openshot",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "wikidataId": "Q360424",
+    "solutions": [
+      "openshot",
+      "shotcut"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "avidemux",
+    "name": "Avidemux",
+    "wikidataId": "Q790931",
+    "solutions": [
+      "openshot",
+      "shotcut",
+      "ffmpeg"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "xam",
+    "name": "XAM",
+    "wikidataId": "Q3570338",
+    "solutions": [
+      "vitam"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "topaze",
+    "name": "Topaze",
+    "wikidataId": "Q112062753",
+    "solutions": [
+      "opale",
+      "canoprof"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "wikidataId": "Q87849488",
+    "solutions": [
+      "bigbluebutton",
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "esup-pod",
+    "name": "Esup-Pod",
+    "wikidataId": "Q109851936",
+    "solutions": [
+      "peertube"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "publik",
+    "name": "Publik",
+    "wikidataId": "Q110094718",
+    "solutions": [
+      "d-marches-simplifi-es"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "edx",
+    "name": "edX",
+    "wikidataId": "Q2106448",
+    "solutions": [
+      "moodle",
+      "chamilo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "moodle",
+    "name": "Moodle",
+    "wikidataId": "Q190434",
+    "solutions": [
+      "open-edx",
+      "chamilo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "peertube",
+    "name": "PeerTube",
+    "wikidataId": "Q50938515",
+    "solutions": [
+      "esup-pod"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gitlanding",
+    "name": "GitLanding",
+    "wikidataId": "Q112595096",
+    "solutions": [
+      "spip",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "joomla",
+    "name": "Joomla",
+    "wikidataId": "Q13167",
+    "solutions": [
+      "spip",
+      "gitlanding",
+      "phpboost",
+      "wagtail"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "wikidataId": "Q20160951",
+    "solutions": [
+      "spip",
+      "gitlanding",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "squarespace",
+    "name": "Squarespace",
+    "wikidataId": "Q7582097",
+    "solutions": [
+      "spip",
+      "gitlanding",
+      "joomla"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mediawiki",
+    "name": "MediaWiki",
+    "wikidataId": "Q83",
+    "solutions": [
+      "xwiki",
+      "dokuwiki",
+      "wiki-js",
+      "yeswiki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hedgedoc",
+    "name": "HedgeDoc",
+    "wikidataId": "Q98731953",
+    "solutions": [
+      "hedgedoc",
+      "stylo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rsync",
+    "name": "rsync",
+    "wikidataId": "Q283774",
+    "solutions": [
+      "fpart",
+      "rclone",
+      "openrsync"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "d-marches-simplifi-es",
+    "name": "Démarches simplifiées",
+    "wikidataId": "Q93597458",
+    "solutions": [
+      "publik"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rocky-linux",
+    "name": "Rocky Linux",
+    "wikidataId": "Q104102686",
+    "solutions": [
+      "primtux",
+      "almalinux",
+      "nixos"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "almalinux",
+    "name": "AlmaLinux",
+    "wikidataId": "Q106601457",
+    "solutions": [
+      "primtux",
+      "rocky-linux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sugarizer",
+    "name": "Sugarizer",
+    "wikidataId": "Q114097965",
+    "solutions": [
+      "primtux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-windows",
+    "name": "Microsoft Windows",
+    "wikidataId": "Q1406",
+    "solutions": [
+      "primtux",
+      "kde-plasma-5",
+      "gnome",
+      "opensuse"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "wikidataId": "Q14116",
+    "solutions": [
+      "primtux",
+      "kde-plasma-5",
+      "gnome"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opensuse",
+    "name": "openSUSE",
+    "wikidataId": "Q16691",
+    "solutions": [
+      "primtux",
+      "ubuntu"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "kde-plasma-5",
+    "name": "KDE Plasma 5",
+    "wikidataId": "Q17363870",
+    "solutions": [
+      "primtux",
+      "gnome"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "centos",
+    "name": "CentOS",
+    "wikidataId": "Q207542",
+    "solutions": [
+      "primtux",
+      "almalinux",
+      "rocky-linux",
+      "opensuse",
+      "ubuntu-server-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "manjaro",
+    "name": "Manjaro",
+    "wikidataId": "Q3285992",
+    "solutions": [
+      "primtux",
+      "opensuse"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "wikidataId": "Q381",
+    "solutions": [
+      "primtux",
+      "opensuse"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnome",
+    "name": "GNOME",
+    "wikidataId": "Q44316",
+    "solutions": [
+      "primtux",
+      "kde-plasma-5"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "fedora-linux",
+    "name": "Fedora Linux",
+    "wikidataId": "Q48267",
+    "solutions": [
+      "primtux",
+      "opensuse"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "red-hat",
+    "name": "Red Hat",
+    "wikidataId": "Q485593",
+    "solutions": [
+      "primtux",
+      "ubuntu"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "debian",
+    "name": "Debian",
+    "wikidataId": "Q7715973",
+    "solutions": [
+      "primtux",
+      "opensuse",
+      "ubuntu",
+      "openbsd",
+      "freebsd",
+      "netbsd"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "wikidataId": "Q1049511",
+    "solutions": [
+      "element",
+      "delta-chat"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "wikidataId": "Q17130715",
+    "solutions": [
+      "element"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ghost",
+    "name": "ghost",
+    "wikidataId": "Q45529",
+    "solutions": [
+      "fog"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "wikidataId": "Q63966",
+    "solutions": [
+      "blender",
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "trpc",
+    "name": "trpc",
+    "wikidataId": "Q118629419",
+    "solutions": [
+      "flask",
+      "django"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "symfony",
+    "name": "Symfony",
+    "wikidataId": "Q1322933",
+    "solutions": [
+      "flask",
+      "codeigniter",
+      "django",
+      "laravel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "wikidataId": "Q25104949",
+    "solutions": [
+      "flask",
+      "trpc",
+      "django",
+      "postgrest"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "codeigniter",
+    "name": "CodeIgniter",
+    "wikidataId": "Q339829",
+    "solutions": [
+      "flask",
+      "django"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "swagger",
+    "name": "Swagger",
+    "wikidataId": "Q39069667",
+    "solutions": [
+      "flask",
+      "trpc",
+      "django",
+      "insomnium"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "wikidataId": "Q842014",
+    "solutions": [
+      "flask",
+      "trpc",
+      "django"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "putty",
+    "name": "PuTTY",
+    "wikidataId": "Q841685",
+    "solutions": [
+      "kitty",
+      "remmina",
+      "mremoteng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "libreoffice",
+    "name": "LibreOffice",
+    "wikidataId": "Q10135",
+    "solutions": [
+      "python",
+      "onlyoffice",
+      "groff",
+      "optimoffice",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "wikidataId": "Q775811",
+    "solutions": [
+      "onlyoffice"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-acrobat",
+    "name": "Adobe Acrobat",
+    "wikidataId": "Q207902",
+    "solutions": [
+      "okular",
+      "xournal",
+      "pdfgear"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "windows-movie-maker",
+    "name": "Windows Movie Maker",
+    "wikidataId": "Q165777",
+    "solutions": [
+      "kdenlive"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "wikidataId": "Q430526",
+    "solutions": [
+      "joplin",
+      "notesnook"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-onenote",
+    "name": "Microsoft OneNote",
+    "wikidataId": "Q706480",
+    "solutions": [
+      "joplin",
+      "notesnook"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mozilla-thunderbird",
+    "name": "Mozilla Thunderbird",
+    "wikidataId": "Q483604",
+    "solutions": [
+      "bluemind"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "heidisql",
+    "name": "HeidiSQL",
+    "wikidataId": "Q1478140",
+    "solutions": [
+      "dbeaver"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "datagrip",
+    "name": "DataGrip",
+    "wikidataId": "Q47487587",
+    "solutions": [
+      "dbeaver",
+      "heidisql"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "solidjs",
+    "name": "SolidJS",
+    "wikidataId": "Q114159171",
+    "solutions": [
+      "angular",
+      "react",
+      "htmx"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "svelte",
+    "name": "Svelte",
+    "wikidataId": "Q16863097",
+    "solutions": [
+      "angular",
+      "react",
+      "htmx",
+      "vue-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "wikidataId": "Q19399674",
+    "solutions": [
+      "angular",
+      "htmx",
+      "vue-js",
+      "qooxdoo",
+      "svelte"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vue-js",
+    "name": "Vue.js",
+    "wikidataId": "Q24589705",
+    "solutions": [
+      "angular",
+      "react",
+      "htmx",
+      "qooxdoo",
+      "svelte"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "darik-s-boot-and-nuke",
+    "name": "Darik's Boot and Nuke",
+    "wikidataId": "Q1165893",
+    "solutions": [
+      "shredos"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nothing",
+    "name": "nothing",
+    "wikidataId": "Q154242",
+    "solutions": [
+      "iparapheur"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "freeplane",
+    "name": "Freeplane",
+    "wikidataId": "Q3028675",
+    "solutions": [
+      "xmind"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "calendly",
+    "name": "Calendly",
+    "wikidataId": "Q111946817",
+    "solutions": [
+      "cal-com"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "autodesk-revit",
+    "name": "Autodesk Revit",
+    "wikidataId": "Q1457492",
+    "solutions": [
+      "freecad"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nx",
+    "name": "NX",
+    "wikidataId": "Q1465654",
+    "solutions": [
+      "freecad"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "solidworks",
+    "name": "SolidWorks",
+    "wikidataId": "Q751281",
+    "solutions": [
+      "freecad"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "iparapheur",
+    "name": "iParapheur",
+    "wikidataId": "Q114244260",
+    "solutions": [
+      "esup-signature"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "docaposte",
+    "name": "Docaposte",
+    "wikidataId": "Q3033452",
+    "solutions": [
+      "esup-signature"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "docusign",
+    "name": "Docusign",
+    "wikidataId": "Q5287613",
+    "solutions": [
+      "esup-signature"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "centreon",
+    "name": "Centreon",
+    "wikidataId": "Q2946121",
+    "solutions": [
+      "zabbix",
+      "uptime-kuma",
+      "nedi",
+      "checkmk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nginx",
+    "name": "nginx",
+    "wikidataId": "Q306144",
+    "solutions": [
+      "traefik-proxy",
+      "caddy"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "haproxy",
+    "name": "HAProxy",
+    "wikidataId": "Q5628948",
+    "solutions": [
+      "traefik-proxy",
+      "caddy"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "invision",
+    "name": "InVision",
+    "wikidataId": "Q110787969",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "joan-mir",
+    "name": "Joan Miró",
+    "wikidataId": "Q152384",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-xd",
+    "name": "Adobe XD",
+    "wikidataId": "Q24060074",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pencil-project",
+    "name": "Pencil Project",
+    "wikidataId": "Q3374635",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sketch",
+    "name": "sketch",
+    "wikidataId": "Q55760865",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "wikidataId": "Q96186334",
+    "solutions": [
+      "penpot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "duplicati",
+    "name": "Duplicati",
+    "wikidataId": "Q1266534",
+    "solutions": [
+      "restic"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rundeck",
+    "name": "Rundeck",
+    "wikidataId": "Q56317793",
+    "solutions": [
+      "stackstorm"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nagios",
+    "name": "Nagios",
+    "wikidataId": "Q1134360",
+    "solutions": [
+      "uptime-kuma",
+      "icinga",
+      "nedi",
+      "checkmk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "cachet",
+    "name": "Cachet",
+    "wikidataId": "Q98731969",
+    "solutions": [
+      "uptime-kuma",
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "wikidataId": "Q16639197",
+    "solutions": [
+      "gitea",
+      "forgejo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rufus",
+    "name": "Rufus",
+    "wikidataId": "Q25209781",
+    "solutions": [
+      "ventoy"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "etcher",
+    "name": "Etcher",
+    "wikidataId": "Q30068972",
+    "solutions": [
+      "ventoy",
+      "rufus"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "teamviewer-remote",
+    "name": "TeamViewer Remote",
+    "wikidataId": "Q1066769",
+    "solutions": [
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "anydesk",
+    "name": "AnyDesk",
+    "wikidataId": "Q27926810",
+    "solutions": [
+      "rustdesk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "htmx",
+    "name": "htmx",
+    "wikidataId": "Q109462071",
+    "solutions": [
+      "react",
+      "vue-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jquery",
+    "name": "jQuery",
+    "wikidataId": "Q230036",
+    "solutions": [
+      "react",
+      "vue-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "wikidataId": "Q28925578",
+    "solutions": [
+      "react",
+      "htmx",
+      "qooxdoo",
+      "svelte"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "tailwind-css",
+    "name": "Tailwind CSS",
+    "wikidataId": "Q102173844",
+    "solutions": [
+      "tss-react",
+      "react-dsfr",
+      "mui"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "emotion",
+    "name": "emotion",
+    "wikidataId": "Q116036073",
+    "solutions": [
+      "tss-react"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "react-dsfr",
+    "name": "react-dsfr",
+    "wikidataId": "Q118610715",
+    "solutions": [
+      "tss-react",
+      "mui"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mui",
+    "name": "MUI",
+    "wikidataId": "Q118628169",
+    "solutions": [
+      "tss-react"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bootstrap",
+    "name": "Bootstrap",
+    "wikidataId": "Q893195",
+    "solutions": [
+      "tss-react",
+      "mui"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "styled-components",
+    "name": "styled-components",
+    "wikidataId": "Q95969528",
+    "solutions": [
+      "tss-react",
+      "emotion"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane",
+    "wikidataId": "Q18149120",
+    "solutions": [
+      "passbolt-community-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "wikidataId": "Q2150861",
+    "solutions": [
+      "passbolt-community-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "enpass",
+    "name": "Enpass",
+    "wikidataId": "Q22095973",
+    "solutions": [
+      "passbolt-community-edition"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "keepass",
+    "name": "KeePass",
+    "wikidataId": "Q762660",
+    "solutions": [
+      "passbolt-community-edition",
+      "keepassxc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wapt",
+    "name": "WAPT",
+    "wikidataId": "Q50829216",
+    "solutions": [
+      "updatengine-ng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "wikidataId": "Q111590996",
+    "solutions": [
+      "next-js",
+      "create-react-app"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "create-react-app",
+    "name": "create-react-app",
+    "wikidataId": "Q118629387",
+    "solutions": [
+      "next-js",
+      "vitejs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "laravel",
+    "name": "Laravel",
+    "wikidataId": "Q13634357",
+    "solutions": [
+      "next-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gatsby",
+    "name": "Gatsby",
+    "wikidataId": "Q95972615",
+    "solutions": [
+      "next-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "next-js",
+    "name": "Next.js",
+    "wikidataId": "Q56062435",
+    "solutions": [
+      "vitejs",
+      "create-react-app"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "wikidataId": "Q289281",
+    "solutions": [
+      "trpc",
+      "django"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "tss-react",
+    "name": "tss-react",
+    "wikidataId": "Q118610618",
+    "solutions": [
+      "emotion"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "shinken",
+    "name": "Shinken",
+    "wikidataId": "Q3482264",
+    "solutions": [
+      "icinga",
+      "nedi",
+      "checkmk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "remote-desktop-services",
+    "name": "Remote Desktop Services",
+    "wikidataId": "Q2745718",
+    "solutions": [
+      "remmina",
+      "mremoteng"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mobaxterm",
+    "name": "MobaXterm",
+    "wikidataId": "Q96632015",
+    "solutions": [
+      "remmina",
+      "mremoteng",
+      "putty"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "proxmox-backup-server",
+    "name": "Proxmox Backup Server",
+    "wikidataId": "Q104882439",
+    "solutions": [
+      "backuppc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bareos",
+    "name": "Bareos",
+    "wikidataId": "Q25387280",
+    "solutions": [
+      "backuppc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "acronis",
+    "name": "Acronis",
+    "wikidataId": "Q342813",
+    "solutions": [
+      "backuppc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bacula",
+    "name": "Bacula",
+    "wikidataId": "Q591063",
+    "solutions": [
+      "backuppc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opensense-an-open-source-toolbox-for-inertial-measurement-unit-based-measurement-of-lower-extremity-kinematics-over-long-durations",
+    "name": "OpenSense: An open-source toolbox for inertial-measurement-unit-based measurement of lower extremity kinematics over long durations",
+    "wikidataId": "Q112268353",
+    "solutions": [
+      "pfsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "watchguard",
+    "name": "WatchGuard",
+    "wikidataId": "Q1476967",
+    "solutions": [
+      "pfsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opnsense",
+    "name": "OPNsense",
+    "wikidataId": "Q19348696",
+    "solutions": [
+      "pfsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "fortinet",
+    "name": "Fortinet",
+    "wikidataId": "Q2749364",
+    "solutions": [
+      "pfsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "stormshield",
+    "name": "Stormshield",
+    "wikidataId": "Q28493630",
+    "solutions": [
+      "pfsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "filezilla",
+    "name": "FileZilla",
+    "wikidataId": "Q300662",
+    "solutions": [
+      "winscp"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "primtux",
+    "name": "PrimTux",
+    "wikidataId": "Q27024590",
+    "solutions": [
+      "gnome"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "wikidataId": "Q8038",
+    "solutions": [
+      "nomacs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ansible-tower-cli",
+    "name": "ansible-tower-cli",
+    "wikidataId": "Q107384466",
+    "solutions": [
+      "awx"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "wikidataId": "Q142539",
+    "solutions": [
+      "seafile",
+      "gal-ne",
+      "linphone",
+      "rclone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nextcloud",
+    "name": "Nextcloud",
+    "wikidataId": "Q25874683",
+    "solutions": [
+      "seafile",
+      "gal-ne",
+      "linphone",
+      "la-suite-drive"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "easeus-partition-master",
+    "name": "EaseUS Partition Master",
+    "wikidataId": "Q111939389",
+    "solutions": [
+      "gparted"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "redcap",
+    "name": "REDCap",
+    "wikidataId": "Q7305527",
+    "solutions": [
+      "goupile"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bookstack",
+    "name": "BookStack",
+    "wikidataId": "Q107122654",
+    "solutions": [
+      "dokuwiki",
+      "wiki-js",
+      "yeswiki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "squid",
+    "name": "Squid",
+    "wikidataId": "Q841783",
+    "solutions": [
+      "nginx-proxy-manager"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "swisstransfer",
+    "name": "SwissTransfer",
+    "wikidataId": "Q107429823",
+    "solutions": [
+      "transfer-sh"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "secure-copy-protocol",
+    "name": "secure copy protocol",
+    "wikidataId": "Q1135046",
+    "solutions": [
+      "transfer-sh"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wetransfer",
+    "name": "WeTransfer",
+    "wikidataId": "Q15142862",
+    "solutions": [
+      "transfer-sh"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "synology-inc",
+    "name": "Synology Inc.",
+    "wikidataId": "Q3508871",
+    "solutions": [
+      "truenas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openmediavault",
+    "name": "OpenMediaVault",
+    "wikidataId": "Q4352139",
+    "solutions": [
+      "truenas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "xigmanas",
+    "name": "XigmaNAS",
+    "wikidataId": "Q56354444",
+    "solutions": [
+      "truenas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "elastic",
+    "name": "Elastic",
+    "wikidataId": "Q22074922",
+    "solutions": [
+      "wazuh",
+      "loki-grafana-loki",
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "cacti",
+    "name": "Cacti",
+    "wikidataId": "Q1025056",
+    "solutions": [
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zabbix",
+    "name": "Zabbix",
+    "wikidataId": "Q136722",
+    "solutions": [
+      "nedi",
+      "checkmk"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opennms",
+    "name": "OpenNMS",
+    "wikidataId": "Q1427813",
+    "solutions": [
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "icinga",
+    "name": "Icinga",
+    "wikidataId": "Q3499542",
+    "solutions": [
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rancid",
+    "name": "RANCID",
+    "wikidataId": "Q7275772",
+    "solutions": [
+      "nedi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "caine-linux",
+    "name": "CAINE Linux",
+    "wikidataId": "Q20013688",
+    "solutions": [
+      "kali-linux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "blackarch-linux",
+    "name": "BlackArch Linux",
+    "wikidataId": "Q28402512",
+    "solutions": [
+      "kali-linux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pentoo",
+    "name": "Pentoo",
+    "wikidataId": "Q3106495",
+    "solutions": [
+      "kali-linux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "linux-kodachi",
+    "name": "Linux Kodachi",
+    "wikidataId": "Q96631869",
+    "solutions": [
+      "kali-linux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "talend-open-studio-for-data-integration",
+    "name": "Talend Open Studio for Data Integration",
+    "wikidataId": "Q17097860",
+    "solutions": [
+      "apache-hop"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "talend",
+    "name": "Talend",
+    "wikidataId": "Q3514463",
+    "solutions": [
+      "apache-hop",
+      "knime-analytics-platform",
+      "apache-nifi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pentaho",
+    "name": "Pentaho",
+    "wikidataId": "Q644841",
+    "solutions": [
+      "apache-hop"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "talend-open-studio-for-data-integration",
+    "name": "Talend Open Studio for Data Integration",
+    "wikidataId": "Q98731989",
+    "solutions": [
+      "apache-hop"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "okular",
+    "name": "Okular",
+    "wikidataId": "Q1165933",
+    "solutions": [
+      "xournal"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hddscan",
+    "name": "HDDScan",
+    "wikidataId": "Q4039829",
+    "solutions": [
+      "crystaldiskinfo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hd-tune",
+    "name": "HD Tune",
+    "wikidataId": "Q4039963",
+    "solutions": [
+      "crystaldiskinfo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-my-maps",
+    "name": "Google My Maps",
+    "wikidataId": "Q19878511",
+    "solutions": [
+      "ma-carte"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "uvicorn",
+    "name": "uvicorn",
+    "wikidataId": "Q107382254",
+    "solutions": [
+      "gunicorn"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "wikidataId": "Q49740",
+    "solutions": [
+      "minetest"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "wikidataId": "Q91665055",
+    "solutions": [
+      "gnu-grep",
+      "ugrep"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ugrep",
+    "name": "ugrep",
+    "wikidataId": "Q96758579",
+    "solutions": [
+      "gnu-grep",
+      "ripgrep"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-grep",
+    "name": "GNU Grep",
+    "wikidataId": "Q21282417",
+    "solutions": [
+      "ripgrep",
+      "ugrep"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "seafile",
+    "name": "Seafile",
+    "wikidataId": "Q12072480",
+    "solutions": [
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-hangouts",
+    "name": "Google Hangouts",
+    "wikidataId": "Q13231451",
+    "solutions": [
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jitsi",
+    "name": "Jitsi",
+    "wikidataId": "Q58427",
+    "solutions": [
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "wikidataId": "Q94979732",
+    "solutions": [
+      "gal-ne",
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "modsecurity",
+    "name": "ModSecurity",
+    "wikidataId": "Q3122672",
+    "solutions": [
+      "bunkerweb"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "wikidataId": "Q319417",
+    "solutions": [
+      "duckdb"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dokuwiki",
+    "name": "DokuWiki",
+    "wikidataId": "Q851864",
+    "solutions": [
+      "wiki-js",
+      "yeswiki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "internet-map-server",
+    "name": "Internet Map Server",
+    "wikidataId": "Q1892116",
+    "solutions": [
+      "geoserver"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "scenari",
+    "name": "Scenari",
+    "wikidataId": "Q3475265",
+    "solutions": [
+      "scenarichain",
+      "scenarichain-server",
+      "canoprof"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "freefilesync",
+    "name": "FreeFileSync",
+    "wikidataId": "Q18150468",
+    "solutions": [
+      "toucan"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "advanced-package-tool",
+    "name": "Advanced Package Tool",
+    "wikidataId": "Q230724",
+    "solutions": [
+      "gnu-guix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rpm-package-manager",
+    "name": "RPM Package Manager",
+    "wikidataId": "Q492650",
+    "solutions": [
+      "gnu-guix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pacman",
+    "name": "Pacman",
+    "wikidataId": "Q69952",
+    "solutions": [
+      "gnu-guix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nix",
+    "name": "Nix",
+    "wikidataId": "Q7041957",
+    "solutions": [
+      "gnu-guix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apache-superset",
+    "name": "Apache Superset",
+    "wikidataId": "Q68705831",
+    "solutions": [
+      "metabase"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "tableau-software-inc",
+    "name": "Tableau Software, Inc.",
+    "wikidataId": "Q7673435",
+    "solutions": [
+      "metabase"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apt-mirror",
+    "name": "Apt-Mirror",
+    "wikidataId": "Q62845930",
+    "solutions": [
+      "proxmox-offline-mirror"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "wikidataId": "Q105538901",
+    "solutions": [
+      "insomnium",
+      "hoppscotch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "wikidataId": "Q103994532",
+    "solutions": [
+      "logseq"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "notion",
+    "wikidataId": "Q595523",
+    "solutions": [
+      "logseq"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "wikidataId": "Q2136322",
+    "solutions": [
+      "apache-couchdb",
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pfsense",
+    "name": "pfSense",
+    "wikidataId": "Q310946",
+    "solutions": [
+      "opnsense"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "wikidataId": "Q3050461",
+    "solutions": [
+      "opensearch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "putty",
+    "name": "Putty",
+    "wikidataId": "Q2119343",
+    "solutions": [
+      "x-pipe"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "logseq",
+    "name": "Logseq",
+    "wikidataId": "Q108165946",
+    "solutions": [
+      "obsidian-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dataiku",
+    "name": "Dataiku",
+    "wikidataId": "Q24940442",
+    "solutions": [
+      "knime-analytics-platform"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opale",
+    "name": "Opale",
+    "wikidataId": "Q91312803",
+    "solutions": [
+      "canoprof"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "selenium",
+    "name": "Selenium",
+    "wikidataId": "Q752522",
+    "solutions": [
+      "cypress"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "wikidataId": "Q60747998",
+    "solutions": [
+      "notesnook",
+      "docs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "wikidataId": "Q97175797",
+    "solutions": [
+      "notesnook"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ekiga",
+    "name": "Ekiga",
+    "wikidataId": "Q1131287",
+    "solutions": [
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gal-ne",
+    "name": "Galène",
+    "wikidataId": "Q122815546",
+    "solutions": [
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "skype-for-business",
+    "name": "Skype for Business",
+    "wikidataId": "Q1416838",
+    "solutions": [
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-talk",
+    "name": "Google Talk",
+    "wikidataId": "Q51713",
+    "solutions": [
+      "linphone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "observium",
+    "name": "Observium",
+    "wikidataId": "Q16688620",
+    "solutions": [
+      "librenms"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "matlab",
+    "name": "MATLAB",
+    "wikidataId": "Q169478",
+    "solutions": [
+      "scilab",
+      "labplot",
+      "openmodelica"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-octave",
+    "name": "GNU Octave",
+    "wikidataId": "Q223679",
+    "solutions": [
+      "scilab"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "julia",
+    "name": "Julia",
+    "wikidataId": "Q2613697",
+    "solutions": [
+      "scilab"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "labview",
+    "name": "LabVIEW",
+    "wikidataId": "Q746261",
+    "solutions": [
+      "scilab"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "omeka-s",
+    "name": "Omeka S",
+    "wikidataId": "Q98732070",
+    "solutions": [
+      "collectiveaccess"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "mplayer",
+    "name": "MPlayer",
+    "wikidataId": "Q131344",
+    "solutions": [
+      "mpv"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "media-player",
+    "name": "Media Player",
+    "wikidataId": "Q1545483",
+    "solutions": [
+      "mpv"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vlc-media-player",
+    "name": "VLC media player",
+    "wikidataId": "Q171477",
+    "solutions": [
+      "mpv",
+      "ffmpeg"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "markdown",
+    "name": "Markdown",
+    "wikidataId": "Q1193600",
+    "solutions": [
+      "typst",
+      "obsidian"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "latex",
+    "name": "LaTeX",
+    "wikidataId": "Q5310",
+    "solutions": [
+      "typst"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "handbrake",
+    "name": "HandBrake",
+    "wikidataId": "Q607119",
+    "solutions": [
+      "ffmpeg"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apache-couchdb",
+    "name": "Apache CouchDB",
+    "wikidataId": "Q1136882",
+    "solutions": [
+      "constellation-logiciel",
+      "cassandra"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "wikidataId": "Q192490",
+    "solutions": [
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openrefine",
+    "name": "OpenRefine",
+    "wikidataId": "Q5583871",
+    "solutions": [
+      "constellation-logiciel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wiki-js",
+    "name": "Wiki.js",
+    "wikidataId": "Q28957083",
+    "solutions": [
+      "yeswiki"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apache-http-server",
+    "name": "Apache HTTP Server",
+    "wikidataId": "Q11354",
+    "solutions": [
+      "caddy"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "traefik-proxy",
+    "name": "Traefik Proxy",
+    "wikidataId": "Q96332968",
+    "solutions": [
+      "caddy"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dbeaver",
+    "name": "DBeaver",
+    "wikidataId": "Q28956992",
+    "solutions": [
+      "heidisql"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "high-performance-storage-system",
+    "name": "High Performance Storage System",
+    "wikidataId": "Q5756108",
+    "solutions": [
+      "phobos-object-store"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "linear-tape-file-system",
+    "name": "Linear Tape File System",
+    "wikidataId": "Q6553401",
+    "solutions": [
+      "phobos-object-store"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "org-mode",
+    "name": "Org-mode",
+    "wikidataId": "Q307228",
+    "solutions": [
+      "pandoc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nrpe",
+    "name": "NRPE",
+    "wikidataId": "Q3334562",
+    "solutions": [
+      "snclient"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "khartis",
+    "name": "Khartis",
+    "wikidataId": "Q98732055",
+    "solutions": [
+      "magrit"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "wikidataId": "Q866",
+    "solutions": [
+      "freetube"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "wikidataId": "Q56319818",
+    "solutions": [
+      "vaultwarden"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "nagios-xi",
+    "name": "Nagios XI",
+    "wikidataId": "Q25325423",
+    "solutions": [
+      "promotheus"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "robocopy",
+    "name": "Robocopy",
+    "wikidataId": "Q1932245",
+    "solutions": [
+      "rclone"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "wikidataId": "Q9340",
+    "solutions": [
+      "rclone",
+      "la-suite-drive"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "foxit-reader",
+    "name": "Foxit Reader",
+    "wikidataId": "Q843150",
+    "solutions": [
+      "pdf24-creator"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "greenstone",
+    "name": "Greenstone",
+    "wikidataId": "Q2540516",
+    "solutions": [
+      "omeka"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-whiteboard",
+    "name": "Microsoft Whiteboard",
+    "wikidataId": "Q110549385",
+    "solutions": [
+      "openboard"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "lemonldap-ng",
+    "name": "LemonLDAP::NG",
+    "wikidataId": "Q3229380",
+    "solutions": [
+      "apereo-cas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "keycloak",
+    "name": "Keycloak",
+    "wikidataId": "Q42916195",
+    "solutions": [
+      "apereo-cas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "shibboleth",
+    "name": "Shibboleth",
+    "wikidataId": "Q458022",
+    "solutions": [
+      "apereo-cas"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "wikidataId": "Q21447895",
+    "solutions": [
+      "scikit-learn"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "wikidataId": "Q47509047",
+    "solutions": [
+      "scikit-learn"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pronote",
+    "name": "Pronote",
+    "wikidataId": "Q3407485",
+    "solutions": [
+      "scodoc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "wiki",
+    "name": "wiki",
+    "wikidataId": "Q171",
+    "solutions": [
+      "obsidian"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pixinsight",
+    "name": "PixInsight",
+    "wikidataId": "Q17625195",
+    "solutions": [
+      "siril"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "wikidataId": "Q21977736",
+    "solutions": [
+      "do-doc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "umap",
+    "name": "uMap",
+    "wikidataId": "Q28502462",
+    "solutions": [
+      "do-doc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "scribus",
+    "name": "Scribus",
+    "wikidataId": "Q8295",
+    "solutions": [
+      "do-doc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "graphpad-prism",
+    "name": "GraphPad Prism",
+    "wikidataId": "Q1355082",
+    "solutions": [
+      "labplot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sigmaplot",
+    "name": "SigmaPlot",
+    "wikidataId": "Q4049465",
+    "solutions": [
+      "labplot"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "greenshot",
+    "name": "Greenshot",
+    "wikidataId": "Q1544791",
+    "solutions": [
+      "sharex"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "maple",
+    "name": "Maple",
+    "wikidataId": "Q139380",
+    "solutions": [
+      "maxima"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ventoy",
+    "name": "Ventoy",
+    "wikidataId": "Q106129644",
+    "solutions": [
+      "rufus"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "unetbootin",
+    "name": "UNetbootin",
+    "wikidataId": "Q1071107",
+    "solutions": [
+      "rufus"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "apache-hbase",
+    "name": "Apache HBase",
+    "wikidataId": "Q2538066",
+    "solutions": [
+      "cassandra"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "messenger",
+    "name": "Messenger",
+    "wikidataId": "Q116947",
+    "solutions": [
+      "delta-chat"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "threema",
+    "name": "Threema",
+    "wikidataId": "Q13512316",
+    "solutions": [
+      "delta-chat"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "wikidataId": "Q19718090",
+    "solutions": [
+      "delta-chat"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "viber",
+    "name": "Viber",
+    "wikidataId": "Q332707",
+    "solutions": [
+      "delta-chat"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "node-red",
+    "name": "Node-RED",
+    "wikidataId": "Q22907329",
+    "solutions": [
+      "n8n"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "wikidataId": "Q27150165",
+    "solutions": [
+      "n8n"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-make",
+    "name": "GNU Make",
+    "wikidataId": "Q7886333",
+    "solutions": [
+      "n8n"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "wikidataId": "Q18150728",
+    "solutions": [
+      "manifest"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "wikidataId": "Q115602131",
+    "solutions": [
+      "civicrm",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-dynamics-365-sales",
+    "name": "Microsoft Dynamics 365 Sales",
+    "wikidataId": "Q1568337",
+    "solutions": [
+      "civicrm"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sugarcrm",
+    "name": "SugarCRM",
+    "wikidataId": "Q20942885",
+    "solutions": [
+      "civicrm",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "odoo",
+    "name": "Odoo",
+    "wikidataId": "Q832300",
+    "solutions": [
+      "civicrm",
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ibm-infosphere-datastage",
+    "name": "IBM InfoSphere DataStage",
+    "wikidataId": "Q5968866",
+    "solutions": [
+      "apache-nifi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "informatica",
+    "name": "Informatica",
+    "wikidataId": "Q941392",
+    "solutions": [
+      "apache-nifi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "oracle-grid-engine",
+    "name": "Oracle Grid Engine",
+    "wikidataId": "Q2708256",
+    "solutions": [
+      "oar"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "slurm",
+    "name": "Slurm",
+    "wikidataId": "Q3459703",
+    "solutions": [
+      "oar"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "torque",
+    "name": "TORQUE",
+    "wikidataId": "Q3979682",
+    "solutions": [
+      "oar"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "wikidataId": "Q115564437",
+    "solutions": [
+      "ollama"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vllm",
+    "name": "vllm",
+    "wikidataId": "Q132956646",
+    "solutions": [
+      "ollama"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "veracrypt",
+    "name": "VeraCrypt",
+    "wikidataId": "Q19911889",
+    "solutions": [
+      "cryptomator"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "wikidataId": "Q9344",
+    "solutions": [
+      "docs"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "jquery-ui",
+    "name": "jQuery UI",
+    "wikidataId": "Q285960",
+    "solutions": [
+      "qooxdoo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sencha-ext-js",
+    "name": "Sencha Ext JS",
+    "wikidataId": "Q515393",
+    "solutions": [
+      "qooxdoo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "visual-studio-code",
+    "name": "Visual Studio Code",
+    "wikidataId": "Q19841877",
+    "solutions": [
+      "helix",
+      "thonny"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "kakoune",
+    "name": "Kakoune",
+    "wikidataId": "Q28974962",
+    "solutions": [
+      "helix"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pycharm",
+    "name": "PyCharm",
+    "wikidataId": "Q1484375",
+    "solutions": [
+      "thonny",
+      "geany"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "idle",
+    "name": "IDLE",
+    "wikidataId": "Q427130",
+    "solutions": [
+      "thonny"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "revo-uninstaller",
+    "name": "Revo Uninstaller",
+    "wikidataId": "Q3488011",
+    "solutions": [
+      "bulk-crap-uninstaller"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hydra",
+    "name": "Hydra",
+    "wikidataId": "Q10578",
+    "solutions": [
+      "processing"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "vvvv",
+    "name": "vvvv",
+    "wikidataId": "Q2535515",
+    "solutions": [
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "scratch",
+    "name": "Scratch",
+    "wikidataId": "Q275131",
+    "solutions": [
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "touchdesigner",
+    "name": "TouchDesigner",
+    "wikidataId": "Q27578833",
+    "solutions": [
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "cavalry",
+    "name": "cavalry",
+    "wikidataId": "Q47315",
+    "solutions": [
+      "processing"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "p5-js",
+    "name": "P5.js",
+    "wikidataId": "Q59555213",
+    "solutions": [
+      "processing"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openframeworks",
+    "name": "openFrameworks",
+    "wikidataId": "Q7095789",
+    "solutions": [
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "adobe-after-effects",
+    "name": "Adobe After Effects",
+    "wikidataId": "Q83380",
+    "solutions": [
+      "processing",
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "processing",
+    "name": "Processing",
+    "wikidataId": "Q1053535",
+    "solutions": [
+      "p5-js"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bizzdesign",
+    "name": "Bizzdesign",
+    "wikidataId": "Q16951973",
+    "solutions": [
+      "archi"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gogs",
+    "name": "Gogs",
+    "wikidataId": "Q21091728",
+    "solutions": [
+      "forgejo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "foxit-phantompdf",
+    "name": "Foxit PhantomPDF",
+    "wikidataId": "Q60568756",
+    "solutions": [
+      "pdfgear",
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "xnview",
+    "name": "XnView",
+    "wikidataId": "Q650922",
+    "solutions": [
+      "irfanview"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "cloud-cdn",
+    "name": "Cloud CDN",
+    "wikidataId": "Q59850881",
+    "solutions": [
+      "zipline"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "content-delivery-network",
+    "name": "content delivery network",
+    "wikidataId": "Q72588",
+    "solutions": [
+      "zipline"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pdf-split-and-merge-enhanced",
+    "name": "PDF Split and Merge Enhanced",
+    "wikidataId": "Q26162374",
+    "solutions": [
+      "pdf-arranger"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "scilab",
+    "name": "Scilab",
+    "wikidataId": "Q828742",
+    "solutions": [
+      "openmodelica"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "catmandu",
+    "name": "Catmandu",
+    "wikidataId": "Q23821616",
+    "solutions": [
+      "heimdall"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "webex-by-cisco",
+    "name": "Webex by Cisco",
+    "wikidataId": "Q498944",
+    "solutions": [
+      "la-suite-meet"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "wikidataId": "Q56669074",
+    "solutions": [
+      "la-suite-meet"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "microsoft-onedrive",
+    "name": "Microsoft OneDrive",
+    "wikidataId": "Q864889",
+    "solutions": [
+      "la-suite-drive"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "radius",
+    "name": "RADIUS",
+    "wikidataId": "Q747499",
+    "solutions": [
+      "esup-otp"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "twilio",
+    "name": "Twilio",
+    "wikidataId": "Q7858039",
+    "solutions": [
+      "esup-otp"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "omeka",
+    "name": "Omeka",
+    "wikidataId": "Q3524651",
+    "solutions": [
+      "omeka-s"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "insomnium",
+    "name": "Insomnium",
+    "wikidataId": "Q125531438",
+    "solutions": [
+      "hoppscotch"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "angularjs",
+    "name": "AngularJS",
+    "wikidataId": "Q2849803",
+    "solutions": [
+      "svelte"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "spyder",
+    "name": "Spyder",
+    "wikidataId": "Q7581736",
+    "solutions": [
+      "geany"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ghostscript",
+    "name": "Ghostscript",
+    "wikidataId": "Q1135839",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pdfcreator",
+    "name": "PDFCreator",
+    "wikidataId": "Q1143775",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "pdf24-creator",
+    "name": "PDF24 Creator",
+    "wikidataId": "Q16529629",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "cutepdf",
+    "name": "CutePDF",
+    "wikidataId": "Q2311366",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sumatra-pdf",
+    "name": "Sumatra PDF",
+    "wikidataId": "Q479808",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "bullzip-pdf-printer",
+    "name": "Bullzip PDF Printer",
+    "wikidataId": "Q4997111",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dopdf",
+    "name": "doPDF",
+    "wikidataId": "Q5285913",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "virtual-printer",
+    "name": "virtual printer",
+    "wikidataId": "Q643876",
+    "solutions": [
+      "clawpdf"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hackmd",
+    "name": "HackMD",
+    "wikidataId": "Q69861075",
+    "solutions": [
+      "stylo"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "finale",
+    "name": "Finale",
+    "wikidataId": "Q1416101",
+    "solutions": [
+      "musescore-studio"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "sibelius",
+    "name": "Sibelius",
+    "wikidataId": "Q240110",
+    "solutions": [
+      "musescore-studio"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dorico",
+    "name": "Dorico",
+    "wikidataId": "Q25931698",
+    "solutions": [
+      "musescore-studio"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "ubuntu-server-edition",
+    "name": "Ubuntu Server Edition",
+    "wikidataId": "Q1632996",
+    "solutions": [
+      "nixos"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "alpine-linux",
+    "name": "Alpine Linux",
+    "wikidataId": "Q4033826",
+    "solutions": [
+      "nixos"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-bash",
+    "name": "GNU Bash",
+    "wikidataId": "Q189248",
+    "solutions": [
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "kornshell",
+    "name": "KornShell",
+    "wikidataId": "Q204222",
+    "solutions": [
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "awk",
+    "name": "Awk",
+    "wikidataId": "Q213970",
+    "solutions": [
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "wikidataId": "Q59",
+    "solutions": [
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-sed",
+    "name": "GNU sed",
+    "wikidataId": "Q64122515",
+    "solutions": [
+      "perl"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "netbsd",
+    "name": "NetBSD",
+    "wikidataId": "Q34225",
+    "solutions": [
+      "openbsd",
+      "freebsd"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "freebsd",
+    "name": "FreeBSD",
+    "wikidataId": "Q34236",
+    "solutions": [
+      "openbsd",
+      "netbsd"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openbsd",
+    "name": "OpenBSD",
+    "wikidataId": "Q34215",
+    "solutions": [
+      "freebsd",
+      "netbsd"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "c",
+    "name": "C++",
+    "wikidataId": "Q2407",
+    "solutions": [
+      "c"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "wikidataId": "Q37227",
+    "solutions": [
+      "c"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "wikidataId": "Q575650",
+    "solutions": [
+      "c"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "grist",
+    "name": "Grist",
+    "wikidataId": "Q21500897",
+    "solutions": [
+      "nocobase"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "dd",
+    "name": "dd",
+    "wikidataId": "Q310581",
+    "solutions": [
+      "clonezilla-live"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "gnu-screen",
+    "name": "GNU Screen",
+    "wikidataId": "Q930835",
+    "solutions": [
+      "tmux"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "openvpn",
+    "name": "OpenVPN",
+    "wikidataId": "Q509075",
+    "solutions": [
+      "wireguard"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "signify",
+    "name": "signify",
+    "wikidataId": "Q126326772",
+    "solutions": [
+      "gnu-privacy-guard"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "keepassdx",
+    "name": "KeePassDX",
+    "wikidataId": "Q110662710",
+    "solutions": [
+      "keepassxc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "keepassdroid",
+    "name": "KeePassDroid",
+    "wikidataId": "Q134127225",
+    "solutions": [
+      "keepassxc",
+      "keepassdx"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "passbolt",
+    "name": "Passbolt",
+    "wikidataId": "Q134296023",
+    "solutions": [
+      "keepassxc",
+      "keepassdx"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "keepassx",
+    "name": "KeePassX",
+    "wikidataId": "Q4042120",
+    "solutions": [
+      "keepassxc"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "skosmos",
+    "name": "Skosmos",
+    "wikidataId": "Q130281770",
+    "solutions": [
+      "opentheso"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "onegeo-suite",
+    "name": "OneGeo Suite",
+    "wikidataId": "Q137208259",
+    "solutions": [
+      "datarchipel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "fiware",
+    "name": "FIWARE",
+    "wikidataId": "Q19294525",
+    "solutions": [
+      "datarchipel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "koumoul",
+    "name": "Koumoul",
+    "wikidataId": "Q65007032",
+    "solutions": [
+      "datarchipel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "opendatasoft",
+    "name": "Opendatasoft",
+    "wikidataId": "Q99501122",
+    "solutions": [
+      "datarchipel"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "georchestra",
+    "name": "geOrchestra",
+    "wikidataId": "Q112611351",
+    "solutions": [
+      "onegeo-suite"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "prodige",
+    "name": "Prodige",
+    "wikidataId": "Q136177617",
+    "solutions": [
+      "onegeo-suite"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zendesk",
+    "name": "Zendesk",
+    "wikidataId": "Q15401349",
+    "solutions": [
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "suitecrm",
+    "name": "SuiteCRM",
+    "wikidataId": "Q16294867",
+    "solutions": [
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "wikidataId": "Q5926631",
+    "solutions": [
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  },
+  {
+    "id": "zoho-corporation",
+    "name": "Zoho Corporation",
+    "wikidataId": "Q8063247",
+    "solutions": [
+      "corteza"
+    ],
+    "source": {
+      "sourceName": "sill-france",
+      "sourceUrl": "https://code.gouv.fr/sill/",
+      "fetchedAt": "2026-01-01T12:48:00.099Z"
+    }
+  }
+]

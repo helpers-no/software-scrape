@@ -40,6 +40,12 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
+    name: 'sill-france',
+    folder: 'sill-france',
+    description: 'French government open-source catalog (Etalab-2.0)',
+    status: 'implemented'
+  },
+  {
     name: 'alternativeto',
     folder: 'alternativeto',
     description: 'Crowdsourced software alternatives',
