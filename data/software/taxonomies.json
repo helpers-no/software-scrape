@@ -377,7 +377,7 @@
       "termCode": "windows",
       "name": "Windows",
       "description": "Microsoft Windows desktop and server operating systems",
-      "productCount": 661
+      "productCount": 843
     },
     {
       "termCode": "online",
@@ -389,7 +389,7 @@
       "termCode": "linux",
       "name": "Linux",
       "description": "Linux-based operating systems and distributions",
-      "productCount": 679
+      "productCount": 850
     },
     {
       "termCode": "mac",
@@ -401,7 +401,7 @@
       "termCode": "android",
       "name": "Android",
       "description": "Google Android mobile operating system for phones",
-      "productCount": 30
+      "productCount": 52
     },
     {
       "termCode": "iphone",
@@ -1083,7 +1083,7 @@
       "termCode": "api-gateway",
       "name": "API Gateway",
       "description": "Centralized management and routing for client-backend interactions.",
-      "productCount": 45
+      "productCount": 54
     },
     {
       "termCode": "automation",
@@ -1143,13 +1143,13 @@
       "termCode": "container-management",
       "name": "Container Management",
       "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
-      "productCount": 18
+      "productCount": 27
     },
     {
       "termCode": "content-management-system",
       "name": "Content Management System",
       "description": "Software for creating, managing, and publishing digital content.",
-      "productCount": 49
+      "productCount": 55
     },
     {
       "termCode": "customer-relationship-management",
@@ -1185,7 +1185,7 @@
       "termCode": "devops",
       "name": "DevOps",
       "description": "Tools and technologies for automating software development and IT operations.",
-      "productCount": 55
+      "productCount": 82
     },
     {
       "termCode": "document-management",
@@ -1215,7 +1215,7 @@
       "termCode": "email-server",
       "name": "Email Server",
       "description": "Software or hardware for managing and delivering emails.",
-      "productCount": 33
+      "productCount": 37
     },
     {
       "termCode": "file-management",
@@ -1263,7 +1263,7 @@
       "termCode": "low-code-platform",
       "name": "Low-code Platform",
       "description": "Visual development tools for rapid application creation.",
-      "productCount": 47
+      "productCount": 91
     },
     {
       "termCode": "marketing-automation",
@@ -1335,7 +1335,13 @@
       "termCode": "office-suite",
       "name": "Office Suite",
       "description": "Software suite for creating and editing documents, spreadsheets, and presentations.",
-      "productCount": 2
+      "productCount": 29
+    },
+    {
+      "termCode": "other",
+      "name": "Other",
+      "description": "Varied software and hardware for specific purposes.",
+      "productCount": 0
     },
     {
       "termCode": "paas",
@@ -1347,7 +1353,7 @@
       "termCode": "project-management",
       "name": "Project Management",
       "description": "Software and tools for planning and organizing projects.",
-      "productCount": 59
+      "productCount": 69
     },
     {
       "termCode": "remote-device-management",
@@ -1383,7 +1389,7 @@
       "termCode": "software-development-tool",
       "name": "Software Development Tool",
       "description": "Applications and systems for building and maintaining software.",
-      "productCount": 122
+      "productCount": 137
     },
     {
       "termCode": "static-site-generator",

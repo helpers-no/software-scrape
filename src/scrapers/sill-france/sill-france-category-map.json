@@ -1,0 +1,29 @@
+{
+  "$comment": "Maps SILL France categories to canonical category IDs for CategoryResolver",
+  "mappings": {
+    "API Management & Networking": "api-gateway",
+    "Configuration Management": "infrastructure-as-code",
+    "Content Management Systems": "content-management-system",
+    "Databases": "database",
+    "Desktop Applications": "office-suite",
+    "E-Learning & Education": "e-learning",
+    "Email Clients & Servers": "email-server",
+    "GeoSpatial": "geospatial",
+    "IDEs & Text Editors": "software-development-tool",
+    "Miscellaneous": null,
+    "Monitoring & Logging": "monitoring",
+    "Office & Productivity": "office-suite",
+    "Operating Systems": "operating-system",
+    "Other Development Tools": "software-development-tool",
+    "Programming Languages": "programming-language",
+    "Project Management & Collaboration": "project-management",
+    "Security & Privacy": "security",
+    "Testing & CI/CD": "ci-cd",
+    "Version Control": "devops",
+    "Virtualization & Containers": "container-management",
+    "Web Applications": "low-code-platform",
+    "Web Browsers & Extensions": "web-browser",
+    "Web Frameworks": "web-framework",
+    "Web Servers": "web-server"
+  }
+}

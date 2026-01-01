@@ -38,6 +38,7 @@ const SCRAPER_OUTPUTS = [
   'cncf-landscape.json',
   'cloud-service-map.json',
   'switching-software.json',
+  'sill-france.json',
 ];
 
 // Software array schema based on src/core/schema.ts

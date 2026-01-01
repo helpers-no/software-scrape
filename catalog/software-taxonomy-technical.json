@@ -314,6 +314,13 @@
     },
     {
       "@type": "DefinedTerm",
+      "termCode": "other",
+      "name": "Other",
+      "description": "Varied software and hardware for specific purposes.",
+      "dateModified": "2026-01-01"
+    },
+    {
+      "@type": "DefinedTerm",
       "termCode": "paas",
       "name": "Platform as a Service (PaaS)",
       "description": "Cloud-based environment for application development and deployment.",

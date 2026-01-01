@@ -152,7 +152,7 @@
             "@type": "DataCatalog",
             "identifier": "sill-france",
             "name": "SILL - Socle Interministériel de Logiciels Libres",
-            "description": "Official French government catalog of ~300 recommended free software for public administration",
+            "description": "Official French government catalog of 625 recommended free software for public administration",
             "url": "https://code.gouv.fr/sill",
             "publisher": {
                 "@type": "GovernmentOrganization",
@@ -165,17 +165,18 @@
             "trustLabel": "government-vetted",
             "license": "Etalab-2.0",
             "dataFormat": "json-api",
-            "status": "planned",
+            "status": "implemented",
             "priority": 1,
             "folder": "sill-france",
             "targetPersonas": ["enterprise", "sovereignty"],
             "outputs": {
                 "products": true,
-                "categories": false,
-                "alternatives": false
+                "categories": true,
+                "alternatives": true
             },
             "descriptionUsable": true,
-            "dateModified": "2025-12-30"
+            "productCount": 625,
+            "dateModified": "2026-01-01"
         },
         {
             "@type": "DataCatalog",

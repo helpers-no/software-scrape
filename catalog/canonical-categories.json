@@ -202,6 +202,14 @@
       },
       "aliases": ["ecommerce", "online-store"]
     },
+    "e-learning": {
+      "name": "E-Learning",
+      "mappings": {
+        "technical": ["e-learning"],
+        "business": ["education"]
+      },
+      "aliases": ["lms", "learning-management-system", "education", "E-Learning & Education"]
+    },
     "email-server": {
       "name": "Email Server",
       "mappings": {
@@ -215,6 +223,13 @@
         "technical": ["file-sharing"]
       },
       "aliases": ["wetransfer", "file-transfer"]
+    },
+    "geospatial": {
+      "name": "Geospatial",
+      "mappings": {
+        "technical": ["geospatial"]
+      },
+      "aliases": ["gis", "mapping", "GeoSpatial", "geographic-information-system"]
     },
     "file-storage": {
       "name": "File Storage",
@@ -366,6 +381,13 @@
       },
       "aliases": ["Object Storage", "s3-compatible"]
     },
+    "operating-system": {
+      "name": "Operating System",
+      "mappings": {
+        "technical": ["operating-system"]
+      },
+      "aliases": ["os", "linux-distribution", "Operating Systems"]
+    },
     "office-suite": {
       "name": "Office Suite",
       "mappings": {
@@ -380,6 +402,14 @@
         "technical": ["paas"]
       },
       "aliases": ["platform-as-a-service-paas", "paas-deployment-tools", "app-platform"]
+    },
+    "programming-language": {
+      "name": "Programming Language",
+      "mappings": {
+        "technical": ["programming-language"],
+        "developer": ["programming-language"]
+      },
+      "aliases": ["language", "compiler", "interpreter", "Programming Languages"]
     },
     "project-management": {
       "name": "Project Management",
@@ -501,6 +531,29 @@
         "technical": ["web-analytics"]
       },
       "aliases": ["website-analytics", "traffic-analytics"]
+    },
+    "web-browser": {
+      "name": "Web Browser",
+      "mappings": {
+        "technical": ["web-browser"]
+      },
+      "aliases": ["browser", "Web Browsers & Extensions", "browser-extension"]
+    },
+    "web-framework": {
+      "name": "Web Framework",
+      "mappings": {
+        "technical": ["web-framework"],
+        "developer": ["web-framework"]
+      },
+      "aliases": ["framework", "Web Frameworks", "backend-framework", "frontend-framework"]
+    },
+    "web-server": {
+      "name": "Web Server",
+      "mappings": {
+        "technical": ["web-server"],
+        "developer": ["web-server"]
+      },
+      "aliases": ["http-server", "Web Servers", "reverse-proxy"]
     },
     "wiki-software": {
       "name": "Wiki Software",
