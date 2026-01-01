@@ -1,0 +1,15 @@
+{
+  "$schema": "../catalog/schemas/scraper-report.schema.json",
+  "source": "sill-france",
+  "timestamp": "2026-01-01T16:42:41.845Z",
+  "status": "success",
+  "products": {
+    "scraped": 625,
+    "new": 625,
+    "merged": 0,
+    "stubs": 462
+  },
+  "gaps": {
+    "unmappedCategories": []
+  }
+}

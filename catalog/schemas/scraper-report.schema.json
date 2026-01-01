@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "scraper-report.schema.json",
+  "title": "Scraper Report",
+  "description": "Report generated after running a single scraper",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "description": "Source identifier (e.g., 'sill-france')"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the scraper was run"
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Duration in milliseconds"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["success", "failed"],
+      "description": "Whether the scraper completed successfully"
+    },
+    "error": {
+      "type": "string",
+      "description": "Error message if status is 'failed'"
+    },
+    "products": {
+      "type": "object",
+      "properties": {
+        "scraped": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total products scraped from source"
+        },
+        "new": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "New products added to catalog"
+        },
+        "merged": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Products merged with existing entries"
+        },
+        "stubs": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stub products created from alternatives"
+        }
+      },
+      "required": ["scraped"]
+    },
+    "gaps": {
+      "type": "object",
+      "properties": {
+        "unmappedCategories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Category name from source"
+              },
+              "productCount": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Number of products with this category"
+              }
+            },
+            "required": ["name", "productCount"]
+          },
+          "description": "Categories that couldn't be mapped to canonical categories"
+        }
+      }
+    }
+  },
+  "required": ["source", "timestamp", "status"]
+}
