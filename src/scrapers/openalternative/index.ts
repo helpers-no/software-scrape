@@ -17,13 +17,19 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
+import { CategoryResolver } from '../../utils/resolve-category';
 import {
   OpenAlternativeToolPage,
   NormalizedProduct,
   NormalizedAlternative,
   NormalizedCategory,
+  ApplicationCategory,
   LICENSE_TAGS,
 } from './types';
+
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('openalternative');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -553,13 +559,16 @@ function normalizeProducts(tools: OpenAlternativeToolPage[]): {
       ? parseRelativeTime(tool.repositoryAge, referenceDate)
       : undefined;
 
+    // Resolve categories using centralized resolver
+    const applicationCategory = resolver.resolve(tool.categories, tool.slug);
+
     return {
       id: tool.slug,
       name: tool.name,
       description: tool.description,
       homepage: tool.website,
       repository: tool.repository,
-      categories: tool.categories,
+      applicationCategory,
       tags,
       platforms,
       builtWith: tool.builtWith.length > 0 ? tool.builtWith : undefined,
@@ -681,22 +690,35 @@ export async function run(): Promise<void> {
   log(`Products with alternativeTo: ${products.filter(p => p.alternativeTo && p.alternativeTo.length > 0).length}`);
   log(`Products with built-with info: ${products.filter(p => p.builtWith && p.builtWith.length > 0).length}`);
   log(`Products with platforms: ${products.filter(p => p.platforms.length > 0).length}`);
+  log(`Products with categories: ${products.filter(p => Object.keys(p.applicationCategory).length > 0).length}`);
 
-  // Category distribution (top 10)
-  const categoryCounts: Record<string, number> = {};
+  // Category distribution by taxonomy
+  const taxonomyCount: Record<string, Record<string, number>> = {};
   for (const p of products) {
-    for (const cat of p.categories) {
-      categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
+    for (const [taxonomy, cats] of Object.entries(p.applicationCategory)) {
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      for (const cat of cats as string[]) {
+        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+      }
     }
   }
   log('');
-  log('Top 10 categories:');
-  const sortedCategories = Object.entries(categoryCounts)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 10);
-  for (const [cat, count] of sortedCategories) {
-    log(`  ${cat}: ${count}`);
+  log('Category distribution by taxonomy:');
+  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
+    const total = Object.values(cats).reduce((a, b) => a + b, 0);
+    log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
   }
+
+  // Unmapped categories
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    log(`Unmapped categories: ${unmapped.length}`);
+    unmapped.slice(0, 20).forEach(u => log(`  ${u.category}: ${u.productCount} products`));
+    if (unmapped.length > 20) {
+      log(`  ... and ${unmapped.length - 20} more`);
+    }
+  }
+  resolver.saveUnmappedReport();
 }
 
 // Run if called directly

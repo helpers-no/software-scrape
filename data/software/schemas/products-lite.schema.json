@@ -39,11 +39,15 @@
                     },
                     "applicationCategory": {
                         "type": "object",
-                        "additionalProperties": {
-                            "type": "array",
-                            "items": { "type": "string" }
+                        "description": "Multi-taxonomy category assignments for filtering",
+                        "properties": {
+                            "technical": { "type": "array", "items": { "type": "string" } },
+                            "developer": { "type": "array", "items": { "type": "string" } },
+                            "business": { "type": "array", "items": { "type": "string" } },
+                            "platforms": { "type": "array", "items": { "type": "string" } },
+                            "publiccode": { "type": "array", "items": { "type": "string" } }
                         },
-                        "description": "Taxonomy category assignments for filtering"
+                        "additionalProperties": false
                     },
                     "tags": {
                         "type": "array",

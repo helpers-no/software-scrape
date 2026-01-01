@@ -16,15 +16,21 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
+import { CategoryResolver } from '../../utils/resolve-category';
 import {
   SwitchingSoftwareReplacePage,
   SwitchingSoftwareAlternative,
   NormalizedProduct,
   NormalizedAlternative,
+  ApplicationCategory,
   PLATFORM_KEYWORDS,
   OPEN_SOURCE_KEYWORDS,
   SELF_HOSTED_KEYWORDS,
 } from './types';
+
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('switching-software');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -296,6 +302,19 @@ function normalizeProducts(replacePages: SwitchingSoftwareReplacePage[]): {
             existing.platforms.push(platform);
           }
         }
+        // Merge applicationCategory from this page
+        const pageCategory = resolver.resolve([page.slug], id);
+        for (const [taxonomy, cats] of Object.entries(pageCategory)) {
+          const key = taxonomy as keyof ApplicationCategory;
+          if (!existing.applicationCategory[key]) {
+            existing.applicationCategory[key] = [];
+          }
+          for (const cat of cats as string[]) {
+            if (!existing.applicationCategory[key]!.includes(cat)) {
+              existing.applicationCategory[key]!.push(cat);
+            }
+          }
+        }
         continue;
       }
 
@@ -304,13 +323,16 @@ function normalizeProducts(replacePages: SwitchingSoftwareReplacePage[]): {
       if (alt.isOpenSource) tags.push('open-source');
       if (alt.isSelfHosted) tags.push('self-hosted');
 
+      // Resolve category from the page slug (e.g., "google-drive" -> cloud-storage)
+      const applicationCategory = resolver.resolve([page.slug], id);
+
       // Create new product
       const product: NormalizedProduct = {
         id,
         name: alt.name,
         description: alt.description,
         homepage: alt.website,
-        categories: [], // Will be mapped later
+        applicationCategory,
         tags,
         platforms: alt.platforms,
         sources: [{
@@ -421,6 +443,30 @@ export async function run(): Promise<void> {
   for (const [platform, count] of Object.entries(platformCounts).sort((a, b) => b[1] - a[1])) {
     log(`  ${platform}: ${count}`);
   }
+
+  // Category distribution by taxonomy
+  const taxonomyCount: Record<string, Record<string, number>> = {};
+  for (const p of products) {
+    for (const [taxonomy, categories] of Object.entries(p.applicationCategory)) {
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      for (const cat of categories as string[]) {
+        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+      }
+    }
+  }
+  log('Category distribution by taxonomy:');
+  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
+    const total = Object.values(cats).reduce((a, b) => a + b, 0);
+    log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  }
+
+  // Unmapped categories
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    log(`Unmapped categories: ${unmapped.length}`);
+    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
+  }
+  resolver.saveUnmappedReport();
 }
 
 // Run if called directly

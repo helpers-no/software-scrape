@@ -1,0 +1,2165 @@
+{
+  "generatedAt": "2026-01-01T00:12:16.490Z",
+  "summary": {
+    "totalUnmapped": 214,
+    "bySource": {
+      "openalternative": 214
+    }
+  },
+  "unmapped": [
+    {
+      "category": "link-management-shorteners",
+      "source": "openalternative",
+      "productCount": 13,
+      "exampleProducts": [
+        "brace-to",
+        "dub",
+        "fli-so",
+        "glow",
+        "kutt"
+      ]
+    },
+    {
+      "category": "productivity-utilities",
+      "source": "openalternative",
+      "productCount": 12,
+      "exampleProducts": [
+        "activitywatch",
+        "amical",
+        "bleachbit",
+        "collabora-online",
+        "harper"
+      ]
+    },
+    {
+      "category": "ai-coding-assistants",
+      "source": "openalternative",
+      "productCount": 12,
+      "exampleProducts": [
+        "aider",
+        "cody",
+        "continue",
+        "forgecode",
+        "kilocode"
+      ]
+    },
+    {
+      "category": "performance-monitoring-apm",
+      "source": "openalternative",
+      "productCount": 12,
+      "exampleProducts": [
+        "checkmate",
+        "coroot",
+        "grafana",
+        "highlight",
+        "hyperdx"
+      ]
+    },
+    {
+      "category": "llm-application-frameworks",
+      "source": "openalternative",
+      "productCount": 11,
+      "exampleProducts": [
+        "agno",
+        "copilotkit",
+        "dify",
+        "fastgpt",
+        "laminar"
+      ]
+    },
+    {
+      "category": "product-analytics",
+      "source": "openalternative",
+      "productCount": 11,
+      "exampleProducts": [
+        "aptabase",
+        "countly",
+        "databuddy",
+        "growthbook",
+        "litlyx"
+      ]
+    },
+    {
+      "category": "authentication-sso",
+      "source": "openalternative",
+      "productCount": 11,
+      "exampleProducts": [
+        "better-auth",
+        "defguard",
+        "hanko",
+        "jumpserver",
+        "keycloak"
+      ]
+    },
+    {
+      "category": "team-chat-messaging",
+      "source": "openalternative",
+      "productCount": 11,
+      "exampleProducts": [
+        "campfire",
+        "cinny",
+        "element",
+        "mattermost",
+        "revolt-chat"
+      ]
+    },
+    {
+      "category": "infrastructure-monitoring",
+      "source": "openalternative",
+      "productCount": 11,
+      "exampleProducts": [
+        "checkmate",
+        "checkmk",
+        "coroot",
+        "gatus",
+        "gigapipe"
+      ]
+    },
+    {
+      "category": "bi-platforms",
+      "source": "openalternative",
+      "productCount": 10,
+      "exampleProducts": [
+        "apache-superset",
+        "chartbrew",
+        "datalens",
+        "evidence",
+        "frappe-insights"
+      ]
+    },
+    {
+      "category": "database-tools-guis",
+      "source": "openalternative",
+      "productCount": 10,
+      "exampleProducts": [
+        "azimutt",
+        "beekeeper-studio",
+        "bytebase",
+        "chat2db",
+        "conar"
+      ]
+    },
+    {
+      "category": "relational-databases-sql",
+      "source": "openalternative",
+      "productCount": 10,
+      "exampleProducts": [
+        "baserow",
+        "cloudberry-database",
+        "cratedb",
+        "databend",
+        "hydra"
+      ]
+    },
+    {
+      "category": "website-builders",
+      "source": "openalternative",
+      "productCount": 10,
+      "exampleProducts": [
+        "btw",
+        "builder",
+        "frappe-builder",
+        "glow",
+        "linky"
+      ]
+    },
+    {
+      "category": "etl-data-integration",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "airbyte",
+        "artie",
+        "cloudquery",
+        "cocoindex",
+        "impler"
+      ]
+    },
+    {
+      "category": "invoicing-payments",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "akaunting",
+        "billabear",
+        "crater",
+        "flexile",
+        "frappe-books"
+      ]
+    },
+    {
+      "category": "secure-encrypted-notes",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "beaver-notes",
+        "darkwrite",
+        "joplin",
+        "justnote",
+        "keepassxc"
+      ]
+    },
+    {
+      "category": "email-marketing-newsletters",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "billion-mail",
+        "hyvor-post",
+        "keila",
+        "listmonk",
+        "plunk"
+      ]
+    },
+    {
+      "category": "blogging-platforms",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "btw",
+        "comma",
+        "fountain",
+        "ghost",
+        "nucelo"
+      ]
+    },
+    {
+      "category": "api-infrastructure",
+      "source": "openalternative",
+      "productCount": 9,
+      "exampleProducts": [
+        "gravitee",
+        "hive",
+        "livekit",
+        "mockoon",
+        "tailcall"
+      ]
+    },
+    {
+      "category": "api-integration",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "aci-dev",
+        "activepieces",
+        "automatisch",
+        "hook0",
+        "nango"
+      ]
+    },
+    {
+      "category": "frontend-developer",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "alokai",
+        "lytenyte-grid",
+        "nordcraft",
+        "onlook",
+        "plasmic"
+      ]
+    },
+    {
+      "category": "crm-systems",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "atomic-crm",
+        "erxes",
+        "espocrm",
+        "ever-gauzy",
+        "frappe-crm"
+      ]
+    },
+    {
+      "category": "bookmark-managers",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "bookmark-it",
+        "brace-to",
+        "cloudmark",
+        "faved",
+        "karakeep"
+      ]
+    },
+    {
+      "category": "ci-cd-platforms",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "bytebase",
+        "digger",
+        "gitlab",
+        "harness",
+        "hatchet"
+      ]
+    },
+    {
+      "category": "traditional-flat-file-cms",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "drupal",
+        "ghost",
+        "processwire",
+        "statamic",
+        "twill-cms"
+      ]
+    },
+    {
+      "category": "search-servers",
+      "source": "openalternative",
+      "productCount": 8,
+      "exampleProducts": [
+        "elasticsearch",
+        "manticore",
+        "meilisearch",
+        "onyx",
+        "opensearch"
+      ]
+    },
+    {
+      "category": "feature-flags",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "abby",
+        "featbit",
+        "featurevisor",
+        "flagsmith",
+        "flipt"
+      ]
+    },
+    {
+      "category": "ai-data-platforms",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "activeloop",
+        "laminar",
+        "letta",
+        "mem0",
+        "pixlie"
+      ]
+    },
+    {
+      "category": "subscription-billing-management",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "autumn",
+        "billabear",
+        "flexprice",
+        "lago",
+        "meteroid"
+      ]
+    },
+    {
+      "category": "security-privacy",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "bitwarden",
+        "cozy",
+        "helium",
+        "marble",
+        "passbolt"
+      ]
+    },
+    {
+      "category": "browser-extensions",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "blooft",
+        "cloudmark",
+        "harper",
+        "languagetool",
+        "linguist"
+      ]
+    },
+    {
+      "category": "development-environments",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "bolt-new",
+        "coder",
+        "daytona",
+        "encore",
+        "gitpod"
+      ]
+    },
+    {
+      "category": "web-browsers",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "brave",
+        "browser-operator",
+        "flow",
+        "helium",
+        "ladybird"
+      ]
+    },
+    {
+      "category": "api-clients",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "bruno",
+        "firecamp",
+        "hoppscotch",
+        "httpie",
+        "insomnia"
+      ]
+    },
+    {
+      "category": "monitoring-observability",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "bugsink",
+        "hyperdx",
+        "keep",
+        "openllmetry",
+        "openobserve"
+      ]
+    },
+    {
+      "category": "status-pages",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "cachet",
+        "gatus",
+        "kener",
+        "oneuptime",
+        "openstatus"
+      ]
+    },
+    {
+      "category": "uptime-monitoring",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "cachet",
+        "checkmate",
+        "gatus",
+        "kener",
+        "oneuptime"
+      ]
+    },
+    {
+      "category": "screen-recording",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "cap",
+        "kap",
+        "obs-studio",
+        "screenity",
+        "screenvivid"
+      ]
+    },
+    {
+      "category": "distributed-storage",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "ceph",
+        "garage",
+        "minio",
+        "peergos",
+        "slatedb"
+      ]
+    },
+    {
+      "category": "authorization-permissions",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "cerbos",
+        "keycloak",
+        "ory",
+        "permify",
+        "stack-auth"
+      ]
+    },
+    {
+      "category": "helpdesk-software",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "chaskiq",
+        "chatwoot",
+        "cossistant",
+        "frappe-helpdesk",
+        "freescout"
+      ]
+    },
+    {
+      "category": "encrypted-communication",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "cinny",
+        "element",
+        "mattermost",
+        "revolt-chat",
+        "sama"
+      ]
+    },
+    {
+      "category": "email-platforms",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "doublezero",
+        "freescout",
+        "hyvor-relay",
+        "keila",
+        "plunk"
+      ]
+    },
+    {
+      "category": "agile-project-management",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "fizzy",
+        "focalboard",
+        "kanri",
+        "openproject",
+        "plane"
+      ]
+    },
+    {
+      "category": "ai-search-tools",
+      "source": "openalternative",
+      "productCount": 7,
+      "exampleProducts": [
+        "khoj",
+        "morphic",
+        "onyx",
+        "orama",
+        "scira"
+      ]
+    },
+    {
+      "category": "control-panels",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "1panel",
+        "aapanel",
+        "coolify",
+        "dokploy",
+        "openpanel-co"
+      ]
+    },
+    {
+      "category": "budgeting-apps",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "actual",
+        "financial-freedom",
+        "maybe",
+        "monetr",
+        "splitpro"
+      ]
+    },
+    {
+      "category": "collaborative-notes-wikis",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "affine",
+        "appflowy",
+        "docmost",
+        "outline",
+        "vrite"
+      ]
+    },
+    {
+      "category": "headless-commerce",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "alokai",
+        "bagisto",
+        "medusa",
+        "saleor",
+        "shopware"
+      ]
+    },
+    {
+      "category": "feedback-feature-request-management",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "astuto",
+        "clearflask",
+        "eververse",
+        "fider",
+        "formbricks"
+      ]
+    },
+    {
+      "category": "decentralized-social-networks",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "bluesky",
+        "cinny",
+        "hey",
+        "mastodon",
+        "peertube"
+      ]
+    },
+    {
+      "category": "live-chat-messaging",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "chaskiq",
+        "chatwoot",
+        "cossistant",
+        "helper",
+        "sama"
+      ]
+    },
+    {
+      "category": "ai-powered-editors",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "continue",
+        "pearai",
+        "reor",
+        "roo-code",
+        "void"
+      ]
+    },
+    {
+      "category": "infrastructure-as-code-iac",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "digger",
+        "hatchet",
+        "nitric",
+        "opentofu",
+        "pulumi"
+      ]
+    },
+    {
+      "category": "payment-infrastructure",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "formance",
+        "gumroad",
+        "hyperswitch",
+        "lago",
+        "paymenter"
+      ]
+    },
+    {
+      "category": "form-builders",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "formbricks",
+        "formizee",
+        "heyform",
+        "limesurvey",
+        "opnform"
+      ]
+    },
+    {
+      "category": "video-conferencing-virtual-office",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "huly",
+        "jitsi",
+        "rocket-chat",
+        "twake-chat",
+        "wire"
+      ]
+    },
+    {
+      "category": "web-frameworks",
+      "source": "openalternative",
+      "productCount": 6,
+      "exampleProducts": [
+        "keystonejs",
+        "processwire",
+        "refine",
+        "vendure",
+        "webiny"
+      ]
+    },
+    {
+      "category": "vector-databases",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "activeloop",
+        "milvus",
+        "orama",
+        "qdrant",
+        "weaviate"
+      ]
+    },
+    {
+      "category": "application-security",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "aikido-intel",
+        "bleachbit",
+        "cerbos",
+        "infisical",
+        "opengrep"
+      ]
+    },
+    {
+      "category": "expense-management",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "akaunting",
+        "expensify",
+        "frappe-books",
+        "invoice-ninja",
+        "spliit"
+      ]
+    },
+    {
+      "category": "nosql-document-databases",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "apitable",
+        "elasticsearch",
+        "ferretdb",
+        "instant",
+        "undb"
+      ]
+    },
+    {
+      "category": "ai-app-website-builders",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "app-build",
+        "bolt-new",
+        "dropbase",
+        "pythagora",
+        "reflex"
+      ]
+    },
+    {
+      "category": "full-stack-e-commerce",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "bagisto",
+        "shopware",
+        "solidus",
+        "spree-commerce",
+        "woocommerce"
+      ]
+    },
+    {
+      "category": "fintech-infrastructure",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "ballerine",
+        "crater",
+        "formance",
+        "hummingbot",
+        "hyperswitch"
+      ]
+    },
+    {
+      "category": "compliance-automation",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "c15t",
+        "comp",
+        "openlane",
+        "probo",
+        "verifywise"
+      ]
+    },
+    {
+      "category": "technical-writing-platforms",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "changes-page",
+        "scalar",
+        "typemill",
+        "vrite",
+        "zenblog"
+      ]
+    },
+    {
+      "category": "course-creation-platforms",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "classroomio",
+        "courselit",
+        "gumroad",
+        "learnhouse",
+        "techblitz"
+      ]
+    },
+    {
+      "category": "ai-coding-agents",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "cline",
+        "opencode",
+        "openhands",
+        "plandex",
+        "swe-agent"
+      ]
+    },
+    {
+      "category": "design-prototyping",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "draw-io",
+        "gimp",
+        "graphite",
+        "grida",
+        "krita"
+      ]
+    },
+    {
+      "category": "ui-ux-design",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "graphite",
+        "grida",
+        "penpot",
+        "plasmic",
+        "quant-ux"
+      ]
+    },
+    {
+      "category": "document-management-systems",
+      "source": "openalternative",
+      "productCount": 5,
+      "exampleProducts": [
+        "paperless-home",
+        "papermark",
+        "papra",
+        "seafile",
+        "wraft"
+      ]
+    },
+    {
+      "category": "captcha-bot-protection",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "altcha",
+        "private-captcha",
+        "procaptcha",
+        "tirreno"
+      ]
+    },
+    {
+      "category": "internal-knowledge-bases",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "apache-answer",
+        "docmost",
+        "outline",
+        "xwiki"
+      ]
+    },
+    {
+      "category": "stream-processing",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "artie",
+        "logstash",
+        "timeplus",
+        "trench"
+      ]
+    },
+    {
+      "category": "community-feedback-platforms",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "astuto",
+        "clearflask",
+        "fider",
+        "logchimp"
+      ]
+    },
+    {
+      "category": "cloud-cost-optimization",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "automq",
+        "flexprice",
+        "komiser",
+        "openmeter"
+      ]
+    },
+    {
+      "category": "event-streaming-platforms",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "automq",
+        "operational",
+        "timeplus",
+        "trench"
+      ]
+    },
+    {
+      "category": "media-and-streaming",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "bookwyrm",
+        "invidious",
+        "navidrome",
+        "nuclear"
+      ]
+    },
+    {
+      "category": "chatbot-platforms",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "botpress",
+        "hexabot",
+        "tiledesk",
+        "typebot"
+      ]
+    },
+    {
+      "category": "browser-automation-for-ai",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "browser-operator",
+        "browser-use",
+        "lightpanda",
+        "skyvern"
+      ]
+    },
+    {
+      "category": "error-tracking",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "bugsink",
+        "highlight",
+        "hyperdx",
+        "sentry"
+      ]
+    },
+    {
+      "category": "vpn-secure-access",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "defguard",
+        "firezone",
+        "openvpn",
+        "tailscale"
+      ]
+    },
+    {
+      "category": "e-signature-platforms",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "documenso",
+        "docuseal",
+        "opensign",
+        "wraft"
+      ]
+    },
+    {
+      "category": "project-work-management",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "fizzy",
+        "freeter",
+        "kanba",
+        "super-productivity"
+      ]
+    },
+    {
+      "category": "investment-tracking",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "ghostfolio",
+        "maybe",
+        "wealthfolio",
+        "yaffa"
+      ]
+    },
+    {
+      "category": "email-clients",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "inboxzero",
+        "twake-mail",
+        "uninbox",
+        "zero"
+      ]
+    },
+    {
+      "category": "secrets-platforms",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "infisical",
+        "phase",
+        "unkey",
+        "vault"
+      ]
+    },
+    {
+      "category": "video-editors",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "kdenlive",
+        "losslesscut",
+        "opencut",
+        "shotcut"
+      ]
+    },
+    {
+      "category": "translation-management",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "languine",
+        "lingo",
+        "tolgee",
+        "weblate"
+      ]
+    },
+    {
+      "category": "developer-tools",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "meilisearch",
+        "ray-so",
+        "solidtime",
+        "tolgee"
+      ]
+    },
+    {
+      "category": "push-notification",
+      "source": "openalternative",
+      "productCount": 4,
+      "exampleProducts": [
+        "novu",
+        "ntfy",
+        "pushify",
+        "usesend"
+      ]
+    },
+    {
+      "category": "finance-fintech",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "0-finance",
+        "ghostfolio",
+        "wealthfolio"
+      ]
+    },
+    {
+      "category": "vulnerability-scanning",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "aikido-intel",
+        "opengrep",
+        "projectdiscovery"
+      ]
+    },
+    {
+      "category": "automated-testing",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "argos",
+        "hercules",
+        "lostpixel"
+      ]
+    },
+    {
+      "category": "browser-automation",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "automa",
+        "browser-use",
+        "lightpanda"
+      ]
+    },
+    {
+      "category": "financial-risk-management",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "ballerine",
+        "openlane",
+        "trytrench"
+      ]
+    },
+    {
+      "category": "identity-access-management-iam",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "better-auth",
+        "vault",
+        "werbot"
+      ]
+    },
+    {
+      "category": "password-managers",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "bitwarden",
+        "keepassxc",
+        "passbolt"
+      ]
+    },
+    {
+      "category": "server-vm-management",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "casaos",
+        "cosmos-server",
+        "yunohost"
+      ]
+    },
+    {
+      "category": "cloud-data-warehouses",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "clickhouse",
+        "cloudberry-database",
+        "databend"
+      ]
+    },
+    {
+      "category": "social-media-management",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "contentport",
+        "mixpost",
+        "postiz"
+      ]
+    },
+    {
+      "category": "scraping-platforms-sdks",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "crawl4ai",
+        "firecrawl",
+        "lightpanda"
+      ]
+    },
+    {
+      "category": "community-building-platforms",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "discourse",
+        "flarum",
+        "storyden"
+      ]
+    },
+    {
+      "category": "forum-software",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "discourse",
+        "flarum",
+        "storyden"
+      ]
+    },
+    {
+      "category": "documentation-knowledge-base",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "docs",
+        "fumadocs",
+        "xyd"
+      ]
+    },
+    {
+      "category": "encrypted-storage",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "ente",
+        "peergos",
+        "puter"
+      ]
+    },
+    {
+      "category": "photo-video-management",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "ente",
+        "immich",
+        "piwigo"
+      ]
+    },
+    {
+      "category": "erp-systems",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "erpnext",
+        "ever-gauzy",
+        "odoo"
+      ]
+    },
+    {
+      "category": "file-management",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "filestash",
+        "firefiles",
+        "spacedrive"
+      ]
+    },
+    {
+      "category": "survey-tools",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "formbricks",
+        "heyform",
+        "limesurvey"
+      ]
+    },
+    {
+      "category": "git-platforms",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "gitea",
+        "gitlab",
+        "gogs"
+      ]
+    },
+    {
+      "category": "launchers-quick-access",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "grinta",
+        "sol",
+        "ueli"
+      ]
+    },
+    {
+      "category": "freelancer-tools",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "invoice-ninja",
+        "kimai",
+        "midday"
+      ]
+    },
+    {
+      "category": "ai-gateways",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "itzam",
+        "llm-gateway",
+        "portkey-ai-gateway"
+      ]
+    },
+    {
+      "category": "ai-integration",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "itzam",
+        "langfuse",
+        "litellm"
+      ]
+    },
+    {
+      "category": "read-it-later-knowledge-hubs",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "karakeep",
+        "linkwarden",
+        "wallabag"
+      ]
+    },
+    {
+      "category": "secure-document-sharing",
+      "source": "openalternative",
+      "productCount": 3,
+      "exampleProducts": [
+        "papermark",
+        "papra",
+        "send"
+      ]
+    },
+    {
+      "category": "whiteboarding",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "affine",
+        "excalidraw"
+      ]
+    },
+    {
+      "category": "change-data-capture-cdc",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "airbyte",
+        "artie"
+      ]
+    },
+    {
+      "category": "visual-testing",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "argos",
+        "lostpixel"
+      ]
+    },
+    {
+      "category": "message-queues",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "automq",
+        "sequin"
+      ]
+    },
+    {
+      "category": "gpu-compute-platforms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "beam",
+        "daytona"
+      ]
+    },
+    {
+      "category": "financial-planning-analysis-fp-a",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "bigcapital",
+        "openbb"
+      ]
+    },
+    {
+      "category": "workspace-organizers",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "blooft",
+        "freeter"
+      ]
+    },
+    {
+      "category": "appointment-scheduling",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "cal-com",
+        "rallly"
+      ]
+    },
+    {
+      "category": "mobile-development",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "capgo",
+        "proxed-ai"
+      ]
+    },
+    {
+      "category": "cap-table-management",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "captable",
+        "flexile"
+      ]
+    },
+    {
+      "category": "code-snippet-stylers",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "chalkist",
+        "ray-so"
+      ]
+    },
+    {
+      "category": "general-purpose-editors",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "codeedit",
+        "zed"
+      ]
+    },
+    {
+      "category": "collaboration-communication",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "colanode",
+        "cryptpad"
+      ]
+    },
+    {
+      "category": "cloud-infrastructure-management",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "coolify",
+        "cozystack"
+      ]
+    },
+    {
+      "category": "time-series-databases",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "cratedb",
+        "timescale"
+      ]
+    },
+    {
+      "category": "web-crawlers",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "crawl4ai",
+        "firecrawl"
+      ]
+    },
+    {
+      "category": "semantic-layer-platforms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "cube",
+        "lightdash"
+      ]
+    },
+    {
+      "category": "photo-editors",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "darktable",
+        "rawtherapee"
+      ]
+    },
+    {
+      "category": "vpn-secure-tunnels",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "defguard",
+        "tailscale"
+      ]
+    },
+    {
+      "category": "in-memory-databases",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "dragonfly",
+        "memgraph"
+      ]
+    },
+    {
+      "category": "data-observability",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "elementary-data",
+        "gigapipe"
+      ]
+    },
+    {
+      "category": "asset-inventory-management",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "erpnext",
+        "shelf"
+      ]
+    },
+    {
+      "category": "hr-management-systems-hrms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "ever-gauzy",
+        "horilla"
+      ]
+    },
+    {
+      "category": "online-design",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "excalidraw",
+        "penpot"
+      ]
+    },
+    {
+      "category": "build-deployment",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "featbit",
+        "unleash"
+      ]
+    },
+    {
+      "category": "financial-data",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "fincept-terminal",
+        "openbb"
+      ]
+    },
+    {
+      "category": "api-documentation-generators",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "firecamp",
+        "scalar"
+      ]
+    },
+    {
+      "category": "frameworks-platforms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "fonoster",
+        "tailcall"
+      ]
+    },
+    {
+      "category": "static-analysis",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "grit",
+        "opengrep"
+      ]
+    },
+    {
+      "category": "machine-learning-infrastructure",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "helicone",
+        "mlop"
+      ]
+    },
+    {
+      "category": "web3-platforms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "hey",
+        "sigle"
+      ]
+    },
+    {
+      "category": "webhook-platforms",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "hook0",
+        "operational"
+      ]
+    },
+    {
+      "category": "trading-bots",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "hummingbot",
+        "octobot"
+      ]
+    },
+    {
+      "category": "sales-automation",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "krayin",
+        "qrev"
+      ]
+    },
+    {
+      "category": "ai-api-key-protection",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "litellm",
+        "proxed-ai"
+      ]
+    },
+    {
+      "category": "financial-fraud-detection",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "marble",
+        "trytrench"
+      ]
+    },
+    {
+      "category": "graph-databases",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "memgraph",
+        "pixlie"
+      ]
+    },
+    {
+      "category": "messaging-event-streaming",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "ntfy",
+        "soketi"
+      ]
+    },
+    {
+      "category": "job-scheduling",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "prefect",
+        "trigger"
+      ]
+    },
+    {
+      "category": "security-automation-siem-soar",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "projectdiscovery",
+        "tracecat"
+      ]
+    },
+    {
+      "category": "testing-quality-assurance",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "quant-ux",
+        "unleash"
+      ]
+    },
+    {
+      "category": "websockets-servers",
+      "source": "openalternative",
+      "productCount": 2,
+      "exampleProducts": [
+        "sama",
+        "soketi"
+      ]
+    },
+    {
+      "category": "cryptocurrency-blockchain",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "0-finance"
+      ]
+    },
+    {
+      "category": "threat-intelligence",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "aikido-intel"
+      ]
+    },
+    {
+      "category": "frontend-e-commerce-solutions",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "alokai"
+      ]
+    },
+    {
+      "category": "digital-signage",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "anthias"
+      ]
+    },
+    {
+      "category": "qa-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "apache-answer"
+      ]
+    },
+    {
+      "category": "distributed-compute",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "bacalhau"
+      ]
+    },
+    {
+      "category": "changelog-generators",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "changes-page"
+      ]
+    },
+    {
+      "category": "ai-assisted-coding",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "cline"
+      ]
+    },
+    {
+      "category": "cloud-computing",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "cozystack"
+      ]
+    },
+    {
+      "category": "iot-databases",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "cratedb"
+      ]
+    },
+    {
+      "category": "document-data-extraction",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "documind"
+      ]
+    },
+    {
+      "category": "database-proxies",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "ferretdb"
+      ]
+    },
+    {
+      "category": "logistics-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "fleetbase"
+      ]
+    },
+    {
+      "category": "logistics-supply-chain",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "fleetbase"
+      ]
+    },
+    {
+      "category": "contractor-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "flexile"
+      ]
+    },
+    {
+      "category": "git-clients",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "gitbutler"
+      ]
+    },
+    {
+      "category": "game-development-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "godot"
+      ]
+    },
+    {
+      "category": "code-transformation",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "grit"
+      ]
+    },
+    {
+      "category": "event-ticketing-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "hi-events"
+      ]
+    },
+    {
+      "category": "data-warehousing-processing",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "hydra"
+      ]
+    },
+    {
+      "category": "content-publishing",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "hyvor-post"
+      ]
+    },
+    {
+      "category": "content-moderation",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "iffy"
+      ]
+    },
+    {
+      "category": "forms-surveys",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "ikiform"
+      ]
+    },
+    {
+      "category": "media-servers",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "jellyfin"
+      ]
+    },
+    {
+      "category": "integration-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "jitsu"
+      ]
+    },
+    {
+      "category": "task-management-apps",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "kanri"
+      ]
+    },
+    {
+      "category": "password-secret-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "keyshade"
+      ]
+    },
+    {
+      "category": "ides-code-editors",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "kilocode"
+      ]
+    },
+    {
+      "category": "ai-code-reviewers",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "kodus"
+      ]
+    },
+    {
+      "category": "news-aggregators",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "lemmy"
+      ]
+    },
+    {
+      "category": "investor-relations-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "malak"
+      ]
+    },
+    {
+      "category": "data-extraction-web-scraping",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "maxun"
+      ]
+    },
+    {
+      "category": "ai-machine-learning",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "open-notebook"
+      ]
+    },
+    {
+      "category": "note-taking-knowledge-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "open-notebook"
+      ]
+    },
+    {
+      "category": "video-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "peertube"
+      ]
+    },
+    {
+      "category": "backup-recovery",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "plakar"
+      ]
+    },
+    {
+      "category": "crm-sales",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "relaticle"
+      ]
+    },
+    {
+      "category": "form-backend-services",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "router-so"
+      ]
+    },
+    {
+      "category": "remote-desktop-software",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "rustdesk"
+      ]
+    },
+    {
+      "category": "personal-tracking-apps",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "ryot"
+      ]
+    },
+    {
+      "category": "api-development-testing",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "scalar"
+      ]
+    },
+    {
+      "category": "screenshot-utilities",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "sharex"
+      ]
+    },
+    {
+      "category": "community-platforms",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "spacebar"
+      ]
+    },
+    {
+      "category": "personal-finance-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "spliit"
+      ]
+    },
+    {
+      "category": "pii-detection-protection",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "streamdal"
+      ]
+    },
+    {
+      "category": "data-engineering-integration",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "timeplus"
+      ]
+    },
+    {
+      "category": "fraud-prevention",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "tirreno"
+      ]
+    },
+    {
+      "category": "data-warehouse-security",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "titan"
+      ]
+    },
+    {
+      "category": "secure-email-providers",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "tuta"
+      ]
+    },
+    {
+      "category": "marketing-customer-engagement",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "usertour"
+      ]
+    },
+    {
+      "category": "product-tour-user-onboarding",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "usertour"
+      ]
+    },
+    {
+      "category": "server-backup",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "vanguard"
+      ]
+    },
+    {
+      "category": "ssh-access-management",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "werbot"
+      ]
+    },
+    {
+      "category": "networking-connectivity",
+      "source": "openalternative",
+      "productCount": 1,
+      "exampleProducts": [
+        "wr-do"
+      ]
+    }
+  ]
+}

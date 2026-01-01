@@ -23,6 +23,17 @@ export interface SwitchingSoftwareAlternative {
 }
 
 /**
+ * Multi-taxonomy category structure
+ */
+export interface ApplicationCategory {
+  technical?: string[];
+  developer?: string[];
+  business?: string[];
+  platforms?: string[];
+  publiccode?: string[];
+}
+
+/**
  * Normalized product for output
  */
 export interface NormalizedProduct {
@@ -30,7 +41,7 @@ export interface NormalizedProduct {
   name: string;
   description: string;
   homepage?: string;
-  categories: string[];
+  applicationCategory: ApplicationCategory;
   tags: string[];
   platforms: string[];
   sources: Array<{

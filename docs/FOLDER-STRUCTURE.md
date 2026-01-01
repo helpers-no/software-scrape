@@ -37,15 +37,22 @@ software-scrape/
 | `software-vendors.json` | Vendor registry |
 | `software-alternatives.json` | Alternative relationships |
 | `software-assessments.json` | Risk/sovereignty assessments |
-| `software-taxonomy-business.json` | Business categories |
-| `software-taxonomy-technical.json` | Technical categories |
-| `software-taxonomy-platforms.json` | Platform categories |
-| `software-taxonomy-developer.json` | Developer tool categories |
+| `software-taxonomy-*.json` | Category taxonomies (dynamically discovered) |
 | `software-tags.json` | Cross-cutting tags |
 | `software-personas.json` | Target personas |
 | `software-sources.json` | Data source registry |
 | `canonical-products.json` | ID alias mappings |
-| `schemas/` | JSON Schema definitions (9 schemas) |
+| `schemas/` | JSON Schema definitions |
+
+**Taxonomies** (5 currently):
+
+| File | Categories | Purpose |
+|------|------------|---------|
+| `software-taxonomy-technical.json` | 59 | Cloud, DevOps, infrastructure |
+| `software-taxonomy-developer.json` | 51 | Granular dev tools with hierarchy |
+| `software-taxonomy-business.json` | 9 | High-level business functions |
+| `software-taxonomy-platforms.json` | 10 | OS and deployment targets |
+| `software-taxonomy-publiccode.json` | 106 | EU publiccode.yml standard categories |
 
 **When to edit:** Add/update vendors, assessments, taxonomies, canonical mappings.
 
@@ -70,7 +77,7 @@ software-scrape/
 |------|--------|----------------|
 | `products.json` | software-products.json | **Enriched** - vendor details, risk scores, bidirectional alternatives embedded |
 | `products-lite.json` | (derived) | **New** - minimal data for PWA search/filtering (~1.6 MB) |
-| `taxonomies.json` | 4 taxonomy files | **Merged** - all taxonomies + product counts per category |
+| `taxonomies.json` | software-taxonomy-*.json | **Merged** - all taxonomies (dynamically discovered) + product counts |
 | `vendors.json` | software-vendors.json | Copy |
 | `alternatives.json` | software-alternatives.json | Copy |
 | `assessments.json` | software-assessments.json | Copy |
@@ -139,3 +146,68 @@ data/software/*.json  ──► Hugo site (deliverable)
 | Structure | Normalized (refs) | Denormalized (embedded) |
 | Naming | `software-*.json` | `*.json` |
 | Completeness | Requires build scripts | Self-contained package |
+
+---
+
+## Adding New Taxonomies
+
+Taxonomies are **dynamically discovered** - no code changes required to add new ones.
+
+### To Add a New Taxonomy
+
+1. **Create the taxonomy file** in `catalog/`:
+   ```
+   catalog/software-taxonomy-{name}.json
+   ```
+
+2. **Use the DefinedTermSet schema**:
+   ```json
+   {
+     "@context": "https://schema.org",
+     "@type": "DefinedTermSet",
+     "name": "My New Taxonomy",
+     "description": "Description of this taxonomy",
+     "hasDefinedTerm": [
+       {
+         "@type": "DefinedTerm",
+         "termCode": "category-id",
+         "name": "Category Name",
+         "description": "What this category covers",
+         "dateModified": "2025-01-01"
+       }
+     ]
+   }
+   ```
+
+3. **Validate**:
+   ```bash
+   npm run catalog:validate  # Automatically discovers new taxonomy
+   ```
+
+4. **Generate output**:
+   ```bash
+   npm run catalog:output    # Includes in taxonomies.json
+   ```
+
+### How Products Use Taxonomies
+
+Products can have categories from any taxonomy:
+
+```json
+{
+  "identifier": "nextcloud",
+  "applicationCategory": {
+    "technical": ["cloud-storage", "collaboration"],
+    "business": ["storage"],
+    "publiccode": ["content-management", "document-management"]
+  }
+}
+```
+
+### Naming Convention
+
+| File Pattern | Taxonomy Key |
+|--------------|--------------|
+| `software-taxonomy-technical.json` | `technical` |
+| `software-taxonomy-publiccode.json` | `publiccode` |
+| `software-taxonomy-{name}.json` | `{name}` |

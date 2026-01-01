@@ -54,6 +54,17 @@ export interface OpenAlternativeCategory {
 }
 
 /**
+ * Multi-taxonomy category structure
+ */
+export interface ApplicationCategory {
+  technical?: string[];
+  developer?: string[];
+  business?: string[];
+  platforms?: string[];
+  publiccode?: string[];
+}
+
+/**
  * Normalized product for output
  */
 export interface NormalizedProduct {
@@ -62,7 +73,7 @@ export interface NormalizedProduct {
   description: string;
   homepage?: string;
   repository?: string;
-  categories: string[];
+  applicationCategory: ApplicationCategory;
   tags: string[];
   platforms: string[];
   builtWith?: string[];      // Tech stack

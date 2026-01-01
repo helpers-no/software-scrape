@@ -31,9 +31,14 @@ Scrapes open-source software alternatives from [openalternative.co](https://open
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # Run scraper
 npm run scrape openalternative
+
+# Run tests (validates output)
+npm test
 
 # Build catalog (merges all sources)
 npm run catalog:build

@@ -120,23 +120,31 @@ When merging products from multiple sources, prefer descriptions from higher tru
 
 ## Workflow
 
+**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../CLAUDE.md) for details.
+
 ```bash
 # Step 1: Run scraper (outputs to scraped/normalized/)
 npm run scrape sill-france
 
-# Step 2: Build catalog (merges to catalog/)
+# Step 2: Run tests (validates scraper output automatically)
+npm test
+
+# Step 3: Check for unmapped categories
+cat scraped/normalized/unmapped-categories.json | jq '.[] | select(.source == "sill-france")'
+
+# Step 4: Build catalog (merges to catalog/)
 npm run catalog:build
 
-# Step 3: Validate catalog against schemas
+# Step 5: Validate catalog against schemas
 npm run catalog:validate
 
-# Step 4: Generate Hugo/PWA output (to data/software/)
+# Step 6: Generate Hugo/PWA output (to data/software/)
 npm run catalog:output
 
-# Step 5: Validate output data
+# Step 7: Validate output data
 npm run data:validate
 
-# Step 6: Check for duplicates (add to canonical registry if found)
+# Step 8: Check for duplicates (add to canonical registry if found)
 npm run catalog:check-duplicates
 ```
 
@@ -211,10 +219,35 @@ npm run data:validate
 
 - Each scraper folder should export a `run()` function that returns `Software[]`
 - Keep raw downloads in `scraped/raw/<source>/` and normalized output in `scraped/normalized/<source>.json`
-- Create category mapping: `<source>-category-map.json`
+- **Use `CategoryResolver`** from `src/utils/resolve-category.ts` for category mapping (multi-taxonomy output)
 - **Product ID normalization** via `catalog/canonical-products.json`
+- **Add scraper to test suite** in `src/scrapers/output-validation.test.ts` SCRAPERS array
 - Add a `README.md` in each scraper folder documenting selectors and pagination
 - **Always verify Terms of Service** before implementing scrapers marked "verify"
+
+### Category Mapping
+
+Use `CategoryResolver` instead of per-scraper category maps:
+
+```typescript
+import { CategoryResolver } from '../../utils/resolve-category';
+
+const resolver = new CategoryResolver();
+resolver.setSource('my-scraper');
+
+// In normalize function:
+const product: Software = {
+  id: 'product-id',
+  name: 'Product Name',
+  applicationCategory: resolver.resolve(sourceCategories, productId),
+  // ...
+};
+
+// At end of scraper:
+resolver.saveUnmapped();  // Writes to unmapped-categories.json
+```
+
+Unmapped categories are tracked in `scraped/normalized/unmapped-categories.json`. Add mappings to `catalog/canonical-categories.json`.
 
 ---
 

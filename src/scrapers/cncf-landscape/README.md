@@ -17,13 +17,23 @@ Scrapes cloud-native software from the [CNCF Landscape](https://landscape.cncf.i
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
+# Run scraper
 npm run scrape cncf-landscape
+
+# Run tests (validates output)
+npm test
+
+# Build catalog
+npm run catalog:build
 ```
 
 ## Output
 
 - `scraped/normalized/cncf-landscape.json` - Products
+- `scraped/normalized/cncf-landscape-categories.json` - Categories
 
 ## Target Personas
 

@@ -19,13 +19,24 @@ export interface CloudService {
   category: string;
 }
 
+/**
+ * Multi-taxonomy category structure
+ */
+export interface ApplicationCategory {
+  technical?: string[];
+  developer?: string[];
+  business?: string[];
+  platforms?: string[];
+  publiccode?: string[];
+}
+
 // Normalized output format
 export interface NormalizedCloudProduct {
   id: string;
   name: string;
   description: string;
   homepage: string;
-  categories: string[];
+  applicationCategory: ApplicationCategory;
   tags: string[];
   platforms: string[];
   sources: ProductSource[];

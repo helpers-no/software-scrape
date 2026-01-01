@@ -106,7 +106,7 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 
 #### 2.1 Products File: `{source}.json`
 - [ ] Required: YES
-- [ ] Schema: NormalizedProduct[]
+- [ ] Schema: Software[] (from `src/core/schema.ts`)
 - [ ] Expected count: ~{estimate}
 
 ```json
@@ -116,18 +116,23 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
   "description": "...",
   "homepage": "https://...",
   "repository": "https://github.com/...",
-  "categories": ["category-slug"],
+  "applicationCategory": {
+    "technical": ["cloud-storage"],
+    "developer": ["storage"],
+    "business": ["file-management"]
+  },
   "tags": ["open-source"],
-  "platforms": ["linux", "windows"],
   "sources": [{
     "sourceName": "{source-name}",
     "sourceUrl": "https://...",
-    "license": "{license}",
+    "rawId": "{original-id}",
     "fetchedAt": "ISO-8601"
   }],
   "updatedAt": "YYYY-MM-DD"
 }
 ```
+
+**Note:** Use `CategoryResolver` from `src/utils/resolve-category.ts` to map source categories to the multi-taxonomy `applicationCategory` structure.
 
 #### 2.2 Categories File: `{source}-categories.json`
 - [ ] Required: {YES/NO - explain why}
@@ -205,22 +210,29 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] 4.1 Write `{source}.json`
 - [ ] 4.2 Write `{source}-categories.json` (if applicable)
 - [ ] 4.3 Write `{source}-alternatives.json` (if applicable)
-- [ ] 4.4 Print summary statistics
+- [ ] 4.4 Save unmapped categories with `resolver.saveUnmapped()`
+- [ ] 4.5 Print summary statistics
 
-#### Phase 5: Catalog Integration
-- [ ] 5.1 Add scraper to `src/core/registry.ts`
-- [ ] 5.2 Update `src/catalog/build-catalog.ts`:
+#### Phase 5: Testing & Integration
+- [ ] 5.1 Add scraper to `src/scrapers/output-validation.test.ts` SCRAPERS array
+- [ ] 5.2 Run `npm test` - verify scraper output passes validation
+- [ ] 5.3 Check unmapped categories: `cat scraped/normalized/unmapped-categories.json | jq '.[] | select(.source == "{source}")'`
+- [ ] 5.4 Add missing category mappings to `catalog/canonical-categories.json`
+- [ ] 5.5 Add scraper to `src/core/registry.ts`
+- [ ] 5.6 Update `src/catalog/build-catalog.ts`:
   - [ ] Add path constants
   - [ ] Add type interface (if needed)
   - [ ] Add transform function (must use `mapProductId()` for IDs)
   - [ ] Add loading logic
   - [ ] Add merge logic (map ALL available fields)
   - [ ] Add vendor generation
-- [ ] 5.3 Update FIELD-MAPPING.md with implementation status (✅/❌/⬚)
-- [ ] 5.4 Run `npm run catalog:build`
-- [ ] 5.5 Run `npm run catalog:validate`
-- [ ] 5.6 Verify all 10 validations pass
-- [ ] 5.7 Verify mapped fields appear in catalog output (spot check)
+- [ ] 5.7 Update FIELD-MAPPING.md with implementation status (✅/❌/⬚)
+- [ ] 5.8 Run `npm run catalog:build`
+- [ ] 5.9 Run `npm run catalog:validate`
+- [ ] 5.10 Verify all validations pass
+- [ ] 5.11 Verify mapped fields appear in catalog output (spot check)
+
+**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../CLAUDE.md).
 
 #### Phase 6: Duplicate Resolution
 - [ ] 6.1 Run `npm run catalog:suggest-canonical` to find new duplicates
@@ -239,10 +251,13 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] Products file has expected count
 - [ ] Categories file has expected count (if applicable)
 - [ ] Alternatives file has expected count (if applicable)
+- [ ] Scraper added to `src/scrapers/output-validation.test.ts` SCRAPERS array
+- [ ] `npm test` passes (all tests green)
+- [ ] Unmapped categories reviewed and mappings added to `canonical-categories.json`
 - [ ] FIELD-MAPPING.md is complete with all status indicators (✅/❌/⬚/⏭️)
 - [ ] All available source fields are mapped (no ❌ status remaining)
 - [ ] `npm run catalog:build` succeeds
-- [ ] `npm run catalog:validate` passes all 10 checks
+- [ ] `npm run catalog:validate` passes all checks
 - [ ] Product counts in catalog increased as expected
 - [ ] `npm run catalog:suggest-canonical` run and suggestions reviewed
 - [ ] New aliases applied to `catalog/canonical-products.json`
@@ -251,9 +266,17 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 
 ### 6. Usage
 
+**All commands run inside devcontainer.** See [CLAUDE.md](../../CLAUDE.md).
+
 ```bash
 # Run scraper
 npm run scrape {source-name}
+
+# Run tests (validates output automatically)
+npm test
+
+# Check unmapped categories
+cat scraped/normalized/unmapped-categories.json | jq '.[] | select(.source == "{source-name}")'
 
 # Rebuild catalog (merges all sources)
 npm run catalog:build
@@ -270,9 +293,6 @@ npm run catalog:suggest-canonical
 
 # Apply suggestions (optional)
 npm run catalog:suggest-canonical -- --apply
-
-# Regenerate output only (faster, no re-merge)
-npm run catalog:output
 
 # Force re-fetch (delete cache)
 rm -rf scraped/raw/{source-name}/

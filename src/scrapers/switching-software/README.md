@@ -16,14 +16,19 @@ Scrapes ethical software alternatives from [switching.software](https://switchin
 
 ### Full Workflow
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # Step 1: Scrape switching.software
 npm run scrape switching-software
 
-# Step 2: Build catalog (merge to catalog/)
+# Step 2: Run tests (validates output)
+npm test
+
+# Step 3: Build catalog (merge to catalog/)
 npm run catalog:build
 
-# Step 3: Validate catalog
+# Step 4: Validate catalog
 npm run catalog:validate
 ```
 

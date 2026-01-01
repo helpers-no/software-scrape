@@ -11,13 +11,19 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
+import { CategoryResolver } from '../../utils/resolve-category';
 import {
   RawServiceMapping,
   CloudService,
   NormalizedCloudProduct,
   NormalizedCategory,
   NormalizedAlternative,
+  ApplicationCategory,
 } from './types';
+
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('cloud-service-map');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -40,15 +46,6 @@ const VENDOR_URLS: Record<string, string> = {
   azure: 'https://azure.microsoft.com/',
   gcp: 'https://cloud.google.com/',
 };
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Load category mapping
-// ─────────────────────────────────────────────────────────────────────────────
-
-const categoryMapPath = path.join(__dirname, 'cloud-service-map-category-map.json');
-const categoryMap: Record<string, string> = JSON.parse(
-  fs.readFileSync(categoryMapPath, 'utf-8')
-);
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Utility functions
@@ -244,24 +241,6 @@ function createProducts(mappings: RawServiceMapping[]): CloudService[] {
 // Phase 4: Normalize products
 // ─────────────────────────────────────────────────────────────────────────────
 
-function mapCategory(category: string, serviceType: string): string[] {
-  const categories: string[] = [];
-
-  // Try category first
-  const mappedCat = categoryMap[category];
-  if (mappedCat) {
-    categories.push(mappedCat);
-  }
-
-  // Try service type
-  const mappedType = categoryMap[serviceType];
-  if (mappedType && !categories.includes(mappedType)) {
-    categories.push(mappedType);
-  }
-
-  return categories;
-}
-
 function normalizeProducts(services: CloudService[]): NormalizedCloudProduct[] {
   const timestamp = getTimestamp();
   const dateStamp = getDateStamp();
@@ -272,25 +251,34 @@ function normalizeProducts(services: CloudService[]): NormalizedCloudProduct[] {
 
     // Skip if already processed (dedup)
     if (productMap.has(id)) {
-      // Merge categories
+      // Merge applicationCategory
       const existing = productMap.get(id)!;
-      const newCats = mapCategory(service.category, service.serviceType);
-      for (const cat of newCats) {
-        if (!existing.categories.includes(cat)) {
-          existing.categories.push(cat);
+      const sourceCategories = [service.category, service.serviceType].filter(Boolean);
+      const newAppCat = resolver.resolve(sourceCategories, id);
+      for (const [taxonomy, cats] of Object.entries(newAppCat)) {
+        const key = taxonomy as keyof ApplicationCategory;
+        if (!existing.applicationCategory[key]) {
+          existing.applicationCategory[key] = [];
+        }
+        for (const cat of cats as string[]) {
+          if (!existing.applicationCategory[key]!.includes(cat)) {
+            existing.applicationCategory[key]!.push(cat);
+          }
         }
       }
       continue;
     }
 
-    const categories = mapCategory(service.category, service.serviceType);
+    // Collect source categories (category and serviceType)
+    const sourceCategories = [service.category, service.serviceType].filter(Boolean);
+    const applicationCategory = resolver.resolve(sourceCategories, id);
 
     const product: NormalizedCloudProduct = {
       id,
       name: service.name,
       description: service.serviceType || `${service.vendor.toUpperCase()} cloud service`,
       homepage: VENDOR_URLS[service.vendor] || '',
-      categories,
+      applicationCategory,
       tags: ['managed-service', 'cloud', service.vendor],
       platforms: [service.vendor],
       sources: [{
@@ -433,7 +421,7 @@ function printStats(
   const awsCount = products.filter(p => p.platforms.includes('aws')).length;
   const azureCount = products.filter(p => p.platforms.includes('azure')).length;
   const gcpCount = products.filter(p => p.platforms.includes('gcp')).length;
-  const withCategories = products.filter(p => p.categories.length > 0).length;
+  const withCategories = products.filter(p => Object.keys(p.applicationCategory).length > 0).length;
 
   console.log('\n─────────────────────────────────────────────────────');
   console.log('Cloud Service Map Scraper - Summary');
@@ -445,6 +433,24 @@ function printStats(
   console.log(`Categories:          ${categories.length}`);
   console.log(`Alternatives:        ${alternatives.length}`);
   console.log(`With categories:     ${withCategories} (${((withCategories / products.length) * 100).toFixed(1)}%)`);
+
+  // Category distribution by taxonomy
+  const taxonomyCount: Record<string, Record<string, number>> = {};
+  for (const p of products) {
+    for (const [taxonomy, cats] of Object.entries(p.applicationCategory)) {
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      for (const cat of cats as string[]) {
+        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+      }
+    }
+  }
+
+  console.log('Category distribution by taxonomy:');
+  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
+    const total = Object.values(cats).reduce((a, b) => a + b, 0);
+    console.log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  }
+
   console.log('─────────────────────────────────────────────────────\n');
 }
 
@@ -480,6 +486,14 @@ export async function run(): Promise<NormalizedCloudProduct[]> {
 
   // Print stats
   printStats(products, categories, alternatives);
+
+  // Unmapped categories
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    log(`Unmapped categories: ${unmapped.length}`);
+    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
+  }
+  resolver.saveUnmappedReport();
 
   return products;
 }

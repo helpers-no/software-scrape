@@ -18,6 +18,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
 import { Software, SourceProvenance } from '../../core/schema';
+import { CategoryResolver } from '../../utils/resolve-category';
 import {
   EuroStackCategory,
   EuroStackSolutionIndex,
@@ -28,6 +29,10 @@ import {
   NormalizedAlternative,
 } from './types';
 
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('euro-stack');
+
 // Directories
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
 const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
@@ -37,13 +42,6 @@ const ALTERNATIVES_DIR = path.join(RAW_DIR, 'alternatives');
 
 // Rate limiting
 const RATE_LIMIT_MS = 500;
-
-// Category mapping
-const CATEGORY_MAP: Record<string, string> = {
-  'backend-as-a-service-baas': 'baas',
-  'content-delivery-network': 'cdn',
-  'platform-as-a-service-paas': 'paas',
-};
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Utility functions
@@ -281,10 +279,6 @@ function parseSolutionDetails(solutions: EuroStackSolutionIndex[]): EuroStackSol
 // Phase 4: Normalization
 // ─────────────────────────────────────────────────────────────────────────────
 
-function mapCategory(euroStackCategory: string): string {
-  return CATEGORY_MAP[euroStackCategory] || euroStackCategory;
-}
-
 function buildTags(solution: EuroStackSolutionDetails): string[] {
   const tags: string[] = [];
   if (solution.country) tags.push(`country:${solution.country}`);
@@ -308,7 +302,7 @@ function normalize(details: EuroStackSolutionDetails[]): Software[] {
     name: solution.name,
     description: solution.description || undefined,
     homepage: solution.homepage || undefined,
-    categories: solution.categories.map(mapCategory),
+    applicationCategory: resolver.resolve(solution.categories, solution.slug),
     tags: buildTags(solution),
     sources: [buildProvenance(solution)],
     updatedAt: new Date().toISOString(),
@@ -318,7 +312,7 @@ function normalize(details: EuroStackSolutionDetails[]): Software[] {
 function normalizeCategories(categories: EuroStackCategory[]): NormalizedCategory[] {
   const fetchedAt = new Date().toISOString();
   return categories.map(cat => ({
-    id: mapCategory(cat.slug),
+    id: cat.slug,
     name: cat.name,
     description: cat.description,
     solutionCount: cat.solutionCount,
@@ -546,6 +540,13 @@ export async function run(): Promise<Software[]> {
   const european = normalized.filter(s => s.tags?.includes('european')).length;
   log(`  Open Source: ${openSource} (${(openSource/normalized.length*100).toFixed(1)}%)`);
   log(`  European: ${european} (${(european/normalized.length*100).toFixed(1)}%)`);
+
+  // Unmapped categories
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    log(`  Unmapped categories: ${unmapped.length}`);
+  }
+  resolver.saveUnmappedReport();
 
   return normalized;
 }

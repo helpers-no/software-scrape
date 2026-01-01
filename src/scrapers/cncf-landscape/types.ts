@@ -94,6 +94,17 @@ export interface FlatLandscapeItem extends LandscapeItem {
   subcategory: string;
 }
 
+/**
+ * Multi-taxonomy category structure
+ */
+export interface ApplicationCategory {
+  technical?: string[];
+  developer?: string[];
+  business?: string[];
+  platforms?: string[];
+  publiccode?: string[];
+}
+
 // Normalized output format
 export interface NormalizedCNCFProduct {
   id: string;
@@ -101,7 +112,7 @@ export interface NormalizedCNCFProduct {
   description: string;
   homepage: string;
   repository?: string;
-  categories: string[];
+  applicationCategory: ApplicationCategory;
   tags: string[];
   platforms: string[];
   sources: ProductSource[];

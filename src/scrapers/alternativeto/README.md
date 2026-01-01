@@ -16,6 +16,8 @@ Fetches detailed product information from [AlternativeTo.net](https://alternativ
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # Enrich all stub products (slow - ~2s per product)
 npm run scrape:alternativeto

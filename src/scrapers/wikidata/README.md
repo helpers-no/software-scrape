@@ -14,6 +14,8 @@ Fetches product and company data from Wikidata SPARQL endpoint to enrich stub pr
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # First, export stub products
 npm run catalog:export-stubs
