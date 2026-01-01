@@ -1,6 +1,6 @@
 # Implementation Plan: Scraper Completion Workflow
 
-> **Status: READY FOR IMPLEMENTATION** (2026-01-01)
+> **Status: IMPLEMENTED** (2026-01-01)
 >
 > Fully automated pipeline: scrape all sources, enrich data, only involve humans when necessary.
 >
@@ -209,7 +209,7 @@ npm run scrape:complete <source>
 
 ## Implementation Plan
 
-### Phase 1: Report Schemas and Generator
+### Phase 1: Report Schemas and Generator ✓
 
 **Goal:** Create JSON report schemas and generator for per-scraper and pipeline reports.
 
@@ -219,88 +219,91 @@ npm run scrape:complete <source>
 - `src/catalog/scraper-report.ts` - per-scraper report generator
 
 **Tasks:**
-- [ ] **1.1** Create `catalog/schemas/scraper-report.schema.json`
+- [x] **1.1** Create `catalog/schemas/scraper-report.schema.json`
   - `source`, `timestamp`, `duration`, `status`
   - `products`: scraped, new, merged, stubs
   - `gaps`: unmappedCategories
 
-- [ ] **1.2** Create `catalog/schemas/pipeline-report.schema.json`
+- [x] **1.2** Create `catalog/schemas/pipeline-report.schema.json`
   - `scrapers`: total, succeeded, failed, results[]
   - `catalog`: totalProducts, newProducts, etc.
   - `enrichment`: wikidata, homepageMeta results
   - `gaps`: failedScrapers, unmappedCategories, unenrichedStubs
   - `exitCode`
 
-- [ ] **1.3** Create `src/catalog/scraper-report.ts` that:
+- [x] **1.3** Create `src/catalog/scraper-report.ts` that:
   - Reads scraper output and catalog state
   - Calculates per-scraper statistics
   - Detects unmapped categories for this source
   - Saves to `scraped/reports/<source>-<timestamp>.json`
   - Updates `<source>-latest.json` symlink
 
-- [ ] **1.4** Add console pretty-printer for human readability
+- [x] **1.4** Add console pretty-printer for human readability
 
-### Phase 2: Pipeline Command
+### Phase 2: Pipeline Command ✓
 
 **Goal:** Single non-blocking command that does everything automatically.
 
 **New File:** `src/catalog/pipeline.ts`
 
 **Tasks:**
-- [ ] **2.1** Read `software-sources.json` and filter to `status: "implemented"`
+- [x] **2.1** Read `software-sources.json` and filter to `status: "implemented"`
 
-- [ ] **2.2** Run each scraper, collecting results:
+- [x] **2.2** Run each scraper, collecting results:
   - Continue on failure (don't stop the pipeline)
   - Log errors and add to `gaps.failedScrapers`
   - Track products scraped per source
 
-- [ ] **2.3** Build catalog (merge, deduplicate, generate vendors)
+- [x] **2.3** Build catalog (merge, deduplicate, generate vendors)
 
 - [ ] **2.4** Run enrichment automatically:
   - Wikidata for all stubs
   - Homepage-meta for stubs Wikidata couldn't enrich
   - Track what couldn't be enriched → `gaps.unenrichedStubs`
+  - **Note:** Skipped for now - can be slow, users can run manually
 
-- [ ] **2.5** Generate output to `data/software/`
+- [x] **2.5** Generate output to `data/software/`
 
-- [ ] **2.6** Generate reports:
+- [x] **2.6** Generate reports:
   - Per-scraper report after each scraper completes
   - Aggregate pipeline report at the end
   - Collect all gaps from individual reports
 
-- [ ] **2.7** Add `npm run pipeline` script (all sources)
+- [x] **2.7** Add `npm run pipeline` script (all sources)
 
-- [ ] **2.8** Add `npm run pipeline <source>` for single source
+- [x] **2.8** Add `npm run pipeline <source>` for single source
 
-- [ ] **2.9** Exit code:
+- [x] **2.9** Exit code:
   - `0` = all scrapers succeeded, no gaps
   - `1` = some issues need human review (but pipeline completed)
 
-### Phase 3: Gap Summary Command
+### Phase 3: Gap Summary Command ✓
 
 **Goal:** Show gaps that require human action.
 
 **New File:** `src/catalog/show-gaps.ts`
 
 **Tasks:**
-- [ ] **3.1** Create `npm run catalog:gaps` command
+- [x] **3.1** Create `npm run catalog:gaps` command
 
-- [ ] **3.2** Read latest pipeline report or all source reports
+- [x] **3.2** Read latest pipeline report or all source reports
 
-- [ ] **3.3** Show only gaps that can't be automated:
+- [x] **3.3** Show only gaps that can't be automated:
   - Unmapped categories (need human mapping)
   - Stubs that Wikidata/homepage couldn't enrich
+  - Failed scrapers (need investigation)
 
-- [ ] **3.4** Output actionable instructions (which file to edit)
+- [x] **3.4** Output actionable instructions (which file to edit)
 
-### Phase 4: Build Integration
+### Phase 4: Build Integration ✓
 
 **Goal:** Make build-catalog.ts return statistics for the pipeline.
 
 **Tasks:**
-- [ ] **4.1** Make `build-catalog.ts` return merge statistics:
+- [x] **4.1** Make `build-catalog.ts` export merge statistics to `scraped/reports/build-stats.json`:
   ```typescript
   interface BuildResult {
+    totalProducts: number;
     newProducts: number;
     mergedProducts: number;
     stubsCreated: number;
@@ -308,9 +311,9 @@ npm run scrape:complete <source>
   }
   ```
 
-- [ ] **4.2** Track which products were created as stubs
+- [x] **4.2** Track which products were created as stubs (via existing counters)
 
-- [ ] **4.3** Return statistics to pipeline for reporting
+- [x] **4.3** Pipeline reads statistics and includes in report
 
 ---
 

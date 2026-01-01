@@ -613,7 +613,7 @@ function normalizeProducts(tools: OpenAlternativeToolPage[]): {
 // Main scraper function
 // ─────────────────────────────────────────────────────────────────────────────
 
-export async function run(): Promise<void> {
+export async function run(): Promise<any[]> {
   log('Starting OpenAlternative scraper...');
 
   // Phase 1: Get tool URLs from sitemap
@@ -719,6 +719,8 @@ export async function run(): Promise<void> {
     }
   }
   resolver.saveUnmappedReport();
+
+  return products;
 }
 
 // Run if called directly

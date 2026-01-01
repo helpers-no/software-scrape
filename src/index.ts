@@ -2,6 +2,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import { getScraper, listScrapers } from './core/registry';
 import { Software } from './core/schema';
+import { sanitizeObject } from './utils/sanitize-text';
 
 const DATA_DIR = path.join(process.cwd(), 'scraped', 'normalized');
 
@@ -18,10 +19,13 @@ async function scrapeSource(sourceName: string, outputPath?: string) {
   const run = await getScraper(sourceName);
   const results = await run();
 
+  // Sanitize text to remove problematic Unicode characters (LS, PS)
+  const sanitizedResults = sanitizeObject(results);
+
   const outPath = outputPath || path.join(DATA_DIR, `${sourceName}.json`);
   await ensureDataDir();
-  await fs.writeFile(outPath, JSON.stringify(results, null, 2));
-  console.log(`✓ Saved ${results.length} records to ${outPath}`);
+  await fs.writeFile(outPath, JSON.stringify(sanitizedResults, null, 2));
+  console.log(`✓ Saved ${sanitizedResults.length} records to ${outPath}`);
 }
 
 async function scrapeAll() {

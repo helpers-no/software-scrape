@@ -372,7 +372,7 @@ function normalizeProducts(replacePages: SwitchingSoftwareReplacePage[]): {
 // Main scraper function
 // ─────────────────────────────────────────────────────────────────────────────
 
-export async function run(): Promise<void> {
+export async function run(): Promise<any[]> {
   log('Starting switching.software scraper...');
 
   // Phase 1: Fetch and parse index
@@ -467,6 +467,8 @@ export async function run(): Promise<void> {
     unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
   }
   resolver.saveUnmappedReport();
+
+  return products;
 }
 
 // Run if called directly

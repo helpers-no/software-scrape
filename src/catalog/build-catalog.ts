@@ -2683,6 +2683,44 @@ function buildCatalog() {
   for (const [count, products] of sortedCounts) {
     console.log(`  - ${count} source${count !== 1 ? 's' : ''}: ${products} products`);
   }
+
+  // === EXPORT BUILD STATISTICS ===
+  // Calculate summary statistics for pipeline report
+  const newProducts = addedFromEuroStack + addedFromSwitching + addedFromCNCF +
+    addedFromCloudServiceMap + addedFromOpenAlternative + addedFromSillFrance;
+
+  const mergedProducts = mergedFromSwitching + mergedFromCNCF +
+    mergedFromCloudServiceMap + mergedFromOpenAlternative + mergedFromSillFrance;
+
+  const stubsCreated = addedNonEu + addedNonEuSwitching +
+    addedProprietaryFromOpenAlternative + addedProprietaryFromSillFrance;
+
+  const vendorsGenerated = generatedVendors + generatedFromSwitching +
+    generatedFromCNCF + generatedFromCloudServiceMap +
+    generatedFromOpenAlternative + generatedFromWikidata;
+
+  const buildStats = {
+    timestamp: new Date().toISOString(),
+    totalProducts: finalProducts.length,
+    newProducts,
+    mergedProducts,
+    stubsCreated,
+    vendorsGenerated,
+    totalVendors: finalVendors.length,
+    totalAlternatives: finalAlternatives.length,
+    totalCategories: finalCategories.length,
+  };
+
+  // Write stats to file for pipeline to read
+  const REPORTS_DIR = path.join(__dirname, '../../scraped/reports');
+  if (!fs.existsSync(REPORTS_DIR)) {
+    fs.mkdirSync(REPORTS_DIR, { recursive: true });
+  }
+  fs.writeFileSync(
+    path.join(REPORTS_DIR, 'build-stats.json'),
+    JSON.stringify(buildStats, null, 2)
+  );
+  console.log(`\n  ✓ Build stats saved to scraped/reports/build-stats.json`);
 }
 
 // Run

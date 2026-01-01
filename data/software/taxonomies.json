@@ -1098,6 +1098,12 @@
       "productCount": 22
     },
     {
+      "termCode": "backend-as-a-service-baas",
+      "name": "Backend as a Service (BaaS)",
+      "description": "Cloud-based infrastructure for simplified application development.",
+      "productCount": 0
+    },
+    {
       "termCode": "backup",
       "name": "Backup",
       "description": "Data protection and recovery solutions for computers.",
@@ -1144,6 +1150,12 @@
       "name": "Container Management",
       "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
       "productCount": 27
+    },
+    {
+      "termCode": "content-delivery-network",
+      "name": "Content Delivery Network",
+      "description": "A globally distributed network for fast content delivery.",
+      "productCount": 0
     },
     {
       "termCode": "content-management-system",
@@ -1348,6 +1360,12 @@
       "name": "Platform as a Service (PaaS)",
       "description": "Cloud-based environment for application development and deployment.",
       "productCount": 36
+    },
+    {
+      "termCode": "platform-as-a-service-paas",
+      "name": "Platform as a Service (PaaS)",
+      "description": "Cloud-based environment for application development and deployment.",
+      "productCount": 0
     },
     {
       "termCode": "project-management",

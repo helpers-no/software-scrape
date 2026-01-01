@@ -15,6 +15,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { loadCanonicalLookup } from '../core/canonical-lookup';
+import { sanitizeObject } from '../utils/sanitize-text';
 
 // === PATHS ===
 const CATALOG_DIR = path.join(__dirname, '../../catalog');
@@ -572,7 +573,7 @@ function buildOutput(): void {
   };
 
   const productsFile = path.join(DATA_SOFTWARE_DIR, 'products.json');
-  fs.writeFileSync(productsFile, JSON.stringify(productsOutput, null, 2));
+  fs.writeFileSync(productsFile, JSON.stringify(sanitizeObject(productsOutput), null, 2));
 
   // Generate products-lite.json (minimal data for PWA fast loading)
   const liteProducts = enrichedProducts.map(p => {
@@ -632,7 +633,7 @@ function buildOutput(): void {
   };
 
   const liteFile = path.join(DATA_SOFTWARE_DIR, 'products-lite.json');
-  fs.writeFileSync(liteFile, JSON.stringify(liteOutput, null, 2));
+  fs.writeFileSync(liteFile, JSON.stringify(sanitizeObject(liteOutput), null, 2));
   const liteSize = fs.statSync(liteFile).size;
   console.log(`  products-lite.json: ${liteProducts.length} products, ${(liteSize / 1024).toFixed(0)} KB`);
 
@@ -681,7 +682,7 @@ function buildOutput(): void {
   }
 
   const taxonomiesFile = path.join(DATA_SOFTWARE_DIR, 'taxonomies.json');
-  fs.writeFileSync(taxonomiesFile, JSON.stringify(taxonomiesOutput, null, 2));
+  fs.writeFileSync(taxonomiesFile, JSON.stringify(sanitizeObject(taxonomiesOutput), null, 2));
 
   // Copy static files to data/software/
   console.log('\nCopying static files...');
