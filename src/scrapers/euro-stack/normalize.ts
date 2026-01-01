@@ -4,20 +4,15 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { Software, SourceProvenance } from '../../core/schema';
+import { CategoryResolver } from '../../utils/resolve-category';
 import { EuroStackSolutionDetails } from './types';
 
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
 const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
-const SCRAPER_DIR = __dirname;
 
-// Category mapping: euro-stack slug -> taxonomy ID
-const categoryMap: Record<string, string> = JSON.parse(
-  fs.readFileSync(path.join(SCRAPER_DIR, 'euro-stack-category-map.json'), 'utf-8')
-);
-
-function mapCategory(euroStackCategory: string): string {
-  return categoryMap[euroStackCategory] || euroStackCategory;
-}
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('euro-stack');
 
 function buildTags(solution: EuroStackSolutionDetails): string[] {
   const tags: string[] = [];
@@ -61,7 +56,7 @@ function normalize(): void {
     name: solution.name,
     description: solution.description || undefined,
     homepage: solution.homepage || undefined,
-    categories: solution.categories.map(mapCategory),
+    applicationCategory: resolver.resolve(solution.categories, solution.slug),
     tags: buildTags(solution),
     sources: [buildProvenance(solution)],
     updatedAt: new Date().toISOString(),
@@ -79,22 +74,22 @@ function normalize(): void {
   console.log(`Saved to: ${outputPath}`);
   console.log(`Total records: ${normalized.length}`);
 
-  // Category distribution
-  const categoryCount: Record<string, number> = {};
+  // Category distribution by taxonomy
+  const taxonomyCount: Record<string, Record<string, number>> = {};
   for (const s of normalized) {
-    for (const cat of s.categories) {
-      categoryCount[cat] = (categoryCount[cat] || 0) + 1;
+    for (const [taxonomy, categories] of Object.entries(s.applicationCategory)) {
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      for (const cat of categories as string[]) {
+        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+      }
     }
   }
 
-  const topCategories = Object.entries(categoryCount)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 10);
-
-  console.log(`\nTop categories (mapped):`);
-  topCategories.forEach(([cat, count]) => {
-    console.log(`  ${cat}: ${count}`);
-  });
+  console.log(`\nCategory distribution by taxonomy:`);
+  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
+    const total = Object.values(cats).reduce((a, b) => a + b, 0);
+    console.log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  }
 
   // Tag distribution
   const tagCount: Record<string, number> = {};
@@ -112,6 +107,14 @@ function normalize(): void {
         console.log(`  ${tag}: ${count}`);
       }
     });
+
+  // Save unmapped categories report
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    console.log(`\nUnmapped categories: ${unmapped.length}`);
+    unmapped.forEach(u => console.log(`  ${u.category}: ${u.productCount} products`));
+  }
+  resolver.saveUnmappedReport();
 
   // Show sample
   console.log(`\nSample record:`);

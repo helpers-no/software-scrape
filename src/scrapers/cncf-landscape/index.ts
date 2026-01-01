@@ -13,6 +13,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as yaml from 'js-yaml';
 import { fetchWithRetry } from '../../core/http';
+import { CategoryResolver } from '../../utils/resolve-category';
 import {
   LandscapeData,
   CategoryEntry,
@@ -20,7 +21,12 @@ import {
   ItemEntry,
   FlatLandscapeItem,
   NormalizedCNCFProduct,
+  ApplicationCategory,
 } from './types';
+
+// Initialize centralized category resolver
+const resolver = new CategoryResolver();
+resolver.setSource('cncf-landscape');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -55,15 +61,6 @@ const SKIP_SUBCATEGORIES = [
   'Kubernetes Training Partner',
   'Certified CNFs',
 ];
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Load category mapping
-// ─────────────────────────────────────────────────────────────────────────────
-
-const categoryMapPath = path.join(__dirname, 'cncf-landscape-category-map.json');
-const categoryMap: Record<string, string> = JSON.parse(
-  fs.readFileSync(categoryMapPath, 'utf-8')
-);
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Utility functions
@@ -209,12 +206,6 @@ function filterItems(items: FlatLandscapeItem[]): FlatLandscapeItem[] {
 // Phase 4: Normalize to output schema
 // ─────────────────────────────────────────────────────────────────────────────
 
-function mapCategory(subcategory: string): string | null {
-  const mapped = categoryMap[subcategory];
-  if (mapped === '_skip') return null;
-  return mapped || null;
-}
-
 function getProjectTag(project?: string): string | null {
   switch (project) {
     case 'graduated':
@@ -250,12 +241,8 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
     tags.push('open-source');
   }
 
-  // Map category
-  const categories: string[] = [];
-  const mappedCat = mapCategory(item.subcategory);
-  if (mappedCat) {
-    categories.push(mappedCat);
-  }
+  // Collect all source categories for resolution
+  const sourceCategories: string[] = [item.subcategory];
 
   // Handle second_path (additional categories)
   if (item.second_path) {
@@ -264,13 +251,15 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
       const parts = secondPath.split('/').map(s => s.trim());
       if (parts.length >= 2) {
         const subcat = parts[parts.length - 1];
-        const mapped = mapCategory(subcat);
-        if (mapped && !categories.includes(mapped)) {
-          categories.push(mapped);
+        if (!sourceCategories.includes(subcat)) {
+          sourceCategories.push(subcat);
         }
       }
     }
   }
+
+  // Resolve categories using centralized resolver
+  const applicationCategory = resolver.resolve(sourceCategories, id);
 
   // Build item-specific URL
   const itemUrl = buildItemUrl(item.category, item.subcategory, id);
@@ -288,7 +277,7 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
     description,
     homepage: item.homepage_url || '',
     repository: item.repo_url,
-    categories,
+    applicationCategory,
     tags,
     platforms: [],
     sources: [
@@ -358,10 +347,16 @@ function normalizeItems(items: FlatLandscapeItem[]): NormalizedCNCFProduct[] {
   for (const product of normalized) {
     const existing = byId.get(product.id);
     if (existing) {
-      // Merge categories
-      for (const cat of product.categories) {
-        if (!existing.categories.includes(cat)) {
-          existing.categories.push(cat);
+      // Merge applicationCategory (multi-taxonomy structure)
+      for (const [taxonomy, cats] of Object.entries(product.applicationCategory)) {
+        const key = taxonomy as keyof ApplicationCategory;
+        if (!existing.applicationCategory[key]) {
+          existing.applicationCategory[key] = [];
+        }
+        for (const cat of cats as string[]) {
+          if (!existing.applicationCategory[key]!.includes(cat)) {
+            existing.applicationCategory[key]!.push(cat);
+          }
         }
       }
       // Merge tags
@@ -450,7 +445,7 @@ function printStats(products: NormalizedCNCFProduct[]): void {
   const cncfSandbox = products.filter(p => p.tags.includes('cncf-sandbox')).length;
   const withRepo = products.filter(p => p.repository).length;
   const withDescription = products.filter(p => p.description).length;
-  const withCategories = products.filter(p => p.categories.length > 0).length;
+  const withCategories = products.filter(p => Object.keys(p.applicationCategory).length > 0).length;
 
   console.log('\n─────────────────────────────────────────────────────');
   console.log('CNCF Landscape Scraper - Summary');
@@ -462,6 +457,24 @@ function printStats(products: NormalizedCNCFProduct[]): void {
   console.log(`With repository:     ${withRepo} (${((withRepo / products.length) * 100).toFixed(1)}%)`);
   console.log(`With description:    ${withDescription} (${((withDescription / products.length) * 100).toFixed(1)}%)`);
   console.log(`With categories:     ${withCategories} (${((withCategories / products.length) * 100).toFixed(1)}%)`);
+
+  // Category distribution by taxonomy
+  const taxonomyCount: Record<string, Record<string, number>> = {};
+  for (const p of products) {
+    for (const [taxonomy, categories] of Object.entries(p.applicationCategory)) {
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      for (const cat of categories as string[]) {
+        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+      }
+    }
+  }
+
+  console.log('Category distribution by taxonomy:');
+  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
+    const total = Object.values(cats).reduce((a, b) => a + b, 0);
+    console.log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  }
+
   console.log('─────────────────────────────────────────────────────\n');
 }
 
@@ -495,6 +508,14 @@ export async function run(): Promise<NormalizedCNCFProduct[]> {
 
   // Print stats
   printStats(products);
+
+  // Unmapped categories
+  const unmapped = resolver.getUnmapped();
+  if (unmapped.length > 0) {
+    log(`Unmapped categories: ${unmapped.length}`);
+    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
+  }
+  resolver.saveUnmappedReport();
 
   return products;
 }
