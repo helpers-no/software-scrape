@@ -132,9 +132,14 @@
                         "enum": [
                             "implemented",
                             "planned",
+                            "blocked",
                             "deprecated"
                         ],
                         "description": "Scraper implementation status"
+                    },
+                    "blockedReason": {
+                        "type": "string",
+                        "description": "Why scraping is blocked (required when status is 'blocked')"
                     },
                     "priority": {
                         "type": "integer",
