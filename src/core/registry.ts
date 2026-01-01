@@ -46,12 +46,6 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
-    name: 'alternativeto',
-    folder: 'alternativeto',
-    description: 'Crowdsourced software alternatives (blocked: returns 403)',
-    status: 'blocked'
-  },
-  {
     name: 'github-topics',
     folder: 'github-topics',
     description: 'GitHub topic pages and repositories',
