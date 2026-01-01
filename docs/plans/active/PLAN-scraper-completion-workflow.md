@@ -2,11 +2,31 @@
 
 > **Status: READY FOR IMPLEMENTATION** (2026-01-01)
 >
-> Automate the full scraper pipeline with reporting, gap detection, and orchestration.
+> Fully automated pipeline: scrape all sources, enrich data, only involve humans when necessary.
+>
+> **Rollout:** Implement for `sill-france` first, then expand to all sources.
+
+## Goal
+
+**One command to rule them all:**
+
+```bash
+npm run pipeline
+```
+
+This command:
+1. Reads `software-sources.json` for all implemented sources
+2. Runs each scraper (continues on error, logs failures)
+3. Builds catalog (merges, deduplicates, generates vendors)
+4. Runs enrichment (Wikidata, homepage-meta)
+5. Generates output to `data/software/`
+6. Produces a report of what was done and what gaps remain
+
+**Non-blocking:** The pipeline never stops for human input. It runs everything to completion, then reports all issues at the end for human review.
 
 ## Problem Statement
 
-Running a scraper requires multiple manual steps that are easy to forget:
+Currently, running scrapers requires multiple manual steps:
 
 1. Run the scraper (`npm run scrape <source>`)
 2. Build catalog (`npm run catalog:build`)
@@ -17,10 +37,9 @@ Running a scraper requires multiple manual steps that are easy to forget:
 
 ### Issues
 
-1. **Easy to forget steps** - No single command for the full workflow
-2. **No statistics** - Can't see how many new vs merged products
-3. **Silent gaps** - New stubs and unmapped categories go unnoticed
-4. **No follow-up prompts** - Don't know which actions to take next
+1. **Too many manual steps** - Easy to forget something
+2. **No visibility** - Can't see what changed or what gaps exist
+3. **Human needed for automatable tasks** - Enrichment should run automatically
 
 ---
 
@@ -42,40 +61,134 @@ This plan focuses on **orchestration and reporting** - tying these together.
 
 ## Requirements
 
-### Post-Scrape Report
+### Post-Scrape Report (JSON)
 
-After any scraping operation, generate a structured report:
+The report is a **JSON file** that serves as the primary artifact for automation. Console output is a secondary pretty-print of the JSON data.
+
+**Location:**
+```
+scraped/reports/
+├── euro-stack-2026-01-01T12-00-00.json      # per-scraper
+├── sill-france-2026-01-01T12-00-00.json     # per-scraper
+├── euro-stack-latest.json                    # symlink to latest
+├── sill-france-latest.json                   # symlink to latest
+└── pipeline-2026-01-01T12-00-00.json        # aggregate
+```
+
+**Schemas:**
+- `catalog/schemas/scraper-report.schema.json` - per-scraper report
+- `catalog/schemas/pipeline-report.schema.json` - aggregate report
+
+#### Per-Scraper Report (`sill-france-2026-01-01T12-00-00.json`)
+
+```json
+{
+  "$schema": "../catalog/schemas/scraper-report.schema.json",
+  "source": "sill-france",
+  "timestamp": "2026-01-01T12:00:00Z",
+  "duration": 45000,
+  "status": "success",
+
+  "products": {
+    "scraped": 625,
+    "new": 278,
+    "merged": 347,
+    "stubs": 205
+  },
+
+  "gaps": {
+    "unmappedCategories": [
+      { "name": "Miscellaneous", "productCount": 13 }
+    ]
+  }
+}
+```
+
+#### Pipeline Report (`pipeline-2026-01-01T12-00-00.json`)
+
+Aggregates all scraper reports plus enrichment and catalog stats:
+
+```json
+{
+  "$schema": "../catalog/schemas/pipeline-report.schema.json",
+  "timestamp": "2026-01-01T12:00:00Z",
+  "duration": 222000,
+
+  "scrapers": {
+    "total": 6,
+    "succeeded": 5,
+    "failed": 1,
+    "results": [
+      { "source": "euro-stack", "status": "success", "products": 1100 },
+      { "source": "switching-software", "status": "failed", "error": "timeout" },
+      { "source": "cncf-landscape", "status": "success", "products": 1354 },
+      { "source": "cloud-service-map", "status": "success", "products": 575 },
+      { "source": "openalternative", "status": "success", "products": 649 },
+      { "source": "sill-france", "status": "success", "products": 625 }
+    ]
+  },
+
+  "catalog": {
+    "totalProducts": 4426,
+    "newProducts": 248,
+    "mergedProducts": 347,
+    "stubsCreated": 205,
+    "vendorsGenerated": 12
+  },
+
+  "enrichment": {
+    "wikidata": { "enriched": 189, "total": 205 },
+    "homepageMeta": { "enriched": 12, "total": 16 }
+  },
+
+  "gaps": {
+    "failedScrapers": [
+      { "source": "switching-software", "error": "timeout after 60s" }
+    ],
+    "unmappedCategories": [
+      { "name": "Miscellaneous", "source": "sill-france", "productCount": 13 },
+      { "name": "Legacy Systems", "source": "euro-stack", "productCount": 5 }
+    ],
+    "unenrichedStubs": ["some-obscure-product", "another-one"]
+  },
+
+  "exitCode": 1
+}
+```
+
+**Exit codes:** `0` = no issues, `1` = human review needed.
+
+### Automation Use Cases
+
+The JSON report enables:
+
+1. **CI/CD pipelines** - Check `exitCode` and `gaps` to decide next steps
+2. **Automated enrichment** - Read `gaps.stubsNeedingEnrichment.ids` and run Wikidata queries
+3. **Monitoring** - Track `products.new` over time to detect source changes
+4. **Alerting** - Trigger alerts when `gaps.unmappedCategories.count > 0`
+
+The action runner (`npm run catalog:run-actions`) derives actions from gaps:
+
+| Gap | Automated Action |
+|-----|------------------|
+| `stubsNeedingEnrichment.count > 0` | Run `scrape:wikidata`, then `scrape:homepage-meta` |
+| `productsWithoutVendor.count > 0` | Run vendor generation in `catalog:build` |
+| `unmappedCategories.count > 0` | Manual: edit `canonical-categories.json` |
+
+### Console Output (Secondary)
+
+For human readability, the report generator also prints a formatted summary:
 
 ```
 ═══════════════════════════════════════════════════════════════════════════════
  SCRAPER COMPLETION REPORT - sill-france
 ═══════════════════════════════════════════════════════════════════════════════
 
- PRODUCTS
- ─────────────────────────────────────────────────────────────────────────────
- Scraped:           625 products from source
- New products:      278 added to catalog
- Merged products:   347 combined with existing
- Stubs created:     205 from alternatives
+ PRODUCTS: 625 scraped → 278 new, 347 merged, 205 stubs
+ CATEGORIES: 98% mapped (2 unmapped)
+ GAPS: 205 stubs, 12 missing vendor, 5 missing description
 
- CATEGORIES
- ─────────────────────────────────────────────────────────────────────────────
- Mapped:            98% (612/625 products)
- Unmapped:          2 source categories
-   - "Miscellaneous" (13 products)
-
- GAPS DETECTED
- ─────────────────────────────────────────────────────────────────────────────
- ⚠ 205 stubs need enrichment
- ⚠ 2 unmapped categories
- ⚠ 12 products missing vendor
-
- SUGGESTED ACTIONS
- ─────────────────────────────────────────────────────────────────────────────
- → npm run scrape:wikidata           # Enrich stubs
- → npm run scrape:homepage-meta      # Fallback enrichment
- → Edit: catalog/canonical-categories.json  # Fix unmapped
-
+ Report: scraped/reports/sill-france-2026-01-01T12-00-00.json
 ═══════════════════════════════════════════════════════════════════════════════
 ```
 
@@ -96,75 +209,93 @@ npm run scrape:complete <source>
 
 ## Implementation Plan
 
-### Phase 1: Report Generator
+### Phase 1: Report Schemas and Generator
 
-**Goal:** Create a report showing statistics and gaps after each scrape.
+**Goal:** Create JSON report schemas and generator for per-scraper and pipeline reports.
 
-**New File:** `src/catalog/scrape-report.ts`
-
-**Tasks:**
-- [ ] **1.1** Create report generator that reads:
-  - Scraper output (`scraped/normalized/<source>.json`)
-  - Catalog before/after (`catalog/software-products.json`)
-  - Unmapped categories (`scraped/normalized/unmapped-categories.json`)
-  - Alternatives for stub detection
-
-- [ ] **1.2** Calculate statistics:
-  - Products scraped from source
-  - New products added
-  - Existing products merged
-  - Stubs created from alternatives
-
-- [ ] **1.3** Detect gaps:
-  - Stubs needing enrichment (check for missing description/homepage)
-  - Unmapped categories for this source
-  - Products without vendor entries
-
-- [ ] **1.4** Generate suggested actions based on gaps
-
-- [ ] **1.5** Add `npm run scrape:report <source>` script
-
-- [ ] **1.6** Save JSON report to `scraped/reports/<source>-<date>.json`
-
-### Phase 2: Pipeline Orchestrator
-
-**Goal:** Single command to run complete workflow.
-
-**New File:** `src/catalog/scrape-complete.ts`
+**New Files:**
+- `catalog/schemas/scraper-report.schema.json` - per-scraper report
+- `catalog/schemas/pipeline-report.schema.json` - aggregate report
+- `src/catalog/scraper-report.ts` - per-scraper report generator
 
 **Tasks:**
-- [ ] **2.1** Create orchestrator that runs in sequence:
-  1. Scraper (`npm run scrape <source>`)
-  2. Catalog build (`npm run catalog:build`)
-  3. Output generation (`npm run catalog:output`)
-  4. Report generation
+- [ ] **1.1** Create `catalog/schemas/scraper-report.schema.json`
+  - `source`, `timestamp`, `duration`, `status`
+  - `products`: scraped, new, merged, stubs
+  - `gaps`: unmappedCategories
 
-- [ ] **2.2** Add `npm run scrape:complete <source>` script
+- [ ] **1.2** Create `catalog/schemas/pipeline-report.schema.json`
+  - `scrapers`: total, succeeded, failed, results[]
+  - `catalog`: totalProducts, newProducts, etc.
+  - `enrichment`: wikidata, homepageMeta results
+  - `gaps`: failedScrapers, unmappedCategories, unenrichedStubs
+  - `exitCode`
 
-- [ ] **2.3** Add `--enrich` flag to run Wikidata + homepage-meta after
+- [ ] **1.3** Create `src/catalog/scraper-report.ts` that:
+  - Reads scraper output and catalog state
+  - Calculates per-scraper statistics
+  - Detects unmapped categories for this source
+  - Saves to `scraped/reports/<source>-<timestamp>.json`
+  - Updates `<source>-latest.json` symlink
 
-- [ ] **2.4** Add `--all` option to run all scrapers
+- [ ] **1.4** Add console pretty-printer for human readability
 
-- [ ] **2.5** Return non-zero exit code if critical gaps detected
+### Phase 2: Pipeline Command
+
+**Goal:** Single non-blocking command that does everything automatically.
+
+**New File:** `src/catalog/pipeline.ts`
+
+**Tasks:**
+- [ ] **2.1** Read `software-sources.json` and filter to `status: "implemented"`
+
+- [ ] **2.2** Run each scraper, collecting results:
+  - Continue on failure (don't stop the pipeline)
+  - Log errors and add to `gaps.failedScrapers`
+  - Track products scraped per source
+
+- [ ] **2.3** Build catalog (merge, deduplicate, generate vendors)
+
+- [ ] **2.4** Run enrichment automatically:
+  - Wikidata for all stubs
+  - Homepage-meta for stubs Wikidata couldn't enrich
+  - Track what couldn't be enriched → `gaps.unenrichedStubs`
+
+- [ ] **2.5** Generate output to `data/software/`
+
+- [ ] **2.6** Generate reports:
+  - Per-scraper report after each scraper completes
+  - Aggregate pipeline report at the end
+  - Collect all gaps from individual reports
+
+- [ ] **2.7** Add `npm run pipeline` script (all sources)
+
+- [ ] **2.8** Add `npm run pipeline <source>` for single source
+
+- [ ] **2.9** Exit code:
+  - `0` = all scrapers succeeded, no gaps
+  - `1` = some issues need human review (but pipeline completed)
 
 ### Phase 3: Gap Summary Command
 
-**Goal:** Show all gaps across all sources.
+**Goal:** Show gaps that require human action.
+
+**New File:** `src/catalog/show-gaps.ts`
 
 **Tasks:**
 - [ ] **3.1** Create `npm run catalog:gaps` command
 
-- [ ] **3.2** Aggregate gaps from all sources:
-  - Total stubs needing enrichment
-  - All unmapped categories by source
-  - Products missing vendors
-  - Products missing descriptions
+- [ ] **3.2** Read latest pipeline report or all source reports
 
-- [ ] **3.3** Output prioritized action list
+- [ ] **3.3** Show only gaps that can't be automated:
+  - Unmapped categories (need human mapping)
+  - Stubs that Wikidata/homepage couldn't enrich
+
+- [ ] **3.4** Output actionable instructions (which file to edit)
 
 ### Phase 4: Build Integration
 
-**Goal:** Integrate reporting into build-catalog.ts.
+**Goal:** Make build-catalog.ts return statistics for the pipeline.
 
 **Tasks:**
 - [ ] **4.1** Make `build-catalog.ts` return merge statistics:
@@ -173,48 +304,13 @@ npm run scrape:complete <source>
     newProducts: number;
     mergedProducts: number;
     stubsCreated: number;
-    productsWithoutVendor: string[];
+    vendorsGenerated: number;
   }
   ```
 
 - [ ] **4.2** Track which products were created as stubs
 
-- [ ] **4.3** Pass statistics to report generator
-
----
-
-## Report Data Structure
-
-Save reports to `scraped/reports/<source>-<date>.json`:
-
-```json
-{
-  "source": "sill-france",
-  "timestamp": "2026-01-01T12:00:00Z",
-  "products": {
-    "scraped": 625,
-    "new": 278,
-    "merged": 347,
-    "stubs": 205
-  },
-  "categories": {
-    "mapped": 612,
-    "total": 625,
-    "unmapped": [
-      { "name": "Miscellaneous", "count": 13 }
-    ]
-  },
-  "gaps": {
-    "stubsNeedingEnrichment": 205,
-    "unmappedCategories": 2,
-    "productsWithoutVendor": 12
-  },
-  "suggestedActions": [
-    "npm run scrape:wikidata",
-    "npm run scrape:homepage-meta"
-  ]
-}
-```
+- [ ] **4.3** Return statistics to pipeline for reporting
 
 ---
 
@@ -222,48 +318,90 @@ Save reports to `scraped/reports/<source>-<date>.json`:
 
 | Command | Purpose | Status |
 |---------|---------|--------|
-| `npm run scrape <source>` | Run single scraper | Exists |
+| **`npm run pipeline`** | **Full automated pipeline (all sources)** | **New** |
+| `npm run pipeline <source>` | Full pipeline for single source | **New** |
+| `npm run scrape <source>` | Run single scraper only | Exists |
 | `npm run catalog:build` | Merge into catalog | Exists |
 | `npm run catalog:output` | Generate data/software/ | Exists |
 | `npm run scrape:wikidata` | Enrich via Wikidata | Exists |
 | `npm run scrape:homepage-meta` | Enrich via homepage | Exists |
-| `npm run catalog:export-stubs` | List stubs | Exists |
-| `npm run scrape:report <source>` | Generate report only | **New** |
-| `npm run scrape:complete <source>` | Full pipeline + report | **New** |
-| `npm run catalog:gaps` | Show all gaps | **New** |
+| `npm run catalog:gaps` | Show gaps requiring human action | **New** |
 
 ---
 
 ## Example Workflow After Implementation
 
-```bash
-# Developer runs complete pipeline
-$ npm run scrape:complete sill-france
+### Full Automated Pipeline
 
-Starting SILL France scraper...
-Fetched 1061 items from API
-Deduplicated to 625 unique products
+```bash
+$ npm run pipeline
+
+═══════════════════════════════════════════════════════════════════════════════
+ PIPELINE START - 2026-01-01T12:00:00
+═══════════════════════════════════════════════════════════════════════════════
+
+Reading software-sources.json...
+Found 6 implemented sources
+
+[1/6] euro-stack ................ 1100 products
+[2/6] switching-software ........ ⚠ FAILED (timeout)
+[3/6] cncf-landscape ............ 1354 products
+[4/6] cloud-service-map ......... 575 products
+[5/6] openalternative ........... 649 products
+[6/6] sill-france ............... 625 products
 
 Building catalog...
-Merged 347 existing products
-Added 278 new products
-Created 205 proprietary stubs
+  Products: 4426 total (347 merged, 248 new, 205 stubs)
+  Vendors: 12 auto-generated
+
+Enriching stubs...
+  Wikidata: enriched 189/205
+  Homepage-meta: enriched 12/16
 
 Generating output...
-Wrote data/software/products.json (4556 products)
+  data/software/products.json
+  data/software/products-lite.json
+  data/software/taxonomies.json
 
 ═══════════════════════════════════════════════════════════════════════════════
- SCRAPER COMPLETION REPORT - sill-france
+ PIPELINE COMPLETE - 3m 42s
 ═══════════════════════════════════════════════════════════════════════════════
-[... report output ...]
 
-Report saved to: scraped/reports/sill-france-2026-01-01.json
+ RESULTS:
+   Scrapers: 5/6 succeeded
+   Products: 4426 (+248 new)
+   Stubs enriched: 201/205
 
-# Later, run enrichment for all stubs
-$ npm run scrape:wikidata
-$ npm run scrape:homepage-meta
-$ npm run catalog:build
-$ npm run catalog:output
+ ISSUES (human review needed):
+   ✗ switching-software: scraper failed (timeout after 60s)
+   ⚠ 2 unmapped categories
+   ⚠ 4 stubs could not be enriched
+
+ Run: npm run catalog:gaps    (see details)
+
+ Report: scraped/reports/pipeline-2026-01-01T12-00-00.json
+```
+
+The pipeline continues even if one scraper fails. All issues are collected and reported at the end.
+
+### Single Source
+
+```bash
+$ npm run pipeline sill-france
+
+# Runs full pipeline for just sill-france
+```
+
+### Check What Needs Human Action
+
+```bash
+$ npm run catalog:gaps
+
+Unmapped categories (2):
+  - "Miscellaneous" from sill-france (13 products)
+  - "Legacy Systems" from euro-stack (5 products)
+
+To fix: Add mappings to catalog/canonical-categories.json
 ```
 
 ---
@@ -273,19 +411,23 @@ $ npm run catalog:output
 ```bash
 # After implementing:
 
-# 1. Complete pipeline works
-npm run scrape:complete sill-france
-# Should show report with stats
+# 1. Full pipeline works
+npm run pipeline
+# Should scrape all sources, enrich, and report
 
-# 2. Report saved
+# 2. Single source works
+npm run pipeline sill-france
+# Should run just sill-france
+
+# 3. Report saved
 ls scraped/reports/
-# Should show sill-france-*.json
+# Should show pipeline-*.json
 
-# 3. Gaps command works
+# 4. Gaps command shows human actions
 npm run catalog:gaps
-# Should list all gaps across sources
+# Should list only gaps needing human action
 
-# 4. All tests pass
+# 5. All tests pass
 npm test
 ```
 
@@ -293,11 +435,12 @@ npm test
 
 ## Success Criteria
 
-1. `npm run scrape:complete <source>` runs full pipeline and shows report
-2. Report shows new/merged/stub counts accurately
-3. Gaps are detected and listed with suggested actions
-4. Reports are saved to `scraped/reports/` for history
-5. `npm run catalog:gaps` aggregates gaps from all sources
+1. `npm run pipeline` scrapes all implemented sources automatically
+2. Enrichment (Wikidata, homepage-meta) runs automatically
+3. Vendors are auto-generated for new products
+4. Human is only involved for unmapped categories
+5. Report shows what was done and what gaps remain
+6. Exit code indicates if human action is needed (0 = all good, 1 = gaps)
 
 ---
 
