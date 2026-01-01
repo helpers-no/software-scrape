@@ -1,12 +1,340 @@
 {
-  "generatedAt": "2026-01-01T22:35:52.927Z",
+  "generatedAt": "2026-01-01T22:45:15.524Z",
   "summary": {
-    "totalUnmapped": 214,
+    "totalUnmapped": 459,
     "bySource": {
-      "openalternative": 214
+      "cloud-service-map": 155,
+      "euro-stack": 14,
+      "cncf-landscape": 27,
+      "openalternative": 214,
+      "switching-software": 49
     }
   },
   "unmapped": [
+    {
+      "category": "Artificial intelligence & machine learning",
+      "source": "cloud-service-map",
+      "productCount": 79,
+      "exampleProducts": [
+        "recommender",
+        "aws-cost-optimization",
+        "azure-cost-management",
+        "dialogflow",
+        "conversational-agents"
+      ]
+    },
+    {
+      "category": "Security & identity",
+      "source": "cloud-service-map",
+      "productCount": 77,
+      "exampleProducts": [
+        "certificate-authority-service",
+        "aws-private-certificate-authority-aws-private-ca",
+        "identity-platform",
+        "amazon-cognito",
+        "azure-active-directory-b2c"
+      ]
+    },
+    {
+      "category": "Compute",
+      "source": "cloud-service-map",
+      "productCount": 59,
+      "exampleProducts": [
+        "cloud-gpus",
+        "amazon-elastic-compute-cloud-ec2-vm-family-trn1",
+        "inf1",
+        "p5",
+        "azure-nd-vm-family-h100"
+      ]
+    },
+    {
+      "category": "other",
+      "source": "euro-stack",
+      "productCount": 57,
+      "exampleProducts": [
+        "ale-connect",
+        "almalinux",
+        "alpine-linux",
+        "apache-http-server",
+        "apache-solr"
+      ]
+    },
+    {
+      "category": "network-management",
+      "source": "euro-stack",
+      "productCount": 54,
+      "exampleProducts": [
+        "amari-ue-simbox-series",
+        "bunny-dns",
+        "cloudns",
+        "compose-edge-computing",
+        "compose-management-platforms"
+      ]
+    },
+    {
+      "category": "Kubernetes and Cloud Native Training Partner",
+      "source": "cncf-landscape",
+      "productCount": 53,
+      "exampleProducts": [
+        "acend-kcntp",
+        "acornsoft-kcntp",
+        "agileops-kcntp",
+        "alauda-kcntp",
+        "alter-way-kcntp"
+      ]
+    },
+    {
+      "category": "Data analytics",
+      "source": "cloud-service-map",
+      "productCount": 44,
+      "exampleProducts": [
+        "looker",
+        "amazon-quicksight",
+        "microsoft-power-bi",
+        "dataplex-universal-catalog",
+        "amazon-datazone"
+      ]
+    },
+    {
+      "category": "Developer tools",
+      "source": "cloud-service-map",
+      "productCount": 44,
+      "exampleProducts": [
+        "google-cloud-sdk",
+        "aws-sdks",
+        "azure-sdks",
+        "cloud-code-for-intellij",
+        "aws-toolkit-for-intellij"
+      ]
+    },
+    {
+      "category": "Core compute",
+      "source": "cloud-service-map",
+      "productCount": 34,
+      "exampleProducts": [
+        "cloud-gpus",
+        "amazon-elastic-compute-cloud-ec2-vm-family-trn1",
+        "inf1",
+        "p5",
+        "azure-nd-vm-family-h100"
+      ]
+    },
+    {
+      "category": "Continuous Optimization",
+      "source": "cncf-landscape",
+      "productCount": 26,
+      "exampleProducts": [
+        "akamas",
+        "bmc-helix",
+        "cast-ai",
+        "cloudpilot-ai",
+        "cloudzero"
+      ]
+    },
+    {
+      "category": "data-management-platform",
+      "source": "euro-stack",
+      "productCount": 24,
+      "exampleProducts": [
+        "arx-data-anonymization-tool",
+        "big-data-hub-bdh",
+        "cloudbeaver",
+        "commanders-act-tagcommander",
+        "data-exchange-platform"
+      ]
+    },
+    {
+      "category": "Migration",
+      "source": "cloud-service-map",
+      "productCount": 24,
+      "exampleProducts": [
+        "migrate-to-containers",
+        "aws-app2container",
+        "azure-migrate-app-containerization",
+        "migrate-to-virtual-machines",
+        "aws-server-migration-service"
+      ]
+    },
+    {
+      "category": "Data Architecture",
+      "source": "cncf-landscape",
+      "productCount": 22,
+      "exampleProducts": [
+        "fluid",
+        "redis",
+        "valkey",
+        "clickhouse",
+        "apache-pinot"
+      ]
+    },
+    {
+      "category": "Container services",
+      "source": "cloud-service-map",
+      "productCount": 20,
+      "exampleProducts": [
+        "cloud-deploy",
+        "aws-codepipeline",
+        "aws-codedeploy",
+        "azure-devops",
+        "github-enterprise"
+      ]
+    },
+    {
+      "category": "Network connectivity",
+      "source": "cloud-service-map",
+      "productCount": 20,
+      "exampleProducts": [
+        "cloud-router",
+        "aws-transit-gateway",
+        "aws-direct-connect",
+        "azure-route-server",
+        "azure-vpn-gateway"
+      ]
+    },
+    {
+      "category": "Languages",
+      "source": "cncf-landscape",
+      "productCount": 18,
+      "exampleProducts": [
+        "net",
+        "c",
+        "c",
+        "componentize-js",
+        "dart"
+      ]
+    },
+    {
+      "category": "Embedded Functions",
+      "source": "cncf-landscape",
+      "productCount": 17,
+      "exampleProducts": [
+        "kubewarden",
+        "open-policy-agent-opa",
+        "knative",
+        "openfunction",
+        "dapr"
+      ]
+    },
+    {
+      "category": "remote-device-management",
+      "source": "euro-stack",
+      "productCount": 16,
+      "exampleProducts": [
+        "agent-ocs",
+        "apache-guacamole",
+        "flyve-mdm",
+        "fog",
+        "guacamole"
+      ]
+    },
+    {
+      "category": "database-management",
+      "source": "euro-stack",
+      "productCount": 16,
+      "exampleProducts": [
+        "baserow",
+        "beekeeper-studio",
+        "cloudnativepg",
+        "dbeaver",
+        "drbd"
+      ]
+    },
+    {
+      "category": "Orchestration & Management",
+      "source": "cncf-landscape",
+      "productCount": 16,
+      "exampleProducts": [
+        "openyurt",
+        "kubernetes",
+        "spinkube",
+        "container2wasm",
+        "containerd-wasm"
+      ]
+    },
+    {
+      "category": "Application Frameworks",
+      "source": "cncf-landscape",
+      "productCount": 16,
+      "exampleProducts": [
+        "wasmedge-runtime",
+        "ambient",
+        "dapr-sdk",
+        "eunomia-bpf",
+        "extism"
+      ]
+    },
+    {
+      "category": "Generative AI services",
+      "source": "cloud-service-map",
+      "productCount": 16,
+      "exampleProducts": [
+        "gemini-code-assist",
+        "amazon-q-developer",
+        "github-copilot",
+        "gemini-for-google-cloud",
+        "amazon-q-business"
+      ]
+    },
+    {
+      "category": "Operations",
+      "source": "cloud-service-map",
+      "productCount": 15,
+      "exampleProducts": [
+        "cloud-audit-logs",
+        "aws-cloudtrail",
+        "azure-activity-logs",
+        "cloud-logging",
+        "amazon-cloudwatch-logs"
+      ]
+    },
+    {
+      "category": "Engage",
+      "source": "cloud-service-map",
+      "productCount": 14,
+      "exampleProducts": [
+        "firebase-cloud-messaging",
+        "amazon-device-messaging-adm",
+        "amazon-simple-notification-service-sns",
+        "azure-notification-hubs",
+        "firebase-messaging-campaigns-firebase-cloud-messaging-or-firebase-in-app-messaging"
+      ]
+    },
+    {
+      "category": "Tooling",
+      "source": "cncf-landscape",
+      "productCount": 13,
+      "exampleProducts": [
+        "asyncify",
+        "binaryen",
+        "cargo",
+        "emscripten",
+        "llvm"
+      ]
+    },
+    {
+      "category": "Media",
+      "source": "cloud-service-map",
+      "productCount": 13,
+      "exampleProducts": [
+        "video-ai",
+        "amazon-rekognition-video",
+        "azure-video-analyzer-for-media",
+        "live-stream-api",
+        "aws-medialive"
+      ]
+    },
+    {
+      "category": "Container Services",
+      "source": "cloud-service-map",
+      "productCount": 13,
+      "exampleProducts": [
+        "config-sync",
+        "azure-arc-for-gitops",
+        "gke-autopilot",
+        "aws-fargate-with-amazon-eks",
+        "azure-aks-automatic"
+      ]
+    },
     {
       "category": "link-management-shorteners",
       "source": "openalternative",
@@ -17,6 +345,54 @@
         "fli-so",
         "glow",
         "kutt"
+      ]
+    },
+    {
+      "category": "Build",
+      "source": "cloud-service-map",
+      "productCount": 12,
+      "exampleProducts": [
+        "app-engine",
+        "aws-elastic-beanstalk",
+        "cloud-storage-for-firebase",
+        "aws-amplify-storage",
+        "azure-blob-storage"
+      ]
+    },
+    {
+      "category": "Enterprise",
+      "source": "cloud-service-map",
+      "productCount": 12,
+      "exampleProducts": [
+        "recaptcha-enterprise",
+        "aws-waf-captcha",
+        "aws-fraud",
+        "microsoft-dynamics-fraud",
+        "google-cloud-marketplace"
+      ]
+    },
+    {
+      "category": "Management tools",
+      "source": "cloud-service-map",
+      "productCount": 12,
+      "exampleProducts": [
+        "api-gateway",
+        "amazon-api-gateway",
+        "azure-api-management",
+        "google-cloud-app",
+        "aws-console-mobile-application"
+      ]
+    },
+    {
+      "category": "Security & Identity",
+      "source": "cloud-service-map",
+      "productCount": 12,
+      "exampleProducts": [
+        "workload-identity-federation",
+        "aws-identity",
+        "access-management-roles-anywhere",
+        "workload-identity-federation-in-microsoft-entra-workload-id",
+        "confidential-space"
       ]
     },
     {
@@ -53,6 +429,78 @@
         "grafana",
         "highlight",
         "hyperdx"
+      ]
+    },
+    {
+      "category": "General Orchestration",
+      "source": "cncf-landscape",
+      "productCount": 11,
+      "exampleProducts": [
+        "armada",
+        "backend-ai",
+        "hami",
+        "karmada",
+        "kubernetes"
+      ]
+    },
+    {
+      "category": "Feature Flagging",
+      "source": "cncf-landscape",
+      "productCount": 11,
+      "exampleProducts": [
+        "featurehub",
+        "bucket",
+        "bucketeer",
+        "devcycle",
+        "flagsmith"
+      ]
+    },
+    {
+      "category": "Chaos Engineering",
+      "source": "cncf-landscape",
+      "productCount": 11,
+      "exampleProducts": [
+        "chaos-mesh",
+        "chaos-toolkit",
+        "chaosblade",
+        "chaoskube",
+        "gremlin"
+      ]
+    },
+    {
+      "category": "Hosted Platforms",
+      "source": "cncf-landscape",
+      "productCount": 11,
+      "exampleProducts": [
+        "azure-kubernetes-service-aks-wasm",
+        "cloudflare-workers-wasm",
+        "cosmonic",
+        "cosmonic-wasm",
+        "fastly-compute-edge"
+      ]
+    },
+    {
+      "category": "CI/CD",
+      "source": "cloud-service-map",
+      "productCount": 11,
+      "exampleProducts": [
+        "cloud-build",
+        "aws-codebuild",
+        "aws-codedeploy",
+        "aws-codepipeline",
+        "azure-devops"
+      ]
+    },
+    {
+      "category": "ML platform",
+      "source": "cloud-service-map",
+      "productCount": 11,
+      "exampleProducts": [
+        "deep-learning-vm-images",
+        "amazon-sagemaker",
+        "amazon-ec2-p3",
+        "azure-data-science-virtual-machines",
+        "vertex-ai"
       ]
     },
     {
@@ -116,6 +564,18 @@
       ]
     },
     {
+      "category": "Storage migration",
+      "source": "cloud-service-map",
+      "productCount": 10,
+      "exampleProducts": [
+        "storage-transfer-service",
+        "aws-storage-gateway",
+        "aws-datasync",
+        "azure-data-factory",
+        "azure-storage-mover"
+      ]
+    },
+    {
       "category": "bi-platforms",
       "source": "openalternative",
       "productCount": 10,
@@ -161,6 +621,54 @@
         "frappe-builder",
         "glow",
         "linky"
+      ]
+    },
+    {
+      "category": "e-signature",
+      "source": "euro-stack",
+      "productCount": 9,
+      "exampleProducts": [
+        "autenti",
+        "docuseal",
+        "esup-signature",
+        "iparapheur",
+        "sign-plus"
+      ]
+    },
+    {
+      "category": "server-control-panel",
+      "source": "euro-stack",
+      "productCount": 9,
+      "exampleProducts": [
+        "cockpit",
+        "ergo",
+        "installatron",
+        "openpanel",
+        "point-of-delivery-pod"
+      ]
+    },
+    {
+      "category": "Decentralized Platforms",
+      "source": "cncf-landscape",
+      "productCount": 9,
+      "exampleProducts": [
+        "casper",
+        "cosmwasm",
+        "dfinity",
+        "eos",
+        "filecoin"
+      ]
+    },
+    {
+      "category": "Distributed Training",
+      "source": "cncf-landscape",
+      "productCount": 9,
+      "exampleProducts": [
+        "kubeflow-training-operator",
+        "pytorch-distributeddataparallel-ddp",
+        "torchx",
+        "tensorflow-distributed",
+        "open-mpi"
       ]
     },
     {
@@ -233,6 +741,90 @@
         "livekit",
         "mockoon",
         "tailcall"
+      ]
+    },
+    {
+      "category": "gmail",
+      "source": "switching-software",
+      "productCount": 8,
+      "exampleProducts": [
+        "tuta",
+        "protonmail",
+        "posteo",
+        "fastmail",
+        "soverin"
+      ]
+    },
+    {
+      "category": "Governance, Policy & Security",
+      "source": "cncf-landscape",
+      "productCount": 8,
+      "exampleProducts": [
+        "keycloak",
+        "kyverno",
+        "higress",
+        "spicedb",
+        "opa-gatekeeper"
+      ]
+    },
+    {
+      "category": "Data processing",
+      "source": "cloud-service-map",
+      "productCount": 8,
+      "exampleProducts": [
+        "dataproc",
+        "amazon-elastic-mapreduce-emr",
+        "aws-batch",
+        "aws-glue",
+        "azure-data-lake-analytics"
+      ]
+    },
+    {
+      "category": "Stream data processing",
+      "source": "cloud-service-map",
+      "productCount": 8,
+      "exampleProducts": [
+        "dataflow",
+        "aws-kinesis-data-streams-with-amazon-managed-service-for-apache-flink",
+        "azure-stream-analytics",
+        "datastream",
+        "aws-database-migration-service"
+      ]
+    },
+    {
+      "category": "Premium networking",
+      "source": "cloud-service-map",
+      "productCount": 8,
+      "exampleProducts": [
+        "network-service-tiers",
+        "premium-tier",
+        "aws-global-accelerator",
+        "internet-egress-routed-over-the-premium-microsoft-global-network",
+        "network-service-tiers"
+      ]
+    },
+    {
+      "category": "Security and risk management",
+      "source": "cloud-service-map",
+      "productCount": 8,
+      "exampleProducts": [
+        "security-command-center",
+        "amazon-guard-duty",
+        "aws-security-hub",
+        "aws-audit-manager",
+        "aws-config"
+      ]
+    },
+    {
+      "category": "Serverless apps",
+      "source": "cloud-service-map",
+      "productCount": 8,
+      "exampleProducts": [
+        "vertex-ai-in-firebase",
+        "azure-ai-studio",
+        "firebase-app-hosting",
+        "aws-amplify-hosting",
+        "github-pages"
       ]
     },
     {
@@ -317,6 +909,102 @@
         "meilisearch",
         "onyx",
         "opensearch"
+      ]
+    },
+    {
+      "category": "AI/Machine Learning",
+      "source": "cncf-landscape",
+      "productCount": 7,
+      "exampleProducts": [
+        "apache-tvm",
+        "ffmpeg",
+        "llama-2",
+        "opencv",
+        "wasi-nn-for-openvino"
+      ]
+    },
+    {
+      "category": "Model/LLM Observability",
+      "source": "cncf-landscape",
+      "productCount": 7,
+      "exampleProducts": [
+        "trulens",
+        "langfuse",
+        "deepchecks",
+        "okahu",
+        "openllmetry"
+      ]
+    },
+    {
+      "category": "RDBMS, Multi-model",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "spanner",
+        "amazon-aurora",
+        "amazon-dynamodb",
+        "amazon-keyspaces",
+        "amazon-neptune"
+      ]
+    },
+    {
+      "category": "WAF and DDoS",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "google-cloud-armor",
+        "aws-waf",
+        "aws-shield",
+        "azure-web-application-firewall-waf",
+        "google-cloud-armor-enterprise"
+      ]
+    },
+    {
+      "category": "SAP development",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "abap-sdk-for-google-cloud-on-premises-or-any-cloud-edition",
+        "aws-sdk-for-sap-abap",
+        "abap-sdk-for-azure",
+        "abap-sdk-for-google-cloud-sap-btp-edition",
+        "aws-sdk-for-sap-abap-btp-edition"
+      ]
+    },
+    {
+      "category": "Cluster management",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "gke-autopilot",
+        "aws-fargate-with-amazon-eks",
+        "azure-aks-automatic",
+        "connect",
+        "fleets"
+      ]
+    },
+    {
+      "category": "Cloud services",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "sovereign-controls-by-partners",
+        "aws-european-sovereign-cloud",
+        "microsoft-cloud-for-sovereignty",
+        "sovereign-controls-for-eu",
+        "aws-european-sovereign-cloud"
+      ]
+    },
+    {
+      "category": "Compliance and data sovereignty",
+      "source": "cloud-service-map",
+      "productCount": 7,
+      "exampleProducts": [
+        "sovereign-controls-by-partners",
+        "aws-european-sovereign-cloud",
+        "microsoft-cloud-for-sovereignty",
+        "sovereign-controls-for-eu",
+        "aws-european-sovereign-cloud"
       ]
     },
     {
@@ -548,6 +1236,234 @@
       ]
     },
     {
+      "category": "network-testing",
+      "source": "euro-stack",
+      "productCount": 6,
+      "exampleProducts": [
+        "amarisoft-callbox-series",
+        "ifconfig-io",
+        "minicore",
+        "minicore-5g",
+        "portchecker"
+      ]
+    },
+    {
+      "category": "file-management",
+      "source": "euro-stack",
+      "productCount": 6,
+      "exampleProducts": [
+        "archifiltre",
+        "filestash",
+        "fpart",
+        "h5ai",
+        "owncloud"
+      ]
+    },
+    {
+      "category": "evernote",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "cryptpad"
+      ]
+    },
+    {
+      "category": "switching.software",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "prism-break",
+        "privacyguides",
+        "delightful-lists",
+        "free-software-directory",
+        "opensource-builders"
+      ]
+    },
+    {
+      "category": "Backup & disaster recovery",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "backup",
+        "dr-service",
+        "aws-backup",
+        "azure-backup",
+        "backup-for-gke"
+      ]
+    },
+    {
+      "category": "Infrastructure modernization",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "sap-on-google-cloud",
+        "sap-on-aws",
+        "sap-on-azure",
+        "rise-with-sap",
+        "sap-on-aws"
+      ]
+    },
+    {
+      "category": "Workflow orchestration",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-composer",
+        "managed-workflows-for-apache-airflow",
+        "workflow-orchestration-manager-for-azure-data-factory",
+        "workflows",
+        "aws-step-functions"
+      ]
+    },
+    {
+      "category": "Cloud development IDE plugin",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-code-for-intellij",
+        "aws-toolkit-for-intellij",
+        "azure-toolkit-for-intellij",
+        "cloud-code-for-vs-code",
+        "aws-toolkit-for-visual-studio-code"
+      ]
+    },
+    {
+      "category": "Asynchronous task handling",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-tasks",
+        "amazon-simple-queue-service-sqs",
+        "amazon-simple-notification-service-sns",
+        "amazon-eventbridge",
+        "azure-service-bus"
+      ]
+    },
+    {
+      "category": "Monetization",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "apigee-api-monetization",
+        "azure-api-management",
+        "video-stitcher-api",
+        "aws-mediatailor",
+        "azure-media-services"
+      ]
+    },
+    {
+      "category": "Encoding and streaming",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "live-stream-api",
+        "aws-medialive",
+        "azure-media-services",
+        "transcoder-api",
+        "aws-media-convert"
+      ]
+    },
+    {
+      "category": "Virtual networks",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-nat",
+        "aws-nat-gateways",
+        "azure-nat-gateway",
+        "virtual-private-cloud-vpc",
+        "amazon-virtual-private-cloud-vpc"
+      ]
+    },
+    {
+      "category": "Cloud provider access management",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "access-transparency",
+        "access-approval",
+        "claims-no-access-to-customer-data",
+        "even-by-request-metadata-access-is-logged-using-a-support-role-in-cloudtrail",
+        "customer-lockbox-for-microsoft-azure"
+      ]
+    },
+    {
+      "category": "Encryption",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "confidential-computing",
+        "aws-nitro-enclaves",
+        "azure-confidential-computing",
+        "confidential-space",
+        "aws-nitro-enclaves"
+      ]
+    },
+    {
+      "category": "Resource monitoring",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-asset-inventory",
+        "aws-config",
+        "azure-resource-graph",
+        "resource-manager",
+        "aws-organizations"
+      ]
+    },
+    {
+      "category": "Fully managed app platform",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "cloud-run",
+        "aws-app-runner",
+        "aws-fargate",
+        "aws-lambda",
+        "azure-container-apps"
+      ]
+    },
+    {
+      "category": "Release & monitor",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "firebase-app-distribution",
+        "firebase-crashlytics",
+        "firebase-performance-monitoring",
+        "firebase-test-lab",
+        "aws-device-farm"
+      ]
+    },
+    {
+      "category": "Search assistance",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "vertex-ai-search-for-retail",
+        "amazon-lex-for-retail",
+        "amazon-personalize",
+        "amazon-cloud-search",
+        "dynamics-365-commerce"
+      ]
+    },
+    {
+      "category": "Customer support assistance",
+      "source": "cloud-service-map",
+      "productCount": 6,
+      "exampleProducts": [
+        "google-cloud-contact-center-as-a-service-ccaas",
+        "aws-connect",
+        "microsoft-dynamics-contact-center",
+        "agent-assist",
+        "amazon-q-in-connect"
+      ]
+    },
+    {
       "category": "control-panels",
       "source": "openalternative",
       "productCount": 6,
@@ -701,6 +1617,162 @@
         "refine",
         "vendure",
         "webiny"
+      ]
+    },
+    {
+      "category": "amazon-books",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "public-libraries",
+        "online-libraries",
+        "local-bookshops",
+        "online-bookshops",
+        "public-domain-ebooks"
+      ]
+    },
+    {
+      "category": "google-forms",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "cryptpad",
+        "framaforms",
+        "liberaforms",
+        "limesurvey",
+        "nextcloud-forms"
+      ]
+    },
+    {
+      "category": "google-keep",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "xournal"
+      ]
+    },
+    {
+      "category": "google-maps",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "openstreetmap",
+        "navigation-orientation-websites-based-on-osm",
+        "openstreetmap-based-mobile-apps",
+        "custom-maps-with-osm",
+        "osm-editors"
+      ]
+    },
+    {
+      "category": "mac-os",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "elementary-os",
+        "zorin-os"
+      ]
+    },
+    {
+      "category": "microsoft-onenote",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "xournal"
+      ]
+    },
+    {
+      "category": "windows",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "zorin-os",
+        "elementary-os"
+      ]
+    },
+    {
+      "category": "Packaging, Registries & Application Delivery",
+      "source": "cncf-landscape",
+      "productCount": 5,
+      "exampleProducts": [
+        "crates-io",
+        "docker-hub",
+        "harbor-wasm",
+        "warg",
+        "wasmer-registry"
+      ]
+    },
+    {
+      "category": "CI/CD - Delivery",
+      "source": "cncf-landscape",
+      "productCount": 5,
+      "exampleProducts": [
+        "kubeflow-pipelines",
+        "mlflow",
+        "tensorflow-extended-tfx",
+        "bentoml",
+        "mlrun"
+      ]
+    },
+    {
+      "category": "Distributed cloud",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "google-distributed-cloud",
+        "aws-outposts",
+        "azure-stack",
+        "google-distributed-cloud",
+        "azure-stack"
+      ]
+    },
+    {
+      "category": "Artifact management",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "artifact-registry",
+        "amazon-elastic-container-registry-ecr",
+        "aws-codeartifact",
+        "azure-container-registry",
+        "azure-artifacts"
+      ]
+    },
+    {
+      "category": "Solutions catalog",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "service-catalog",
+        "aws-service-catalog",
+        "azure-marketplace",
+        "azure-managed-applications",
+        "private-arm-template-gallery"
+      ]
+    },
+    {
+      "category": "Wireless networking",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "spectrum-access-system-sas",
+        "aws-private-5g",
+        "telecom-network-automation",
+        "aws-telco-network-builder",
+        "azure-for-operators"
       ]
     },
     {
@@ -869,6 +1941,237 @@
         "papra",
         "seafile",
         "wraft"
+      ]
+    },
+    {
+      "category": "cloud-database",
+      "source": "euro-stack",
+      "productCount": 4,
+      "exampleProducts": [
+        "apache-couchdb",
+        "elastisys",
+        "mariadb-columnstore",
+        "mongodb"
+      ]
+    },
+    {
+      "category": "network-monitoring",
+      "source": "euro-stack",
+      "productCount": 4,
+      "exampleProducts": [
+        "librenms",
+        "peanut",
+        "smokeping",
+        "watchyourlan"
+      ]
+    },
+    {
+      "category": "amazon-goodreads",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "bookwyrm",
+        "open-library",
+        "libreture",
+        "inventaire"
+      ]
+    },
+    {
+      "category": "google-calendar",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "nextcloud",
+        "tuta",
+        "kolab-now",
+        "etesync"
+      ]
+    },
+    {
+      "category": "medium",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "write-freely",
+        "plume",
+        "ghost",
+        "wordpress-federated"
+      ]
+    },
+    {
+      "category": "steam",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "good-old-games-gog",
+        "itch-io",
+        "humble-store",
+        "open-source-games"
+      ]
+    },
+    {
+      "category": "Workload Observability",
+      "source": "cncf-landscape",
+      "productCount": 4,
+      "exampleProducts": [
+        "prometheus",
+        "influxdb",
+        "grafana",
+        "weight-and-biases-wandb"
+      ]
+    },
+    {
+      "category": "Multi-cloud",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "gke-attached-clusters",
+        "config-connector",
+        "aws-controllers-for-kubernetes",
+        "azure-service-operator"
+      ]
+    },
+    {
+      "category": "Conversational interface",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "dialogflow",
+        "conversational-agents",
+        "amazon-lex",
+        "azure-conversational-ai"
+      ]
+    },
+    {
+      "category": "Data protection",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "backup",
+        "dr-service",
+        "aws-backup",
+        "azure-backup"
+      ]
+    },
+    {
+      "category": "Data discovery and metadata management",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "dataplex-universal-catalog",
+        "amazon-datazone",
+        "aws-glue",
+        "azure-purview"
+      ]
+    },
+    {
+      "category": "Document data storage",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "firestore",
+        "amazon-documentdb",
+        "amazon-dynamodb",
+        "azure-cosmos-db"
+      ]
+    },
+    {
+      "category": "NoSQL: Indexed",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "datastore",
+        "amazon-documentdb",
+        "amazon-dynamodb",
+        "azure-cosmos-db"
+      ]
+    },
+    {
+      "category": "Abuse prevention",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "recaptcha-enterprise",
+        "aws-waf-captcha",
+        "aws-fraud",
+        "microsoft-dynamics-fraud"
+      ]
+    },
+    {
+      "category": "API management platform",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "apigee",
+        "amazon-publisher-services",
+        "mobile-ads",
+        "azure-api-management"
+      ]
+    },
+    {
+      "category": "Data loss prevention (DLP)",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "sensitive-data-protection-including-the-dlp-api",
+        "amazon-macie",
+        "amazon-bedrock-guardrails",
+        "microsoft-purview"
+      ]
+    },
+    {
+      "category": "Secret management",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "secret-manager",
+        "aws-secrets-manager",
+        "aws-systems-manager-parameter-store",
+        "azure-key-vault"
+      ]
+    },
+    {
+      "category": "iPaaS",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "application-integration",
+        "integration-connectors",
+        "amazon-appflow",
+        "azure-logic-apps"
+      ]
+    },
+    {
+      "category": "Integration platform",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "application-integration",
+        "integration-connectors",
+        "amazon-appflow",
+        "azure-logic-apps"
+      ]
+    },
+    {
+      "category": "Search as a service",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "vertex-ai-search",
+        "amazon-kendra",
+        "amazon-bedrock-knowledge-bases",
+        "azure-ai-search"
+      ]
+    },
+    {
+      "category": "Hosting",
+      "source": "cloud-service-map",
+      "productCount": 4,
+      "exampleProducts": [
+        "firebase-app-hosting",
+        "aws-amplify-hosting",
+        "github-pages",
+        "static-web-apps"
       ]
     },
     {
@@ -1089,6 +2392,786 @@
         "ntfy",
         "pushify",
         "usesend"
+      ]
+    },
+    {
+      "category": "adobe-after-effects",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "friction",
+        "blender",
+        "glaxnimate"
+      ]
+    },
+    {
+      "category": "adobe-premiere-pro",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "kdenlive",
+        "shotcut",
+        "flowblade"
+      ]
+    },
+    {
+      "category": "audible",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "librivox",
+        "libro-fm",
+        "public-libraries"
+      ]
+    },
+    {
+      "category": "doodle",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "framadate",
+        "cryptpad",
+        "nextcloud-polls"
+      ]
+    },
+    {
+      "category": "facebook",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mastodon",
+        "friendica",
+        "mobilizon"
+      ]
+    },
+    {
+      "category": "google-chrome",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "firefox",
+        "librewolf",
+        "tor-browser"
+      ]
+    },
+    {
+      "category": "google-translate",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "deepl",
+        "libretranslate",
+        "apertium"
+      ]
+    },
+    {
+      "category": "meetup",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mobilizon",
+        "gathio",
+        "gettogether"
+      ]
+    },
+    {
+      "category": "patreon",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "liberapay",
+        "open-collective",
+        "ghost"
+      ]
+    },
+    {
+      "category": "reddit",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "tildes",
+        "postmill",
+        "lemmy"
+      ]
+    },
+    {
+      "category": "substack",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "ghost",
+        "write-freely",
+        "plume"
+      ]
+    },
+    {
+      "category": "Edge/Bare metal",
+      "source": "cncf-landscape",
+      "productCount": 3,
+      "exampleProducts": [
+        "genode",
+        "sel4",
+        "unikraft"
+      ]
+    },
+    {
+      "category": "Debugging & Observability",
+      "source": "cncf-landscape",
+      "productCount": 3,
+      "exampleProducts": [
+        "modsurfer",
+        "observe-sdk",
+        "wasi-logging"
+      ]
+    },
+    {
+      "category": "AutoML",
+      "source": "cncf-landscape",
+      "productCount": 3,
+      "exampleProducts": [
+        "hyperopt",
+        "optuna",
+        "kubeflow-katib"
+      ]
+    },
+    {
+      "category": "Vector Databases",
+      "source": "cncf-landscape",
+      "productCount": 3,
+      "exampleProducts": [
+        "milvus",
+        "chroma",
+        "weaviate"
+      ]
+    },
+    {
+      "category": "Hybrid or connected",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-distributed-cloud",
+        "aws-outposts",
+        "azure-stack"
+      ]
+    },
+    {
+      "category": "Cloud cost optimization",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "recommender",
+        "aws-cost-optimization",
+        "azure-cost-management"
+      ]
+    },
+    {
+      "category": "Document understanding",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "document-ai",
+        "amazon-textract",
+        "azure-ai-document-intelligence"
+      ]
+    },
+    {
+      "category": "Image recognition",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "vision-ai",
+        "amazon-rekognition-image",
+        "azure-computer-vision"
+      ]
+    },
+    {
+      "category": "Container images",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "deep-learning-containers",
+        "aws-deep-learning-containers",
+        "azure-machine-learning-curated-environments"
+      ]
+    },
+    {
+      "category": "Natural language processing",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "natural-language-ai",
+        "amazon-comprehend",
+        "azure-text-analytics"
+      ]
+    },
+    {
+      "category": "Personalization",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "recommendations",
+        "amazon-personalize",
+        "azure-personalizer"
+      ]
+    },
+    {
+      "category": "Speech recognition",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "speech-to-text",
+        "amazon-transcribe",
+        "azure-speech-to-text"
+      ]
+    },
+    {
+      "category": "Speech synthesis",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "text-to-speech",
+        "amazon-polly",
+        "azure-text-to-speech"
+      ]
+    },
+    {
+      "category": "Translation",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "translation-ai",
+        "amazon-translate",
+        "azure-translator"
+      ]
+    },
+    {
+      "category": "Video intelligence",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "video-intelligence-api",
+        "amazon-rekognition-video",
+        "azure-video-indexer"
+      ]
+    },
+    {
+      "category": "Core Compute",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "vm-manager",
+        "aws-systems-manager",
+        "azure-update-manager"
+      ]
+    },
+    {
+      "category": "Operations management",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "workload-manager-evaluations",
+        "aws-config",
+        "azure-policy"
+      ]
+    },
+    {
+      "category": "Deployment",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "workload-manager-guided-deployment-automation",
+        "aws-launch-wizard",
+        "azure-center-for-sap-solutions"
+      ]
+    },
+    {
+      "category": "VMware connectivity",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-vmware-engine",
+        "vmware-cloud-on-aws",
+        "azure-vmware-solution"
+      ]
+    },
+    {
+      "category": "CaaS",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-kubernetes-engine-gke",
+        "amazon-elastic-kubernetes-service-eks",
+        "azure-kubernetes-service-aks"
+      ]
+    },
+    {
+      "category": "Gaming",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "game-servers",
+        "amazon-gamelift",
+        "azure-playfab-multiplayer-services"
+      ]
+    },
+    {
+      "category": "Business intelligence",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "looker",
+        "amazon-quicksight",
+        "microsoft-power-bi"
+      ]
+    },
+    {
+      "category": "Data integration / ETL",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-data-fusion",
+        "aws-glue",
+        "azure-data-factory"
+      ]
+    },
+    {
+      "category": "Query service",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "bigquery",
+        "amazon-athena",
+        "microsoft-fabric"
+      ]
+    },
+    {
+      "category": "Stream data ingest",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "pub-sub",
+        "amazon-kinesis-data-streams",
+        "azure-event-hubs"
+      ]
+    },
+    {
+      "category": "In-memory data store",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "memorystore",
+        "amazon-elasticache",
+        "azure-cache"
+      ]
+    },
+    {
+      "category": "NoSQL: Key-value",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "bigtable",
+        "amazon-dynamodb",
+        "azure-cosmos-db"
+      ]
+    },
+    {
+      "category": "Relational",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "bare-metal-solution",
+        "amazon-rds-for-oracle",
+        "azure-oracle-database-enterprise-edition"
+      ]
+    },
+    {
+      "category": "Client libraries",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-sdk",
+        "aws-sdks",
+        "azure-sdks"
+      ]
+    },
+    {
+      "category": "Cloud-based IDE",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-shell",
+        "aws-cloudshell",
+        "azure-cloud-shell"
+      ]
+    },
+    {
+      "category": "Command-line interface (CLI)",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-sdk",
+        "aws-cli",
+        "azure-cli"
+      ]
+    },
+    {
+      "category": "Git Repositories",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-source-repositories",
+        "aws-code-commit",
+        "azure-repos"
+      ]
+    },
+    {
+      "category": "Job scheduling",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-scheduler",
+        "amazon-eventbridge",
+        "azure-logic-apps"
+      ]
+    },
+    {
+      "category": "Marketplace",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-marketplace",
+        "aws-marketplace",
+        "azure-marketplace"
+      ]
+    },
+    {
+      "category": "Government services",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "assured-workloads",
+        "aws-govcloud",
+        "azure-government"
+      ]
+    },
+    {
+      "category": "Regulated services",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "assured-workloads",
+        "aws-govcloud",
+        "azure-government"
+      ]
+    },
+    {
+      "category": "Portals",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "apigee-integrated-portals",
+        "amazon-api-gateway",
+        "azure-api-management"
+      ]
+    },
+    {
+      "category": "AI",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "video-ai",
+        "amazon-rekognition-video",
+        "azure-video-analyzer-for-media"
+      ]
+    },
+    {
+      "category": "Container migration",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "migrate-to-containers",
+        "aws-app2container",
+        "azure-migrate-app-containerization"
+      ]
+    },
+    {
+      "category": "Server migration",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "migrate-to-virtual-machines",
+        "aws-server-migration-service",
+        "azure-migrate"
+      ]
+    },
+    {
+      "category": "Domains and DNS",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-dns",
+        "amazon-route-53",
+        "azure-dns"
+      ]
+    },
+    {
+      "category": "Network monitoring",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "network-intelligence-center",
+        "aws-network-manager",
+        "azure-network-watcher"
+      ]
+    },
+    {
+      "category": "Services discovery (DNS)",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "service-directory",
+        "aws-cloud-map",
+        "hashicorp-consul-service-on-azure"
+      ]
+    },
+    {
+      "category": "Audit logging",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-audit-logs",
+        "aws-cloudtrail",
+        "azure-activity-logs"
+      ]
+    },
+    {
+      "category": "Performance tracing",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-trace",
+        "aws-application-signals",
+        "application-insights"
+      ]
+    },
+    {
+      "category": "Profiling",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-profiler",
+        "amazon-codeguru-profiler",
+        "azure-monitor-application-insights-profiler"
+      ]
+    },
+    {
+      "category": "CIAM",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "identity-platform",
+        "amazon-cognito",
+        "azure-active-directory-b2c"
+      ]
+    },
+    {
+      "category": "Container security",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "artifact-analysis",
+        "amazon-ecr-image-scanning",
+        "azure-defender-for-container-registries"
+      ]
+    },
+    {
+      "category": "Resource access management",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "organization-policy-service",
+        "aws-config",
+        "azure-policy"
+      ]
+    },
+    {
+      "category": "SIEM",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-security-operations-siem",
+        "amazon-security-lake",
+        "microsoft-sentinel"
+      ]
+    },
+    {
+      "category": "Event handling",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "eventarc",
+        "aws-eventbridge",
+        "azure-event-grid"
+      ]
+    },
+    {
+      "category": "Workload orchestration",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "batch",
+        "aws-batch",
+        "azure-batch"
+      ]
+    },
+    {
+      "category": "Mobile tools",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-app",
+        "aws-console-mobile-application",
+        "azure-mobile-app"
+      ]
+    },
+    {
+      "category": "Customer engagement support",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "conversational-insights",
+        "contact-lens",
+        "dynamics-365-customer-service"
+      ]
+    },
+    {
+      "category": "AI coding assistant",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "gemini-code-assist",
+        "amazon-q-developer",
+        "github-copilot"
+      ]
+    },
+    {
+      "category": "AI-powered assistant",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "gemini-for-google-cloud",
+        "amazon-q-business",
+        "azure-copilot"
+      ]
+    },
+    {
+      "category": "Model deployment",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "vertex-ai-studio",
+        "aws-app-studio",
+        "azure-ai-studio"
+      ]
+    },
+    {
+      "category": "Customer service, contact center",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "customer-engagement-suite-with-google-ai",
+        "amazon-connect",
+        "microsoft-dynamics-365-contact-center"
+      ]
+    },
+    {
+      "category": "Machine learning models",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "vertex-ai-model-garden",
+        "aws-jumpstart-with-amazon-bedrock",
+        "azure-ai-model-catalog"
+      ]
+    },
+    {
+      "category": "Data transfer",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "bigquery-data-transfer-service",
+        "aws-appflow",
+        "azure-data-factory"
+      ]
+    },
+    {
+      "category": "Migration platform",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "google-cloud-migration-center",
+        "aws-migration-hub",
+        "azure-migrate"
+      ]
+    },
+    {
+      "category": "Self-hosted lightweight API management",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-endpoints",
+        "amazon-api-gateway",
+        "self-hosted-gateway-in-azure-api-gateway"
+      ]
+    },
+    {
+      "category": "Repository",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "secure-source-manager",
+        "aws-codecommit",
+        "azure-repos"
+      ]
+    },
+    {
+      "category": "ML applications",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "vertex-ai-rag-engine",
+        "amazon-bedrock-knowledge-bases",
+        "azure-ai-language"
+      ]
+    },
+    {
+      "category": "Development environment",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "cloud-workstations",
+        "aws-cloud9",
+        "github-codespaces"
+      ]
+    },
+    {
+      "category": "Image generation",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "imagen",
+        "amazontitan",
+        "azure-openai-service"
+      ]
+    },
+    {
+      "category": "Machine series",
+      "source": "cloud-service-map",
+      "productCount": 3,
+      "exampleProducts": [
+        "memory-optimized-machine-family",
+        "amazon-ec2-high-memory-u7i-instances",
+        "azure-m-series-mv3-family"
       ]
     },
     {
@@ -1349,6 +3432,267 @@
         "papermark",
         "papra",
         "send"
+      ]
+    },
+    {
+      "category": "live-video-streaming",
+      "source": "euro-stack",
+      "productCount": 2,
+      "exampleProducts": [
+        "jet-stream",
+        "nea-cdn-delivery-products"
+      ]
+    },
+    {
+      "category": "social-media-management",
+      "source": "euro-stack",
+      "productCount": 2,
+      "exampleProducts": [
+        "mixpost",
+        "postiz"
+      ]
+    },
+    {
+      "category": "edge-computing",
+      "source": "euro-stack",
+      "productCount": 2,
+      "exampleProducts": [
+        "opennebula-community-edition",
+        "rapid-space"
+      ]
+    },
+    {
+      "category": "adobe-acrobat",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "xournal",
+        "okular"
+      ]
+    },
+    {
+      "category": "adobe-illustrator",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "inkscape",
+        "krita"
+      ]
+    },
+    {
+      "category": "adobe-lightroom",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "rawtherapee",
+        "darktable"
+      ]
+    },
+    {
+      "category": "adobe-photoshop",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "gnu-image-manipulation-program-gimp",
+        "krita"
+      ]
+    },
+    {
+      "category": "discord",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "element-matrix",
+        "mumble"
+      ]
+    },
+    {
+      "category": "google-fonts",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "self-hosted-fonts",
+        "system-fonts"
+      ]
+    },
+    {
+      "category": "keybase",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "wheretofind-me",
+        "keyoxide"
+      ]
+    },
+    {
+      "category": "twitter",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "mastodon",
+        "friendica"
+      ]
+    },
+    {
+      "category": "Operating system",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "container-optimized-os",
+        "aws-bottlerocket"
+      ]
+    },
+    {
+      "category": "Air-gapped",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "google-distributed-cloud",
+        "azure-stack"
+      ]
+    },
+    {
+      "category": "No-code or low-code",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "appsheet",
+        "microsoft-power-platform"
+      ]
+    },
+    {
+      "category": "API security",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "advanced-api-security",
+        "azure-defender"
+      ]
+    },
+    {
+      "category": "API portfolio management",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "apigee-api-hub",
+        "api-center"
+      ]
+    },
+    {
+      "category": "Certificate management",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "certificate-authority-service",
+        "aws-private-certificate-authority-aws-private-ca"
+      ]
+    },
+    {
+      "category": "SOAR",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "google-security-operations-soar",
+        "microsoft-sentinel"
+      ]
+    },
+    {
+      "category": "Web proxy",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "secure-web-proxy",
+        "azure-firewall-explicit-proxy-preview"
+      ]
+    },
+    {
+      "category": "Egress security",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "secure-web-proxy",
+        "azure-firewall-explicit-proxy-preview"
+      ]
+    },
+    {
+      "category": "Container configuration management",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "config-sync",
+        "azure-arc-for-gitops"
+      ]
+    },
+    {
+      "category": "Data Protection",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "backup-for-gke",
+        "aks-backup"
+      ]
+    },
+    {
+      "category": "Job search assistance",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "cloud-talent-solution",
+        "ai-talent-search"
+      ]
+    },
+    {
+      "category": "Managed threat hunting",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "mandiant-threat-defense",
+        "microsoft-defender-experts-for-hunting"
+      ]
+    },
+    {
+      "category": "Video generation",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "veo",
+        "azure-openai-service"
+      ]
+    },
+    {
+      "category": "Music generation",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "lyria",
+        "azure-openai-service"
+      ]
+    },
+    {
+      "category": "Anti-money laundering assistance",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "anti-money-laundering-ai-aml-ai",
+        "amazon-fraud-detector"
+      ]
+    },
+    {
+      "category": "Data warehouse migration",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "bigquery-migration-service",
+        "aws-schema-conversion-tool"
+      ]
+    },
+    {
+      "category": "Metadata processing",
+      "source": "cloud-service-map",
+      "productCount": 2,
+      "exampleProducts": [
+        "dataproc-metastore",
+        "aws-glue-catalog"
       ]
     },
     {
@@ -1727,6 +4071,230 @@
       "exampleProducts": [
         "sama",
         "soketi"
+      ]
+    },
+    {
+      "category": "adobe-indesign",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "scribus"
+      ]
+    },
+    {
+      "category": "change.org",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "governmental-petition-portals"
+      ]
+    },
+    {
+      "category": "easychair",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "indico"
+      ]
+    },
+    {
+      "category": "endnote",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "zotero"
+      ]
+    },
+    {
+      "category": "google-news",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "rss-really-simple-syndication"
+      ]
+    },
+    {
+      "category": "google-play",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "f-droid"
+      ]
+    },
+    {
+      "category": "imgur",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "lutim"
+      ]
+    },
+    {
+      "category": "instagram",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "pixelfed"
+      ]
+    },
+    {
+      "category": "linkedin",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "friendica"
+      ]
+    },
+    {
+      "category": "minecraft",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "luanti"
+      ]
+    },
+    {
+      "category": "photobucket",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "lutim"
+      ]
+    },
+    {
+      "category": "pocket",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "wallabag"
+      ]
+    },
+    {
+      "category": "slack",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "element-matrix"
+      ]
+    },
+    {
+      "category": "soundcloud",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "funkwhale"
+      ]
+    },
+    {
+      "category": "speedtest.net",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "librespeed"
+      ]
+    },
+    {
+      "category": "youtube",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "peertube"
+      ]
+    },
+    {
+      "category": "Installable Platforms",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "openfunction"
+      ]
+    },
+    {
+      "category": "Bare metal",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "flatcar-container-linux"
+      ]
+    },
+    {
+      "category": "Open Enterprise AI Blueprints",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "opea"
+      ]
+    },
+    {
+      "category": "Multi-cloud serverless",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "knative-serving"
+      ]
+    },
+    {
+      "category": "Container Security",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "binary-authorization"
+      ]
+    },
+    {
+      "category": "Error handling",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "error-reporting"
+      ]
+    },
+    {
+      "category": "Exfiltration prevention",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "vpc-service-controls"
+      ]
+    },
+    {
+      "category": "Zero trust & secure enterprise browser",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "chrome-enterprise-premium"
+      ]
+    },
+    {
+      "category": "User protection services",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "web-risk"
+      ]
+    },
+    {
+      "category": "Software supply chain",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "assured-open-source-software-assured-oss"
+      ]
+    },
+    {
+      "category": "Client development IDE plugin",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "cloud-code-for-cloud-shell"
+      ]
+    },
+    {
+      "category": "Data framework",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "google-cloud-cortex-framework"
       ]
     },
     {
