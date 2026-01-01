@@ -18,9 +18,17 @@ Scrapes AWS/Azure/GCP service equivalents from Google Cloud's official compariso
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # Run scraper
 npm run scrape cloud-service-map
+
+# Run tests (validates output)
+npm test
+
+# Build catalog
+npm run catalog:build
 
 # Force re-fetch
 rm scraped/raw/cloud-service-map/comparison.html

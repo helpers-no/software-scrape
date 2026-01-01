@@ -25,6 +25,8 @@ The scraper tries URLs in this order:
 
 ## Usage
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # First, run Wikidata scraper to get official URLs
 npm run scrape:wikidata

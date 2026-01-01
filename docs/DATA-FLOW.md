@@ -99,44 +99,84 @@ This document explains how data flows through the software-scrape system, from s
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
+## Category Mapping
+
+Each scraper uses `CategoryResolver` (`src/utils/resolve-category.ts`) to map source categories to multi-taxonomy output:
+
+```
+Source category (e.g., "google-drive", "Cloud Storage")
+                    ↓
+        CategoryResolver.resolve()
+                    ↓
+applicationCategory: {
+  technical: ["cloud-storage"],
+  developer: ["storage"],
+  business: ["file-management"]
+}
+```
+
+- **Canonical mappings**: `catalog/canonical-categories.json` - maps aliases to taxonomy categories
+- **Publiccode mappings**: `catalog/publiccode-mappings.json` - for government sources
+- **Unmapped tracking**: `scraped/normalized/unmapped-categories.json` - categories needing mappings
+- **Validation**: Run `npm test` after scraping to validate output structure
+
 ## Directory Structure
 
 ```
 software-scrape/
 ├── src/
 │   ├── scrapers/                    # Individual scrapers
+│   │   ├── output-validation.test.ts  # Tests validating all scraper outputs
 │   │   ├── euro-stack/
 │   │   ├── switching-software/
 │   │   ├── cncf-landscape/
-│   │   └── cloud-service-map/
+│   │   ├── cloud-service-map/
+│   │   └── openalternative/
+│   ├── utils/
+│   │   ├── resolve-category.ts      # CategoryResolver for multi-taxonomy mapping
+│   │   └── resolve-category.test.ts # Unit tests for CategoryResolver
 │   ├── catalog/                     # Catalog build scripts
 │   │   ├── build-catalog.ts         # Main build script
 │   │   ├── check-duplicates.ts      # Find potential duplicates
 │   │   └── export-canonical.ts      # Bootstrap canonical registry
 │   └── core/
+│       ├── schema.ts                # TypeScript interfaces (Software, ApplicationCategory)
 │       ├── canonical-lookup.ts      # Canonical ID resolution
 │       └── http.ts                  # HTTP utilities
+├── tests/
+│   └── schema-compliance.test.ts    # Schema compliance tests
 ├── scraped/
 │   ├── raw/                         # Raw HTML/YAML from sources (cached)
 │   └── normalized/                  # Normalized JSON per scraper
+│       └── unmapped-categories.json # Categories not yet mapped
 ├── catalog/                         # Source of truth (internal)
 │   ├── canonical-products.json      # Single source of truth for ID mappings
+│   ├── canonical-categories.json    # Category alias → multi-taxonomy mappings
+│   ├── publiccode-mappings.json     # Publiccode → taxonomy mappings
 │   ├── software-products.json       # Product catalog
 │   ├── software-vendors.json        # Vendor catalog
 │   ├── software-alternatives.json   # Alternative mappings
 │   └── schemas/                     # JSON schemas for validation
-└── data/software/                   # Deliverable output (for Hugo/PWA)
-    ├── products.json                # Enriched products with vendor details
-    ├── products-lite.json           # Minimal data for PWA filtering
-    ├── taxonomies.json              # Merged taxonomies with counts
-    └── schemas/                     # Output validation schemas
+├── data/software/                   # Deliverable output (for Hugo/PWA)
+│   ├── products.json                # Enriched products with vendor details
+│   ├── products-lite.json           # Minimal data for PWA filtering
+│   ├── taxonomies.json              # Merged taxonomies with counts
+│   └── schemas/                     # Output validation schemas
+└── vitest.config.ts                 # Test configuration
 ```
 
 ## Scripts
 
 | Script | Command | Purpose |
 |--------|---------|---------|
+| **Testing** | | |
+| Run All Tests | `npm test` | Run all tests (unit, output validation, schema compliance) |
+| Watch Tests | `npm run test:watch` | Run tests in watch mode during development |
+| Unit Tests | `npm run test:unit` | Run unit tests only (`src/**/*.test.ts`) |
+| Integration Tests | `npm run test:integration` | Run integration tests only (`tests/**/*.test.ts`) |
+| **Scraping** | | |
 | Scrapers | `npm run scrape` | Fetch data from all sources → `scraped/normalized/*.json` |
+| **Catalog** | | |
 | Build Catalog | `npm run catalog:build` | Merge all sources → `catalog/*.json` |
 | Build Output | `npm run catalog:output` | Generate deliverable → `data/software/*.json` |
 | Validate Catalog | `npm run catalog:validate` | Validate catalog files against schemas |
@@ -306,16 +346,61 @@ The rename takes effect immediately on rebuild because:
 # 1. Run all scrapers (fetches latest data)
 npm run scrape
 
-# 2. Build catalog (merges and deduplicates)
+# 2. Run tests (validates scraper outputs automatically)
+npm test
+
+# 3. Check for unmapped categories
+cat scraped/normalized/unmapped-categories.json | jq 'group_by(.source) | map({source: .[0].source, count: length})'
+
+# 4. Build catalog (merges and deduplicates)
 npm run catalog:build
 
-# 3. Validate output
+# 5. Validate catalog schemas
 npm run catalog:validate
 
-# 4. Check for new duplicates
+# 6. Check for new duplicates
 npm run catalog:check-duplicates
 
-# 5. If duplicates found, update canonical-products.json and rebuild
+# 7. If duplicates found, update canonical-products.json and rebuild
+```
+
+## Test Suite
+
+The project includes automated tests that validate the data pipeline:
+
+### Test Files
+
+| Test File | Purpose |
+|-----------|---------|
+| `src/utils/resolve-category.test.ts` | Unit tests for CategoryResolver (15 tests) |
+| `src/scrapers/output-validation.test.ts` | Validates all scraper outputs (31 tests) |
+| `tests/schema-compliance.test.ts` | Schema compliance for catalog data (10 tests) |
+
+### What Tests Validate
+
+**Output Validation Tests:**
+- All scraper output files exist and are valid JSON
+- Products have required fields: `id`, `name`, `applicationCategory`, `sources`
+- `applicationCategory` uses valid taxonomy keys (technical, developer, business, platforms, publiccode)
+- Source provenance has correct `sourceName` matching the scraper
+- Reports category coverage statistics
+
+**Schema Compliance Tests:**
+- `canonical-categories.json` conforms to its schema
+- `publiccode-mappings.json` conforms to its schema
+- All scraper outputs conform to Software schema
+
+### Running Tests
+
+```bash
+# Run all tests
+npm test
+
+# Run in watch mode (during development)
+npm run test:watch
+
+# Run with coverage
+npm run test:coverage
 ```
 
 ## Scraper Field Coverage

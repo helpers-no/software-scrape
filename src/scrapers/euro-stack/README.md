@@ -16,14 +16,19 @@ Scrapes software solutions from [euro-stack.com](https://euro-stack.com/), a dir
 
 ### Full Workflow
 
+**Run inside devcontainer.** See [CLAUDE.md](../../../CLAUDE.md).
+
 ```bash
 # Step 1: Scrape euro-stack.com
 npm run scrape euro-stack
 
-# Step 2: Build catalog (merge to catalog/)
+# Step 2: Run tests (validates output)
+npm test
+
+# Step 3: Build catalog (merge to catalog/)
 npm run catalog:build
 
-# Step 3: Validate catalog
+# Step 4: Validate catalog
 npm run catalog:validate
 ```
 
