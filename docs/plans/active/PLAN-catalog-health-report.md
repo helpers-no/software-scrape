@@ -3,6 +3,8 @@
 > **Status: ACTIVE** (2026-01-02)
 >
 > Create a human-readable markdown report of catalog status and health.
+>
+> **Depends on:** PLAN-content-type-commands.md (for consistent command naming)
 
 ## Goal
 
@@ -11,9 +13,9 @@ Generate a comprehensive markdown report that answers:
 - Where are the gaps and issues?
 - What needs attention?
 
-**Output:** `scraped/reports/catalog-health.md`
+**Output:** `scraped/reports/software-health.md`
 
-**Command:** `npm run catalog:report`
+**Command:** `npm run software:report` (or `npm run catalog:report` as alias)
 
 ---
 

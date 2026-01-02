@@ -14,28 +14,28 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "okular",
@@ -52,10 +52,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "friction",
@@ -75,10 +75,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "blender",
@@ -99,10 +99,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "glaxnimate",
@@ -124,10 +124,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "inkscape",
@@ -144,10 +144,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "krita",
@@ -166,16 +166,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "scribus",
@@ -194,10 +194,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-indesign/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "rawtherapee",
@@ -216,10 +216,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "darktable",
@@ -238,10 +238,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "gnu-image-manipulation-program-gimp",
@@ -260,10 +260,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "kdenlive",
@@ -284,10 +284,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "shotcut",
@@ -308,10 +308,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "flowblade",
@@ -330,10 +330,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "public-libraries",
@@ -347,16 +347,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "online-libraries",
@@ -374,10 +374,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "local-bookshops",
@@ -392,10 +392,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "online-bookshops",
@@ -415,10 +415,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "public-domain-ebooks",
@@ -435,10 +435,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "bookwyrm",
@@ -455,10 +455,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "open-library",
@@ -477,10 +477,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "libreture",
@@ -499,10 +499,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "inventaire",
@@ -519,10 +519,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "librivox",
@@ -537,10 +537,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "libro-fm",
@@ -555,10 +555,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "governmental-petition-portals",
@@ -575,10 +575,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/change.org/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "element-matrix",
@@ -612,28 +612,28 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/discord/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/slack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "mumble",
@@ -656,10 +656,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/discord/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "framadate",
@@ -677,10 +677,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "cryptpad",
@@ -708,34 +708,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "nextcloud-polls",
@@ -750,10 +750,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "nextcloud",
@@ -781,22 +781,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/dropbox/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "syncthing",
@@ -822,16 +822,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/dropbox/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "indico",
@@ -848,10 +848,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/easychair/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "zotero",
@@ -875,10 +875,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/endnote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "handwritten-notes",
@@ -895,22 +895,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "standard-notes",
@@ -933,22 +933,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "joplin",
@@ -971,22 +971,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "nextcloud-notes",
@@ -1004,22 +1004,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "mastodon",
@@ -1039,16 +1039,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/twitter/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "friendica",
@@ -1065,22 +1065,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/linkedin/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/twitter/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "mobilizon",
@@ -1099,16 +1099,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "signal",
@@ -1136,16 +1136,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "snikket",
@@ -1176,16 +1176,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "xmpp",
@@ -1216,16 +1216,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "delta-chat",
@@ -1258,16 +1258,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "jami",
@@ -1303,46 +1303,46 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "tuta",
@@ -1360,16 +1360,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "protonmail",
@@ -1387,10 +1387,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "posteo",
@@ -1405,10 +1405,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "fastmail",
@@ -1426,10 +1426,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "soverin",
@@ -1444,10 +1444,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "thexyz",
@@ -1464,10 +1464,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "kolab-now",
@@ -1482,16 +1482,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "mailbox",
@@ -1508,10 +1508,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "matomo",
@@ -1538,10 +1538,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "plausible-analytics",
@@ -1565,10 +1565,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "umami",
@@ -1593,10 +1593,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "goatcounter",
@@ -1621,10 +1621,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "statify-for-wordpress",
@@ -1646,10 +1646,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "etesync",
@@ -1669,10 +1669,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "firefox",
@@ -1700,10 +1700,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "librewolf",
@@ -1727,10 +1727,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "tor-browser",
@@ -1756,10 +1756,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "etherpad",
@@ -1785,10 +1785,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "self-hosted-fonts",
@@ -1805,10 +1805,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-fonts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "system-fonts",
@@ -1823,10 +1823,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-fonts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "framaforms",
@@ -1845,10 +1845,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "liberaforms",
@@ -1865,10 +1865,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "limesurvey",
@@ -1886,10 +1886,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "nextcloud-forms",
@@ -1904,10 +1904,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "jitsi-meet",
@@ -1935,34 +1935,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "bigbluebutton",
@@ -1989,34 +1989,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "openstreetmap",
@@ -2035,10 +2035,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "navigation-orientation-websites-based-on-osm",
@@ -2056,10 +2056,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "openstreetmap-based-mobile-apps",
@@ -2077,10 +2077,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "custom-maps-with-osm",
@@ -2095,10 +2095,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "osm-editors",
@@ -2119,10 +2119,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "rss-really-simple-syndication",
@@ -2141,10 +2141,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-news/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "f-droid",
@@ -2163,10 +2163,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-play/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "do-you-really-need-recaptcha",
@@ -2191,10 +2191,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "honeypots",
@@ -2219,10 +2219,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "non-google-captchas",
@@ -2250,10 +2250,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "searx",
@@ -2279,10 +2279,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "mojeek",
@@ -2306,10 +2306,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "qwant",
@@ -2335,10 +2335,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "duckduckgo",
@@ -2365,10 +2365,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "deepl",
@@ -2389,10 +2389,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "libretranslate",
@@ -2412,10 +2412,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "apertium",
@@ -2435,10 +2435,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "lutim",
@@ -2455,16 +2455,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/imgur/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/photobucket/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "pixelfed",
@@ -2483,10 +2483,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/instagram/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "wheretofind-me",
@@ -2503,10 +2503,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/keybase/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "keyoxide",
@@ -2527,10 +2527,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/keybase/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "distrochooser",
@@ -2547,16 +2547,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "ubuntu",
@@ -2573,16 +2573,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "linux-mint",
@@ -2599,16 +2599,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "elementary-os",
@@ -2626,16 +2626,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "zorin-os",
@@ -2654,16 +2654,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "write-freely",
@@ -2683,16 +2683,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "plume",
@@ -2709,16 +2709,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "ghost",
@@ -2736,22 +2736,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "wordpress-federated",
@@ -2766,10 +2766,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "gathio",
@@ -2786,10 +2786,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "gettogether",
@@ -2808,10 +2808,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "libreoffice",
@@ -2840,10 +2840,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "thunderbird",
@@ -2867,10 +2867,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "luanti",
@@ -2893,10 +2893,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/minecraft/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "liberapay",
@@ -2913,10 +2913,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "open-collective",
@@ -2931,10 +2931,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "wallabag",
@@ -2954,10 +2954,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/pocket/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "tildes",
@@ -2974,10 +2974,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "postmill",
@@ -2995,10 +2995,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "lemmy",
@@ -3017,10 +3017,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "funkwhale",
@@ -3040,10 +3040,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/soundcloud/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "librespeed",
@@ -3060,10 +3060,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/speedtest.net/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "spliit-app",
@@ -3087,16 +3087,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/splitwise/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/tricount/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "good-old-games-gog",
@@ -3113,10 +3113,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "itch-io",
@@ -3137,10 +3137,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "humble-store",
@@ -3157,10 +3157,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "open-source-games",
@@ -3179,10 +3179,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "prism-break",
@@ -3199,10 +3199,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "privacyguides",
@@ -3219,10 +3219,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "delightful-lists",
@@ -3239,10 +3239,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "free-software-directory",
@@ -3259,10 +3259,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "opensource-builders",
@@ -3279,10 +3279,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "surveillance-self-defense",
@@ -3299,10 +3299,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "lufi",
@@ -3324,10 +3324,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/wetransfer/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "send",
@@ -3349,10 +3349,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/wetransfer/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   },
   {
     "id": "peertube",
@@ -3373,9 +3373,9 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/youtube/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-01T23:30:42.310Z"
+        "fetchedAt": "2026-01-02T10:44:18.385Z"
       }
     ],
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-01-02"
   }
 ]
