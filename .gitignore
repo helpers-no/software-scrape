@@ -142,6 +142,9 @@ vite.config.ts.timestamp-*
 # Scraper cache - raw HTML files (can be re-fetched)
 scraped/raw/
 
+# Timestamped report files (keep only -latest.json symlinks)
+scraped/reports/*-2*.json
+
 # Top secret folder - contains credentials (NEVER commit)
 .devcontainer.secrets/
 

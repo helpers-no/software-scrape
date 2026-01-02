@@ -244,23 +244,42 @@ export class CategoryResolver {
 
   /**
    * Save unmapped categories report to file.
+   * Merges with existing file to support multiple scraper processes.
    */
   saveUnmappedReport(): void {
-    const unmapped = this.getUnmapped();
+    const newUnmapped = this.getUnmapped();
+
+    // Load existing unmapped categories (from other scrapers)
+    let existingUnmapped: UnmappedCategory[] = [];
+    if (fs.existsSync(UNMAPPED_REPORT_PATH)) {
+      try {
+        const existing = JSON.parse(fs.readFileSync(UNMAPPED_REPORT_PATH, 'utf-8'));
+        // Filter out entries from THIS source (we're replacing them)
+        const thisSource = newUnmapped[0]?.source;
+        existingUnmapped = (existing.unmapped || []).filter(
+          (e: UnmappedCategory) => e.source !== thisSource
+        );
+      } catch {
+        // Ignore parse errors, start fresh
+      }
+    }
+
+    // Merge: existing (other sources) + new (this source)
+    const allUnmapped = [...existingUnmapped, ...newUnmapped];
 
     // Calculate summary
     const bySource: Record<string, number> = {};
-    for (const entry of unmapped) {
+    for (const entry of allUnmapped) {
       bySource[entry.source] = (bySource[entry.source] || 0) + 1;
     }
 
     const report: UnmappedReport = {
       generatedAt: new Date().toISOString(),
       summary: {
-        totalUnmapped: unmapped.length,
+        totalUnmapped: allUnmapped.length,
         bySource,
       },
-      unmapped: unmapped.sort((a, b) => b.productCount - a.productCount),
+      unmapped: allUnmapped.sort((a, b) => b.productCount - a.productCount),
     };
 
     // Ensure directory exists
@@ -269,7 +288,7 @@ export class CategoryResolver {
     }
 
     fs.writeFileSync(UNMAPPED_REPORT_PATH, JSON.stringify(report, null, 2));
-    console.log(`[resolve-category] Saved unmapped report: ${unmapped.length} unmapped categories`);
+    console.log(`[resolve-category] Saved unmapped report: ${allUnmapped.length} unmapped categories`);
   }
 
   /**

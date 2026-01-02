@@ -34,6 +34,13 @@
     },
     {
       "@type": "DefinedTerm",
+      "termCode": "backend-as-a-service-baas",
+      "name": "Backend as a Service (BaaS)",
+      "description": "Cloud-based infrastructure for simplified application development.",
+      "dateModified": "2026-01-01"
+    },
+    {
+      "@type": "DefinedTerm",
       "termCode": "backup",
       "name": "Backup",
       "description": "Data protection and recovery solutions for computers.",
@@ -87,6 +94,13 @@
       "name": "Container Management",
       "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "content-delivery-network",
+      "name": "Content Delivery Network",
+      "description": "A globally distributed network for fast content delivery.",
+      "dateModified": "2026-01-01"
     },
     {
       "@type": "DefinedTerm",
@@ -325,6 +339,13 @@
       "name": "Platform as a Service (PaaS)",
       "description": "Cloud-based environment for application development and deployment.",
       "dateModified": "2025-12-29"
+    },
+    {
+      "@type": "DefinedTerm",
+      "termCode": "platform-as-a-service-paas",
+      "name": "Platform as a Service (PaaS)",
+      "description": "Cloud-based environment for application development and deployment.",
+      "dateModified": "2026-01-01"
     },
     {
       "@type": "DefinedTerm",

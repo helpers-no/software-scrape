@@ -4,7 +4,7 @@ export interface ScraperDef {
   name: string;
   folder: string;
   description?: string;
-  status?: 'implemented' | 'planned';
+  status?: 'implemented' | 'planned' | 'blocked';
 }
 
 // Registry of all available scrapers (update as you add new ones)
@@ -46,12 +46,6 @@ export const scraperRegistry: ScraperDef[] = [
     status: 'implemented'
   },
   {
-    name: 'alternativeto',
-    folder: 'alternativeto',
-    description: 'Crowdsourced software alternatives',
-    status: 'planned'
-  },
-  {
     name: 'github-topics',
     folder: 'github-topics',
     description: 'GitHub topic pages and repositories',
@@ -75,6 +69,7 @@ export async function getScraper(name: string): Promise<(args?: any) => Promise<
   const def = scraperRegistry.find((s) => s.name === name);
   if (!def) throw new Error(`Scraper "${name}" not found in registry`);
   if (def.status === 'planned') throw new Error(`Scraper "${name}" is planned but not implemented yet`);
+  if (def.status === 'blocked') throw new Error(`Scraper "${name}" is blocked: ${def.description}`);
 
   try {
     const module = await import(`../scrapers/${def.folder}/index`);

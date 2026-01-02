@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "pipeline-report.schema.json",
+  "title": "Pipeline Report",
+  "description": "Aggregate report generated after running the full pipeline",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the pipeline was run"
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total duration in milliseconds"
+    },
+    "scrapers": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total number of scrapers run"
+        },
+        "succeeded": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of scrapers that succeeded"
+        },
+        "failed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of scrapers that failed"
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": ["success", "failed"]
+              },
+              "products": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "error": {
+                "type": "string"
+              }
+            },
+            "required": ["source", "status"]
+          }
+        }
+      },
+      "required": ["total", "succeeded", "failed", "results"]
+    },
+    "catalog": {
+      "type": "object",
+      "properties": {
+        "totalProducts": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total products in catalog after build"
+        },
+        "newProducts": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "New products added in this run"
+        },
+        "mergedProducts": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Products merged with existing entries"
+        },
+        "stubsCreated": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stub products created from alternatives"
+        },
+        "vendorsGenerated": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Vendors auto-generated"
+        }
+      }
+    },
+    "enrichment": {
+      "type": "object",
+      "properties": {
+        "wikidata": {
+          "type": "object",
+          "properties": {
+            "enriched": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "homepageMeta": {
+          "type": "object",
+          "properties": {
+            "enriched": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "object",
+      "properties": {
+        "failedScrapers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "error": {
+                "type": "string"
+              }
+            },
+            "required": ["source", "error"]
+          },
+          "description": "Scrapers that failed"
+        },
+        "unmappedCategories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "productCount": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": ["name", "source", "productCount"]
+          },
+          "description": "Categories from all sources that couldn't be mapped"
+        },
+        "unenrichedStubs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Product IDs that couldn't be enriched"
+        }
+      }
+    },
+    "exitCode": {
+      "type": "integer",
+      "enum": [0, 1],
+      "description": "0 = no issues, 1 = human review needed"
+    }
+  },
+  "required": ["timestamp", "scrapers", "gaps", "exitCode"]
+}

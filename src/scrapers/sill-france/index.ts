@@ -112,7 +112,7 @@ function buildTags(item: SillRawItem): string[] {
 /**
  * Build source provenance
  */
-function buildProvenance(item: SillRawItem): SourceProvenance {
+function buildProvenance(item: SillRawItem) {
   return {
     sourceName: 'sill-france',
     sourceUrl: 'https://code.gouv.fr/sill/',
@@ -180,10 +180,16 @@ function normalizeProducts(items: SillRawItem[]): NormalizedSoftware[] {
     }
 
     // Resolve categories using CategoryResolver
-    const applicationCategory = resolver.resolve(sourceCategories, toKebabCase(item.name));
+    const resolved = resolver.resolve(sourceCategories, toKebabCase(item.name));
 
-    // Add platforms
-    applicationCategory.platforms = extractPlatforms(item);
+    // Build applicationCategory with defaults for required fields
+    const applicationCategory = {
+      technical: resolved.technical || [],
+      developer: resolved.developer || [],
+      business: resolved.business || [],
+      platforms: extractPlatforms(item),
+      publiccode: resolved.publiccode || [],
+    };
 
     return {
       id: toKebabCase(item.name),
