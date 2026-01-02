@@ -364,8 +364,10 @@ interface CatalogProduct {
   manufacturer: string;            // was: vendor_id
   applicationCategory?: {          // was: taxonomies
     technical?: string[];
+    developer?: string[];
     business?: string[];
     platforms?: string[];
+    publiccode?: string[];
   };
   isOpenSource: boolean;           // was: open_source
   selfHostable?: boolean;          // was: self_hostable
@@ -721,6 +723,30 @@ function generateVendorWebsite(vendorId: string, homepage: string): string {
   }
 }
 
+/**
+ * Merge applicationCategory from source into target, preserving all taxonomies
+ */
+function mergeApplicationCategory(
+  target: CatalogProduct['applicationCategory'],
+  source: { [key: string]: string[] } | undefined
+): CatalogProduct['applicationCategory'] {
+  if (!source) return target;
+
+  const result = { ...target } as { [key: string]: string[] };
+
+  for (const [taxonomy, categories] of Object.entries(source)) {
+    if (!categories || categories.length === 0) continue;
+
+    const existing = result[taxonomy] || [];
+    const newCats = categories.filter(c => c !== '_skip' && !existing.includes(c));
+    if (newCats.length > 0) {
+      result[taxonomy] = [...existing, ...newCats];
+    }
+  }
+
+  return result as CatalogProduct['applicationCategory'];
+}
+
 // === MAIN TRANSFORMATION FUNCTIONS ===
 
 /**
@@ -750,8 +776,11 @@ function transformProduct(euroProduct: EuroStackProduct): CatalogProduct {
     dateModified: TODAY,
   };
 
-  // Map categories to applicationCategory
-  if (euroProduct.categories && euroProduct.categories.length > 0) {
+  // Copy full applicationCategory from normalized data (all taxonomies)
+  if ((euroProduct as any).applicationCategory) {
+    product.applicationCategory = (euroProduct as any).applicationCategory;
+  } else if (euroProduct.categories && euroProduct.categories.length > 0) {
+    // Fallback for legacy format
     product.applicationCategory = {
       technical: euroProduct.categories.map(mapCategory),
     };
@@ -874,18 +903,19 @@ function transformSwitchingProduct(product: EuroStackProduct): CatalogProduct {
     dateModified: TODAY,
   };
 
-  // Map categories to applicationCategory (if any)
-  if (product.categories && product.categories.length > 0) {
+  // Copy full applicationCategory from normalized data (all taxonomies)
+  if ((product as any).applicationCategory) {
+    catalogProduct.applicationCategory = (product as any).applicationCategory;
+  } else if (product.categories && product.categories.length > 0) {
+    // Fallback for legacy format
     catalogProduct.applicationCategory = {
       technical: product.categories.map(mapCategory),
     };
-  }
-
-  // Add platforms if available
-  const platforms = (product as { platforms?: string[] }).platforms;
-  if (platforms && platforms.length > 0) {
-    catalogProduct.applicationCategory = catalogProduct.applicationCategory || {};
-    catalogProduct.applicationCategory.platforms = platforms;
+    // Add platforms if available
+    const platforms = (product as { platforms?: string[] }).platforms;
+    if (platforms && platforms.length > 0) {
+      catalogProduct.applicationCategory.platforms = platforms;
+    }
   }
 
   // Add sources
@@ -937,8 +967,11 @@ function transformCNCFProduct(product: CNCFProduct): CatalogProduct {
     dateModified: TODAY,
   };
 
-  // Map categories to applicationCategory (developer taxonomy)
-  if (product.categories && product.categories.length > 0) {
+  // Copy full applicationCategory from normalized data (all taxonomies)
+  if ((product as any).applicationCategory) {
+    catalogProduct.applicationCategory = (product as any).applicationCategory;
+  } else if (product.categories && product.categories.length > 0) {
+    // Fallback for legacy format
     catalogProduct.applicationCategory = {
       technical: product.categories.filter(c => c !== '_skip'),
     };
@@ -1051,8 +1084,11 @@ function transformCloudServiceMapProduct(product: CloudServiceMapProduct): Catal
     dateModified: TODAY,
   };
 
-  // Map categories to applicationCategory
-  if (product.categories && product.categories.length > 0) {
+  // Copy full applicationCategory from normalized data (all taxonomies)
+  if ((product as any).applicationCategory) {
+    catalogProduct.applicationCategory = (product as any).applicationCategory;
+  } else if (product.categories && product.categories.length > 0) {
+    // Fallback for legacy format
     catalogProduct.applicationCategory = {
       technical: product.categories.filter(c => c !== '_skip'),
     };
@@ -1436,8 +1472,12 @@ function buildCatalog() {
         existing.repository = { url: cncfProduct.repository };
       }
 
-      // Merge developer categories
-      if (cncfProduct.categories && cncfProduct.categories.length > 0) {
+      // Merge all taxonomy categories from CNCF
+      const cncfAppCat = (cncfProduct as any).applicationCategory;
+      if (cncfAppCat) {
+        existing.applicationCategory = mergeApplicationCategory(existing.applicationCategory, cncfAppCat);
+      } else if (cncfProduct.categories && cncfProduct.categories.length > 0) {
+        // Fallback for legacy format
         existing.applicationCategory = existing.applicationCategory || {};
         const existingTech = existing.applicationCategory.technical || [];
         const newCats = cncfProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
@@ -1543,8 +1583,12 @@ function buildCatalog() {
           fetchedAt: cloudProduct.sources[0].fetchedAt,
         });
 
-        // Merge categories
-        if (cloudProduct.categories && cloudProduct.categories.length > 0) {
+        // Merge all taxonomy categories
+        const cloudAppCat = (cloudProduct as any).applicationCategory;
+        if (cloudAppCat) {
+          existing.applicationCategory = mergeApplicationCategory(existing.applicationCategory, cloudAppCat);
+        } else if (cloudProduct.categories && cloudProduct.categories.length > 0) {
+          // Fallback for legacy format
           existing.applicationCategory = existing.applicationCategory || {};
           const existingTech = existing.applicationCategory.technical || [];
           const newCats = cloudProduct.categories.filter(c => c !== '_skip' && !existingTech.includes(c));
@@ -1587,8 +1631,12 @@ function buildCatalog() {
       if (openAltProduct.tags?.includes('self-hosted')) {
         existing.selfHostable = true;
       }
-      // Merge categories
-      if (openAltProduct.categories && openAltProduct.categories.length > 0) {
+      // Merge all taxonomy categories
+      const openAltAppCat = (openAltProduct as any).applicationCategory;
+      if (openAltAppCat) {
+        existing.applicationCategory = mergeApplicationCategory(existing.applicationCategory, openAltAppCat);
+      } else if (openAltProduct.categories && openAltProduct.categories.length > 0) {
+        // Fallback for legacy format
         existing.applicationCategory = existing.applicationCategory || {};
         const existingTech = existing.applicationCategory.technical || [];
         const newCats = openAltProduct.categories
@@ -1597,15 +1645,14 @@ function buildCatalog() {
         if (newCats.length > 0) {
           existing.applicationCategory.technical = [...existingTech, ...newCats];
         }
-      }
-      // Merge platforms
-      const platforms = (openAltProduct as { platforms?: string[] }).platforms;
-      if (platforms && platforms.length > 0) {
-        existing.applicationCategory = existing.applicationCategory || {};
-        const existingPlatforms = existing.applicationCategory.platforms || [];
-        const newPlatforms = platforms.filter(p => !existingPlatforms.includes(p));
-        if (newPlatforms.length > 0) {
-          existing.applicationCategory.platforms = [...existingPlatforms, ...newPlatforms];
+        // Merge platforms from legacy format
+        const platforms = (openAltProduct as { platforms?: string[] }).platforms;
+        if (platforms && platforms.length > 0) {
+          const existingPlatforms = existing.applicationCategory.platforms || [];
+          const newPlatforms = platforms.filter(p => !existingPlatforms.includes(p));
+          if (newPlatforms.length > 0) {
+            existing.applicationCategory.platforms = [...existingPlatforms, ...newPlatforms];
+          }
         }
       }
       // Merge tags
@@ -1782,25 +1829,10 @@ function buildCatalog() {
         existing.selfHostable = true;
       }
 
-      // Merge categories (applicationCategory format)
-      const appCat = (sillProduct as { applicationCategory?: { technical?: string[]; platforms?: string[] } }).applicationCategory;
-      if (appCat?.technical && appCat.technical.length > 0) {
-        existing.applicationCategory = existing.applicationCategory || {};
-        const existingTech = existing.applicationCategory.technical || [];
-        const newCats = appCat.technical.filter(c => !existingTech.includes(c));
-        if (newCats.length > 0) {
-          existing.applicationCategory.technical = [...existingTech, ...newCats];
-        }
-      }
-
-      // Merge platforms
-      if (appCat?.platforms && appCat.platforms.length > 0) {
-        existing.applicationCategory = existing.applicationCategory || {};
-        const existingPlatforms = existing.applicationCategory.platforms || [];
-        const newPlatforms = appCat.platforms.filter(p => !existingPlatforms.includes(p));
-        if (newPlatforms.length > 0) {
-          existing.applicationCategory.platforms = [...existingPlatforms, ...newPlatforms];
-        }
+      // Merge all taxonomy categories from SILL
+      const sillAppCat = (sillProduct as any).applicationCategory;
+      if (sillAppCat) {
+        existing.applicationCategory = mergeApplicationCategory(existing.applicationCategory, sillAppCat);
       }
 
       // Add repository if not present
@@ -1838,15 +1870,10 @@ function buildCatalog() {
         }],
       };
 
-      // Add applicationCategory
-      if (appCat) {
-        catalogProduct.applicationCategory = {};
-        if (appCat.technical?.length) {
-          catalogProduct.applicationCategory.technical = appCat.technical;
-        }
-        if (appCat.platforms?.length) {
-          catalogProduct.applicationCategory.platforms = appCat.platforms;
-        }
+      // Copy full applicationCategory from SILL (all taxonomies including publiccode)
+      const sillAppCat = (sillProduct as any).applicationCategory;
+      if (sillAppCat) {
+        catalogProduct.applicationCategory = sillAppCat;
       }
 
       // Add repository

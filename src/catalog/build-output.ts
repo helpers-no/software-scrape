@@ -69,8 +69,10 @@ interface CatalogProduct {
   manufacturer: string;
   applicationCategory?: {
     technical?: string[];
+    developer?: string[];
     business?: string[];
     platforms?: string[];
+    publiccode?: string[];
   };
   isOpenSource: boolean;
   selfHostable?: boolean;

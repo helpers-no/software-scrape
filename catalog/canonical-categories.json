@@ -5,103 +5,291 @@
     "accounting-and-erp": {
       "name": "Accounting & ERP",
       "mappings": {
-        "technical": ["accounting-and-erp"],
-        "business": ["finance"]
+        "technical": [
+          "accounting-and-erp"
+        ],
+        "business": [
+          "finance"
+        ]
       },
-      "aliases": ["erp", "accounting", "accounting-software", "erp-software"]
+      "aliases": [
+        "erp",
+        "accounting",
+        "accounting-software",
+        "erp-software"
+      ]
+    },
+    "analytics": {
+      "name": "Analytics",
+      "mappings": {
+        "technical": [
+          "analytics"
+        ],
+        "business": [
+          "analytics"
+        ]
+      },
+      "aliases": [
+        "Analytics",
+        "Data analytics"
+      ]
     },
     "api-gateway": {
       "name": "API Gateway",
       "mappings": {
-        "technical": ["api-gateway"],
-        "developer": ["api-gateway"]
+        "technical": [
+          "api-gateway"
+        ],
+        "developer": [
+          "api-gateway"
+        ]
       },
-      "aliases": ["API Gateway", "Remote Procedure Call", "API Management", "api-management"]
+      "aliases": [
+        "API Gateway",
+        "Remote Procedure Call",
+        "API Management",
+        "api-management"
+      ]
     },
     "automation": {
       "name": "Automation",
       "mappings": {
-        "technical": ["automation"]
+        "technical": [
+          "automation"
+        ],
+        "developer": [
+          "automation"
+        ]
       },
-      "aliases": ["ai-agent-platforms", "ai-chat-interfaces", "ai-personal-assistants", "process-automation"]
+      "aliases": [
+        "ai-agent-platforms",
+        "ai-chat-interfaces",
+        "ai-personal-assistants",
+        "process-automation"
+      ]
     },
     "baas": {
       "name": "Backend as a Service",
       "mappings": {
-        "technical": ["baas"]
+        "technical": [
+          "baas"
+        ],
+        "developer": [
+          "serverless-functions"
+        ]
       },
-      "aliases": ["backend-as-a-service-baas", "backend-as-a-service", "baas-backend"]
+      "aliases": [
+        "backend-as-a-service-baas",
+        "backend-as-a-service",
+        "baas-backend"
+      ]
     },
     "backup": {
       "name": "Backup",
       "mappings": {
-        "technical": ["backup"]
+        "technical": [
+          "backup"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["backup-software", "data-backup"]
+      "aliases": [
+        "backup-software",
+        "data-backup"
+      ]
     },
     "block-storage": {
       "name": "Block Storage",
       "mappings": {
-        "developer": ["block-storage"]
+        "developer": [
+          "block-storage"
+        ],
+        "technical": [
+          "storage"
+        ]
       },
-      "aliases": ["Cloud Native Storage", "Block Storage"]
+      "aliases": [
+        "Cloud Native Storage",
+        "Block Storage"
+      ]
     },
     "business-application": {
       "name": "Business Application",
       "mappings": {
-        "technical": ["business-application"]
+        "technical": [
+          "business-application"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["survey", "business-software"]
+      "aliases": [
+        "survey",
+        "business-software",
+        "productivity-utilities",
+        "Enterprise"
+      ]
     },
     "business-intelligence": {
       "name": "Business Intelligence",
       "mappings": {
-        "technical": ["business-intelligence"],
-        "business": ["analytics"]
+        "technical": [
+          "business-intelligence"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["bi", "bi-tools"]
+      "aliases": [
+        "bi",
+        "bi-tools",
+        "bi-platforms"
+      ]
+    },
+    "caching": {
+      "name": "Caching",
+      "mappings": {
+        "developer": [
+          "caching"
+        ],
+        "technical": [
+          "database"
+        ]
+      },
+      "aliases": [
+        "In-Memory",
+        "caching",
+        "redis"
+      ]
     },
     "cdn": {
       "name": "Content Delivery Network",
       "mappings": {
-        "technical": ["cdn"]
+        "technical": [
+          "cdn"
+        ],
+        "developer": [
+          "cdn"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["content-delivery-network", "CDN"]
+      "aliases": [
+        "content-delivery-network",
+        "CDN"
+      ]
     },
     "ci-cd": {
       "name": "CI/CD",
       "mappings": {
-        "developer": ["ci-cd"]
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["Continuous Integration & Delivery", "continuous-integration", "continuous-delivery"]
+      "aliases": [
+        "Continuous Integration & Delivery",
+        "continuous-integration",
+        "continuous-delivery",
+        "DevOps",
+        "CI/CD"
+      ]
     },
     "cloud-storage": {
       "name": "Cloud Storage",
       "mappings": {
-        "technical": ["cloud-storage"],
-        "business": ["storage"]
+        "technical": [
+          "cloud-storage"
+        ],
+        "business": [
+          "storage"
+        ]
       },
-      "aliases": ["google-drive", "dropbox", "cloud-file-sync-share", "storage", "file-sync"]
+      "aliases": [
+        "google-drive",
+        "dropbox",
+        "cloud-file-sync-share",
+        "storage",
+        "file-sync"
+      ]
     },
     "collaboration": {
       "name": "Collaboration",
       "mappings": {
-        "technical": ["collaboration"],
-        "business": ["collaboration"]
+        "technical": [
+          "collaboration"
+        ],
+        "business": [
+          "collaboration"
+        ]
       },
-      "aliases": ["google-docs", "microsoft-teams", "collaborative-workspaces", "team-communication", "calendar", "teamwork"]
+      "aliases": [
+        "google-docs",
+        "microsoft-teams",
+        "collaborative-workspaces",
+        "team-communication",
+        "calendar",
+        "teamwork"
+      ]
+    },
+    "compute": {
+      "name": "Compute",
+      "mappings": {
+        "technical": [
+          "compute"
+        ],
+        "developer": [
+          "serverless-functions"
+        ],
+        "business": [
+          "operations"
+        ]
+      },
+      "aliases": [
+        "Compute",
+        "Core compute",
+        "virtual-machines",
+        "Virtual Machines",
+        "edge-computing"
+      ]
     },
     "container-management": {
       "name": "Container Management",
       "mappings": {
-        "technical": ["container-management"]
+        "technical": [
+          "container-management"
+        ],
+        "developer": [
+          "container-orchestration"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["container-orchestration", "container-registry"]
+      "aliases": [
+        "container-orchestration",
+        "container-registry"
+      ]
     },
     "container-orchestration": {
       "name": "Container Orchestration",
       "mappings": {
-        "developer": ["container-orchestration"]
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
       },
       "aliases": [
         "Scheduling & Orchestration",
@@ -111,463 +299,1229 @@
         "PaaS/Container Service",
         "Orchestration",
         "Container & Kubernetes",
-        "kubernetes"
+        "kubernetes",
+        "Container services"
       ]
     },
     "container-registry": {
       "name": "Container Registry",
       "mappings": {
-        "developer": ["container-registry"]
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
       },
-      "aliases": ["Container Registry", "Application Definition & Image Build", "docker-registry"]
+      "aliases": [
+        "Container Registry",
+        "Application Definition & Image Build",
+        "docker-registry"
+      ]
     },
     "container-runtime": {
       "name": "Container Runtime",
       "mappings": {
-        "developer": ["container-runtime"]
+        "developer": [
+          "container-runtime"
+        ],
+        "technical": [
+          "container-management"
+        ]
       },
-      "aliases": ["Container Runtime", "Runtimes"]
+      "aliases": [
+        "Container Runtime",
+        "Runtimes"
+      ]
     },
     "content-management-system": {
       "name": "Content Management System",
       "mappings": {
-        "technical": ["content-management-system"],
-        "business": ["content-management"]
+        "technical": [
+          "content-management-system"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["cms", "headless-cms", "website-builder"]
+      "aliases": [
+        "cms",
+        "headless-cms",
+        "website-builder",
+        "website-builders"
+      ]
     },
     "customer-relationship-management": {
       "name": "CRM",
       "mappings": {
-        "technical": ["customer-relationship-management"],
-        "business": ["sales"]
+        "technical": [
+          "customer-relationship-management"
+        ],
+        "business": [
+          "sales"
+        ]
       },
-      "aliases": ["crm", "customer-management"]
+      "aliases": [
+        "crm",
+        "customer-management"
+      ]
     },
     "data-analytics": {
       "name": "Data Analytics",
       "mappings": {
-        "technical": ["data-analytics"],
-        "business": ["analytics"]
+        "technical": [
+          "data-analytics"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["analytics", "data-visualization", "google-analytics", "Analytics", "Big Data", "Data Warehouse"]
+      "aliases": [
+        "analytics",
+        "data-visualization",
+        "google-analytics",
+        "Analytics",
+        "Big Data",
+        "Data Warehouse",
+        "Data analytics"
+      ]
     },
     "database": {
       "name": "Database",
       "mappings": {
-        "technical": ["database"]
+        "technical": [
+          "database"
+        ],
+        "developer": [
+          "relational-database"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["Database", "relational-database", "document-database", "graph-database", "time-series-database", "vector-database"]
+      "aliases": [
+        "Database",
+        "relational-database",
+        "document-database",
+        "graph-database",
+        "time-series-database",
+        "vector-database",
+        "data-management-platform",
+        "Data Architecture",
+        "database-management",
+        "relational-databases-sql",
+        "database-tools-guis",
+        "cloud-database"
+      ]
     },
     "devops": {
       "name": "DevOps",
       "mappings": {
-        "technical": ["devops"]
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["ci-cd", "gitops", "infrastructure-as-code", "version-control", "DevOps"]
+      "aliases": [
+        "ci-cd",
+        "gitops",
+        "infrastructure-as-code",
+        "version-control",
+        "DevOps"
+      ]
     },
     "distributed-tracing": {
       "name": "Distributed Tracing",
       "mappings": {
-        "developer": ["distributed-tracing"]
+        "developer": [
+          "distributed-tracing"
+        ],
+        "technical": [
+          "monitoring"
+        ]
       },
-      "aliases": ["Tracing", "tracing"]
+      "aliases": [
+        "Tracing",
+        "tracing"
+      ]
     },
     "dns": {
       "name": "DNS",
       "mappings": {
-        "developer": ["dns"]
+        "developer": [
+          "dns"
+        ],
+        "technical": [
+          "networking"
+        ]
       },
-      "aliases": ["DNS", "dns-management"]
+      "aliases": [
+        "DNS",
+        "dns-management"
+      ]
     },
     "document-database": {
       "name": "Document Database",
       "mappings": {
-        "developer": ["document-database"]
+        "developer": [
+          "document-database"
+        ],
+        "technical": [
+          "database"
+        ]
       },
-      "aliases": ["NoSQL", "nosql", "mongodb"]
+      "aliases": [
+        "NoSQL",
+        "nosql",
+        "mongodb"
+      ]
     },
     "document-management": {
       "name": "Document Management",
       "mappings": {
-        "technical": ["document-management"]
+        "technical": [
+          "document-management"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["documentation", "document-management-system", "dms"]
+      "aliases": [
+        "documentation",
+        "document-management-system",
+        "dms",
+        "file-management"
+      ]
     },
     "e-commerce": {
       "name": "E-Commerce",
       "mappings": {
-        "technical": ["e-commerce"],
-        "business": ["sales"]
+        "technical": [
+          "e-commerce"
+        ],
+        "business": [
+          "sales"
+        ]
       },
-      "aliases": ["ecommerce", "online-store"]
+      "aliases": [
+        "ecommerce",
+        "online-store"
+      ]
     },
     "e-learning": {
       "name": "E-Learning",
       "mappings": {
-        "technical": ["e-learning"],
-        "business": ["education"]
+        "technical": [
+          "e-learning"
+        ],
+        "business": [
+          "education"
+        ]
       },
-      "aliases": ["lms", "learning-management-system", "education", "E-Learning & Education"]
+      "aliases": [
+        "lms",
+        "learning-management-system",
+        "education",
+        "E-Learning & Education"
+      ]
+    },
+    "e-signature": {
+      "name": "E-Signature",
+      "mappings": {
+        "technical": [
+          "e-signature"
+        ],
+        "business": [
+          "productivity"
+        ]
+      },
+      "aliases": [
+        "electronic-signature",
+        "digital-signature",
+        "docusign"
+      ]
     },
     "email-server": {
       "name": "Email Server",
       "mappings": {
-        "technical": ["email-server"]
+        "technical": [
+          "email-server"
+        ],
+        "business": [
+          "communication"
+        ]
       },
-      "aliases": ["email", "email-client", "mail-server"]
+      "aliases": [
+        "email",
+        "email-client",
+        "mail-server"
+      ]
     },
     "file-sharing": {
       "name": "File Sharing",
       "mappings": {
-        "technical": ["file-sharing"]
+        "technical": [
+          "file-sharing"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["wetransfer", "file-transfer"]
-    },
-    "geospatial": {
-      "name": "Geospatial",
-      "mappings": {
-        "technical": ["geospatial"]
-      },
-      "aliases": ["gis", "mapping", "GeoSpatial", "geographic-information-system"]
+      "aliases": [
+        "wetransfer",
+        "file-transfer"
+      ]
     },
     "file-storage": {
       "name": "File Storage",
       "mappings": {
-        "developer": ["file-storage"]
+        "developer": [
+          "file-storage"
+        ],
+        "technical": [
+          "storage"
+        ]
       },
-      "aliases": ["File Storage"]
+      "aliases": [
+        "File Storage"
+      ]
     },
     "finance": {
       "name": "Finance",
       "mappings": {
-        "technical": ["finance"],
-        "business": ["finance"]
+        "technical": [
+          "finance"
+        ],
+        "business": [
+          "finance"
+        ]
       },
-      "aliases": ["splitwise", "tricount", "invoicing", "billing", "payments"]
+      "aliases": [
+        "splitwise",
+        "tricount",
+        "invoicing",
+        "billing",
+        "payments"
+      ]
+    },
+    "geospatial": {
+      "name": "Geospatial",
+      "mappings": {
+        "technical": [
+          "geospatial"
+        ],
+        "business": [
+          "analytics"
+        ]
+      },
+      "aliases": [
+        "gis",
+        "mapping",
+        "GeoSpatial",
+        "geographic-information-system"
+      ]
     },
     "identity-and-access-management": {
       "name": "Identity & Access Management",
       "mappings": {
-        "technical": ["identity-and-access-management"]
+        "technical": [
+          "identity-and-access-management"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["identity-access-management", "iam", "sso", "Identity", "identity-management"]
+      "aliases": [
+        "identity-access-management",
+        "iam",
+        "sso",
+        "Identity",
+        "identity-management",
+        "authentication-sso"
+      ]
     },
     "infrastructure-as-a-service-iaas": {
       "name": "Infrastructure as a Service",
       "mappings": {
-        "technical": ["infrastructure-as-a-service-iaas"]
+        "technical": [
+          "infrastructure-as-a-service-iaas"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["iaas", "cloud-infrastructure"]
+      "aliases": [
+        "iaas",
+        "cloud-infrastructure"
+      ]
     },
     "infrastructure-as-code": {
       "name": "Infrastructure as Code",
       "mappings": {
-        "developer": ["infrastructure-as-code"]
+        "developer": [
+          "infrastructure-as-code"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["Automation & Configuration", "iac", "terraform"]
+      "aliases": [
+        "Automation & Configuration",
+        "iac",
+        "terraform"
+      ]
+    },
+    "infrastructure-management": {
+      "name": "Infrastructure Management",
+      "mappings": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      },
+      "aliases": [
+        "Management",
+        "Migration",
+        "infrastructure-management",
+        "remote-device-management",
+        "Orchestration & Management",
+        "Operations",
+        "General Orchestration",
+        "Management tools",
+        "server-control-panel"
+      ]
+    },
+    "iot": {
+      "name": "IoT",
+      "mappings": {
+        "technical": [
+          "iot"
+        ],
+        "business": [
+          "operations"
+        ]
+      },
+      "aliases": [
+        "IoT",
+        "internet-of-things"
+      ]
     },
     "knowledge-management": {
       "name": "Knowledge Management",
       "mappings": {
-        "technical": ["knowledge-management"]
+        "technical": [
+          "knowledge-management"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["note-taking", "personal-knowledge-management-pkm", "pkm", "notes"]
+      "aliases": [
+        "note-taking",
+        "personal-knowledge-management-pkm",
+        "pkm",
+        "notes"
+      ]
     },
     "llm-inference": {
       "name": "LLM Inference",
       "mappings": {
-        "developer": ["llm-inference"]
+        "developer": [
+          "llm-inference"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["AI Agents", "Agentic AI", "ai-inference", "llm"]
+      "aliases": [
+        "AI Agents",
+        "Agentic AI",
+        "ai-inference",
+        "llm"
+      ]
     },
     "load-balancer": {
       "name": "Load Balancer",
       "mappings": {
-        "developer": ["load-balancer"]
+        "developer": [
+          "load-balancer"
+        ],
+        "technical": [
+          "networking"
+        ]
       },
-      "aliases": ["Service Proxy", "Load Balancing", "load-balancing"]
+      "aliases": [
+        "Service Proxy",
+        "Load Balancing",
+        "load-balancing"
+      ]
     },
     "log-management": {
       "name": "Log Management",
       "mappings": {
-        "developer": ["log-management"]
+        "developer": [
+          "log-management"
+        ],
+        "technical": [
+          "monitoring"
+        ]
       },
-      "aliases": ["Logging", "logging", "log-aggregation"]
+      "aliases": [
+        "Logging",
+        "logging",
+        "log-aggregation"
+      ]
     },
     "low-code-platform": {
       "name": "Low-Code Platform",
       "mappings": {
-        "technical": ["low-code-platform"]
+        "technical": [
+          "low-code-platform"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["low-code-no-code", "form-builder", "no-code"]
+      "aliases": [
+        "low-code-no-code",
+        "form-builder",
+        "no-code"
+      ]
     },
     "marketing-automation": {
       "name": "Marketing Automation",
       "mappings": {
-        "technical": ["marketing-automation"],
-        "business": ["marketing"]
+        "technical": [
+          "marketing-automation"
+        ],
+        "business": [
+          "marketing"
+        ]
       },
-      "aliases": ["email-marketing", "marketing-software"]
+      "aliases": [
+        "email-marketing",
+        "marketing-software",
+        "social-media-management"
+      ]
+    },
+    "media": {
+      "name": "Media",
+      "mappings": {
+        "technical": [
+          "media"
+        ],
+        "business": [
+          "content-management"
+        ]
+      },
+      "aliases": [
+        "Media",
+        "media-processing"
+      ]
     },
     "media-management": {
       "name": "Media Management",
       "mappings": {
-        "technical": ["media-management"]
+        "technical": [
+          "media-management"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["photo-management", "digital-asset-management", "dam"]
+      "aliases": [
+        "photo-management",
+        "digital-asset-management",
+        "dam"
+      ]
     },
     "media-server": {
       "name": "Media Server",
       "mappings": {
-        "technical": ["media-server"]
+        "technical": [
+          "media-server"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["streaming-server", "media-streaming"]
+      "aliases": [
+        "streaming-server",
+        "media-streaming",
+        "live-video-streaming"
+      ]
     },
     "message-queue": {
       "name": "Message Queue",
       "mappings": {
-        "developer": ["message-queue"]
+        "developer": [
+          "message-queue"
+        ],
+        "technical": [
+          "messaging"
+        ],
+        "business": [
+          "communication"
+        ]
       },
-      "aliases": ["Streaming & Messaging", "Messaging", "message-broker", "mq"]
+      "aliases": [
+        "Streaming & Messaging",
+        "Messaging",
+        "message-broker",
+        "mq"
+      ]
     },
     "messaging": {
       "name": "Messaging",
       "mappings": {
-        "technical": ["messaging"]
+        "technical": [
+          "messaging"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication"
+        ]
       },
-      "aliases": ["facebook-messenger", "whatsapp", "customer-communication-platforms", "chat", "instant-messaging"]
+      "aliases": [
+        "facebook-messenger",
+        "whatsapp",
+        "customer-communication-platforms",
+        "chat",
+        "instant-messaging",
+        "team-chat-messaging"
+      ]
     },
     "metrics-monitoring": {
       "name": "Metrics & Monitoring",
       "mappings": {
-        "developer": ["metrics-monitoring"]
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "technical": [
+          "monitoring"
+        ]
       },
-      "aliases": ["Monitoring"]
+      "aliases": [
+        "Monitoring"
+      ]
     },
     "ml-platform": {
       "name": "ML Platform",
       "mappings": {
-        "developer": ["ml-platform"]
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["ML Serving", "Model Observability", "Data Science", "AI & Machine Learning", "machine-learning", "mlops"]
+      "aliases": [
+        "ML Serving",
+        "Model Observability",
+        "Data Science",
+        "AI & Machine Learning",
+        "machine-learning",
+        "mlops",
+        "Artificial intelligence & machine learning",
+        "Generative AI services",
+        "ML platform"
+      ]
     },
     "monitoring": {
       "name": "Monitoring",
       "mappings": {
-        "technical": ["monitoring"]
+        "technical": [
+          "monitoring"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["observability", "log-management", "alerting", "apm"]
+      "aliases": [
+        "observability",
+        "log-management",
+        "alerting",
+        "apm",
+        "performance-monitoring-apm",
+        "infrastructure-monitoring",
+        "product-analytics",
+        "network-monitoring",
+        "network-testing"
+      ]
     },
     "network-security": {
       "name": "Network Security",
       "mappings": {
-        "technical": ["network-security"]
+        "technical": [
+          "network-security"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["vpn", "firewall"]
+      "aliases": [
+        "vpn",
+        "firewall"
+      ]
     },
     "networking": {
       "name": "Networking",
       "mappings": {
-        "technical": ["networking"]
+        "technical": [
+          "networking"
+        ],
+        "developer": [
+          "service-mesh"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["Networking", "service-mesh", "load-balancer", "dns", "network-infrastructure"]
+      "aliases": [
+        "Networking",
+        "service-mesh",
+        "load-balancer",
+        "dns",
+        "network-infrastructure",
+        "network-management",
+        "Network connectivity"
+      ]
     },
     "object-storage": {
       "name": "Object Storage",
       "mappings": {
-        "technical": ["object-storage"],
-        "developer": ["object-storage"]
+        "technical": [
+          "object-storage"
+        ],
+        "developer": [
+          "object-storage"
+        ]
       },
-      "aliases": ["Object Storage", "s3-compatible"]
+      "aliases": [
+        "Object Storage",
+        "s3-compatible"
+      ]
     },
-    "operating-system": {
-      "name": "Operating System",
+    "observability": {
+      "name": "Observability",
       "mappings": {
-        "technical": ["operating-system"]
+        "developer": [
+          "observability"
+        ],
+        "technical": [
+          "monitoring"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["os", "linux-distribution", "Operating Systems"]
+      "aliases": [
+        "Chaos Engineering",
+        "Continuous Optimization"
+      ]
     },
     "office-suite": {
       "name": "Office Suite",
       "mappings": {
-        "technical": ["office-suite"],
-        "business": ["productivity"]
+        "technical": [
+          "office-suite"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["microsoft-office", "office-productivity"]
+      "aliases": [
+        "microsoft-office",
+        "office-productivity"
+      ]
+    },
+    "operating-system": {
+      "name": "Operating System",
+      "mappings": {
+        "technical": [
+          "operating-system"
+        ],
+        "business": [
+          "productivity"
+        ]
+      },
+      "aliases": [
+        "os",
+        "linux-distribution",
+        "Operating Systems"
+      ]
     },
     "paas": {
       "name": "Platform as a Service",
       "mappings": {
-        "technical": ["paas"]
+        "technical": [
+          "paas"
+        ],
+        "developer": [
+          "serverless-functions"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["platform-as-a-service-paas", "paas-deployment-tools", "app-platform"]
+      "aliases": [
+        "platform-as-a-service-paas",
+        "paas-deployment-tools",
+        "app-platform"
+      ]
     },
     "programming-language": {
       "name": "Programming Language",
       "mappings": {
-        "technical": ["programming-language"],
-        "developer": ["programming-language"]
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
       },
-      "aliases": ["language", "compiler", "interpreter", "Programming Languages"]
+      "aliases": [
+        "language",
+        "compiler",
+        "interpreter",
+        "Programming Languages"
+      ]
     },
     "project-management": {
       "name": "Project Management",
       "mappings": {
-        "technical": ["project-management"],
-        "business": ["project-management"]
+        "technical": [
+          "project-management"
+        ],
+        "business": [
+          "project-management"
+        ]
       },
-      "aliases": ["project-management-suites", "scheduling", "task-management"]
+      "aliases": [
+        "project-management-suites",
+        "scheduling",
+        "task-management"
+      ]
     },
     "relational-database": {
       "name": "Relational Database",
       "mappings": {
-        "developer": ["relational-database"]
+        "developer": [
+          "relational-database"
+        ],
+        "technical": [
+          "database"
+        ]
       },
-      "aliases": ["Database", "Relational Database", "sql-database", "rdbms"]
+      "aliases": [
+        "Database",
+        "Relational Database",
+        "sql-database",
+        "rdbms"
+      ]
     },
     "search-engine": {
       "name": "Search Engine",
       "mappings": {
-        "developer": ["search-engine"]
+        "developer": [
+          "search-engine"
+        ],
+        "technical": [
+          "database"
+        ]
       },
-      "aliases": ["google-search", "full-text-search", "elasticsearch"]
+      "aliases": [
+        "google-search",
+        "full-text-search",
+        "elasticsearch"
+      ]
     },
     "secrets-management": {
       "name": "Secrets Management",
       "mappings": {
-        "developer": ["secrets-management"]
+        "developer": [
+          "secrets-management"
+        ],
+        "technical": [
+          "security"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["Security & Compliance", "Key Management", "vault", "key-management"]
+      "aliases": [
+        "Security & Compliance",
+        "Key Management",
+        "vault",
+        "key-management"
+      ]
     },
     "security": {
       "name": "Security",
       "mappings": {
-        "technical": ["security"]
+        "technical": [
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["google-recaptcha", "Security", "secrets-management", "password-manager", "cybersecurity"]
+      "aliases": [
+        "google-recaptcha",
+        "Security",
+        "secrets-management",
+        "password-manager",
+        "cybersecurity",
+        "Security & identity"
+      ]
     },
     "serverless-functions": {
       "name": "Serverless Functions",
       "mappings": {
-        "developer": ["serverless-functions"]
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
       },
-      "aliases": ["Installable Platform", "Hosted Platform", "Tools", "Framework", "Serverless", "faas", "lambda"]
+      "aliases": [
+        "Installable Platform",
+        "Hosted Platform",
+        "Tools",
+        "Framework",
+        "Serverless",
+        "faas",
+        "lambda",
+        "Embedded Functions",
+        "Hosted Platforms"
+      ]
     },
     "service-mesh": {
       "name": "Service Mesh",
       "mappings": {
-        "developer": ["service-mesh"]
+        "developer": [
+          "service-mesh"
+        ],
+        "technical": [
+          "networking"
+        ]
       },
-      "aliases": ["Cloud Native Network", "Coordination & Service Discovery", "Service Mesh"]
+      "aliases": [
+        "Cloud Native Network",
+        "Coordination & Service Discovery",
+        "Service Mesh"
+      ]
     },
     "social-networking": {
       "name": "Social Networking",
       "mappings": {
-        "technical": ["social-networking"]
+        "technical": [
+          "social-networking"
+        ],
+        "business": [
+          "communication"
+        ]
       },
-      "aliases": ["forum", "community-platform"]
+      "aliases": [
+        "forum",
+        "community-platform"
+      ]
     },
     "software-development-tool": {
       "name": "Software Development Tool",
       "mappings": {
-        "technical": ["software-development-tool"]
+        "technical": [
+          "software-development-tool"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["ai-development-platforms", "code-editor", "ide", "development-tools"]
+      "aliases": [
+        "ai-development-platforms",
+        "code-editor",
+        "ide",
+        "development-tools",
+        "Developer tools",
+        "Tooling",
+        "ai-coding-assistants",
+        "Build"
+      ]
     },
     "static-site-generator": {
       "name": "Static Site Generator",
       "mappings": {
-        "technical": ["static-site-generator"]
+        "technical": [
+          "static-site-generator"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["ssg", "jamstack"]
+      "aliases": [
+        "ssg",
+        "jamstack"
+      ]
+    },
+    "storage": {
+      "name": "Storage",
+      "mappings": {
+        "technical": [
+          "storage"
+        ],
+        "developer": [
+          "block-storage"
+        ],
+        "business": [
+          "operations"
+        ]
+      },
+      "aliases": [
+        "Storage"
+      ]
     },
     "time-tracking": {
       "name": "Time Tracking",
       "mappings": {
-        "technical": ["time-tracking"]
+        "technical": [
+          "time-tracking"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["timesheet", "time-management"]
+      "aliases": [
+        "timesheet",
+        "time-management"
+      ]
+    },
+    "uncategorized": {
+      "name": "Uncategorized",
+      "mappings": {
+        "technical": [
+          "_needs-review"
+        ]
+      },
+      "aliases": [
+        "other",
+        "misc",
+        "miscellaneous",
+        "uncategorized",
+        "general",
+        "unknown"
+      ]
     },
     "url-shortening": {
       "name": "URL Shortening",
       "mappings": {
-        "technical": ["url-shortening"]
+        "technical": [
+          "url-shortening"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["url-shortener", "link-management", "link-shortener"]
+      "aliases": [
+        "url-shortener",
+        "link-management",
+        "link-shortener",
+        "link-management-shorteners"
+      ]
     },
     "vector-database": {
       "name": "Vector Database",
       "mappings": {
-        "developer": ["vector-database"]
+        "developer": [
+          "vector-database"
+        ],
+        "technical": [
+          "database"
+        ]
       },
-      "aliases": ["Vector Database", "embeddings-database"]
+      "aliases": [
+        "Vector Database",
+        "embeddings-database"
+      ]
     },
     "video-conferencing": {
       "name": "Video Conferencing",
       "mappings": {
-        "technical": ["video-conferencing"],
-        "business": ["collaboration"]
+        "technical": [
+          "video-conferencing"
+        ],
+        "business": [
+          "collaboration"
+        ]
       },
-      "aliases": ["google-meet", "google-hangouts", "skype", "zoom", "video-meetings"]
+      "aliases": [
+        "google-meet",
+        "google-hangouts",
+        "skype",
+        "zoom",
+        "video-meetings"
+      ]
     },
     "vpn": {
       "name": "VPN",
       "mappings": {
-        "developer": ["vpn"]
+        "developer": [
+          "vpn"
+        ],
+        "technical": [
+          "network-security"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["VPN", "virtual-private-network"]
+      "aliases": [
+        "VPN",
+        "virtual-private-network"
+      ]
     },
     "waf": {
       "name": "Web Application Firewall",
       "mappings": {
-        "developer": ["waf"]
+        "developer": [
+          "waf"
+        ],
+        "technical": [
+          "security"
+        ],
+        "business": [
+          "security"
+        ]
       },
-      "aliases": ["Security", "web-firewall"]
+      "aliases": [
+        "Security",
+        "web-firewall"
+      ]
     },
     "web-analytics": {
       "name": "Web Analytics",
       "mappings": {
-        "technical": ["web-analytics"]
+        "technical": [
+          "web-analytics"
+        ],
+        "business": [
+          "analytics"
+        ]
       },
-      "aliases": ["website-analytics", "traffic-analytics"]
+      "aliases": [
+        "website-analytics",
+        "traffic-analytics"
+      ]
     },
     "web-browser": {
       "name": "Web Browser",
       "mappings": {
-        "technical": ["web-browser"]
+        "technical": [
+          "web-browser"
+        ],
+        "business": [
+          "development"
+        ]
       },
-      "aliases": ["browser", "Web Browsers & Extensions", "browser-extension"]
+      "aliases": [
+        "browser",
+        "Web Browsers & Extensions",
+        "browser-extension",
+        "google-chrome"
+      ]
     },
     "web-framework": {
       "name": "Web Framework",
       "mappings": {
-        "technical": ["web-framework"],
-        "developer": ["web-framework"]
+        "technical": [
+          "web-framework"
+        ],
+        "developer": [
+          "web-framework"
+        ]
       },
-      "aliases": ["framework", "Web Frameworks", "backend-framework", "frontend-framework"]
+      "aliases": [
+        "framework",
+        "Web Frameworks",
+        "backend-framework",
+        "frontend-framework",
+        "Application Frameworks",
+        "llm-application-frameworks"
+      ]
     },
     "web-server": {
       "name": "Web Server",
       "mappings": {
-        "technical": ["web-server"],
-        "developer": ["web-server"]
+        "technical": [
+          "web-server"
+        ],
+        "developer": [
+          "web-server"
+        ]
       },
-      "aliases": ["http-server", "Web Servers", "reverse-proxy"]
+      "aliases": [
+        "http-server",
+        "Web Servers",
+        "reverse-proxy"
+      ]
     },
     "wiki-software": {
       "name": "Wiki Software",
       "mappings": {
-        "technical": ["wiki-software"]
+        "technical": [
+          "wiki-software"
+        ],
+        "business": [
+          "content-management"
+        ]
       },
-      "aliases": ["wiki", "knowledge-base"]
+      "aliases": [
+        "wiki",
+        "knowledge-base"
+      ]
     },
     "workflow-automation": {
       "name": "Workflow Automation",
       "mappings": {
-        "technical": ["workflow-automation"]
+        "technical": [
+          "workflow-automation"
+        ],
+        "business": [
+          "productivity"
+        ]
       },
-      "aliases": ["workflow-orchestration", "business-process-automation", "bpm"]
+      "aliases": [
+        "workflow-orchestration",
+        "business-process-automation",
+        "bpm"
+      ]
     }
   }
 }

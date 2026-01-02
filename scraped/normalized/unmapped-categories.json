@@ -1,52 +1,16 @@
 {
-  "generatedAt": "2026-01-01T22:45:15.524Z",
+  "generatedAt": "2026-01-02T09:50:10.496Z",
   "summary": {
-    "totalUnmapped": 459,
+    "totalUnmapped": 403,
     "bySource": {
-      "cloud-service-map": 155,
-      "euro-stack": 14,
-      "cncf-landscape": 27,
-      "openalternative": 214,
-      "switching-software": 49
+      "euro-stack": 1,
+      "cncf-landscape": 18,
+      "cloud-service-map": 135,
+      "openalternative": 201,
+      "switching-software": 48
     }
   },
   "unmapped": [
-    {
-      "category": "Artificial intelligence & machine learning",
-      "source": "cloud-service-map",
-      "productCount": 79,
-      "exampleProducts": [
-        "recommender",
-        "aws-cost-optimization",
-        "azure-cost-management",
-        "dialogflow",
-        "conversational-agents"
-      ]
-    },
-    {
-      "category": "Security & identity",
-      "source": "cloud-service-map",
-      "productCount": 77,
-      "exampleProducts": [
-        "certificate-authority-service",
-        "aws-private-certificate-authority-aws-private-ca",
-        "identity-platform",
-        "amazon-cognito",
-        "azure-active-directory-b2c"
-      ]
-    },
-    {
-      "category": "Compute",
-      "source": "cloud-service-map",
-      "productCount": 59,
-      "exampleProducts": [
-        "cloud-gpus",
-        "amazon-elastic-compute-cloud-ec2-vm-family-trn1",
-        "inf1",
-        "p5",
-        "azure-nd-vm-family-h100"
-      ]
-    },
     {
       "category": "other",
       "source": "euro-stack",
@@ -57,18 +21,6 @@
         "alpine-linux",
         "apache-http-server",
         "apache-solr"
-      ]
-    },
-    {
-      "category": "network-management",
-      "source": "euro-stack",
-      "productCount": 54,
-      "exampleProducts": [
-        "amari-ue-simbox-series",
-        "bunny-dns",
-        "cloudns",
-        "compose-edge-computing",
-        "compose-management-platforms"
       ]
     },
     {
@@ -84,114 +36,6 @@
       ]
     },
     {
-      "category": "Data analytics",
-      "source": "cloud-service-map",
-      "productCount": 44,
-      "exampleProducts": [
-        "looker",
-        "amazon-quicksight",
-        "microsoft-power-bi",
-        "dataplex-universal-catalog",
-        "amazon-datazone"
-      ]
-    },
-    {
-      "category": "Developer tools",
-      "source": "cloud-service-map",
-      "productCount": 44,
-      "exampleProducts": [
-        "google-cloud-sdk",
-        "aws-sdks",
-        "azure-sdks",
-        "cloud-code-for-intellij",
-        "aws-toolkit-for-intellij"
-      ]
-    },
-    {
-      "category": "Core compute",
-      "source": "cloud-service-map",
-      "productCount": 34,
-      "exampleProducts": [
-        "cloud-gpus",
-        "amazon-elastic-compute-cloud-ec2-vm-family-trn1",
-        "inf1",
-        "p5",
-        "azure-nd-vm-family-h100"
-      ]
-    },
-    {
-      "category": "Continuous Optimization",
-      "source": "cncf-landscape",
-      "productCount": 26,
-      "exampleProducts": [
-        "akamas",
-        "bmc-helix",
-        "cast-ai",
-        "cloudpilot-ai",
-        "cloudzero"
-      ]
-    },
-    {
-      "category": "data-management-platform",
-      "source": "euro-stack",
-      "productCount": 24,
-      "exampleProducts": [
-        "arx-data-anonymization-tool",
-        "big-data-hub-bdh",
-        "cloudbeaver",
-        "commanders-act-tagcommander",
-        "data-exchange-platform"
-      ]
-    },
-    {
-      "category": "Migration",
-      "source": "cloud-service-map",
-      "productCount": 24,
-      "exampleProducts": [
-        "migrate-to-containers",
-        "aws-app2container",
-        "azure-migrate-app-containerization",
-        "migrate-to-virtual-machines",
-        "aws-server-migration-service"
-      ]
-    },
-    {
-      "category": "Data Architecture",
-      "source": "cncf-landscape",
-      "productCount": 22,
-      "exampleProducts": [
-        "fluid",
-        "redis",
-        "valkey",
-        "clickhouse",
-        "apache-pinot"
-      ]
-    },
-    {
-      "category": "Container services",
-      "source": "cloud-service-map",
-      "productCount": 20,
-      "exampleProducts": [
-        "cloud-deploy",
-        "aws-codepipeline",
-        "aws-codedeploy",
-        "azure-devops",
-        "github-enterprise"
-      ]
-    },
-    {
-      "category": "Network connectivity",
-      "source": "cloud-service-map",
-      "productCount": 20,
-      "exampleProducts": [
-        "cloud-router",
-        "aws-transit-gateway",
-        "aws-direct-connect",
-        "azure-route-server",
-        "azure-vpn-gateway"
-      ]
-    },
-    {
       "category": "Languages",
       "source": "cncf-landscape",
       "productCount": 18,
@@ -201,90 +45,6 @@
         "c",
         "componentize-js",
         "dart"
-      ]
-    },
-    {
-      "category": "Embedded Functions",
-      "source": "cncf-landscape",
-      "productCount": 17,
-      "exampleProducts": [
-        "kubewarden",
-        "open-policy-agent-opa",
-        "knative",
-        "openfunction",
-        "dapr"
-      ]
-    },
-    {
-      "category": "remote-device-management",
-      "source": "euro-stack",
-      "productCount": 16,
-      "exampleProducts": [
-        "agent-ocs",
-        "apache-guacamole",
-        "flyve-mdm",
-        "fog",
-        "guacamole"
-      ]
-    },
-    {
-      "category": "database-management",
-      "source": "euro-stack",
-      "productCount": 16,
-      "exampleProducts": [
-        "baserow",
-        "beekeeper-studio",
-        "cloudnativepg",
-        "dbeaver",
-        "drbd"
-      ]
-    },
-    {
-      "category": "Orchestration & Management",
-      "source": "cncf-landscape",
-      "productCount": 16,
-      "exampleProducts": [
-        "openyurt",
-        "kubernetes",
-        "spinkube",
-        "container2wasm",
-        "containerd-wasm"
-      ]
-    },
-    {
-      "category": "Application Frameworks",
-      "source": "cncf-landscape",
-      "productCount": 16,
-      "exampleProducts": [
-        "wasmedge-runtime",
-        "ambient",
-        "dapr-sdk",
-        "eunomia-bpf",
-        "extism"
-      ]
-    },
-    {
-      "category": "Generative AI services",
-      "source": "cloud-service-map",
-      "productCount": 16,
-      "exampleProducts": [
-        "gemini-code-assist",
-        "amazon-q-developer",
-        "github-copilot",
-        "gemini-for-google-cloud",
-        "amazon-q-business"
-      ]
-    },
-    {
-      "category": "Operations",
-      "source": "cloud-service-map",
-      "productCount": 15,
-      "exampleProducts": [
-        "cloud-audit-logs",
-        "aws-cloudtrail",
-        "azure-activity-logs",
-        "cloud-logging",
-        "amazon-cloudwatch-logs"
       ]
     },
     {
@@ -300,150 +60,6 @@
       ]
     },
     {
-      "category": "Tooling",
-      "source": "cncf-landscape",
-      "productCount": 13,
-      "exampleProducts": [
-        "asyncify",
-        "binaryen",
-        "cargo",
-        "emscripten",
-        "llvm"
-      ]
-    },
-    {
-      "category": "Media",
-      "source": "cloud-service-map",
-      "productCount": 13,
-      "exampleProducts": [
-        "video-ai",
-        "amazon-rekognition-video",
-        "azure-video-analyzer-for-media",
-        "live-stream-api",
-        "aws-medialive"
-      ]
-    },
-    {
-      "category": "Container Services",
-      "source": "cloud-service-map",
-      "productCount": 13,
-      "exampleProducts": [
-        "config-sync",
-        "azure-arc-for-gitops",
-        "gke-autopilot",
-        "aws-fargate-with-amazon-eks",
-        "azure-aks-automatic"
-      ]
-    },
-    {
-      "category": "link-management-shorteners",
-      "source": "openalternative",
-      "productCount": 13,
-      "exampleProducts": [
-        "brace-to",
-        "dub",
-        "fli-so",
-        "glow",
-        "kutt"
-      ]
-    },
-    {
-      "category": "Build",
-      "source": "cloud-service-map",
-      "productCount": 12,
-      "exampleProducts": [
-        "app-engine",
-        "aws-elastic-beanstalk",
-        "cloud-storage-for-firebase",
-        "aws-amplify-storage",
-        "azure-blob-storage"
-      ]
-    },
-    {
-      "category": "Enterprise",
-      "source": "cloud-service-map",
-      "productCount": 12,
-      "exampleProducts": [
-        "recaptcha-enterprise",
-        "aws-waf-captcha",
-        "aws-fraud",
-        "microsoft-dynamics-fraud",
-        "google-cloud-marketplace"
-      ]
-    },
-    {
-      "category": "Management tools",
-      "source": "cloud-service-map",
-      "productCount": 12,
-      "exampleProducts": [
-        "api-gateway",
-        "amazon-api-gateway",
-        "azure-api-management",
-        "google-cloud-app",
-        "aws-console-mobile-application"
-      ]
-    },
-    {
-      "category": "Security & Identity",
-      "source": "cloud-service-map",
-      "productCount": 12,
-      "exampleProducts": [
-        "workload-identity-federation",
-        "aws-identity",
-        "access-management-roles-anywhere",
-        "workload-identity-federation-in-microsoft-entra-workload-id",
-        "confidential-space"
-      ]
-    },
-    {
-      "category": "productivity-utilities",
-      "source": "openalternative",
-      "productCount": 12,
-      "exampleProducts": [
-        "activitywatch",
-        "amical",
-        "bleachbit",
-        "collabora-online",
-        "harper"
-      ]
-    },
-    {
-      "category": "ai-coding-assistants",
-      "source": "openalternative",
-      "productCount": 12,
-      "exampleProducts": [
-        "aider",
-        "cody",
-        "continue",
-        "forgecode",
-        "kilocode"
-      ]
-    },
-    {
-      "category": "performance-monitoring-apm",
-      "source": "openalternative",
-      "productCount": 12,
-      "exampleProducts": [
-        "checkmate",
-        "coroot",
-        "grafana",
-        "highlight",
-        "hyperdx"
-      ]
-    },
-    {
-      "category": "General Orchestration",
-      "source": "cncf-landscape",
-      "productCount": 11,
-      "exampleProducts": [
-        "armada",
-        "backend-ai",
-        "hami",
-        "karmada",
-        "kubernetes"
-      ]
-    },
-    {
       "category": "Feature Flagging",
       "source": "cncf-landscape",
       "productCount": 11,
@@ -456,114 +72,6 @@
       ]
     },
     {
-      "category": "Chaos Engineering",
-      "source": "cncf-landscape",
-      "productCount": 11,
-      "exampleProducts": [
-        "chaos-mesh",
-        "chaos-toolkit",
-        "chaosblade",
-        "chaoskube",
-        "gremlin"
-      ]
-    },
-    {
-      "category": "Hosted Platforms",
-      "source": "cncf-landscape",
-      "productCount": 11,
-      "exampleProducts": [
-        "azure-kubernetes-service-aks-wasm",
-        "cloudflare-workers-wasm",
-        "cosmonic",
-        "cosmonic-wasm",
-        "fastly-compute-edge"
-      ]
-    },
-    {
-      "category": "CI/CD",
-      "source": "cloud-service-map",
-      "productCount": 11,
-      "exampleProducts": [
-        "cloud-build",
-        "aws-codebuild",
-        "aws-codedeploy",
-        "aws-codepipeline",
-        "azure-devops"
-      ]
-    },
-    {
-      "category": "ML platform",
-      "source": "cloud-service-map",
-      "productCount": 11,
-      "exampleProducts": [
-        "deep-learning-vm-images",
-        "amazon-sagemaker",
-        "amazon-ec2-p3",
-        "azure-data-science-virtual-machines",
-        "vertex-ai"
-      ]
-    },
-    {
-      "category": "llm-application-frameworks",
-      "source": "openalternative",
-      "productCount": 11,
-      "exampleProducts": [
-        "agno",
-        "copilotkit",
-        "dify",
-        "fastgpt",
-        "laminar"
-      ]
-    },
-    {
-      "category": "product-analytics",
-      "source": "openalternative",
-      "productCount": 11,
-      "exampleProducts": [
-        "aptabase",
-        "countly",
-        "databuddy",
-        "growthbook",
-        "litlyx"
-      ]
-    },
-    {
-      "category": "authentication-sso",
-      "source": "openalternative",
-      "productCount": 11,
-      "exampleProducts": [
-        "better-auth",
-        "defguard",
-        "hanko",
-        "jumpserver",
-        "keycloak"
-      ]
-    },
-    {
-      "category": "team-chat-messaging",
-      "source": "openalternative",
-      "productCount": 11,
-      "exampleProducts": [
-        "campfire",
-        "cinny",
-        "element",
-        "mattermost",
-        "revolt-chat"
-      ]
-    },
-    {
-      "category": "infrastructure-monitoring",
-      "source": "openalternative",
-      "productCount": 11,
-      "exampleProducts": [
-        "checkmate",
-        "checkmk",
-        "coroot",
-        "gatus",
-        "gigapipe"
-      ]
-    },
-    {
       "category": "Storage migration",
       "source": "cloud-service-map",
       "productCount": 10,
@@ -573,78 +81,6 @@
         "aws-datasync",
         "azure-data-factory",
         "azure-storage-mover"
-      ]
-    },
-    {
-      "category": "bi-platforms",
-      "source": "openalternative",
-      "productCount": 10,
-      "exampleProducts": [
-        "apache-superset",
-        "chartbrew",
-        "datalens",
-        "evidence",
-        "frappe-insights"
-      ]
-    },
-    {
-      "category": "database-tools-guis",
-      "source": "openalternative",
-      "productCount": 10,
-      "exampleProducts": [
-        "azimutt",
-        "beekeeper-studio",
-        "bytebase",
-        "chat2db",
-        "conar"
-      ]
-    },
-    {
-      "category": "relational-databases-sql",
-      "source": "openalternative",
-      "productCount": 10,
-      "exampleProducts": [
-        "baserow",
-        "cloudberry-database",
-        "cratedb",
-        "databend",
-        "hydra"
-      ]
-    },
-    {
-      "category": "website-builders",
-      "source": "openalternative",
-      "productCount": 10,
-      "exampleProducts": [
-        "btw",
-        "builder",
-        "frappe-builder",
-        "glow",
-        "linky"
-      ]
-    },
-    {
-      "category": "e-signature",
-      "source": "euro-stack",
-      "productCount": 9,
-      "exampleProducts": [
-        "autenti",
-        "docuseal",
-        "esup-signature",
-        "iparapheur",
-        "sign-plus"
-      ]
-    },
-    {
-      "category": "server-control-panel",
-      "source": "euro-stack",
-      "productCount": 9,
-      "exampleProducts": [
-        "cockpit",
-        "ergo",
-        "installatron",
-        "openpanel",
-        "point-of-delivery-pod"
       ]
     },
     {
@@ -1233,30 +669,6 @@
         "onyx",
         "orama",
         "scira"
-      ]
-    },
-    {
-      "category": "network-testing",
-      "source": "euro-stack",
-      "productCount": 6,
-      "exampleProducts": [
-        "amarisoft-callbox-series",
-        "ifconfig-io",
-        "minicore",
-        "minicore-5g",
-        "portchecker"
-      ]
-    },
-    {
-      "category": "file-management",
-      "source": "euro-stack",
-      "productCount": 6,
-      "exampleProducts": [
-        "archifiltre",
-        "filestash",
-        "fpart",
-        "h5ai",
-        "owncloud"
       ]
     },
     {
@@ -1944,28 +1356,6 @@
       ]
     },
     {
-      "category": "cloud-database",
-      "source": "euro-stack",
-      "productCount": 4,
-      "exampleProducts": [
-        "apache-couchdb",
-        "elastisys",
-        "mariadb-columnstore",
-        "mongodb"
-      ]
-    },
-    {
-      "category": "network-monitoring",
-      "source": "euro-stack",
-      "productCount": 4,
-      "exampleProducts": [
-        "librenms",
-        "peanut",
-        "smokeping",
-        "watchyourlan"
-      ]
-    },
-    {
       "category": "amazon-goodreads",
       "source": "switching-software",
       "productCount": 4,
@@ -2445,16 +1835,6 @@
       ]
     },
     {
-      "category": "google-chrome",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "firefox",
-        "librewolf",
-        "tor-browser"
-      ]
-    },
-    {
       "category": "google-translate",
       "source": "switching-software",
       "productCount": 3,
@@ -2652,16 +2032,6 @@
         "video-intelligence-api",
         "amazon-rekognition-video",
         "azure-video-indexer"
-      ]
-    },
-    {
-      "category": "Core Compute",
-      "source": "cloud-service-map",
-      "productCount": 3,
-      "exampleProducts": [
-        "vm-manager",
-        "aws-systems-manager",
-        "azure-update-manager"
       ]
     },
     {
@@ -3432,33 +2802,6 @@
         "papermark",
         "papra",
         "send"
-      ]
-    },
-    {
-      "category": "live-video-streaming",
-      "source": "euro-stack",
-      "productCount": 2,
-      "exampleProducts": [
-        "jet-stream",
-        "nea-cdn-delivery-products"
-      ]
-    },
-    {
-      "category": "social-media-management",
-      "source": "euro-stack",
-      "productCount": 2,
-      "exampleProducts": [
-        "mixpost",
-        "postiz"
-      ]
-    },
-    {
-      "category": "edge-computing",
-      "source": "euro-stack",
-      "productCount": 2,
-      "exampleProducts": [
-        "opennebula-community-edition",
-        "rapid-space"
       ]
     },
     {
