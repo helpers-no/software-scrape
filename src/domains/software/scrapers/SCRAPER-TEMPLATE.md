@@ -12,7 +12,7 @@ When user says **"create a new scraper for: {name}"**, you MUST:
 
 ---
 
-Copy this file to `src/scrapers/{source-name}/PLAN.md` when creating a new scraper.
+Copy this file to `src/domains/software/scrapers/{source-name}/PLAN.md` when creating a new scraper.
 
 ---
 
@@ -48,13 +48,13 @@ ls -la scraped/normalized/
 
 ### 3. Examine Existing Scraper Structure
 ```bash
-ls -la src/scrapers/euro-stack/
-ls -la src/scrapers/switching-software/
+ls -la src/domains/software/scrapers/euro-stack/
+ls -la src/domains/software/scrapers/switching-software/
 ```
 
 **Standard scraper folder structure:**
 ```
-src/scrapers/{source-name}/
+src/domains/software/scrapers/{source-name}/
 ├── index.ts                              # Main scraper entry point
 ├── types.ts                              # TypeScript interfaces
 ├── {source-name}-category-map.json       # Category → taxonomy mapping
@@ -78,7 +78,7 @@ import {
   getTimestamp,
   getDateStamp,
   isCacheValid,
-} from '../../lib';
+} from '../../../../lib';
 ```
 
 | Utility | Purpose | Usage |
@@ -278,7 +278,7 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 }
 ```
 
-**Note:** Use `CategoryResolver` from `src/utils/resolve-category.ts` to map source categories to the multi-taxonomy `applicationCategory` structure.
+**Note:** Use `CategoryResolver` from `src/domains/software/lib/category-resolver.ts` to map source categories to the multi-taxonomy `applicationCategory` structure.
 
 #### 2.2 Categories File: `{source}-categories.json`
 - [ ] Required: {YES/NO - explain why}
@@ -360,11 +360,11 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] 4.5 Print summary statistics
 
 #### Phase 5: Testing & Integration
-- [ ] 5.1 Add scraper to `src/scrapers/output-validation.test.ts` SCRAPERS array
+- [ ] 5.1 Add scraper to `src/domains/software/scrapers/output-validation.test.ts` SCRAPERS array
 - [ ] 5.2 Run `npm test` - verify scraper output passes validation
 - [ ] 5.3 Check unmapped categories: `cat scraped/normalized/unmapped-categories.json | jq '.[] | select(.source == "{source}")'`
 - [ ] 5.4 Add missing category mappings to `catalog/canonical-categories.json`
-- [ ] 5.5 Add scraper to `src/core/registry.ts`
+- [ ] 5.5 Add scraper to `src/domains/software/registry.ts`
 - [ ] 5.6 Update `src/catalog/build-catalog.ts`:
   - [ ] Add path constants
   - [ ] Add type interface (if needed)
@@ -397,7 +397,7 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] Products file has expected count
 - [ ] Categories file has expected count (if applicable)
 - [ ] Alternatives file has expected count (if applicable)
-- [ ] Scraper added to `src/scrapers/output-validation.test.ts` SCRAPERS array
+- [ ] Scraper added to `src/domains/software/scrapers/output-validation.test.ts` SCRAPERS array
 - [ ] `npm test` passes (all tests green)
 - [ ] Unmapped categories reviewed and mappings added to `canonical-categories.json`
 - [ ] FIELD-MAPPING.md is complete with all status indicators (✅/❌/⬚/⏭️)

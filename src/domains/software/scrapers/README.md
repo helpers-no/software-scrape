@@ -15,7 +15,7 @@ Create a new scraper for: {source name from software-sources.json}
 
 **LLM INSTRUCTIONS:** When user says "create a new scraper for:", you MUST:
 1. Create a feature branch: `git checkout -b feature/{source-name}-scraper`
-2. Read `src/scrapers/SCRAPER-TEMPLATE.md` and `src/scrapers/FIELD-MAPPING-TEMPLATE.md`
+2. Read `src/domains/software/scrapers/SCRAPER-TEMPLATE.md` and `src/domains/software/scrapers/FIELD-MAPPING-TEMPLATE.md`
 3. Run `ls scraped/normalized/` to see existing output pattern
 4. Create PLAN.md with output files defined (products, categories, alternatives)
 5. Create FIELD-MAPPING.md documenting source → catalog field mappings
@@ -219,10 +219,10 @@ npm run data:validate
 
 - Each scraper folder should export a `run()` function that returns `Software[]`
 - Keep raw downloads in `scraped/raw/<source>/` and normalized output in `scraped/normalized/<source>.json`
-- **Use common utilities** from `src/utils/scraper-summary.ts` (see below)
-- **Use `CategoryResolver`** from `src/utils/resolve-category.ts` for category mapping (multi-taxonomy output)
+- **Use common utilities** from `src/lib/` (see below)
+- **Use `CategoryResolver`** from `src/domains/software/lib/category-resolver.ts` for category mapping (multi-taxonomy output)
 - **Product ID normalization** via `catalog/canonical-products.json`
-- **Add scraper to test suite** in `src/scrapers/output-validation.test.ts` SCRAPERS array
+- **Add scraper to test suite** in `src/domains/software/scrapers/output-validation.test.ts` SCRAPERS array
 - Add a `README.md` in each scraper folder documenting selectors and pagination
 - **Always verify Terms of Service** before implementing scrapers marked "verify"
 
@@ -243,7 +243,7 @@ import {
   getTimestamp,
   getDateStamp,
   isCacheValid,
-} from '../../lib';
+} from '../../../../lib';
 ```
 
 | Utility | Purpose | Example |
@@ -320,7 +320,7 @@ See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for complete code patterns.
 Use `CategoryResolver` instead of per-scraper category maps:
 
 ```typescript
-import { CategoryResolver } from '../../utils/resolve-category';
+import { CategoryResolver } from '../../lib/category-resolver';
 
 const resolver = new CategoryResolver();
 resolver.setSource('my-scraper');
@@ -334,7 +334,7 @@ const product: Software = {
 };
 
 // At end of scraper:
-resolver.saveUnmapped();  // Writes to unmapped-categories.json
+resolver.saveUnmappedReport();  // Writes to unmapped-categories.json
 ```
 
 Unmapped categories are tracked in `scraped/normalized/unmapped-categories.json`. Add mappings to `catalog/canonical-categories.json`.
