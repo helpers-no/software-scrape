@@ -106,7 +106,7 @@ src/
 
 ## Phase 2: Create Types Directory
 
-**Status:** NOT_STARTED
+**Status:** VALIDATED
 **Depends on:** Phase 1 VALIDATED
 **Goal:** Centralize all TypeScript interfaces in `src/types/`
 
@@ -114,20 +114,20 @@ src/
 
 | # | Task | Status | Notes |
 |---|------|--------|-------|
-| 2.1 | Create `src/types/` directory | ⬜ | |
-| 2.2 | Create `src/types/common.ts` - shared types (SourceProvenance, etc.) | ⬜ | |
-| 2.3 | Create `src/types/software.ts` - move Software, Relationship, ApplicationCategory from schema.ts | ⬜ | |
-| 2.4 | Create `src/types/index.ts` - re-export all types | ⬜ | |
-| 2.5 | Update imports in `src/core/schema.ts` to re-export from types | ⬜ | Keep for backward compatibility |
-| 2.6 | Update imports in scrapers that use schema types | ⬜ | |
-| 2.7 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
-| 2.8 | **VALIDATE:** Run `npm test` - all tests must pass | ⬜ | |
+| 2.1 | Create `src/types/` directory | ✅ | |
+| 2.2 | Create `src/types/common.ts` - shared types (SourceProvenance, BaseEntity) | ✅ | Added BaseEntity for future domains |
+| 2.3 | Create `src/types/software.ts` - move Software, Relationship, ApplicationCategory from schema.ts | ✅ | |
+| 2.4 | Create `src/types/index.ts` - re-export all types | ✅ | |
+| 2.5 | Update imports in `src/core/schema.ts` to re-export from types | ✅ | Backward compatible |
+| 2.6 | Update imports in scrapers that use schema types | ✅ | No changes needed (re-exports work) |
+| 2.7 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ✅ | |
+| 2.8 | **VALIDATE:** Run `npm test` - all tests must pass | ✅ | 63 tests pass |
 
 ### Validation Criteria
-- [ ] TypeScript compiles with no errors
-- [ ] All tests pass
-- [ ] Types are importable from `src/types`
-- [ ] Backward compatibility maintained via `src/core/schema.ts` re-exports
+- [x] TypeScript compiles with no errors
+- [x] All tests pass (63 tests)
+- [x] Types are importable from `src/types`
+- [x] Backward compatibility maintained via `src/core/schema.ts` re-exports
 
 ---
 
@@ -323,7 +323,7 @@ src/
 | Phase | Description | Status | Tasks |
 |-------|-------------|--------|-------|
 | 1 | Extract shared utilities to lib/ | VALIDATED | 14 |
-| 2 | Create types directory | NOT_STARTED | 8 |
+| 2 | Create types directory | VALIDATED | 8 |
 | 3 | Create domains structure | NOT_STARTED | 17 |
 | 4 | Split build-catalog.ts | NOT_STARTED | 17 |
 | 5 | Create commands directory | NOT_STARTED | 13 |
