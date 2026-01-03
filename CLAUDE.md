@@ -7,17 +7,17 @@ Before making changes, read these files to understand the architecture:
 1. **README.md** - Project overview, data pipeline, project structure, features
 2. **docs/DATA-FLOW.md** - Detailed data flow, scripts, weekly workflow, test suite
 3. **docs/software-catalog-spec.md** - Schema specification
-4. **src/core/schema.ts** - Core TypeScript interfaces (Software, ApplicationCategory, SourceProvenance)
-5. **src/utils/resolve-category.ts** - Centralized category mapping logic
+4. **src/types/** - Core TypeScript interfaces (Software, ApplicationCategory, SourceProvenance)
+5. **src/domains/software/lib/category-resolver.ts** - Centralized category mapping logic
 6. **catalog/README.md** - Schema documentation and catalog structure
 7. **catalog/canonical-categories.json** - Category alias mappings
-8. **src/scrapers/README.md** - Scraper registry and implementation status
+8. **src/domains/software/scrapers/README.md** - Scraper registry and implementation status
 
 For architectural decisions, read completed plans in `docs/plans/completed/`.
 
 For specific scrapers, read:
-- `src/scrapers/<scraper>/index.ts` - Main scraper implementation
-- `src/scrapers/<scraper>/types.ts` - Scraper-specific types
+- `src/domains/software/scrapers/<scraper>/index.ts` - Main scraper implementation
+- `src/domains/software/scrapers/<scraper>/types.ts` - Scraper-specific types
 
 ## Documentation Structure
 
@@ -43,7 +43,7 @@ docs/
 
 - Update `README.md` when adding features, scrapers, or changing architecture
 - Update `CLAUDE.md` when discovering new patterns or requirements
-- Update `src/scrapers/README.md` when adding/modifying scrapers
+- Update `src/domains/software/scrapers/README.md` when adding/modifying scrapers
 - Update `catalog/README.md` when changing schemas
 - Add/update tests when adding functionality
 
@@ -87,11 +87,15 @@ This is a TypeScript project that scrapes software catalogs and normalizes them 
 
 ### Key Directories
 - `src/lib/` - Shared utilities (http, logger, files, text, dates, scraper-summary)
-- `src/scrapers/` - Individual scraper implementations
-- `src/utils/resolve-category.ts` - Centralized category mapping (CategoryResolver)
-- `src/core/` - Core schemas and registry
+- `src/types/` - Shared TypeScript interfaces (Software, ApplicationCategory, SourceProvenance)
+- `src/domains/software/` - Software catalog domain
+  - `scrapers/` - Individual scraper implementations
+  - `lib/` - Domain utilities (category-resolver, canonical-lookup)
+  - `registry.ts` - Scraper registry
+- `src/catalog/` - Catalog build scripts
 - `catalog/` - Canonical schemas and data files
 - `scraped/normalized/` - Scraper output files
+- `data/software/` - Output for Hugo/PWA consumption
 - `tests/` - Integration tests
 
 ### Testing
@@ -111,9 +115,10 @@ Always validate after making changes:
 When implementing a new scraper:
 
 1. Import utilities from `src/lib/` (fetchWithRetry, createLogger, slugify, etc.)
-2. Use `CategoryResolver` from `src/utils/resolve-category.ts` for category mapping
-3. Add scraper to `src/scrapers/output-validation.test.ts` SCRAPERS array
-4. Run tests to validate output structure automatically
+2. Use `CategoryResolver` from `src/domains/software/lib/category-resolver.ts` for category mapping
+3. Add scraper to `src/domains/software/scrapers/output-validation.test.ts` SCRAPERS array
+4. Add scraper to `src/domains/software/registry.ts`
+5. Run tests to validate output structure automatically
 
 ### Scraper Testing Workflow
 
