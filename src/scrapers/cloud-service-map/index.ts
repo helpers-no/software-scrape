@@ -10,9 +10,8 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import * as cheerio from 'cheerio';
-import { fetchWithRetry } from '../../core/http';
+import { fetchWithRetry, printScraperSummary, createLogger, ensureDir, slugify, getTimestamp, getDateStamp, isCacheValid } from '../../lib';
 import { CategoryResolver } from '../../utils/resolve-category';
-import { printScraperSummary, createLogger, ensureDir, slugify, getTimestamp, getDateStamp, isCacheValid } from '../../utils/scraper-summary';
 import {
   RawServiceMapping,
   CloudService,

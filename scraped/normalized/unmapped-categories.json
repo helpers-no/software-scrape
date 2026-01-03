@@ -1,28 +1,15 @@
 {
-  "generatedAt": "2026-01-02T10:47:30.252Z",
+  "generatedAt": "2026-01-03T21:47:36.728Z",
   "summary": {
-    "totalUnmapped": 401,
+    "totalUnmapped": 400,
     "bySource": {
-      "euro-stack": 1,
       "cncf-landscape": 18,
       "cloud-service-map": 135,
-      "switching-software": 48,
-      "openalternative": 199
+      "openalternative": 199,
+      "switching-software": 48
     }
   },
   "unmapped": [
-    {
-      "category": "other",
-      "source": "euro-stack",
-      "productCount": 57,
-      "exampleProducts": [
-        "ale-connect",
-        "almalinux",
-        "alpine-linux",
-        "apache-http-server",
-        "apache-solr"
-      ]
-    },
     {
       "category": "Kubernetes and Cloud Native Training Partner",
       "source": "cncf-landscape",

@@ -1,3 +1,9 @@
+/**
+ * HTTP Utilities
+ *
+ * Provides HTTP client with retry logic for fetching web content.
+ */
+
 import axios, { AxiosInstance } from 'axios';
 
 const client: AxiosInstance = axios.create({
@@ -7,6 +13,14 @@ const client: AxiosInstance = axios.create({
   }
 });
 
+/**
+ * Fetch URL content with automatic retry on failure.
+ *
+ * @param url - URL to fetch
+ * @param retries - Number of retry attempts (default: 3)
+ * @param backoff - Base backoff time in ms (default: 500)
+ * @returns Response body as string
+ */
 export async function fetchWithRetry(url: string, retries = 3, backoff = 500): Promise<string> {
   let attempt = 0;
   while (true) {

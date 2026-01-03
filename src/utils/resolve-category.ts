@@ -254,10 +254,9 @@ export class CategoryResolver {
     if (fs.existsSync(UNMAPPED_REPORT_PATH)) {
       try {
         const existing = JSON.parse(fs.readFileSync(UNMAPPED_REPORT_PATH, 'utf-8'));
-        // Filter out entries from THIS source (we're replacing them)
-        const thisSource = newUnmapped[0]?.source;
+        // Filter out entries from THIS source (we're replacing them with newUnmapped)
         existingUnmapped = (existing.unmapped || []).filter(
-          (e: UnmappedCategory) => e.source !== thisSource
+          (e: UnmappedCategory) => e.source !== this.currentSource
         );
       } catch {
         // Ignore parse errors, start fresh
@@ -288,7 +287,8 @@ export class CategoryResolver {
     }
 
     fs.writeFileSync(UNMAPPED_REPORT_PATH, JSON.stringify(report, null, 2));
-    console.log(`[resolve-category] Saved unmapped report: ${allUnmapped.length} unmapped categories`);
+    const thisSourceCount = newUnmapped.length;
+    console.log(`[resolve-category] ${this.currentSource}: ${thisSourceCount} unmapped categories (${allUnmapped.length} total across all sources)`);
   }
 
   /**

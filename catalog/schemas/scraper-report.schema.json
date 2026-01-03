@@ -78,6 +78,11 @@
             "required": ["name", "productCount"]
           },
           "description": "Categories that couldn't be mapped to canonical categories"
+        },
+        "stubsNeedingEnrichment": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of stub products that need wikidata/homepage enrichment"
         }
       }
     }

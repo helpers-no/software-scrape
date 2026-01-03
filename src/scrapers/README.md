@@ -230,10 +230,11 @@ npm run data:validate
 
 ## Common Utilities
 
-All scrapers MUST use these utilities from `src/utils/scraper-summary.ts`:
+All scrapers MUST use these utilities from `src/lib/`:
 
 ```typescript
 import {
+  fetchWithRetry,
   printScraperSummary,
   createLogger,
   ensureDir,
@@ -242,7 +243,7 @@ import {
   getTimestamp,
   getDateStamp,
   isCacheValid,
-} from '../../utils/scraper-summary';
+} from '../../lib';
 ```
 
 | Utility | Purpose | Example |

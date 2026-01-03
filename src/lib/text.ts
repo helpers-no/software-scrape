@@ -1,9 +1,25 @@
 /**
- * Text Sanitization Utilities
+ * Text Processing Utilities
  *
- * Cleans text content scraped from web pages to remove problematic characters
- * that can cause issues in JSON files or editors.
+ * Provides text transformation and sanitization functions.
  */
+
+/**
+ * Convert text to kebab-case slug.
+ *
+ * @param text - Text to convert
+ * @returns Kebab-case slug
+ *
+ * @example
+ * slugify('Hello World')  // 'hello-world'
+ * slugify('My Product!')  // 'my-product'
+ */
+export function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
 
 /**
  * Remove or replace problematic Unicode characters from text.

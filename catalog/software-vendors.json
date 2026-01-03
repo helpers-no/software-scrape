@@ -24497,10 +24497,11 @@
     {
       "@type": "Organization",
       "identifier": "unknown",
-      "name": "Unknown",
+      "name": "Unknown Vendor",
       "addressCountry": "XX",
       "_needs_review": true,
-      "dateModified": "2025-12-31"
+      "dateModified": "2026-01-02",
+      "description": "Placeholder for products needing vendor assignment. Review and assign proper vendor."
     },
     {
       "@type": "Organization",

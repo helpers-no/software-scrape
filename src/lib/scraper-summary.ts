@@ -160,6 +160,3 @@ export function printScraperSummary(data: ScraperSummaryData): void {
   console.log(`${prefix} ${divider(HEADER_CHAR)}`);
   console.log('');
 }
-
-// Re-export common utilities for convenience
-export { createLogger, createFullLogger, ensureDir, sleep, slugify, getTimestamp, getDateStamp, isCacheValid } from './scraper-utils';

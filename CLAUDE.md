@@ -86,8 +86,10 @@ docker exec vibrant_feistel bash -c "cd /workspace && npx tsc --noEmit"
 This is a TypeScript project that scrapes software catalogs and normalizes them into a unified schema. The scraped data feeds the sovereignsky.no website.
 
 ### Key Directories
+- `src/lib/` - Shared utilities (http, logger, files, text, dates, scraper-summary)
 - `src/scrapers/` - Individual scraper implementations
 - `src/utils/resolve-category.ts` - Centralized category mapping (CategoryResolver)
+- `src/core/` - Core schemas and registry
 - `catalog/` - Canonical schemas and data files
 - `scraped/normalized/` - Scraper output files
 - `tests/` - Integration tests
@@ -108,9 +110,10 @@ Always validate after making changes:
 
 When implementing a new scraper:
 
-1. Use `CategoryResolver` from `src/utils/resolve-category.ts` for category mapping
-2. Add scraper to `src/scrapers/output-validation.test.ts` SCRAPERS array
-3. Run tests to validate output structure automatically
+1. Import utilities from `src/lib/` (fetchWithRetry, createLogger, slugify, etc.)
+2. Use `CategoryResolver` from `src/utils/resolve-category.ts` for category mapping
+3. Add scraper to `src/scrapers/output-validation.test.ts` SCRAPERS array
+4. Run tests to validate output structure automatically
 
 ### Scraper Testing Workflow
 

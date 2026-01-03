@@ -36,6 +36,7 @@ interface ScraperReport {
       name: string;
       productCount: number;
     }>;
+    stubsNeedingEnrichment?: number;
   };
 }
 
@@ -56,7 +57,8 @@ interface UnmappedCategoriesFile {
 }
 
 interface Product {
-  id: string;
+  id?: string;
+  identifier?: string;
   name: string;
   sources: Array<{ sourceName: string }>;
 }
@@ -119,7 +121,7 @@ function calculateMergeStats(
     // Check if product existed from OTHER sources
     const otherSources = product.sources?.filter((s) => s.sourceName !== source) || [];
     if (otherSources.length > 0) {
-      existingIds.add(product.id);
+      existingIds.add(product.identifier || product.id || '');
     }
   }
 
@@ -127,19 +129,37 @@ function calculateMergeStats(
   let newCount = 0;
   let mergedCount = 0;
   for (const product of scraperProducts) {
-    if (existingIds.has(product.id)) {
+    if (existingIds.has(product.identifier || product.id || '')) {
       mergedCount++;
     } else {
       newCount++;
     }
   }
 
-  // Count stubs from alternatives
+  // Count stubs from alternatives - only those that don't already exist from other sources
   let stubCount = 0;
   if (fs.existsSync(alternativesPath)) {
     const alternatives = JSON.parse(fs.readFileSync(alternativesPath, 'utf-8'));
-    // Stubs are proprietary products referenced in alternatives
-    stubCount = alternatives.length || 0;
+
+    // Build set of products that exist from sources OTHER than this source's alternatives
+    const alternativesSourceName = `${source}-alternatives`;
+    const existingFromOtherSources = new Set<string>();
+    for (const product of catalogProducts) {
+      const otherSources = product.sources?.filter(
+        (s: { sourceName: string }) => s.sourceName !== alternativesSourceName
+      ) || [];
+      if (otherSources.length > 0) {
+        // Use identifier (catalog format) not id
+        existingFromOtherSources.add(product.identifier || product.id || '');
+      }
+    }
+
+    // Count alternatives that don't exist from other sources (actual stubs)
+    for (const alt of alternatives) {
+      if (!existingFromOtherSources.has(alt.id)) {
+        stubCount++;
+      }
+    }
   }
 
   return { new: newCount, merged: mergedCount, stubs: stubCount };
@@ -172,6 +192,9 @@ export function generateReport(
     },
     gaps: {
       unmappedCategories,
+      ...(mergeStats?.stubs && mergeStats.stubs > 0 && {
+        stubsNeedingEnrichment: mergeStats.stubs,
+      }),
     },
   };
 
@@ -239,6 +262,9 @@ export function printReport(report: ScraperReport): void {
   const gapParts: string[] = [];
   if (gaps.unmappedCategories.length > 0) {
     gapParts.push(`${gaps.unmappedCategories.length} unmapped categories`);
+  }
+  if (gaps.stubsNeedingEnrichment && gaps.stubsNeedingEnrichment > 0) {
+    gapParts.push(`${gaps.stubsNeedingEnrichment} stubs need enrichment`);
   }
 
   if (gapParts.length > 0) {

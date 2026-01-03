@@ -863,7 +863,7 @@ function createNonEuProduct(euroAlt: EuroStackAlternative): CatalogProduct {
       sourceName: 'generated',
       license: 'none', // Auto-generated description, no copyright
     },
-    manufacturer: mappedId, // Use product ID as manufacturer ID for now
+    manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
     isOpenSource: false,
     dateModified: TODAY,
     sources: [{
@@ -1416,7 +1416,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{
@@ -1789,7 +1789,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{
@@ -1908,7 +1908,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{

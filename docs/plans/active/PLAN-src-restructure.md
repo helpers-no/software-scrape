@@ -1,0 +1,349 @@
+# Plan: Restructure src/ for Multi-Domain Support
+
+**Status:** IN_PROGRESS
+**Created:** 2025-01-03
+**Last Updated:** 2025-01-03
+
+## Overview
+
+Restructure `src/` to support multiple content domains beyond software:
+- **Software** (current) - OSS tools, cloud services, alternatives
+- **Datacenters** - EU/sovereign cloud providers, colocation facilities
+- **Events** - Tech conferences, meetups, webinars
+- **Laws** - GDPR, Digital Services Act, AI Act, national regulations
+- **Media** - News sources, thought leaders, blogs
+
+## Target Structure
+
+```
+src/
+├── types/                          # Shared TypeScript interfaces
+│   ├── common.ts                   # SourceProvenance, Timestamps
+│   ├── software.ts                 # Software, Vendor, Alternative
+│   ├── datacenter.ts               # Datacenter, Provider (future)
+│   ├── event.ts                    # Event, Organizer (future)
+│   └── law.ts                      # Law, Jurisdiction (future)
+│
+├── lib/                            # Shared utilities (domain-agnostic)
+│   ├── http.ts                     # fetchWithRetry, rate limiting
+│   ├── cache.ts                    # isCacheValid, cache management
+│   ├── logger.ts                   # createLogger, log levels
+│   ├── text.ts                     # slugify, sanitize, truncate
+│   ├── dates.ts                    # getTimestamp, getDateStamp
+│   ├── files.ts                    # ensureDir, readJson, writeJson
+│   ├── scraper-summary.ts          # printScraperSummary
+│   └── index.ts                    # Re-exports all utilities
+│
+├── domains/                        # Domain-specific code
+│   └── software/
+│       ├── scrapers/               # All software scrapers
+│       ├── catalog/                # Catalog building (split up)
+│       │   ├── loaders/
+│       │   └── transformers/
+│       ├── lib/                    # Software-specific utilities
+│       └── registry.ts
+│
+├── commands/                       # CLI tools
+│
+└── migrations/                     # One-time scripts
+```
+
+---
+
+## Phase Status Legend
+
+| Status | Meaning |
+|--------|---------|
+| NOT_STARTED | Phase has not begun |
+| IN_PROGRESS | Phase is currently being worked on |
+| BLOCKED | Phase is blocked by an issue |
+| VALIDATED | Phase completed and validated |
+
+## Task Status Legend
+
+| Status | Meaning |
+|--------|---------|
+| ⬜ | Not started |
+| 🔄 | In progress |
+| ✅ | Completed |
+| ❌ | Failed/Blocked |
+
+---
+
+## Phase 1: Extract Shared Utilities to lib/
+
+**Status:** VALIDATED
+**Depends on:** None
+**Goal:** Consolidate all shared utilities into `src/lib/`
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 1.1 | Create `src/lib/` directory | ✅ | |
+| 1.2 | Create `src/lib/http.ts` - move from `src/core/http.ts` | ✅ | |
+| 1.3 | Create `src/lib/logger.ts` - extract `createLogger`, `createFullLogger` from scraper-utils | ✅ | |
+| 1.4 | Create `src/lib/files.ts` - extract `ensureDir`, `isCacheValid` from scraper-utils | ✅ | Added readJson, writeJson |
+| 1.5 | Create `src/lib/text.ts` - extract `slugify` from scraper-utils, `sanitizeText` from sanitize-text | ✅ | |
+| 1.6 | Create `src/lib/dates.ts` - extract `getTimestamp`, `getDateStamp`, `sleep` from scraper-utils | ✅ | |
+| 1.7 | Create `src/lib/scraper-summary.ts` - move `printScraperSummary` and interface | ✅ | |
+| 1.8 | Create `src/lib/index.ts` - re-export all utilities | ✅ | |
+| 1.9 | Update all scraper imports to use `../../lib` | ✅ | |
+| 1.10 | Update `src/catalog/*.ts` imports | ✅ | |
+| 1.11 | Delete old files: `src/utils/scraper-utils.ts`, `src/utils/scraper-summary.ts`, `src/utils/sanitize-text.ts`, `src/core/http.ts` | ✅ | |
+| 1.12 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ✅ | |
+| 1.13 | **VALIDATE:** Run `npm test` - all tests must pass | ✅ | 63 tests pass |
+| 1.14 | **VALIDATE:** Run `npm run scrape -- euro-stack` - scraper completes | ✅ | 1103 products |
+
+### Validation Criteria
+- [x] TypeScript compiles with no errors
+- [x] All tests pass (63 tests)
+- [x] Scrapers run successfully
+- [x] No files remain in `src/utils/` except `resolve-category.ts` and its test
+- [x] `src/core/http.ts` is deleted
+
+---
+
+## Phase 2: Create Types Directory
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 1 VALIDATED
+**Goal:** Centralize all TypeScript interfaces in `src/types/`
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 2.1 | Create `src/types/` directory | ⬜ | |
+| 2.2 | Create `src/types/common.ts` - shared types (SourceProvenance, etc.) | ⬜ | |
+| 2.3 | Create `src/types/software.ts` - move Software, Relationship, ApplicationCategory from schema.ts | ⬜ | |
+| 2.4 | Create `src/types/index.ts` - re-export all types | ⬜ | |
+| 2.5 | Update imports in `src/core/schema.ts` to re-export from types | ⬜ | Keep for backward compatibility |
+| 2.6 | Update imports in scrapers that use schema types | ⬜ | |
+| 2.7 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 2.8 | **VALIDATE:** Run `npm test` - all tests must pass | ⬜ | |
+
+### Validation Criteria
+- [ ] TypeScript compiles with no errors
+- [ ] All tests pass
+- [ ] Types are importable from `src/types`
+- [ ] Backward compatibility maintained via `src/core/schema.ts` re-exports
+
+---
+
+## Phase 3: Create Domains Structure
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 2 VALIDATED
+**Goal:** Move software-specific code into `src/domains/software/`
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 3.1 | Create directory structure: `src/domains/software/scrapers/` | ⬜ | |
+| 3.2 | Create directory structure: `src/domains/software/catalog/` | ⬜ | |
+| 3.3 | Create directory structure: `src/domains/software/lib/` | ⬜ | |
+| 3.4 | Move `src/scrapers/*` → `src/domains/software/scrapers/` | ⬜ | All scraper folders |
+| 3.5 | Move `src/utils/resolve-category.ts` → `src/domains/software/lib/category-resolver.ts` | ⬜ | |
+| 3.6 | Move `src/utils/resolve-category.test.ts` → `src/domains/software/lib/category-resolver.test.ts` | ⬜ | |
+| 3.7 | Move `src/core/canonical-lookup.ts` → `src/domains/software/lib/canonical-lookup.ts` | ⬜ | |
+| 3.8 | Move `src/core/registry.ts` → `src/domains/software/registry.ts` | ⬜ | |
+| 3.9 | Create `src/domains/software/index.ts` - domain entry point | ⬜ | |
+| 3.10 | Update all imports in scrapers (new relative paths) | ⬜ | |
+| 3.11 | Update all imports in catalog scripts | ⬜ | |
+| 3.12 | Update `package.json` scraper scripts if needed | ⬜ | |
+| 3.13 | Delete empty directories: `src/utils/`, `src/core/` | ⬜ | |
+| 3.14 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 3.15 | **VALIDATE:** Run `npm test` - all tests must pass | ⬜ | |
+| 3.16 | **VALIDATE:** Run `npm run scrape -- --all` - all scrapers must complete | ⬜ | |
+| 3.17 | **VALIDATE:** Run `npm run catalog:build` - must succeed | ⬜ | |
+
+### Validation Criteria
+- [ ] TypeScript compiles with no errors
+- [ ] All tests pass
+- [ ] All scrapers run successfully
+- [ ] Catalog builds successfully
+- [ ] `src/utils/` directory is deleted
+- [ ] `src/core/` directory is deleted
+- [ ] `src/scrapers/` directory is deleted (moved to domains)
+
+---
+
+## Phase 4: Split build-catalog.ts
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 3 VALIDATED
+**Goal:** Break up the 2,754-line monolith into smaller, focused modules
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.1 | Create `src/domains/software/catalog/loaders/` directory | ⬜ | |
+| 4.2 | Create `src/domains/software/catalog/transformers/` directory | ⬜ | |
+| 4.3 | Extract `loaders/euro-stack.ts` - load and type euro-stack data | ⬜ | |
+| 4.4 | Extract `loaders/sill-france.ts` - load and type sill-france data | ⬜ | |
+| 4.5 | Extract `loaders/cncf-landscape.ts` - load and type cncf data | ⬜ | |
+| 4.6 | Extract `loaders/openalternative.ts` - load and type openalternative data | ⬜ | |
+| 4.7 | Extract `loaders/switching-software.ts` - load and type switching-software data | ⬜ | |
+| 4.8 | Extract `loaders/cloud-service-map.ts` - load and type cloud-service-map data | ⬜ | |
+| 4.9 | Create `loaders/index.ts` - export all loaders | ⬜ | |
+| 4.10 | Extract `transformers/product.ts` - transform to catalog product format | ⬜ | |
+| 4.11 | Extract `transformers/vendor.ts` - vendor extraction and generation | ⬜ | |
+| 4.12 | Extract `transformers/alternative.ts` - alternative mapping | ⬜ | |
+| 4.13 | Create `transformers/index.ts` - export all transformers | ⬜ | |
+| 4.14 | Refactor `build-catalog.ts` to use loaders and transformers | ⬜ | Target: <300 lines |
+| 4.15 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 4.16 | **VALIDATE:** Run `npm run catalog:build` - output must be identical | ⬜ | Compare before/after |
+| 4.17 | **VALIDATE:** Run `npm run catalog:validate` - must pass | ⬜ | |
+
+### Validation Criteria
+- [ ] TypeScript compiles with no errors
+- [ ] `build-catalog.ts` is under 300 lines
+- [ ] Catalog output is identical to before refactor
+- [ ] All catalog validations pass
+
+---
+
+## Phase 5: Create Commands Directory
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 4 VALIDATED
+**Goal:** Separate CLI tools from library code
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 5.1 | Create `src/commands/` directory | ⬜ | |
+| 5.2 | Move `src/catalog/check-duplicates.ts` → `src/commands/check-duplicates.ts` | ⬜ | |
+| 5.3 | Move `src/catalog/suggest-canonical.ts` → `src/commands/suggest-canonical.ts` | ⬜ | |
+| 5.4 | Move `src/catalog/show-gaps.ts` → `src/commands/show-gaps.ts` | ⬜ | |
+| 5.5 | Move `src/catalog/export-stubs.ts` → `src/commands/export-stubs.ts` | ⬜ | |
+| 5.6 | Move `src/catalog/export-canonical.ts` → `src/commands/export-canonical.ts` | ⬜ | |
+| 5.7 | Move `src/catalog/generate-vendors.ts` → `src/commands/generate-vendors.ts` | ⬜ | |
+| 5.8 | Move `src/catalog/scraper-report.ts` → `src/commands/scraper-report.ts` | ⬜ | |
+| 5.9 | Move `src/catalog/generate-health-report.ts` → `src/commands/generate-health-report.ts` | ⬜ | |
+| 5.10 | Update imports in moved files | ⬜ | |
+| 5.11 | Update `package.json` scripts to point to new locations | ⬜ | |
+| 5.12 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 5.13 | **VALIDATE:** Test each command manually | ⬜ | |
+
+### Validation Criteria
+- [ ] TypeScript compiles with no errors
+- [ ] All package.json scripts work
+- [ ] Each command runs successfully
+
+---
+
+## Phase 6: Archive Migrations
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 5 VALIDATED
+**Goal:** Move one-time migration scripts out of active code
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 6.1 | Create `src/migrations/` directory | ⬜ | |
+| 6.2 | Move `src/catalog/migrate-category-aliases.ts` → `src/migrations/` | ⬜ | |
+| 6.3 | Move `src/catalog/fix-taxonomy-mappings.ts` → `src/migrations/` | ⬜ | |
+| 6.4 | Move `src/catalog/archive/` → `src/migrations/archive/` | ⬜ | |
+| 6.5 | Create `src/migrations/README.md` explaining purpose | ⬜ | |
+| 6.6 | Remove migration scripts from package.json (not needed for regular use) | ⬜ | |
+| 6.7 | **VALIDATE:** Verify `src/catalog/` only contains build-catalog.ts, build-output.ts, pipeline.ts | ⬜ | |
+
+### Validation Criteria
+- [ ] `src/catalog/` contains only core build files
+- [ ] Migrations are archived with documentation
+- [ ] No broken imports
+
+---
+
+## Phase 7: Prepare for New Domains
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 6 VALIDATED
+**Goal:** Create structure for future domains
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 7.1 | Create `src/types/datacenter.ts` - stub with TODO | ⬜ | |
+| 7.2 | Create `src/types/event.ts` - stub with TODO | ⬜ | |
+| 7.3 | Create `src/types/law.ts` - stub with TODO | ⬜ | |
+| 7.4 | Create `src/types/media.ts` - stub with TODO | ⬜ | |
+| 7.5 | Create `src/domains/datacenters/` stub structure | ⬜ | |
+| 7.6 | Create `src/domains/events/` stub structure | ⬜ | |
+| 7.7 | Create `src/domains/laws/` stub structure | ⬜ | |
+| 7.8 | Create `src/domains/media/` stub structure | ⬜ | |
+| 7.9 | Create `docs/ADDING-NEW-DOMAIN.md` - guide for adding domains | ⬜ | |
+| 7.10 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 7.11 | **VALIDATE:** Verify domain template is documented | ⬜ | |
+
+### Validation Criteria
+- [ ] TypeScript compiles with no errors
+- [ ] Stub domains exist with consistent structure
+- [ ] Documentation exists for adding new domains
+
+---
+
+## Phase 8: Final Cleanup and Documentation
+
+**Status:** NOT_STARTED
+**Depends on:** Phase 7 VALIDATED
+**Goal:** Update documentation and verify complete restructure
+
+### Tasks
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 8.1 | Update `src/scrapers/README.md` paths | ⬜ | |
+| 8.2 | Update `src/scrapers/SCRAPER-TEMPLATE.md` paths | ⬜ | |
+| 8.3 | Update `docs/DATA-FLOW.md` with new structure | ⬜ | |
+| 8.4 | Update `CLAUDE.md` if needed | ⬜ | |
+| 8.5 | Update root `README.md` with new structure | ⬜ | |
+| 8.6 | Run full pipeline: `npm run pipeline` | ⬜ | |
+| 8.7 | **VALIDATE:** All documentation reflects new structure | ⬜ | |
+| 8.8 | **VALIDATE:** Full pipeline completes successfully | ⬜ | |
+| 8.9 | **VALIDATE:** Commit and create PR | ⬜ | |
+
+### Validation Criteria
+- [ ] All documentation updated
+- [ ] Full pipeline runs successfully
+- [ ] PR created with all changes
+
+---
+
+## Summary
+
+| Phase | Description | Status | Tasks |
+|-------|-------------|--------|-------|
+| 1 | Extract shared utilities to lib/ | VALIDATED | 14 |
+| 2 | Create types directory | NOT_STARTED | 8 |
+| 3 | Create domains structure | NOT_STARTED | 17 |
+| 4 | Split build-catalog.ts | NOT_STARTED | 17 |
+| 5 | Create commands directory | NOT_STARTED | 13 |
+| 6 | Archive migrations | NOT_STARTED | 7 |
+| 7 | Prepare for new domains | NOT_STARTED | 11 |
+| 8 | Final cleanup and documentation | NOT_STARTED | 9 |
+
+**Total Tasks:** 96
+
+---
+
+## Decisions Made
+
+| Decision | Choice | Rationale |
+|----------|--------|-----------|
+| Domain naming | `software`, `datacenters`, `events`, `laws`, `media` | Clear, descriptive names |
+| Shared lib location | `src/lib/` | Standard convention |
+| Types location | `src/types/` | Centralized, easy to find |
+
+## Open Questions
+
+- [ ] Should scraped data be nested by domain? (`scraped/normalized/software/` vs `scraped/normalized/`)
+- [ ] Should catalog output be nested by domain? (`catalog/software-products.json` vs `catalog/software/products.json`)

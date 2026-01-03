@@ -145,6 +145,9 @@ scraped/raw/
 # Timestamped report files (keep only -latest.json symlinks)
 scraped/reports/*-2*.json
 
+# Generated health reports (regenerate with npm run catalog:report)
+scraped/reports/catalog-health.*
+
 # Top secret folder - contains credentials (NEVER commit)
 .devcontainer.secrets/
 
