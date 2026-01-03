@@ -36,8 +36,8 @@ function getLocalizedString(value: LocalizedString): string {
 const API_URL = 'https://code.gouv.fr/sill/api/catalogi.json';
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/sill-france');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/sill-france');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Category resolver
 const resolver = new CategoryResolver();

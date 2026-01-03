@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-01-02T12:58:17.826Z",
-  "totalProducts": 4556,
-  "newProducts": 0,
-  "mergedProducts": 2628,
-  "stubsCreated": 0,
+  "timestamp": "2026-01-03T22:23:50.766Z",
+  "totalProducts": 4635,
+  "newProducts": 58,
+  "mergedProducts": 2599,
+  "stubsCreated": 21,
   "vendorsGenerated": 0,
   "totalVendors": 2969,
-  "totalAlternatives": 1530,
+  "totalAlternatives": 1562,
   "totalCategories": 63
 }

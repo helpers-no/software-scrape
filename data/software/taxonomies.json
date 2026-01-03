@@ -5,14 +5,14 @@
       "name": "Communication",
       "description": "Email, chat, video and other communication tools",
       "icon": "message-circle",
-      "productCount": 75
+      "productCount": 78
     },
     {
       "termCode": "collaboration",
       "name": "Collaboration & Documentation",
       "description": "Wiki, file sharing and collaboration tools",
       "icon": "files",
-      "productCount": 15
+      "productCount": 17
     },
     {
       "termCode": "project",
@@ -33,7 +33,7 @@
       "name": "Finance & Accounting",
       "description": "Invoicing, accounting, payroll",
       "icon": "calculator",
-      "productCount": 12
+      "productCount": 13
     },
     {
       "termCode": "hr",
@@ -47,7 +47,7 @@
       "name": "Sales & CRM",
       "description": "CRM and sales tools",
       "icon": "handshake",
-      "productCount": 1
+      "productCount": 2
     },
     {
       "termCode": "dev",
@@ -69,7 +69,7 @@
       "termCode": "relational-database",
       "name": "Relational Database",
       "description": "SQL databases with ACID transactions (alternatives to Azure SQL, AWS RDS, Cloud SQL)",
-      "productCount": 122
+      "productCount": 126
     },
     {
       "termCode": "document-database",
@@ -111,7 +111,7 @@
       "termCode": "message-queue",
       "name": "Message Queue",
       "description": "Asynchronous messaging and task queues (alternatives to SQS, Azure Service Bus, Cloud Tasks)",
-      "productCount": 67
+      "productCount": 69
     },
     {
       "termCode": "event-streaming",
@@ -129,13 +129,13 @@
       "termCode": "serverless-functions",
       "name": "Serverless Functions",
       "description": "Function-as-a-Service platforms (alternatives to Lambda, Azure Functions, Cloud Functions)",
-      "productCount": 108
+      "productCount": 117
     },
     {
       "termCode": "container-orchestration",
       "name": "Container Orchestration",
       "description": "Container scheduling and management (alternatives to EKS, AKS, GKE)",
-      "productCount": 221
+      "productCount": 224
     },
     {
       "termCode": "container-registry",
@@ -147,7 +147,7 @@
       "termCode": "container-runtime",
       "name": "Container Runtime",
       "description": "Container execution environments (Docker, containerd, Podman)",
-      "productCount": 34
+      "productCount": 35
     },
     {
       "termCode": "object-storage",
@@ -171,13 +171,13 @@
       "termCode": "api-gateway",
       "name": "API Gateway",
       "description": "API management and routing (alternatives to AWS API Gateway, Azure API Management, Apigee)",
-      "productCount": 50
+      "productCount": 51
     },
     {
       "termCode": "service-mesh",
       "name": "Service Mesh",
       "description": "Microservice networking and observability (Istio, Linkerd, Consul Connect)",
-      "productCount": 51
+      "productCount": 53
     },
     {
       "termCode": "load-balancer",
@@ -201,7 +201,7 @@
       "termCode": "secrets-management",
       "name": "Secrets Management",
       "description": "Secure storage for credentials and keys (alternatives to Secrets Manager, Key Vault, Secret Manager)",
-      "productCount": 129
+      "productCount": 132
     },
     {
       "termCode": "identity-provider",
@@ -219,13 +219,13 @@
       "termCode": "waf",
       "name": "Web Application Firewall",
       "description": "Application-layer security (alternatives to AWS WAF, Azure WAF, Cloud Armor)",
-      "productCount": 17
+      "productCount": 18
     },
     {
       "termCode": "metrics-monitoring",
       "name": "Metrics & Monitoring",
       "description": "Infrastructure and application metrics (alternatives to CloudWatch, Azure Monitor, Datadog)",
-      "productCount": 31
+      "productCount": 32
     },
     {
       "termCode": "log-management",
@@ -249,7 +249,7 @@
       "termCode": "ci-cd",
       "name": "CI/CD Pipeline",
       "description": "Continuous integration and deployment (alternatives to CodePipeline, Azure DevOps, GitHub Actions)",
-      "productCount": 87
+      "productCount": 88
     },
     {
       "termCode": "gitops",
@@ -303,7 +303,7 @@
       "termCode": "ml-platform",
       "name": "ML Platform",
       "description": "Machine learning training and deployment (alternatives to SageMaker, Azure ML, Vertex AI)",
-      "productCount": 16
+      "productCount": 18
     },
     {
       "termCode": "llm-inference",
@@ -377,7 +377,7 @@
       "termCode": "windows",
       "name": "Windows",
       "description": "Microsoft Windows desktop and server operating systems",
-      "productCount": 843
+      "productCount": 848
     },
     {
       "termCode": "online",
@@ -389,7 +389,7 @@
       "termCode": "linux",
       "name": "Linux",
       "description": "Linux-based operating systems and distributions",
-      "productCount": 850
+      "productCount": 856
     },
     {
       "termCode": "mac",
@@ -401,7 +401,7 @@
       "termCode": "android",
       "name": "Android",
       "description": "Google Android mobile operating system for phones",
-      "productCount": 52
+      "productCount": 53
     },
     {
       "termCode": "iphone",
@@ -1083,13 +1083,13 @@
       "termCode": "api-gateway",
       "name": "API Gateway",
       "description": "Centralized management and routing for client-backend interactions.",
-      "productCount": 54
+      "productCount": 55
     },
     {
       "termCode": "automation",
       "name": "Automation",
       "description": "Software and hardware for automating tasks and processes.",
-      "productCount": 83
+      "productCount": 85
     },
     {
       "termCode": "baas",
@@ -1113,7 +1113,7 @@
       "termCode": "business-application",
       "name": "Business Application",
       "description": "Software and hardware for improved business operations and management.",
-      "productCount": 33
+      "productCount": 34
     },
     {
       "termCode": "business-intelligence",
@@ -1125,7 +1125,7 @@
       "termCode": "cdn",
       "name": "Content Delivery Network",
       "description": "A globally distributed network for fast content delivery.",
-      "productCount": 16
+      "productCount": 17
     },
     {
       "termCode": "cloud-database",
@@ -1143,13 +1143,13 @@
       "termCode": "collaboration",
       "name": "Collaboration",
       "description": "Software and hardware for team communication and information sharing.",
-      "productCount": 56
+      "productCount": 58
     },
     {
       "termCode": "container-management",
       "name": "Container Management",
       "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
-      "productCount": 347
+      "productCount": 351
     },
     {
       "termCode": "content-delivery-network",
@@ -1161,13 +1161,13 @@
       "termCode": "content-management-system",
       "name": "Content Management System",
       "description": "Software for creating, managing, and publishing digital content.",
-      "productCount": 62
+      "productCount": 63
     },
     {
       "termCode": "customer-relationship-management",
       "name": "Customer Relationship Management",
       "description": "Software for managing and analyzing customer interactions and data.",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "termCode": "data-analytics",
@@ -1185,7 +1185,7 @@
       "termCode": "database",
       "name": "Database",
       "description": "Organized, persistent storage and retrieval of structured data, powering applications.",
-      "productCount": 155
+      "productCount": 159
     },
     {
       "termCode": "database-management",
@@ -1197,13 +1197,13 @@
       "termCode": "devops",
       "name": "DevOps",
       "description": "Tools and technologies for automating software development and IT operations.",
-      "productCount": 192
+      "productCount": 193
     },
     {
       "termCode": "document-management",
       "name": "Document Management",
       "description": "Software and hardware for managing digital documents.",
-      "productCount": 14
+      "productCount": 17
     },
     {
       "termCode": "e-commerce",
@@ -1227,7 +1227,7 @@
       "termCode": "email-server",
       "name": "Email Server",
       "description": "Software or hardware for managing and delivering emails.",
-      "productCount": 37
+      "productCount": 38
     },
     {
       "termCode": "file-management",
@@ -1245,13 +1245,13 @@
       "termCode": "finance",
       "name": "Finance",
       "description": "Software and tools for managing money and investments.",
-      "productCount": 5
+      "productCount": 6
     },
     {
       "termCode": "identity-and-access-management",
       "name": "Identity and Access Management",
       "description": "Secure access control and user management for computer systems.",
-      "productCount": 36
+      "productCount": 39
     },
     {
       "termCode": "infrastructure-as-a-service-iaas",
@@ -1275,13 +1275,13 @@
       "termCode": "low-code-platform",
       "name": "Low-code Platform",
       "description": "Visual development tools for rapid application creation.",
-      "productCount": 91
+      "productCount": 92
     },
     {
       "termCode": "marketing-automation",
       "name": "Marketing Automation",
       "description": "Software and tools that automate repetitive marketing tasks to increase efficiency and effectiveness.",
-      "productCount": 24
+      "productCount": 26
     },
     {
       "termCode": "media-management",
@@ -1299,13 +1299,13 @@
       "termCode": "messaging",
       "name": "Messaging",
       "description": "Software enabling real-time communication and data exchange.",
-      "productCount": 85
+      "productCount": 87
     },
     {
       "termCode": "monitoring",
       "name": "Monitoring",
       "description": "Real-time tracking of system health, performance, and availability.",
-      "productCount": 243
+      "productCount": 245
     },
     {
       "termCode": "network-management",
@@ -1335,7 +1335,7 @@
       "termCode": "networking",
       "name": "Networking",
       "description": "Software and hardware enabling interconnected systems to communicate.",
-      "productCount": 159
+      "productCount": 161
     },
     {
       "termCode": "object-storage",
@@ -1359,7 +1359,7 @@
       "termCode": "paas",
       "name": "Platform as a Service (PaaS)",
       "description": "Cloud-based environment for application development and deployment.",
-      "productCount": 111
+      "productCount": 119
     },
     {
       "termCode": "platform-as-a-service-paas",
@@ -1371,7 +1371,7 @@
       "termCode": "project-management",
       "name": "Project Management",
       "description": "Software and tools for planning and organizing projects.",
-      "productCount": 73
+      "productCount": 74
     },
     {
       "termCode": "remote-device-management",
@@ -1383,7 +1383,7 @@
       "termCode": "security",
       "name": "Security",
       "description": "Protective software and hardware for digital assets.",
-      "productCount": 169
+      "productCount": 173
     },
     {
       "termCode": "server-control-panel",
@@ -1407,7 +1407,7 @@
       "termCode": "software-development-tool",
       "name": "Software Development Tool",
       "description": "Applications and systems for building and maintaining software.",
-      "productCount": 162
+      "productCount": 166
     },
     {
       "termCode": "static-site-generator",

@@ -34,8 +34,8 @@ const resolver = new CategoryResolver();
 resolver.setSource('euro-stack');
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/euro-stack');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 const CATEGORIES_DIR = path.join(RAW_DIR, 'categories');
 const SOLUTIONS_DIR = path.join(RAW_DIR, 'solutions');
 const ALTERNATIVES_DIR = path.join(RAW_DIR, 'alternatives');

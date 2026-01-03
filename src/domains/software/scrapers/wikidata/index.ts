@@ -47,7 +47,7 @@ const SOURCE_NAME = 'wikidata';
 const RATE_LIMIT_MS = 1000;
 
 // Directories
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 const STUBS_FILE = path.join(NORMALIZED_DIR, 'stub-products.json');
 const OUTPUT_FILE = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 

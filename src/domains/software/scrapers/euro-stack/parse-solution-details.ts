@@ -6,7 +6,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { EuroStackSolutionIndex, EuroStackSolutionDetails } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/euro-stack');
 const SOLUTIONS_DIR = path.join(RAW_DIR, 'solutions');
 
 function parseSolutionPage(slug: string): Omit<EuroStackSolutionDetails, 'categories'> | null {

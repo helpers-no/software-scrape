@@ -247,7 +247,7 @@ When alternatives data references products that don't exist in scraped sources, 
 
 ## Category Mapping
 
-Each scraper uses `CategoryResolver` (`src/utils/resolve-category.ts`) to map source categories to multi-taxonomy output:
+Each scraper uses `CategoryResolver` (`src/domains/software/lib/category-resolver.ts`) to map source categories to multi-taxonomy output:
 
 ```
 Source category (e.g., "google-drive", "Cloud Storage")
@@ -271,44 +271,62 @@ applicationCategory: {
 ```
 software-scrape/
 ├── src/
-│   ├── scrapers/                    # Individual scrapers
-│   │   ├── output-validation.test.ts  # Tests validating all scraper outputs
-│   │   ├── euro-stack/
-│   │   ├── switching-software/
-│   │   ├── cncf-landscape/
-│   │   ├── cloud-service-map/
-│   │   └── openalternative/
-│   ├── utils/
-│   │   ├── resolve-category.ts      # CategoryResolver for multi-taxonomy mapping
-│   │   └── resolve-category.test.ts # Unit tests for CategoryResolver
-│   ├── catalog/                     # Catalog build scripts
-│   │   ├── build-catalog.ts         # Main build script
-│   │   ├── check-duplicates.ts      # Find potential duplicates
-│   │   └── export-canonical.ts      # Bootstrap canonical registry
-│   └── core/
-│       ├── schema.ts                # TypeScript interfaces (Software, ApplicationCategory)
-│       ├── canonical-lookup.ts      # Canonical ID resolution
-│       └── http.ts                  # HTTP utilities
+│   ├── domains/                       # Domain-specific code
+│   │   └── software/                  # Software catalog domain
+│   │       ├── scrapers/              # Individual scrapers
+│   │       │   ├── output-validation.test.ts  # Tests validating all scraper outputs
+│   │       │   ├── euro-stack/
+│   │       │   ├── switching-software/
+│   │       │   ├── cncf-landscape/
+│   │       │   ├── cloud-service-map/
+│   │       │   ├── openalternative/
+│   │       │   └── sill-france/
+│   │       ├── lib/                   # Domain-specific utilities
+│   │       │   ├── category-resolver.ts       # CategoryResolver for multi-taxonomy mapping
+│   │       │   ├── category-resolver.test.ts  # Unit tests for CategoryResolver
+│   │       │   └── canonical-lookup.ts        # Canonical ID resolution
+│   │       ├── registry.ts            # Scraper registry
+│   │       └── index.ts               # Domain entry point
+│   ├── lib/                           # Shared utilities (domain-agnostic)
+│   │   ├── http.ts                    # HTTP utilities (fetchWithRetry)
+│   │   ├── logger.ts                  # Logging utilities
+│   │   ├── files.ts                   # File utilities
+│   │   ├── text.ts                    # Text utilities (slugify, sanitize)
+│   │   ├── dates.ts                   # Date utilities
+│   │   ├── scraper-summary.ts         # Scraper summary output
+│   │   └── index.ts                   # Re-exports all utilities
+│   ├── types/                         # Shared type definitions
+│   │   ├── common.ts                  # SourceProvenance, BaseEntity
+│   │   ├── software.ts                # Software, ApplicationCategory
+│   │   └── index.ts                   # Re-exports all types
+│   ├── catalog/                       # Catalog build scripts
+│   │   ├── build-catalog.ts           # Main build script
+│   │   ├── build-output.ts            # Generate data/software/ output
+│   │   ├── check-duplicates.ts        # Find potential duplicates
+│   │   └── export-canonical.ts        # Bootstrap canonical registry
+│   ├── core/
+│   │   └── schema.ts                  # Backward compatible re-exports
+│   └── index.ts                       # Main entry point (npm run scrape)
 ├── tests/
-│   └── schema-compliance.test.ts    # Schema compliance tests
+│   └── schema-compliance.test.ts      # Schema compliance tests
 ├── scraped/
-│   ├── raw/                         # Raw HTML/YAML from sources (cached)
-│   └── normalized/                  # Normalized JSON per scraper
-│       └── unmapped-categories.json # Categories not yet mapped
-├── catalog/                         # Source of truth (internal)
-│   ├── canonical-products.json      # Single source of truth for ID mappings
-│   ├── canonical-categories.json    # Category alias → multi-taxonomy mappings
-│   ├── publiccode-mappings.json     # Publiccode → taxonomy mappings
-│   ├── software-products.json       # Product catalog
-│   ├── software-vendors.json        # Vendor catalog
-│   ├── software-alternatives.json   # Alternative mappings
-│   └── schemas/                     # JSON schemas for validation
-├── data/software/                   # Deliverable output (for Hugo/PWA)
-│   ├── products.json                # Enriched products with vendor details
-│   ├── products-lite.json           # Minimal data for PWA filtering
-│   ├── taxonomies.json              # Merged taxonomies with counts
-│   └── schemas/                     # Output validation schemas
-└── vitest.config.ts                 # Test configuration
+│   ├── raw/                           # Raw HTML/YAML from sources (cached)
+│   └── normalized/                    # Normalized JSON per scraper
+│       └── unmapped-categories.json   # Categories not yet mapped
+├── catalog/                           # Source of truth (internal)
+│   ├── canonical-products.json        # Single source of truth for ID mappings
+│   ├── canonical-categories.json      # Category alias → multi-taxonomy mappings
+│   ├── publiccode-mappings.json       # Publiccode → taxonomy mappings
+│   ├── software-products.json         # Product catalog
+│   ├── software-vendors.json          # Vendor catalog
+│   ├── software-alternatives.json     # Alternative mappings
+│   └── schemas/                       # JSON schemas for validation
+├── data/software/                     # Deliverable output (for Hugo/PWA)
+│   ├── products.json                  # Enriched products with vendor details
+│   ├── products-lite.json             # Minimal data for PWA filtering
+│   ├── taxonomies.json                # Merged taxonomies with counts
+│   └── schemas/                       # Output validation schemas
+└── vitest.config.ts                   # Test configuration
 ```
 
 ## Scripts
@@ -518,9 +536,9 @@ The project includes automated tests that validate the data pipeline:
 
 | Test File | Purpose |
 |-----------|---------|
-| `src/utils/resolve-category.test.ts` | Unit tests for CategoryResolver (15 tests) |
-| `src/scrapers/output-validation.test.ts` | Validates all scraper outputs (31 tests) |
-| `tests/schema-compliance.test.ts` | Schema compliance for catalog data (10 tests) |
+| `src/domains/software/lib/category-resolver.test.ts` | Unit tests for CategoryResolver (15 tests) |
+| `src/domains/software/scrapers/output-validation.test.ts` | Validates all scraper outputs (37 tests) |
+| `tests/schema-compliance.test.ts` | Schema compliance for catalog data (11 tests) |
 
 ### What Tests Validate
 

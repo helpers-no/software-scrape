@@ -38,8 +38,8 @@ const SOURCE_LICENSE = 'CC-BY-4.0';
 const LANDSCAPE_SITE_URL = 'https://landscape.cncf.io';
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/cncf-landscape');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/cncf-landscape');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Categories to skip (membership, certifications - not actual products)
 const SKIP_CATEGORIES = [

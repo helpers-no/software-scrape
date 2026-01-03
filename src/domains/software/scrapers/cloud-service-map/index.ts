@@ -34,8 +34,8 @@ const SOURCE_NAME = 'cloud-service-map';
 const SOURCE_LICENSE = 'public-docs';
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/cloud-service-map');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/cloud-service-map');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Vendor homepage patterns
 const VENDOR_URLS: Record<string, string> = {

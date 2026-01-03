@@ -41,8 +41,8 @@ const SOURCE_NAME = 'switching.software';
 const SOURCE_LICENSE = 'CC-BY-SA-4.0';
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/switching-software');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/switching-software');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Rate limiting (be polite)
 const RATE_LIMIT_MS = 1000;

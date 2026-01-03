@@ -72,7 +72,7 @@ export async function getScraper(name: string): Promise<(args?: any) => Promise<
   if (def.status === 'blocked') throw new Error(`Scraper "${name}" is blocked: ${def.description}`);
 
   try {
-    const module = await import(`../scrapers/${def.folder}/index`);
+    const module = await import(`./scrapers/${def.folder}/index`);
     return module.run || module.default.run;
   } catch (err) {
     throw new Error(`Failed to load scraper "${name}": ${(err as Error).message}`);

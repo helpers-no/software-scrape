@@ -32,7 +32,7 @@ const RATE_LIMIT_MS = 500;
 const REQUEST_TIMEOUT_MS = 10000;
 
 // Directories
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 const STUBS_FILE = path.join(NORMALIZED_DIR, 'stub-products.json');
 const WIKIDATA_FILE = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 const OUTPUT_FILE = path.join(NORMALIZED_DIR, 'homepage-meta.json');

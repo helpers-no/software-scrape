@@ -40,8 +40,8 @@ const SOURCE_NAME = 'openalternative';
 const SOURCE_LICENSE = 'verify'; // License needs verification
 
 // Directories
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/openalternative');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/openalternative');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Rate limiting (be polite - 500ms between requests)
 const RATE_LIMIT_MS = 500;

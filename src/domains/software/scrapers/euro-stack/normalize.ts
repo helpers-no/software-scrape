@@ -7,8 +7,8 @@ import { Software, SourceProvenance } from '../../../../types';
 import { CategoryResolver } from '../../lib/category-resolver';
 import { EuroStackSolutionDetails } from './types';
 
-const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');
-const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
+const RAW_DIR = path.join(__dirname, '../../../../../scraped/raw/euro-stack');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 
 // Initialize centralized category resolver
 const resolver = new CategoryResolver();
