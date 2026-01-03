@@ -9,7 +9,7 @@
  */
 
 import { describe, it, expect, beforeEach } from 'vitest';
-import { CategoryResolver } from './resolve-category';
+import { CategoryResolver } from './category-resolver';
 
 describe('CategoryResolver', () => {
   let resolver: CategoryResolver;

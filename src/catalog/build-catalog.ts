@@ -11,8 +11,8 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { loadCanonicalLookup, CanonicalLookup } from '../core/canonical-lookup';
-import { LICENSE_TAGS } from '../scrapers/openalternative/types';
+import { loadCanonicalLookup, CanonicalLookup } from '../domains/software/lib/canonical-lookup';
+import { LICENSE_TAGS } from '../domains/software/scrapers/openalternative/types';
 
 // === PATHS ===
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -24,26 +24,26 @@ const EURO_STACK_ALTERNATIVES = path.join(NORMALIZED_DIR, 'euro-stack-alternativ
 const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.json');
 
 // Category mapping files (per-scraper, maps source categories to taxonomy)
-const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
+const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/euro-stack/euro-stack-category-map.json');
 
 // Switching-software input files
 const SWITCHING_SOFTWARE_PRODUCTS = path.join(NORMALIZED_DIR, 'switching-software.json');
 const SWITCHING_SOFTWARE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'switching-software-alternatives.json');
-const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-category-map.json');
+const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/switching-software/switching-software-category-map.json');
 
 // CNCF Landscape input files
 const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
-const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-landscape/cncf-landscape-category-map.json');
+const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/cncf-landscape/cncf-landscape-category-map.json');
 
 // Cloud Service Map input files
 const CLOUD_SERVICE_MAP_PRODUCTS = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
 const CLOUD_SERVICE_MAP_ALTERNATIVES = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
-const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-category-map.json');
+const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/cloud-service-map/cloud-service-map-category-map.json');
 
 // OpenAlternative input files
 const OPENALTERNATIVE_PRODUCTS = path.join(NORMALIZED_DIR, 'openalternative.json');
 const OPENALTERNATIVE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
-const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../scrapers/openalternative/openalternative-category-map.json');
+const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/openalternative/openalternative-category-map.json');
 
 // SILL France input files
 const SILL_FRANCE_PRODUCTS = path.join(NORMALIZED_DIR, 'sill-france.json');

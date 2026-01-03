@@ -3,8 +3,8 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { Software, SourceProvenance } from '../../core/schema';
-import { CategoryResolver } from '../../utils/resolve-category';
+import { Software, SourceProvenance } from '../../../../types';
+import { CategoryResolver } from '../../lib/category-resolver';
 import { EuroStackSolutionDetails } from './types';
 
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');

@@ -16,9 +16,9 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import * as cheerio from 'cheerio';
-import { fetchWithRetry, printScraperSummary, createLogger, ensureDir, sleep, getTimestamp, getDateStamp } from '../../lib';
-import { Software, SourceProvenance } from '../../core/schema';
-import { CategoryResolver } from '../../utils/resolve-category';
+import { fetchWithRetry, printScraperSummary, createLogger, ensureDir, sleep, getTimestamp, getDateStamp } from '../../../../lib';
+import { Software, SourceProvenance } from '../../../../types';
+import { CategoryResolver } from '../../lib/category-resolver';
 import {
   EuroStackCategory,
   EuroStackSolutionIndex,

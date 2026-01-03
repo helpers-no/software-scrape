@@ -3,7 +3,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { fetchWithRetry } from '../../lib';
+import { fetchWithRetry } from '../../../../lib';
 import { EuroStackCategory } from './types';
 
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/euro-stack');

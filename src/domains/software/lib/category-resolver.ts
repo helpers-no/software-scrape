@@ -5,7 +5,7 @@
  * Tracks unmapped categories for review.
  *
  * Usage:
- *   import { CategoryResolver } from '../utils/resolve-category';
+ *   import { CategoryResolver } from '../domains/software/lib/category-resolver';
  *
  *   const resolver = new CategoryResolver();
  *   const categories = resolver.resolve(['backend-as-a-service-baas', 'cloud-storage']);
@@ -69,8 +69,8 @@ interface PubliccodeMappingsFile {
 }
 
 // Paths
-const CATALOG_DIR = path.join(__dirname, '../../catalog');
-const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
+const CATALOG_DIR = path.join(__dirname, '../../../../catalog');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../scraped/normalized');
 const CANONICAL_CATEGORIES_PATH = path.join(CATALOG_DIR, 'canonical-categories.json');
 const PUBLICCODE_MAPPINGS_PATH = path.join(CATALOG_DIR, 'publiccode-mappings.json');
 const UNMAPPED_REPORT_PATH = path.join(NORMALIZED_DIR, 'unmapped-categories.json');

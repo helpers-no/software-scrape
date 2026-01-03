@@ -14,7 +14,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { loadCanonicalLookup } from '../core/canonical-lookup';
+import { loadCanonicalLookup } from '../domains/software/lib/canonical-lookup';
 import { sanitizeObject } from '../lib';
 
 // === PATHS ===

@@ -1,4 +1,4 @@
-import { Software } from './schema';
+import { Software } from '../../types';
 
 export interface ScraperDef {
   name: string;

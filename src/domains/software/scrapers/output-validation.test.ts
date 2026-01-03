@@ -11,9 +11,9 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
-import type { Software, ApplicationCategory, SourceProvenance } from '../core/schema';
+import type { Software, ApplicationCategory, SourceProvenance } from '../../../types';
 
-const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../scraped/normalized');
 
 // Scrapers that produce normalized output
 // Map from file name to expected source name
