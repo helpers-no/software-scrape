@@ -14,6 +14,7 @@ import * as path from 'path';
 import * as yaml from 'js-yaml';
 import { fetchWithRetry } from '../../core/http';
 import { CategoryResolver } from '../../utils/resolve-category';
+import { printScraperSummary, createLogger, ensureDir, slugify, getTimestamp, getDateStamp, isCacheValid } from '../../utils/scraper-summary';
 import {
   LandscapeData,
   CategoryEntry,
@@ -41,9 +42,6 @@ const LANDSCAPE_SITE_URL = 'https://landscape.cncf.io';
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/cncf-landscape');
 const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 
-// Cache TTL (24 hours in milliseconds)
-const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
-
 // Categories to skip (membership, certifications - not actual products)
 const SKIP_CATEGORIES = [
   'CNCF Members',
@@ -62,41 +60,8 @@ const SKIP_SUBCATEGORIES = [
   'Certified CNFs',
 ];
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Utility functions
-// ─────────────────────────────────────────────────────────────────────────────
-
-function ensureDir(dir: string): void {
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-}
-
-function log(message: string): void {
-  console.log(`[cncf-landscape] ${message}`);
-}
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
-function getTimestamp(): string {
-  return new Date().toISOString();
-}
-
-function getDateStamp(): string {
-  return new Date().toISOString().split('T')[0];
-}
-
-function isCacheValid(filePath: string): boolean {
-  if (!fs.existsSync(filePath)) return false;
-  const stats = fs.statSync(filePath);
-  const age = Date.now() - stats.mtimeMs;
-  return age < CACHE_TTL_MS;
-}
+// Logger
+const log = createLogger('cncf-landscape');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Phase 1: Fetch YAML
@@ -108,16 +73,16 @@ async function fetchLandscapeYaml(): Promise<string> {
 
   // Check cache
   if (isCacheValid(cachePath)) {
-    log(`Using cached landscape.yml (< 24h old)`);
+    log(`  Using cached ${cachePath} (< 24h old)`);
     return fs.readFileSync(cachePath, 'utf-8');
   }
 
-  log(`Fetching landscape.yml from GitHub...`);
+  log(`  Fetching landscape.yml from GitHub...`);
   const yamlText = await fetchWithRetry(LANDSCAPE_URL);
 
   // Cache it
   fs.writeFileSync(cachePath, yamlText, 'utf-8');
-  log(`Cached landscape.yml (${(yamlText.length / 1024).toFixed(1)} KB)`);
+  log(`  Cached landscape.yml (${(yamlText.length / 1024).toFixed(1)} KB)`);
 
   return yamlText;
 }
@@ -127,7 +92,7 @@ async function fetchLandscapeYaml(): Promise<string> {
 // ─────────────────────────────────────────────────────────────────────────────
 
 function parseLandscape(yamlText: string): LandscapeData {
-  log(`Parsing YAML...`);
+  log(`  Parsing YAML...`);
   const data = yaml.load(yamlText) as LandscapeData;
   return data;
 }
@@ -174,7 +139,7 @@ function flattenLandscape(data: LandscapeData): FlatLandscapeItem[] {
     }
   }
 
-  log(`Flattened ${items.length} items from landscape`);
+  log(`  Found ${items.length} items in landscape`);
   return items;
 }
 
@@ -198,7 +163,7 @@ function shouldInclude(item: FlatLandscapeItem): boolean {
 
 function filterItems(items: FlatLandscapeItem[]): FlatLandscapeItem[] {
   const filtered = items.filter(shouldInclude);
-  log(`Filtered to ${filtered.length} items (excluded ${items.length - filtered.length})`);
+  log(`  Filtered to ${filtered.length} products (excluded ${items.length - filtered.length} memberships/certs)`);
   return filtered;
 }
 
@@ -338,9 +303,17 @@ function normalizeItem(item: FlatLandscapeItem): NormalizedCNCFProduct {
 }
 
 function normalizeItems(items: FlatLandscapeItem[]): NormalizedCNCFProduct[] {
-  log(`Normalizing ${items.length} items...`);
+  const total = items.length;
+  const progressInterval = total < 100 ? 10 : 100;
+  log(`  Normalizing ${total} products...`);
 
-  const normalized = items.map(normalizeItem);
+  const normalized: NormalizedCNCFProduct[] = [];
+  for (let i = 0; i < items.length; i++) {
+    normalized.push(normalizeItem(items[i]));
+    if ((i + 1) % progressInterval === 0) {
+      log(`  Progress: ${i + 1}/${total}`);
+    }
+  }
 
   // Deduplicate by ID (some items appear in multiple subcategories)
   const byId = new Map<string, NormalizedCNCFProduct>();
@@ -371,7 +344,7 @@ function normalizeItems(items: FlatLandscapeItem[]): NormalizedCNCFProduct[] {
   }
 
   const deduped = Array.from(byId.values());
-  log(`Deduplicated to ${deduped.length} unique products`);
+  log(`  Deduplicated to ${deduped.length} unique products`);
 
   return deduped;
 }
@@ -428,54 +401,64 @@ function writeOutput(products: NormalizedCNCFProduct[], categories: NormalizedCa
 
   const productsPath = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
   fs.writeFileSync(productsPath, JSON.stringify(products, null, 2), 'utf-8');
-  log(`Wrote ${products.length} products to ${productsPath}`);
+  log(`  Wrote ${products.length} products`);
 
   const categoriesPath = path.join(NORMALIZED_DIR, 'cncf-landscape-categories.json');
   fs.writeFileSync(categoriesPath, JSON.stringify(categories, null, 2), 'utf-8');
-  log(`Wrote ${categories.length} categories to ${categoriesPath}`);
+  log(`  Wrote ${categories.length} categories`);
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Statistics
 // ─────────────────────────────────────────────────────────────────────────────
 
-function printStats(products: NormalizedCNCFProduct[]): void {
+function printStats(products: NormalizedCNCFProduct[], categoriesCount: number, duration: number): void {
   const cncfGraduated = products.filter(p => p.tags.includes('cncf-graduated')).length;
   const cncfIncubating = products.filter(p => p.tags.includes('cncf-incubating')).length;
   const cncfSandbox = products.filter(p => p.tags.includes('cncf-sandbox')).length;
   const withRepo = products.filter(p => p.repository).length;
   const withDescription = products.filter(p => p.description).length;
-  const withCategories = products.filter(p => Object.keys(p.applicationCategory).length > 0).length;
-
-  console.log('\n─────────────────────────────────────────────────────');
-  console.log('CNCF Landscape Scraper - Summary');
-  console.log('─────────────────────────────────────────────────────');
-  console.log(`Total products:      ${products.length}`);
-  console.log(`CNCF Graduated:      ${cncfGraduated}`);
-  console.log(`CNCF Incubating:     ${cncfIncubating}`);
-  console.log(`CNCF Sandbox:        ${cncfSandbox}`);
-  console.log(`With repository:     ${withRepo} (${((withRepo / products.length) * 100).toFixed(1)}%)`);
-  console.log(`With description:    ${withDescription} (${((withDescription / products.length) * 100).toFixed(1)}%)`);
-  console.log(`With categories:     ${withCategories} (${((withCategories / products.length) * 100).toFixed(1)}%)`);
 
   // Category distribution by taxonomy
-  const taxonomyCount: Record<string, Record<string, number>> = {};
+  const taxonomyCount: Record<string, { categories: number; assignments: number }> = {};
+  const uniqueCats: Record<string, Set<string>> = {};
   for (const p of products) {
     for (const [taxonomy, categories] of Object.entries(p.applicationCategory)) {
-      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = { categories: 0, assignments: 0 };
+      if (!uniqueCats[taxonomy]) uniqueCats[taxonomy] = new Set();
+      taxonomyCount[taxonomy].assignments += (categories as string[]).length;
       for (const cat of categories as string[]) {
-        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+        uniqueCats[taxonomy].add(cat);
       }
     }
   }
-
-  console.log('Category distribution by taxonomy:');
-  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
-    const total = Object.values(cats).reduce((a, b) => a + b, 0);
-    console.log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  for (const [taxonomy, cats] of Object.entries(uniqueCats)) {
+    if (taxonomyCount[taxonomy]) {
+      taxonomyCount[taxonomy].categories = cats.size;
+    }
   }
 
-  console.log('─────────────────────────────────────────────────────\n');
+  const unmapped = resolver.getUnmapped();
+
+  printScraperSummary({
+    source: 'cncf-landscape',
+    duration,
+    products: products.length,
+    categories: categoriesCount,
+    withRepository: withRepo,
+    withDescription,
+    customStats: {
+      'CNCF Graduated': cncfGraduated,
+      'CNCF Incubating': cncfIncubating,
+      'CNCF Sandbox': cncfSandbox,
+    },
+    taxonomyDistribution: {
+      technical: taxonomyCount['technical'],
+      developer: taxonomyCount['developer'],
+      business: taxonomyCount['business'],
+    },
+    unmappedCategories: unmapped.map(u => ({ category: u.category, count: u.productCount })),
+  });
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -483,21 +466,24 @@ function printStats(products: NormalizedCNCFProduct[]): void {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export async function run(): Promise<NormalizedCNCFProduct[]> {
-  console.log('\n========================================');
-  console.log('CNCF Landscape Scraper');
-  console.log('========================================\n');
+  const startTime = Date.now();
+  log('Starting CNCF Landscape scraper');
 
-  // Phase 1: Fetch YAML
+  // Phase 1: Fetch source data (YAML from GitHub)
+  log('Phase 1: Fetching source data');
   const yamlText = await fetchLandscapeYaml();
 
-  // Phase 2: Parse and flatten
+  // Phase 2: Parse products (flatten nested YAML structure)
+  log('Phase 2: Parsing products');
   const landscape = parseLandscape(yamlText);
   const flatItems = flattenLandscape(landscape);
 
-  // Phase 3: Filter
+  // Phase 3: Filter products (exclude memberships/certifications)
+  log('Phase 3: Filtering products');
   const filtered = filterItems(flatItems);
 
-  // Phase 4: Normalize
+  // Phase 4: Normalize data (convert to standard schema)
+  log('Phase 4: Normalizing data');
   const products = normalizeItems(filtered);
 
   // Extract categories from filtered items
@@ -506,15 +492,9 @@ export async function run(): Promise<NormalizedCNCFProduct[]> {
   // Phase 5: Write output
   writeOutput(products, categories);
 
-  // Print stats
-  printStats(products);
-
-  // Unmapped categories
-  const unmapped = resolver.getUnmapped();
-  if (unmapped.length > 0) {
-    log(`Unmapped categories: ${unmapped.length}`);
-    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
-  }
+  // Print stats (includes unmapped categories)
+  const duration = Date.now() - startTime;
+  printStats(products, categories.length, duration);
   resolver.saveUnmappedReport();
 
   return products;

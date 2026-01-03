@@ -12,6 +12,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
 import { CategoryResolver } from '../../utils/resolve-category';
+import { printScraperSummary, createLogger, ensureDir, slugify, getTimestamp, getDateStamp, isCacheValid } from '../../utils/scraper-summary';
 import {
   RawServiceMapping,
   CloudService,
@@ -37,9 +38,6 @@ const SOURCE_LICENSE = 'public-docs';
 const RAW_DIR = path.join(__dirname, '../../../scraped/raw/cloud-service-map');
 const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 
-// Cache TTL (24 hours in milliseconds)
-const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
-
 // Vendor homepage patterns
 const VENDOR_URLS: Record<string, string> = {
   aws: 'https://aws.amazon.com/',
@@ -47,41 +45,8 @@ const VENDOR_URLS: Record<string, string> = {
   gcp: 'https://cloud.google.com/',
 };
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Utility functions
-// ─────────────────────────────────────────────────────────────────────────────
-
-function ensureDir(dir: string): void {
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-}
-
-function log(message: string): void {
-  console.log(`[cloud-service-map] ${message}`);
-}
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
-function getTimestamp(): string {
-  return new Date().toISOString();
-}
-
-function getDateStamp(): string {
-  return new Date().toISOString().split('T')[0];
-}
-
-function isCacheValid(filePath: string): boolean {
-  if (!fs.existsSync(filePath)) return false;
-  const stats = fs.statSync(filePath);
-  const age = Date.now() - stats.mtimeMs;
-  return age < CACHE_TTL_MS;
-}
+// Logger
+const log = createLogger('cloud-service-map');
 
 // Parse comma-separated or multi-line service names
 function parseServiceNames(text: string): string[] {
@@ -106,16 +71,16 @@ async function fetchPage(): Promise<string> {
 
   // Check cache
   if (isCacheValid(cachePath)) {
-    log(`Using cached comparison.html (< 24h old)`);
+    log(`  Using cached ${cachePath} (< 24h old)`);
     return fs.readFileSync(cachePath, 'utf-8');
   }
 
-  log(`Fetching comparison page from Google Cloud...`);
+  log(`  Fetching comparison page from Google Cloud...`);
   const html = await fetchWithRetry(SOURCE_URL);
 
   // Cache it
   fs.writeFileSync(cachePath, html, 'utf-8');
-  log(`Cached comparison.html (${(html.length / 1024).toFixed(1)} KB)`);
+  log(`  Cached ${cachePath} (${(html.length / 1024).toFixed(1)} KB)`);
 
   return html;
 }
@@ -190,7 +155,7 @@ function parseServiceMappings(html: string): RawServiceMapping[] {
     });
   });
 
-  log(`Parsed ${mappings.length} service mappings`);
+  log(`  Parsed ${mappings.length} service mappings`);
   return mappings;
 }
 
@@ -233,7 +198,7 @@ function createProducts(mappings: RawServiceMapping[]): CloudService[] {
     }
   }
 
-  log(`Created ${services.length} cloud services`);
+  log(`  Created ${services.length} cloud services`);
   return services;
 }
 
@@ -245,8 +210,17 @@ function normalizeProducts(services: CloudService[]): NormalizedCloudProduct[] {
   const timestamp = getTimestamp();
   const dateStamp = getDateStamp();
   const productMap = new Map<string, NormalizedCloudProduct>();
+  const total = services.length;
+  const progressInterval = total < 100 ? 10 : 100;
+  let processed = 0;
+
+  log(`  Normalizing ${total} services...`);
 
   for (const service of services) {
+    processed++;
+    if (processed % progressInterval === 0) {
+      log(`  Progress: ${processed}/${total}`);
+    }
     const id = slugify(service.name);
 
     // Skip if already processed (dedup)
@@ -294,7 +268,7 @@ function normalizeProducts(services: CloudService[]): NormalizedCloudProduct[] {
   }
 
   const products = Array.from(productMap.values());
-  log(`Normalized to ${products.length} unique products`);
+  log(`  Normalized to ${products.length} unique products`);
   return products;
 }
 
@@ -329,7 +303,7 @@ function createCategories(mappings: RawServiceMapping[]): NormalizedCategory[] {
   }
 
   categories.sort((a, b) => a.id.localeCompare(b.id));
-  log(`Created ${categories.length} categories`);
+  log(`  Created ${categories.length} categories`);
   return categories;
 }
 
@@ -381,7 +355,7 @@ function createAlternatives(mappings: RawServiceMapping[]): NormalizedAlternativ
   }
 
   alternatives.sort((a, b) => a.id.localeCompare(b.id));
-  log(`Created ${alternatives.length} alternative mappings`);
+  log(`  Created ${alternatives.length} alternative mappings`);
   return alternatives;
 }
 
@@ -398,15 +372,15 @@ function writeOutput(
 
   const productsPath = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
   fs.writeFileSync(productsPath, JSON.stringify(products, null, 2), 'utf-8');
-  log(`Wrote ${products.length} products to ${productsPath}`);
+  log(`  Wrote ${products.length} products`);
 
   const categoriesPath = path.join(NORMALIZED_DIR, 'cloud-service-map-categories.json');
   fs.writeFileSync(categoriesPath, JSON.stringify(categories, null, 2), 'utf-8');
-  log(`Wrote ${categories.length} categories to ${categoriesPath}`);
+  log(`  Wrote ${categories.length} categories`);
 
   const alternativesPath = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
   fs.writeFileSync(alternativesPath, JSON.stringify(alternatives, null, 2), 'utf-8');
-  log(`Wrote ${alternatives.length} alternatives to ${alternativesPath}`);
+  log(`  Wrote ${alternatives.length} alternatives`);
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -416,42 +390,55 @@ function writeOutput(
 function printStats(
   products: NormalizedCloudProduct[],
   categories: NormalizedCategory[],
-  alternatives: NormalizedAlternative[]
+  alternatives: NormalizedAlternative[],
+  duration: number
 ): void {
   const awsCount = products.filter(p => p.platforms.includes('aws')).length;
   const azureCount = products.filter(p => p.platforms.includes('azure')).length;
   const gcpCount = products.filter(p => p.platforms.includes('gcp')).length;
-  const withCategories = products.filter(p => Object.keys(p.applicationCategory).length > 0).length;
 
-  console.log('\n─────────────────────────────────────────────────────');
-  console.log('Cloud Service Map Scraper - Summary');
-  console.log('─────────────────────────────────────────────────────');
-  console.log(`Total products:      ${products.length}`);
-  console.log(`  AWS services:      ${awsCount}`);
-  console.log(`  Azure services:    ${azureCount}`);
-  console.log(`  GCP services:      ${gcpCount}`);
-  console.log(`Categories:          ${categories.length}`);
-  console.log(`Alternatives:        ${alternatives.length}`);
-  console.log(`With categories:     ${withCategories} (${((withCategories / products.length) * 100).toFixed(1)}%)`);
+  // Platform distribution
+  const platformCounts: Record<string, number> = {
+    aws: awsCount,
+    azure: azureCount,
+    gcp: gcpCount,
+  };
 
   // Category distribution by taxonomy
-  const taxonomyCount: Record<string, Record<string, number>> = {};
+  const taxonomyCount: Record<string, { categories: number; assignments: number }> = {};
+  const uniqueCats: Record<string, Set<string>> = {};
   for (const p of products) {
     for (const [taxonomy, cats] of Object.entries(p.applicationCategory)) {
-      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = { categories: 0, assignments: 0 };
+      if (!uniqueCats[taxonomy]) uniqueCats[taxonomy] = new Set();
+      taxonomyCount[taxonomy].assignments += (cats as string[]).length;
       for (const cat of cats as string[]) {
-        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+        uniqueCats[taxonomy].add(cat);
       }
     }
   }
-
-  console.log('Category distribution by taxonomy:');
-  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
-    const total = Object.values(cats).reduce((a, b) => a + b, 0);
-    console.log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  for (const [taxonomy, cats] of Object.entries(uniqueCats)) {
+    if (taxonomyCount[taxonomy]) {
+      taxonomyCount[taxonomy].categories = cats.size;
+    }
   }
 
-  console.log('─────────────────────────────────────────────────────\n');
+  const unmapped = resolver.getUnmapped();
+
+  printScraperSummary({
+    source: 'cloud-service-map',
+    duration,
+    products: products.length,
+    categories: categories.length,
+    alternatives: alternatives.length,
+    platforms: platformCounts,
+    taxonomyDistribution: {
+      technical: taxonomyCount['technical'],
+      developer: taxonomyCount['developer'],
+      business: taxonomyCount['business'],
+    },
+    unmappedCategories: unmapped.map(u => ({ category: u.category, count: u.productCount })),
+  });
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -459,40 +446,39 @@ function printStats(
 // ─────────────────────────────────────────────────────────────────────────────
 
 export async function run(): Promise<NormalizedCloudProduct[]> {
-  console.log('\n========================================');
-  console.log('Cloud Service Map Scraper');
-  console.log('========================================\n');
+  const startTime = Date.now();
+  log('Starting Cloud Service Map scraper');
 
-  // Phase 1: Fetch HTML
+  // Phase 1: Fetch source data (Google Cloud comparison page)
+  log('Phase 1: Fetching source data');
   const html = await fetchPage();
 
-  // Phase 2: Parse service mappings
+  // Phase 2: Parse service mappings (AWS vs Azure vs GCP)
+  log('Phase 2: Parsing service mappings');
   const mappings = parseServiceMappings(html);
 
-  // Phase 3: Create products
+  // Phase 3: Create products (one per cloud service)
+  log('Phase 3: Creating products');
   const services = createProducts(mappings);
 
-  // Phase 4: Normalize products
+  // Phase 4: Normalize data (convert to standard schema)
+  log('Phase 4: Normalizing data');
   const products = normalizeProducts(services);
 
-  // Phase 5: Create categories
+  // Phase 5: Extract categories
+  log('Phase 5: Extracting categories');
   const categories = createCategories(mappings);
 
-  // Phase 6: Create alternatives
+  // Phase 6: Map alternatives (equivalent services across clouds)
+  log('Phase 6: Mapping alternatives');
   const alternatives = createAlternatives(mappings);
 
   // Phase 7: Write output
   writeOutput(products, categories, alternatives);
 
-  // Print stats
-  printStats(products, categories, alternatives);
-
-  // Unmapped categories
-  const unmapped = resolver.getUnmapped();
-  if (unmapped.length > 0) {
-    log(`Unmapped categories: ${unmapped.length}`);
-    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
-  }
+  // Print stats (includes unmapped categories)
+  const duration = Date.now() - startTime;
+  printStats(products, categories, alternatives, duration);
   resolver.saveUnmappedReport();
 
   return products;

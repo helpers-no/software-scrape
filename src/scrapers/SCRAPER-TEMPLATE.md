@@ -63,11 +63,156 @@ src/scrapers/{source-name}/
 └── PLAN.md                               # This file (from template)
 ```
 
+### 4. Common Utilities (REQUIRED)
+
+All scrapers MUST use these common utilities from `src/utils/scraper-summary.ts`:
+
+```typescript
+import {
+  printScraperSummary,
+  createLogger,
+  ensureDir,
+  sleep,
+  slugify,
+  getTimestamp,
+  getDateStamp,
+  isCacheValid,
+} from '../../utils/scraper-summary';
+```
+
+| Utility | Purpose | Usage |
+|---------|---------|-------|
+| `createLogger(name)` | Creates logger with `[name]` prefix | `const log = createLogger('my-scraper');` |
+| `ensureDir(path)` | Creates directory if not exists | `ensureDir(RAW_DIR);` |
+| `sleep(ms)` | Async delay for rate limiting | `await sleep(1000);` |
+| `slugify(str)` | Converts to kebab-case ID | `slugify('My Product') → 'my-product'` |
+| `getTimestamp()` | ISO timestamp | `'2025-01-03T12:34:56.789Z'` |
+| `getDateStamp()` | YYYY-MM-DD format | `'2025-01-03'` |
+| `isCacheValid(path)` | Check if file < 24h old | `if (isCacheValid(cachePath)) ...` |
+| `printScraperSummary(stats)` | Print final statistics | See example below |
+
+**DO NOT** create local equivalents of these functions (e.g., no local `toKebabCase`, no inline `new Date().toISOString()`).
+
+### 5. Standardized Code Patterns (REQUIRED)
+
+#### 5.1 Cache Status Logging
+
+Show users what is happening with caching - always show full paths:
+
+```typescript
+// Check cache first
+const cachePath = path.join(RAW_DIR, 'data.json');
+if (isCacheValid(cachePath)) {
+  log(`  Using cached ${cachePath} (< 24h old)`);
+  return JSON.parse(fs.readFileSync(cachePath, 'utf-8'));
+}
+
+// For multiple items - count cached vs to-fetch upfront
+const cachedCount = items.filter(item =>
+  fs.existsSync(path.join(RAW_DIR, `${item.slug}.html`))
+).length;
+const toFetchCount = items.length - cachedCount;
+
+if (toFetchCount === 0) {
+  log(`  All ${cachedCount} products cached, parsing...`);
+} else {
+  log(`  ${cachedCount} cached, ${toFetchCount} to fetch`);
+}
+```
+
+#### 5.2 Progress Logging
+
+Show progress during long operations. Use dynamic interval (every 10 for small sets, every 100 for large):
+
+```typescript
+function normalizeProducts(items: RawItem[]): NormalizedProduct[] {
+  const total = items.length;
+  const progressInterval = total < 100 ? 10 : 100;
+  const results: NormalizedProduct[] = [];
+
+  log(`  Normalizing ${total} products...`);
+
+  for (let i = 0; i < items.length; i++) {
+    // ... normalize item ...
+    results.push(normalized);
+
+    if ((i + 1) % progressInterval === 0) {
+      log(`  Progress: ${i + 1}/${total}`);
+    }
+  }
+
+  log(`  Normalized ${results.length} products`);
+  return results;
+}
+```
+
+#### 5.3 Phased Execution
+
+Organize scraper into numbered phases for clear progress tracking:
+
+```typescript
+export async function run(): Promise<Software[]> {
+  const startTime = Date.now();
+  log('Starting my-scraper');
+
+  // Phase 1: Fetch source data
+  log('Phase 1: Fetching source data');
+  const rawData = await fetchData();
+
+  // Phase 2: Process products
+  log('Phase 2: Processing products');
+  const products = normalizeProducts(rawData);
+
+  // Phase 3: Extract categories
+  log('Phase 3: Extracting categories');
+  const categories = extractCategories(rawData);
+
+  // Phase 4: Extract alternatives
+  log('Phase 4: Extracting alternatives');
+  const alternatives = extractAlternatives(rawData);
+
+  // Phase 5: Write output
+  log('Phase 5: Writing output');
+  writeOutput(products, categories, alternatives);
+
+  // Print summary
+  const duration = Date.now() - startTime;
+  printScraperSummary({
+    source: 'my-scraper',
+    duration,
+    products: products.length,
+    categories: categories.length,
+    alternatives: alternatives.length,
+    // ... other stats
+  });
+
+  return products;
+}
+```
+
+#### 5.4 printScraperSummary Usage
+
+```typescript
+printScraperSummary({
+  source: 'my-scraper',
+  duration,                              // milliseconds
+  products: products.length,
+  categories: categories.length,         // optional
+  alternatives: alternatives.length,     // optional
+  openSource: openSourceCount,           // optional
+  selfHosted: selfHostedCount,           // optional
+  platforms: { linux: 50, windows: 30 }, // optional
+  unmappedCategories: [                  // optional
+    { category: 'Unmapped Cat', count: 5 }
+  ],
+});
+```
+
 **IMPORTANT:** Copy `FIELD-MAPPING-TEMPLATE.md` to `{source-name}/FIELD-MAPPING.md` and fill in all mappings. This documents how source fields map to the catalog schema and must be kept up-to-date.
 
 **Note:** Product ID normalization is handled globally via `catalog/canonical-products.json`, not per-scraper. See [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md) for details.
 
-### 4. Check Catalog Integration Requirements
+### 6. Check Catalog Integration Requirements
 ```bash
 # See how existing scrapers integrate
 grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60

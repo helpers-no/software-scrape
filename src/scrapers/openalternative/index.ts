@@ -18,6 +18,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
 import { CategoryResolver } from '../../utils/resolve-category';
+import { printScraperSummary, createLogger, ensureDir, sleep, slugify, getTimestamp, getDateStamp } from '../../utils/scraper-summary';
 import {
   OpenAlternativeToolPage,
   NormalizedProduct,
@@ -46,38 +47,8 @@ const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 // Rate limiting (be polite - 500ms between requests)
 const RATE_LIMIT_MS = 500;
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Utility functions
-// ─────────────────────────────────────────────────────────────────────────────
-
-function ensureDir(dir: string): void {
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-}
-
-async function sleep(ms: number): Promise<void> {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
-
-function log(message: string): void {
-  console.log(`[openalternative] ${message}`);
-}
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
-function getTimestamp(): string {
-  return new Date().toISOString();
-}
-
-function getDateStamp(): string {
-  return new Date().toISOString().split('T')[0];
-}
+// Logger
+const log = createLogger('openalternative');
 
 /**
  * Parse relative time strings like "11 hours ago" or "4 years" into ISO date.
@@ -151,7 +122,7 @@ async function fetchSitemap(): Promise<string[]> {
   const sitemapPath = path.join(RAW_DIR, 'sitemap-0.xml');
 
   if (!fs.existsSync(sitemapPath)) {
-    log('Fetching sitemap...');
+    log('  Fetching sitemap...');
     ensureDir(RAW_DIR);
     const xml = await fetchWithRetry(`${BASE_URL}/sitemap-0.xml`);
     fs.writeFileSync(sitemapPath, xml);
@@ -176,7 +147,7 @@ async function fetchSitemap(): Promise<string[]> {
     }
   });
 
-  log(`Found ${toolSlugs.length} tool URLs in sitemap`);
+  log(`  Found ${toolSlugs.length} products in sitemap`);
   return toolSlugs;
 }
 
@@ -419,7 +390,7 @@ async function fetchAlternativesListing(): Promise<Map<string, string[]>> {
 
   // Fetch the alternatives index page
   if (!fs.existsSync(listingPath)) {
-    log('Fetching alternatives listing...');
+    log('  Fetching alternatives listing...');
     const html = await fetchWithRetry(`${BASE_URL}/alternatives`);
     fs.writeFileSync(listingPath, html);
   }
@@ -437,7 +408,7 @@ async function fetchCategories(): Promise<NormalizedCategory[]> {
   const categoriesPath = path.join(RAW_DIR, 'categories.html');
 
   if (!fs.existsSync(categoriesPath)) {
-    log('Fetching categories page...');
+    log('  Fetching categories page...');
     const html = await fetchWithRetry(`${BASE_URL}/categories`);
     fs.writeFileSync(categoriesPath, html);
   }
@@ -614,16 +585,32 @@ function normalizeProducts(tools: OpenAlternativeToolPage[]): {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export async function run(): Promise<any[]> {
-  log('Starting OpenAlternative scraper...');
+  const startTime = Date.now();
+  log('Starting OpenAlternative scraper');
 
-  // Phase 1: Get tool URLs from sitemap
+  // Phase 1: Discover products (from sitemap)
+  log('Phase 1: Discovering products');
   const toolSlugs = await fetchSitemap();
 
-  // Phase 2: Fetch and parse all tool pages
-  log(`Fetching ${toolSlugs.length} tool pages...`);
+  // Phase 2: Fetch product details (one page per product)
+  log('Phase 2: Fetching product details');
+
+  // Count cached vs to-fetch
+  const cachedCount = toolSlugs.filter(slug =>
+    fs.existsSync(path.join(RAW_DIR, 'tools', `${slug}.html`))
+  ).length;
+  const toFetchCount = toolSlugs.length - cachedCount;
+
+  if (toFetchCount === 0) {
+    log(`  All ${cachedCount} products cached, parsing...`);
+  } else {
+    log(`  ${cachedCount} cached, ${toFetchCount} to fetch`);
+  }
+
   const tools: OpenAlternativeToolPage[] = [];
   let fetched = 0;
   let errors = 0;
+  const progressInterval = toolSlugs.length < 100 ? 10 : 100;
 
   for (const slug of toolSlugs) {
     const outputPath = path.join(RAW_DIR, 'tools', `${slug}.html`);
@@ -641,22 +628,25 @@ export async function run(): Promise<any[]> {
       errors++;
     }
 
+    // Show progress (every 10 for small sets, every 100 for large)
+    if (fetched % progressInterval === 0) {
+      log(`  Progress: ${fetched}/${toolSlugs.length} (${tools.length} parsed)`);
+    }
+
     if (needsFetch) {
-      if (fetched % 50 === 0) {
-        log(`  Progress: ${fetched}/${toolSlugs.length} (${tools.length} parsed, ${errors} errors)`);
-      }
       await sleep(RATE_LIMIT_MS);
     }
   }
 
-  log(`Parsed ${tools.length} tools (${errors} errors)`);
+  log(`  Parsed ${tools.length} products (${errors} errors)`);
 
   // Phase 3: Fetch categories
+  log('Phase 3: Fetching categories');
   const categories = await fetchCategories();
-  log(`Found ${categories.length} categories`);
+  log(`  Found ${categories.length} categories`);
 
-  // Phase 4: Normalize
-  log('Normalizing data...');
+  // Phase 4: Normalize data (convert to standard schema)
+  log('Phase 4: Normalizing data');
   const { products, alternatives } = normalizeProducts(tools);
 
   // Phase 5: Write output
@@ -664,60 +654,64 @@ export async function run(): Promise<any[]> {
 
   const productsPath = path.join(NORMALIZED_DIR, 'openalternative.json');
   fs.writeFileSync(productsPath, JSON.stringify(products, null, 2));
-  log(`Wrote ${products.length} products to ${productsPath}`);
+  log(`  Wrote ${products.length} products`);
 
   const categoriesPath = path.join(NORMALIZED_DIR, 'openalternative-categories.json');
   fs.writeFileSync(categoriesPath, JSON.stringify(categories, null, 2));
-  log(`Wrote ${categories.length} categories to ${categoriesPath}`);
+  log(`  Wrote ${categories.length} categories`);
 
   const alternativesPath = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
   fs.writeFileSync(alternativesPath, JSON.stringify(alternatives, null, 2));
-  log(`Wrote ${alternatives.length} alternative mappings to ${alternativesPath}`);
+  log(`  Wrote ${alternatives.length} alternative mappings`);
 
-  // Summary
-  log('');
-  log('=== Summary ===');
-  log(`Tools scraped: ${tools.length}`);
-  log(`Products output: ${products.length}`);
-  log(`Categories: ${categories.length}`);
-  log(`Alternative mappings: ${alternatives.length}`);
-  log(`Products with repository: ${products.filter(p => p.repository).length}`);
-  log(`Products with license: ${products.filter(p => p.tags.some(t => LICENSE_TAGS[t] || t.includes('-'))).length}`);
-  log(`Self-hosted products: ${products.filter(p => p.tags.includes('self-hosted')).length}`);
-  log(`Products with GitHub stats: ${products.filter(p => p.stars !== undefined).length}`);
-  log(`Products with ratings: ${products.filter(p => p.rating !== undefined).length}`);
-  log(`Products with similar alternatives: ${products.filter(p => p.similarTo && p.similarTo.length > 0).length}`);
-  log(`Products with alternativeTo: ${products.filter(p => p.alternativeTo && p.alternativeTo.length > 0).length}`);
-  log(`Products with built-with info: ${products.filter(p => p.builtWith && p.builtWith.length > 0).length}`);
-  log(`Products with platforms: ${products.filter(p => p.platforms.length > 0).length}`);
-  log(`Products with categories: ${products.filter(p => Object.keys(p.applicationCategory).length > 0).length}`);
+  // Gather stats for summary
+  const duration = Date.now() - startTime;
+  const withRepository = products.filter(p => p.repository).length;
+  const selfHosted = products.filter(p => p.tags.includes('self-hosted')).length;
 
   // Category distribution by taxonomy
-  const taxonomyCount: Record<string, Record<string, number>> = {};
+  const taxonomyCount: Record<string, { categories: number; assignments: number }> = {};
+  const uniqueCats: Record<string, Set<string>> = {};
   for (const p of products) {
     for (const [taxonomy, cats] of Object.entries(p.applicationCategory)) {
-      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = { categories: 0, assignments: 0 };
+      if (!uniqueCats[taxonomy]) uniqueCats[taxonomy] = new Set();
+      taxonomyCount[taxonomy].assignments += (cats as string[]).length;
       for (const cat of cats as string[]) {
-        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+        uniqueCats[taxonomy].add(cat);
       }
     }
   }
-  log('');
-  log('Category distribution by taxonomy:');
-  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
-    const total = Object.values(cats).reduce((a, b) => a + b, 0);
-    log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
-  }
-
-  // Unmapped categories
-  const unmapped = resolver.getUnmapped();
-  if (unmapped.length > 0) {
-    log(`Unmapped categories: ${unmapped.length}`);
-    unmapped.slice(0, 20).forEach(u => log(`  ${u.category}: ${u.productCount} products`));
-    if (unmapped.length > 20) {
-      log(`  ... and ${unmapped.length - 20} more`);
+  for (const [taxonomy, cats] of Object.entries(uniqueCats)) {
+    if (taxonomyCount[taxonomy]) {
+      taxonomyCount[taxonomy].categories = cats.size;
     }
   }
+
+  const unmapped = resolver.getUnmapped();
+
+  // Print standardized summary
+  printScraperSummary({
+    source: 'openalternative',
+    duration,
+    products: products.length,
+    categories: categories.length,
+    alternatives: alternatives.length,
+    withRepository,
+    selfHosted,
+    customStats: {
+      'Tools Scraped': tools.length,
+      'With GitHub Stats': products.filter(p => p.stars !== undefined).length,
+      'With AlternativeTo': products.filter(p => p.alternativeTo && p.alternativeTo.length > 0).length,
+    },
+    taxonomyDistribution: {
+      technical: taxonomyCount['technical'],
+      developer: taxonomyCount['developer'],
+      business: taxonomyCount['business'],
+    },
+    unmappedCategories: unmapped.map(u => ({ category: u.category, count: u.productCount })),
+  });
+
   resolver.saveUnmappedReport();
 
   return products;

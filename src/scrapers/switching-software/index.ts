@@ -17,6 +17,7 @@ import * as path from 'path';
 import * as cheerio from 'cheerio';
 import { fetchWithRetry } from '../../core/http';
 import { CategoryResolver } from '../../utils/resolve-category';
+import { printScraperSummary, createLogger, ensureDir, sleep, slugify, getTimestamp, getDateStamp } from '../../utils/scraper-summary';
 import {
   SwitchingSoftwareReplacePage,
   SwitchingSoftwareAlternative,
@@ -47,38 +48,8 @@ const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 // Rate limiting (be polite)
 const RATE_LIMIT_MS = 1000;
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Utility functions
-// ─────────────────────────────────────────────────────────────────────────────
-
-function ensureDir(dir: string): void {
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-}
-
-async function sleep(ms: number): Promise<void> {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
-
-function log(message: string): void {
-  console.log(`[switching-software] ${message}`);
-}
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
-function getTimestamp(): string {
-  return new Date().toISOString();
-}
-
-function getDateStamp(): string {
-  return new Date().toISOString().split('T')[0];
-}
+// Logger
+const log = createLogger('switching-software');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Platform and tag detection
@@ -114,11 +85,11 @@ function detectSelfHosted(text: string): boolean {
 async function fetchIndexPage(): Promise<void> {
   const outputPath = path.join(RAW_DIR, 'index.html');
   if (fs.existsSync(outputPath)) {
-    log('Index page already cached');
+    log(`  Using cached ${outputPath}`);
     return;
   }
 
-  log('Fetching index page...');
+  log('  Fetching index page...');
   const html = await fetchWithRetry(BASE_URL);
   ensureDir(RAW_DIR);
   fs.writeFileSync(outputPath, html);
@@ -146,7 +117,7 @@ function parseReplaceUrls(): string[] {
     }
   });
 
-  log(`Found ${urls.length} replace pages`);
+  // Log is now in run() as part of Phase 2
   return urls;
 }
 
@@ -373,14 +344,29 @@ function normalizeProducts(replacePages: SwitchingSoftwareReplacePage[]): {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export async function run(): Promise<any[]> {
-  log('Starting switching.software scraper...');
+  const startTime = Date.now();
+  log('Starting switching.software scraper');
 
-  // Phase 1: Fetch and parse index
+  // Phase 1: Discover proprietary software (what needs replacing)
+  log('Phase 1: Discovering proprietary software');
   await fetchIndexPage();
   const replaceSlugs = parseReplaceUrls();
 
-  // Phase 2: Fetch all replace pages
-  log(`Fetching ${replaceSlugs.length} replace pages...`);
+  // Phase 2: Fetch replacement pages (one per proprietary product)
+  log('Phase 2: Fetching replacement pages');
+
+  // Count cached vs to-fetch
+  const cachedCount = replaceSlugs.filter(slug =>
+    fs.existsSync(path.join(RAW_DIR, 'replace', `${slug}.html`))
+  ).length;
+  const toFetchCount = replaceSlugs.length - cachedCount;
+
+  if (toFetchCount === 0) {
+    log(`  All ${cachedCount} pages cached`);
+  } else {
+    log(`  ${cachedCount} cached, ${toFetchCount} to fetch`);
+  }
+
   let fetched = 0;
   for (const slug of replaceSlugs) {
     const outputPath = path.join(RAW_DIR, 'replace', `${slug}.html`);
@@ -390,13 +376,14 @@ export async function run(): Promise<any[]> {
     fetched++;
 
     if (needsFetch) {
-      log(`  [${fetched}/${replaceSlugs.length}] Fetched: ${slug}`);
+      log(`    Fetched: ${slug}`);
       await sleep(RATE_LIMIT_MS);
     }
   }
 
-  // Phase 3: Parse all replace pages
-  log('Parsing replace pages...');
+  // Phase 3: Parse alternatives (open source replacements for each)
+  log('Phase 3: Parsing alternatives');
+  log(`  Parsing ${replaceSlugs.length} pages...`);
   const replacePages: SwitchingSoftwareReplacePage[] = [];
   for (const slug of replaceSlugs) {
     try {
@@ -408,8 +395,8 @@ export async function run(): Promise<any[]> {
     }
   }
 
-  // Phase 4: Normalize and deduplicate
-  log('Normalizing data...');
+  // Phase 4: Normalize data (convert to standard schema)
+  log('Phase 4: Normalizing data');
   const { products, alternatives } = normalizeProducts(replacePages);
 
   // Phase 5: Write output
@@ -423,14 +410,10 @@ export async function run(): Promise<any[]> {
   fs.writeFileSync(alternativesPath, JSON.stringify(alternatives, null, 2));
   log(`Wrote ${alternatives.length} alternative mappings to ${alternativesPath}`);
 
-  // Summary
-  log('');
-  log('=== Summary ===');
-  log(`Replace pages scraped: ${replacePages.length}`);
-  log(`Unique products: ${products.length}`);
-  log(`Alternative mappings: ${alternatives.length}`);
-  log(`Products with open-source tag: ${products.filter(p => p.tags.includes('open-source')).length}`);
-  log(`Products with self-hosted tag: ${products.filter(p => p.tags.includes('self-hosted')).length}`);
+  // Gather stats for summary
+  const duration = Date.now() - startTime;
+  const openSource = products.filter(p => p.tags.includes('open-source')).length;
+  const selfHosted = products.filter(p => p.tags.includes('self-hosted')).length;
 
   // Platform distribution
   const platformCounts: Record<string, number> = {};
@@ -439,33 +422,53 @@ export async function run(): Promise<any[]> {
       platformCounts[platform] = (platformCounts[platform] || 0) + 1;
     }
   }
-  log('Platform distribution:');
-  for (const [platform, count] of Object.entries(platformCounts).sort((a, b) => b[1] - a[1])) {
-    log(`  ${platform}: ${count}`);
-  }
 
   // Category distribution by taxonomy
-  const taxonomyCount: Record<string, Record<string, number>> = {};
+  const taxonomyCount: Record<string, { categories: number; assignments: number }> = {};
   for (const p of products) {
     for (const [taxonomy, categories] of Object.entries(p.applicationCategory)) {
-      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = {};
+      if (!taxonomyCount[taxonomy]) taxonomyCount[taxonomy] = { categories: 0, assignments: 0 };
+      taxonomyCount[taxonomy].assignments += (categories as string[]).length;
+    }
+  }
+  // Count unique categories per taxonomy
+  const uniqueCats: Record<string, Set<string>> = {};
+  for (const p of products) {
+    for (const [taxonomy, categories] of Object.entries(p.applicationCategory)) {
+      if (!uniqueCats[taxonomy]) uniqueCats[taxonomy] = new Set();
       for (const cat of categories as string[]) {
-        taxonomyCount[taxonomy][cat] = (taxonomyCount[taxonomy][cat] || 0) + 1;
+        uniqueCats[taxonomy].add(cat);
       }
     }
   }
-  log('Category distribution by taxonomy:');
-  for (const [taxonomy, cats] of Object.entries(taxonomyCount)) {
-    const total = Object.values(cats).reduce((a, b) => a + b, 0);
-    log(`  ${taxonomy}: ${Object.keys(cats).length} categories, ${total} assignments`);
+  for (const [taxonomy, cats] of Object.entries(uniqueCats)) {
+    if (taxonomyCount[taxonomy]) {
+      taxonomyCount[taxonomy].categories = cats.size;
+    }
   }
 
-  // Unmapped categories
   const unmapped = resolver.getUnmapped();
-  if (unmapped.length > 0) {
-    log(`Unmapped categories: ${unmapped.length}`);
-    unmapped.forEach(u => log(`  ${u.category}: ${u.productCount} products`));
-  }
+
+  // Print standardized summary
+  printScraperSummary({
+    source: 'switching-software',
+    duration,
+    products: products.length,
+    alternatives: alternatives.length,
+    openSource,
+    selfHosted,
+    customStats: {
+      'Replace Pages': replacePages.length,
+    },
+    platforms: platformCounts,
+    taxonomyDistribution: {
+      technical: taxonomyCount['technical'],
+      developer: taxonomyCount['developer'],
+      business: taxonomyCount['business'],
+    },
+    unmappedCategories: unmapped.map(u => ({ category: u.category, count: u.productCount })),
+  });
+
   resolver.saveUnmappedReport();
 
   return products;

@@ -219,11 +219,100 @@ npm run data:validate
 
 - Each scraper folder should export a `run()` function that returns `Software[]`
 - Keep raw downloads in `scraped/raw/<source>/` and normalized output in `scraped/normalized/<source>.json`
+- **Use common utilities** from `src/utils/scraper-summary.ts` (see below)
 - **Use `CategoryResolver`** from `src/utils/resolve-category.ts` for category mapping (multi-taxonomy output)
 - **Product ID normalization** via `catalog/canonical-products.json`
 - **Add scraper to test suite** in `src/scrapers/output-validation.test.ts` SCRAPERS array
 - Add a `README.md` in each scraper folder documenting selectors and pagination
 - **Always verify Terms of Service** before implementing scrapers marked "verify"
+
+---
+
+## Common Utilities
+
+All scrapers MUST use these utilities from `src/utils/scraper-summary.ts`:
+
+```typescript
+import {
+  printScraperSummary,
+  createLogger,
+  ensureDir,
+  sleep,
+  slugify,
+  getTimestamp,
+  getDateStamp,
+  isCacheValid,
+} from '../../utils/scraper-summary';
+```
+
+| Utility | Purpose | Example |
+|---------|---------|---------|
+| `createLogger(name)` | Prefixed logging `[name] message` | `const log = createLogger('sill-france');` |
+| `ensureDir(path)` | Create directory if not exists | `ensureDir(RAW_DIR);` |
+| `sleep(ms)` | Async delay for rate limiting | `await sleep(1000);` |
+| `slugify(str)` | Convert to kebab-case ID | `slugify('My Product') → 'my-product'` |
+| `getTimestamp()` | ISO timestamp | `'2025-01-03T12:34:56.789Z'` |
+| `getDateStamp()` | YYYY-MM-DD date | `'2025-01-03'` |
+| `isCacheValid(path)` | Check if file < 24h old | `if (isCacheValid(cachePath)) ...` |
+| `printScraperSummary(stats)` | Print final statistics | See SCRAPER-TEMPLATE.md |
+
+**DO NOT** create local versions of these utilities (no local `toKebabCase`, no inline `new Date().toISOString()`, etc.)
+
+---
+
+## Standardized Patterns
+
+### Logging Format
+
+All scrapers should output consistent logs:
+
+```
+[scraper-name] Starting scraper-name scraper
+[scraper-name] Phase 1: Fetching source data
+[scraper-name]   Using cached /full/path/to/file.json (< 24h old)
+[scraper-name] Phase 2: Processing products
+[scraper-name]   Normalizing 150 products...
+[scraper-name]   Progress: 50/150
+[scraper-name]   Progress: 100/150
+[scraper-name]   Normalized 150 products
+...
+```
+
+### Cache Status
+
+Always inform users about caching with full paths:
+
+```typescript
+if (isCacheValid(cachePath)) {
+  log(`  Using cached ${cachePath} (< 24h old)`);
+} else {
+  log(`  Fetching from ${url}...`);
+}
+
+// For multiple items
+if (toFetchCount === 0) {
+  log(`  All ${cachedCount} products cached, parsing...`);
+} else {
+  log(`  ${cachedCount} cached, ${toFetchCount} to fetch`);
+}
+```
+
+### Progress Logging
+
+Use dynamic interval based on item count:
+
+```typescript
+const progressInterval = total < 100 ? 10 : 100;
+
+for (let i = 0; i < items.length; i++) {
+  // process item
+  if ((i + 1) % progressInterval === 0) {
+    log(`  Progress: ${i + 1}/${total}`);
+  }
+}
+```
+
+See [SCRAPER-TEMPLATE.md](./SCRAPER-TEMPLATE.md) for complete code patterns.
 
 ### Category Mapping
 

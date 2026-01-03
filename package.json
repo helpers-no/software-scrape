@@ -9,8 +9,7 @@
     "test:coverage": "vitest run --coverage",
     "test:unit": "vitest run src/**/*.test.ts",
     "test:integration": "vitest run tests/**/*.test.ts",
-    "scrape": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "scrape:run": "ts-node src/index.ts",
+    "scrape": "ts-node src/index.ts",
     "build": "tsc -p .",
     "start": "node dist/index.js",
     "catalog:build": "ts-node src/catalog/build-catalog.ts",
@@ -26,7 +25,8 @@
     "scrape:report": "ts-node src/catalog/scraper-report.ts",
     "catalog:generate-vendors": "ts-node src/catalog/generate-vendors.ts",
     "pipeline": "ts-node src/catalog/pipeline.ts",
-    "catalog:gaps": "ts-node src/catalog/show-gaps.ts"
+    "catalog:gaps": "ts-node src/catalog/show-gaps.ts",
+    "catalog:report": "ts-node src/catalog/generate-health-report.ts"
   },
   "keywords": [],
   "author": "",

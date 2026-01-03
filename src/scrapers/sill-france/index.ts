@@ -13,6 +13,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { Software, SourceProvenance } from '../../core/schema';
 import { CategoryResolver } from '../../utils/resolve-category';
+import { printScraperSummary, createLogger, ensureDir, slugify, getTimestamp, getDateStamp } from '../../utils/scraper-summary';
 import {
   SillRawItem,
   NormalizedSoftware,
@@ -42,21 +43,14 @@ const NORMALIZED_DIR = path.join(__dirname, '../../../scraped/normalized');
 const resolver = new CategoryResolver();
 resolver.setSource('sill-france');
 
+// Logger
+const log = createLogger('sill-france');
+
 // Load category map
 const categoryMapPath = path.join(__dirname, 'sill-france-category-map.json');
 const categoryMap: Record<string, string | null> = JSON.parse(
   fs.readFileSync(categoryMapPath, 'utf-8')
 ).mappings;
-
-/**
- * Convert name to kebab-case ID
- */
-function toKebabCase(name: string): string {
-  return name
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
 
 /**
  * Extract platforms from softwareType.os
@@ -116,9 +110,9 @@ function buildProvenance(item: SillRawItem) {
   return {
     sourceName: 'sill-france',
     sourceUrl: 'https://code.gouv.fr/sill/',
-    rawId: toKebabCase(item.name),
+    rawId: slugify(item.name),
     license: 'Etalab-2.0',
-    fetchedAt: new Date().toISOString(),
+    fetchedAt: getTimestamp(),
   };
 }
 
@@ -126,7 +120,7 @@ function buildProvenance(item: SillRawItem) {
  * Fetch API data
  */
 async function fetchApi(): Promise<SillRawItem[]> {
-  console.log(`Fetching SILL API from ${API_URL}...`);
+  log(`  Fetching SILL API...`);
 
   const response = await fetch(API_URL);
   if (!response.ok) {
@@ -134,17 +128,15 @@ async function fetchApi(): Promise<SillRawItem[]> {
   }
 
   const data = await response.json() as SillRawItem[];
-  console.log(`Fetched ${data.length} items from API`);
+  log(`  Fetched ${data.length} items from API`);
 
   // Cache raw data
-  if (!fs.existsSync(RAW_DIR)) {
-    fs.mkdirSync(RAW_DIR, { recursive: true });
-  }
+  ensureDir(RAW_DIR);
   fs.writeFileSync(
     path.join(RAW_DIR, 'catalogi.json'),
     JSON.stringify(data, null, 2)
   );
-  console.log(`Cached raw data to ${RAW_DIR}/catalogi.json`);
+  log(`  Cached raw data`);
 
   return data;
 }
@@ -169,7 +161,15 @@ function deduplicateByName(items: SillRawItem[]): SillRawItem[] {
  * Normalize products
  */
 function normalizeProducts(items: SillRawItem[]): NormalizedSoftware[] {
-  return items.map(item => {
+  const total = items.length;
+  const progressInterval = total < 100 ? 10 : 100;
+  const results: NormalizedSoftware[] = [];
+
+  log(`  Normalizing ${total} products...`);
+
+  for (let i = 0; i < items.length; i++) {
+    const item = items[i];
+
     // Map source categories to canonical categories
     const sourceCategories: string[] = [];
     for (const cat of item.categories || []) {
@@ -180,7 +180,7 @@ function normalizeProducts(items: SillRawItem[]): NormalizedSoftware[] {
     }
 
     // Resolve categories using CategoryResolver
-    const resolved = resolver.resolve(sourceCategories, toKebabCase(item.name));
+    const resolved = resolver.resolve(sourceCategories, slugify(item.name));
 
     // Build applicationCategory with defaults for required fields
     const applicationCategory = {
@@ -191,8 +191,8 @@ function normalizeProducts(items: SillRawItem[]): NormalizedSoftware[] {
       publiccode: resolved.publiccode || [],
     };
 
-    return {
-      id: toKebabCase(item.name),
+    results.push({
+      id: slugify(item.name),
       name: item.name,
       description: item.description,
       homepage: item.websiteUrl,
@@ -201,9 +201,15 @@ function normalizeProducts(items: SillRawItem[]): NormalizedSoftware[] {
       tags: buildTags(item),
       license: item.license,
       sources: [buildProvenance(item)],
-      updatedAt: new Date().toISOString().split('T')[0],
-    };
-  });
+      updatedAt: getDateStamp(),
+    });
+
+    if ((i + 1) % progressInterval === 0) {
+      log(`  Progress: ${i + 1}/${total}`);
+    }
+  }
+
+  return results;
 }
 
 /**
@@ -219,13 +225,13 @@ function extractCategories(items: SillRawItem[]): NormalizedCategory[] {
   }
 
   return Array.from(categoryCount.entries()).map(([name, count]) => ({
-    id: toKebabCase(name),
+    id: slugify(name),
     name,
     productCount: count,
     source: {
       sourceName: 'sill-france',
       sourceUrl: 'https://code.gouv.fr/sill/',
-      fetchedAt: new Date().toISOString(),
+      fetchedAt: getTimestamp(),
     },
   }));
 }
@@ -240,7 +246,7 @@ function extractAlternatives(items: SillRawItem[]): NormalizedAlternative[] {
 
   for (const item of items) {
     const solutions = item.similarExternalSoftwares || [];
-    const ossId = toKebabCase(item.name);
+    const ossId = slugify(item.name);
 
     for (const similar of solutions) {
       const key = similar.externalId;
@@ -262,14 +268,14 @@ function extractAlternatives(items: SillRawItem[]): NormalizedAlternative[] {
   }
 
   return Array.from(alternativesMap.values()).map(alt => ({
-    id: toKebabCase(alt.name),
+    id: slugify(alt.name),
     name: alt.name,
     wikidataId: alt.wikidataId,
     solutions: Array.from(alt.solutions),
     source: {
       sourceName: 'sill-france',
       sourceUrl: 'https://code.gouv.fr/sill/',
-      fetchedAt: new Date().toISOString(),
+      fetchedAt: getTimestamp(),
     },
   }));
 }
@@ -280,13 +286,9 @@ function extractAlternatives(items: SillRawItem[]): NormalizedAlternative[] {
 function printStats(
   products: NormalizedSoftware[],
   categories: NormalizedCategory[],
-  alternatives: NormalizedAlternative[]
+  alternatives: NormalizedAlternative[],
+  duration: number
 ): void {
-  console.log('\n=== SILL France Scraper Results ===');
-  console.log(`Products: ${products.length}`);
-  console.log(`Categories: ${categories.length}`);
-  console.log(`Alternatives: ${alternatives.length}`);
-
   // Platform distribution
   const platformCount: Record<string, number> = {};
   for (const p of products) {
@@ -294,74 +296,74 @@ function printStats(
       platformCount[platform] = (platformCount[platform] || 0) + 1;
     }
   }
-  console.log('\nPlatform distribution:');
-  Object.entries(platformCount)
-    .sort((a, b) => b[1] - a[1])
-    .forEach(([p, c]) => console.log(`  ${p}: ${c}`));
 
-  // Tag distribution
-  const tagCount: Record<string, number> = {};
-  for (const p of products) {
-    for (const tag of p.tags) {
-      tagCount[tag] = (tagCount[tag] || 0) + 1;
-    }
-  }
-  console.log('\nTop tags:');
-  Object.entries(tagCount)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 10)
-    .forEach(([t, c]) => console.log(`  ${t}: ${c}`));
+  // Count open-source and self-hosted
+  const openSource = products.filter(p => p.tags.includes('open-source')).length;
+  const selfHosted = products.filter(p => p.tags.includes('self-hosted')).length;
 
-  // Sample product
-  console.log('\nSample product:');
-  console.log(JSON.stringify(products[0], null, 2));
+  const unmapped = resolver.getUnmapped();
+
+  printScraperSummary({
+    source: 'sill-france',
+    duration,
+    products: products.length,
+    categories: categories.length,
+    alternatives: alternatives.length,
+    openSource,
+    selfHosted,
+    platforms: platformCount,
+    unmappedCategories: unmapped.map(u => ({ category: u.category, count: u.productCount })),
+  });
 }
 
 /**
  * Main run function
  */
 export async function run(): Promise<Software[]> {
-  console.log('Starting SILL France scraper...\n');
+  const startTime = Date.now();
+  log('Starting SILL France scraper');
 
-  // Fetch API data
+  // Phase 1: Fetch source data (French government API)
+  log('Phase 1: Fetching source data');
   const rawItems = await fetchApi();
 
-  // Deduplicate by name
+  // Phase 2: Process products (deduplicate and normalize)
+  log('Phase 2: Processing products');
   const uniqueItems = deduplicateByName(rawItems);
-  console.log(`Deduplicated to ${uniqueItems.length} unique products`);
-
-  // Normalize products
+  log(`  Deduplicated to ${uniqueItems.length} unique products`);
   const products = normalizeProducts(uniqueItems);
 
-  // Extract categories
+  // Phase 3: Extract categories
+  log('Phase 3: Extracting categories');
   const categories = extractCategories(uniqueItems);
+  log(`  Found ${categories.length} categories`);
 
-  // Extract alternatives
+  // Phase 4: Extract alternatives (proprietary software mappings)
+  log('Phase 4: Extracting alternatives');
   const alternatives = extractAlternatives(uniqueItems);
+  log(`  Found ${alternatives.length} alternative mappings`);
 
-  // Ensure output directory exists
-  if (!fs.existsSync(NORMALIZED_DIR)) {
-    fs.mkdirSync(NORMALIZED_DIR, { recursive: true });
-  }
+  // Phase 5: Write output
+  ensureDir(NORMALIZED_DIR);
 
-  // Save outputs
   const productsPath = path.join(NORMALIZED_DIR, 'sill-france.json');
   fs.writeFileSync(productsPath, JSON.stringify(products, null, 2));
-  console.log(`Saved products to ${productsPath}`);
+  log(`  Wrote ${products.length} products`);
 
   const categoriesPath = path.join(NORMALIZED_DIR, 'sill-france-categories.json');
   fs.writeFileSync(categoriesPath, JSON.stringify(categories, null, 2));
-  console.log(`Saved categories to ${categoriesPath}`);
+  log(`  Wrote ${categories.length} categories`);
 
   const alternativesPath = path.join(NORMALIZED_DIR, 'sill-france-alternatives.json');
   fs.writeFileSync(alternativesPath, JSON.stringify(alternatives, null, 2));
-  console.log(`Saved alternatives to ${alternativesPath}`);
+  log(`  Wrote ${alternatives.length} alternatives`);
+
+  // Print stats (includes unmapped categories)
+  const duration = Date.now() - startTime;
+  printStats(products, categories, alternatives, duration);
 
   // Save unmapped categories report
   resolver.saveUnmappedReport();
-
-  // Print stats
-  printStats(products, categories, alternatives);
 
   // Return products for registry
   return products as unknown as Software[];
