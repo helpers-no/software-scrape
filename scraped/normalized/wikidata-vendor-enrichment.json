@@ -3,12 +3,12 @@
   "@type": "ItemList",
   "name": "Wikidata Vendor Enrichment",
   "description": "Vendor/company data enriched from Wikidata",
-  "generatedAt": "2026-01-04T21:03:05.914Z",
-  "numberOfItems": 20,
+  "generatedAt": "2026-01-04T21:20:47.901Z",
+  "numberOfItems": 106,
   "stats": {
-    "total": 20,
-    "found": 4,
-    "notFound": 16
+    "total": 106,
+    "found": 16,
+    "notFound": 70
   },
   "itemListElement": [
     {
@@ -139,6 +139,551 @@
       "identifier": "activepieces",
       "name": "Activepieces",
       "fetchedAt": "2026-01-04T21:02:59.217Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "activitywatch",
+      "name": "Activitywatch",
+      "fetchedAt": "2026-01-04T21:09:40.873Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "actualbudget",
+      "name": "Actualbudget",
+      "fetchedAt": "2026-01-04T21:09:52.345Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adnanh",
+      "name": "Adnanh",
+      "fetchedAt": "2026-01-04T21:09:59.045Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-acrobat",
+      "wikidataId": "Q11463",
+      "name": "Adobe",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:10:05.735Z"
+    },
+    {
+      "identifier": "adobe-after-effects",
+      "wikidataId": "Q11463",
+      "name": "Adobe",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:10:17.112Z"
+    },
+    {
+      "identifier": "adobe-analytics",
+      "name": "Adobe Analytics",
+      "fetchedAt": "2026-01-04T21:10:28.293Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-commerce",
+      "name": "Adobe Commerce",
+      "fetchedAt": "2026-01-04T21:10:35.171Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-illustrator",
+      "name": "Adobe Illustrator",
+      "fetchedAt": "2026-01-04T21:10:41.892Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-indesign",
+      "wikidataId": "Q11463",
+      "name": "Adobe",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:10:48.655Z"
+    },
+    {
+      "identifier": "adobe-lightroom",
+      "name": "Adobe Lightroom",
+      "fetchedAt": "2026-01-04T21:10:57.705Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-photoshop",
+      "name": "Adobe Photoshop",
+      "fetchedAt": "2026-01-04T21:11:04.479Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-premiere-pro",
+      "wikidataId": "Q11463",
+      "name": "Adobe",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:11:11.204Z"
+    },
+    {
+      "identifier": "adobe-sign",
+      "name": "Adobe Sign",
+      "fetchedAt": "2026-01-04T21:11:22.484Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aeraki",
+      "name": "Aeraki",
+      "fetchedAt": "2026-01-04T21:11:33.690Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "affine",
+      "name": "Affine",
+      "fetchedAt": "2026-01-04T21:11:40.407Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "affinity-photo",
+      "wikidataId": "Q7454826",
+      "name": "Q7454826",
+      "country": "GB",
+      "fetchedAt": "2026-01-04T21:11:47.159Z"
+    },
+    {
+      "identifier": "afi",
+      "name": "Afi",
+      "fetchedAt": "2026-01-04T21:11:58.610Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "agenta",
+      "wikidataId": "Q30283569",
+      "name": "Agenta Biotechnologies (United States)",
+      "country": "US",
+      "description": "company in Birmingham, United States",
+      "fetchedAt": "2026-01-04T21:12:05.398Z"
+    },
+    {
+      "identifier": "agileops",
+      "name": "Agileops",
+      "fetchedAt": "2026-01-04T21:12:07.945Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "agno",
+      "name": "Agno",
+      "fetchedAt": "2026-01-04T21:12:14.693Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "agola",
+      "name": "Agola",
+      "fetchedAt": "2026-01-04T21:12:21.475Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "agora-project",
+      "name": "Agora Project",
+      "fetchedAt": "2026-01-04T21:12:28.226Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "agwa",
+      "name": "Agwa",
+      "fetchedAt": "2026-01-04T21:12:41.679Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aider",
+      "name": "Aider",
+      "fetchedAt": "2026-01-04T21:12:48.436Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aikido",
+      "name": "Aikido",
+      "fetchedAt": "2026-01-04T21:12:55.236Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ainee",
+      "name": "Ainee",
+      "fetchedAt": "2026-01-04T21:13:02.356Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "airbyte",
+      "name": "Airbyte",
+      "fetchedAt": "2026-01-04T21:13:09.111Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "airlock",
+      "name": "Airlock",
+      "fetchedAt": "2026-01-04T21:13:20.572Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "airplane",
+      "name": "Airplane",
+      "fetchedAt": "2026-01-04T21:13:27.374Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "airshipit",
+      "name": "Airshipit",
+      "fetchedAt": "2026-01-04T21:13:34.123Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "airtable",
+      "name": "Airtable",
+      "fetchedAt": "2026-01-04T21:13:40.936Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "akamai",
+      "wikidataId": "Q415598",
+      "name": "Akamai Technologies",
+      "country": "US",
+      "url": "https://www.akamai.com/",
+      "description": "American content delivery network, cybersecurity, and cloud service company",
+      "fetchedAt": "2026-01-04T21:13:49.944Z"
+    },
+    {
+      "identifier": "akamas",
+      "name": "Akamas",
+      "fetchedAt": "2026-01-04T21:13:52.355Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "akana",
+      "wikidataId": "Q7391994",
+      "name": "Akana",
+      "country": "US",
+      "url": "https://www.perforce.com/",
+      "description": "American computer software product company",
+      "fetchedAt": "2026-01-04T21:13:59.100Z"
+    },
+    {
+      "identifier": "akaunting",
+      "name": "Akaunting",
+      "fetchedAt": "2026-01-04T21:14:01.611Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "akeneo",
+      "wikidataId": "Q21125386",
+      "name": "Akeneo",
+      "country": "FR",
+      "url": "http://www.akeneo.com",
+      "description": "Company",
+      "fetchedAt": "2026-01-04T21:14:10.664Z"
+    },
+    {
+      "identifier": "akka",
+      "wikidataId": "Q7860966",
+      "name": "Lightbend Inc.",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:14:15.408Z"
+    },
+    {
+      "identifier": "akri",
+      "name": "Akri",
+      "fetchedAt": "2026-01-04T21:14:26.562Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "akuity",
+      "name": "Akuity",
+      "fetchedAt": "2026-01-04T21:14:33.289Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alcideio",
+      "name": "Alcideio",
+      "fetchedAt": "2026-01-04T21:14:40.052Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alex-swki",
+      "name": "Alex Swki",
+      "fetchedAt": "2026-01-04T21:14:46.802Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alextselegidis",
+      "name": "Alextselegidis",
+      "fetchedAt": "2026-01-04T21:14:53.494Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alfred",
+      "name": "Alfred",
+      "fetchedAt": "2026-01-04T21:15:00.191Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alfresco",
+      "name": "Alfresco",
+      "fetchedAt": "2026-01-04T21:15:10.067Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "algolia",
+      "wikidataId": "Q17150241",
+      "name": "Algolia",
+      "country": "FR",
+      "url": "http://www.algolia.com",
+      "description": "privately held software company",
+      "fetchedAt": "2026-01-04T21:15:17.520Z"
+    },
+    {
+      "identifier": "algorithmia",
+      "name": "Algorithmia",
+      "fetchedAt": "2026-01-04T21:15:20.663Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alibabacloud",
+      "name": "Alibabacloud",
+      "fetchedAt": "2026-01-04T21:15:27.490Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aliyun",
+      "name": "Aliyun",
+      "fetchedAt": "2026-01-04T21:15:38.947Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "all-hands",
+      "name": "All Hands",
+      "fetchedAt": "2026-01-04T21:15:49.027Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alluxio",
+      "name": "Alluxio",
+      "fetchedAt": "2026-01-04T21:15:56.028Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "almalinux",
+      "name": "Almalinux",
+      "fetchedAt": "2026-01-04T21:16:05.164Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alokai",
+      "name": "Alokai",
+      "fetchedAt": "2026-01-04T21:16:11.943Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "alpinelinux",
+      "name": "Alpinelinux",
+      "fetchedAt": "2026-01-04T21:16:21.722Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-books",
+      "name": "Amazon Books",
+      "fetchedAt": "2026-01-04T21:16:28.700Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-codecatalyst",
+      "name": "Amazon Codecatalyst",
+      "fetchedAt": "2026-01-04T21:16:35.625Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-goodreads",
+      "name": "Amazon Goodreads",
+      "fetchedAt": "2026-01-04T21:16:42.443Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-sqs",
+      "wikidataId": "Q3884",
+      "name": "Amazon",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:16:49.305Z"
+    },
+    {
+      "identifier": "amazon-timestream",
+      "name": "Amazon Timestream",
+      "fetchedAt": "2026-01-04T21:17:01.040Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ambient",
+      "name": "Ambient",
+      "fetchedAt": "2026-01-04T21:17:12.296Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ambient-it",
+      "name": "Ambient It",
+      "fetchedAt": "2026-01-04T21:17:21.764Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amical",
+      "name": "Amical",
+      "fetchedAt": "2026-01-04T21:17:28.568Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amnuts",
+      "name": "Amnuts",
+      "fetchedAt": "2026-01-04T21:17:38.528Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amplitude",
+      "name": "Amplitude",
+      "fetchedAt": "2026-01-04T21:17:47.945Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "analogj",
+      "name": "Analogj",
+      "fetchedAt": "2026-01-04T21:17:54.888Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "anchor-browser",
+      "name": "Anchor Browser",
+      "fetchedAt": "2026-01-04T21:18:01.690Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "anchore",
+      "name": "Anchore",
+      "fetchedAt": "2026-01-04T21:18:08.460Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "andrei-voronkov",
+      "name": "Andrei Voronkov",
+      "fetchedAt": "2026-01-04T21:18:15.228Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "angellist",
+      "wikidataId": "Q4762034",
+      "name": "AngelList",
+      "country": "US",
+      "url": "https://angel.co/",
+      "description": "online platform connecting startups, angel investors, and job-seekers",
+      "fetchedAt": "2026-01-04T21:18:22.303Z"
+    },
+    {
+      "identifier": "angular",
+      "wikidataId": "Q95",
+      "name": "Google",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:18:25.107Z"
+    },
+    {
+      "identifier": "angularjs",
+      "wikidataId": "Q95",
+      "name": "Google",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:18:34.543Z"
+    },
+    {
+      "identifier": "antgroup",
+      "name": "Antgroup",
+      "fetchedAt": "2026-01-04T21:18:43.688Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "antora",
+      "name": "Antora",
+      "fetchedAt": "2026-01-04T21:18:50.429Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "antrea",
+      "name": "Antrea",
+      "fetchedAt": "2026-01-04T21:19:02.055Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "anydesk",
+      "name": "Anydesk",
+      "fetchedAt": "2026-01-04T21:19:08.959Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "anythingllm",
+      "name": "Anythingllm",
+      "fetchedAt": "2026-01-04T21:19:21.020Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "anytype",
+      "name": "Anytype",
+      "fetchedAt": "2026-01-04T21:19:27.837Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apache",
+      "wikidataId": "Q489709",
+      "name": "Apache Software Foundation",
+      "country": "US",
+      "url": "https://www.apache.org",
+      "description": "American nonprofit open-source software community",
+      "fetchedAt": "2026-01-04T21:19:39.161Z"
+    },
+    {
+      "identifier": "apereo",
+      "name": "Apereo",
+      "fetchedAt": "2026-01-04T21:19:41.693Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apertium",
+      "name": "Apertium",
+      "fetchedAt": "2026-01-04T21:19:50.971Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apicur",
+      "name": "Apicur",
+      "fetchedAt": "2026-01-04T21:19:59.988Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apideck",
+      "name": "Apideck",
+      "fetchedAt": "2026-01-04T21:20:06.817Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apify",
+      "name": "Apify",
+      "fetchedAt": "2026-01-04T21:20:13.614Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apioak",
+      "name": "Apioak",
+      "fetchedAt": "2026-01-04T21:20:20.785Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apl-docs",
+      "name": "Apl Docs",
+      "fetchedAt": "2026-01-04T21:20:27.599Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apolicy",
+      "name": "Apolicy",
+      "fetchedAt": "2026-01-04T21:20:34.409Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apollo-graphql",
+      "name": "Apollo Graphql",
+      "fetchedAt": "2026-01-04T21:20:41.099Z",
       "_notFound": true
     }
   ]
