@@ -23,6 +23,8 @@ import axios from 'axios';
 import {
   querySoftwareByName,
   querySoftwareByNameFuzzy,
+  querySoftwareDetails,
+  querySoftwareTypeCheck,
   queryCompanyById,
 } from './sparql-queries';
 import {
@@ -33,6 +35,9 @@ import {
   mapCompanyResult,
   generateNameVariations,
   scoreMatch,
+  extractWikidataId,
+  countryNameToCode,
+  isOpenSourceLicense,
 } from './mapper';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -144,6 +149,101 @@ async function executeSparql<T>(query: string, retryCount = 0, totalAttempts = 0
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
+// Wikidata Search API (for fuzzy matching)
+// ─────────────────────────────────────────────────────────────────────────────
+
+const WIKIDATA_SEARCH_API = 'https://www.wikidata.org/w/api.php';
+
+interface WikidataSearchResult {
+  id: string;          // Q-number
+  label: string;       // Item label
+  description?: string; // Item description
+}
+
+/**
+ * Search Wikidata using the wbsearchentities API
+ * This is much better for fuzzy matching than SPARQL exact label match
+ */
+async function searchWikidataEntities(searchTerm: string, limit = 5): Promise<WikidataSearchResult[]> {
+  try {
+    const params = new URLSearchParams({
+      action: 'wbsearchentities',
+      search: searchTerm,
+      language: 'en',
+      type: 'item',
+      limit: limit.toString(),
+      format: 'json',
+    });
+
+    const response = await axios.get(`${WIKIDATA_SEARCH_API}?${params}`, {
+      headers: {
+        'User-Agent': USER_AGENT,
+      },
+      timeout: 10000,
+    });
+
+    const results = response.data.search || [];
+    return results.map((r: any) => ({
+      id: r.id,
+      label: r.label,
+      description: r.description,
+    }));
+  } catch (error) {
+    if (axios.isAxiosError(error)) {
+      logError(`Search API error: ${error.message}`);
+    } else {
+      logError(`Search API error: ${error}`);
+    }
+    return [];
+  }
+}
+
+/**
+ * Execute an ASK query and return boolean result
+ */
+async function executeAskQuery(query: string): Promise<boolean> {
+  try {
+    const params = new URLSearchParams();
+    params.append('query', query.trim());
+    params.append('format', 'json');
+
+    const response = await axios.post(WIKIDATA_ENDPOINT, params, {
+      headers: {
+        'User-Agent': USER_AGENT,
+        'Accept': 'application/sparql-results+json',
+        'Content-Type': 'application/x-www-form-urlencoded',
+      },
+      timeout: 30000,
+    });
+
+    return response.data.boolean === true;
+  } catch (error) {
+    if (axios.isAxiosError(error)) {
+      logError(`ASK query error: ${error.message}`);
+    }
+    return false;
+  }
+}
+
+/**
+ * Get software details by Wikidata ID
+ */
+interface SoftwareDetailsResult {
+  itemLabel: { value: string };
+  itemDescription?: { value: string };
+  website?: { value: string };
+  countryLabel?: { value: string };
+  licenseLabel?: { value: string };
+  developerLabel?: { value: string };
+  developerId?: { value: string };
+}
+
+async function getSoftwareDetails(wikidataId: string): Promise<SoftwareDetailsResult | null> {
+  const results = await executeSparql<SoftwareDetailsResult>(querySoftwareDetails(wikidataId));
+  return results.length > 0 ? results[0] : null;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 // Product Enrichment
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -163,16 +263,93 @@ async function enrichProduct(stub: StubProduct): Promise<WikidataEnrichment | nu
     nameVariations.unshift(stub.name);
   }
 
-  log(`  Searching for: ${nameVariations.join(', ')}`);
+  log(`  Searching for: ${nameVariations[0]}`);
 
-  // Try exact match first for each variation
-  for (const searchName of nameVariations) {
+  // Strategy 1: Use Wikidata Search API (best for fuzzy matching)
+  for (const searchName of nameVariations.slice(0, 2)) {
+    const searchResults = await searchWikidataEntities(searchName, 5);
+
+    if (searchResults.length > 0) {
+      log(`  Search API returned ${searchResults.length} candidates`);
+
+      // Check each candidate to see if it's software-related
+      for (const candidate of searchResults) {
+        log(`    Checking: ${candidate.label} (${candidate.id})`);
+
+        // Verify it's a software type
+        const isSoftware = await executeAskQuery(querySoftwareTypeCheck(candidate.id));
+        await sleep(500); // Small delay between checks
+
+        if (isSoftware) {
+          log(`  ✓ Found via Search API: ${candidate.label} (${candidate.id})`);
+
+          // Get full details
+          const details = await getSoftwareDetails(candidate.id);
+
+          const enrichment: WikidataEnrichment = {
+            identifier: stub.identifier,
+            wikidataId: candidate.id,
+            name: details?.itemLabel?.value || candidate.label,
+            fetchedAt,
+          };
+
+          if (details?.itemDescription?.value) {
+            enrichment.description = details.itemDescription.value;
+          } else if (candidate.description) {
+            enrichment.description = candidate.description;
+          }
+
+          if (details?.website?.value) {
+            enrichment.url = details.website.value;
+          }
+
+          if (details?.countryLabel?.value) {
+            enrichment.country = countryNameToCode(details.countryLabel.value);
+          }
+
+          if (details?.licenseLabel?.value) {
+            enrichment.license = details.licenseLabel.value;
+            enrichment.isOpenSource = isOpenSourceLicense(details.licenseLabel.value);
+          }
+
+          if (details?.developerLabel?.value) {
+            enrichment.manufacturer = {
+              name: details.developerLabel.value,
+              wikidataId: details.developerId?.value,
+            };
+
+            // Fetch company details if we have developer ID
+            if (details.developerId?.value) {
+              await sleep(RATE_LIMIT_MS);
+              const companyResults = await executeSparql<WikidataCompanyResult>(
+                queryCompanyById(details.developerId.value)
+              );
+              if (companyResults.length > 0) {
+                const companyData = mapCompanyResult(companyResults[0], fetchedAt);
+                enrichment.manufacturer = {
+                  ...enrichment.manufacturer,
+                  ...companyData,
+                  wikidataId: details.developerId.value,
+                };
+              }
+            }
+          }
+
+          return enrichment;
+        }
+      }
+    }
+
+    await sleep(RATE_LIMIT_MS);
+  }
+
+  // Strategy 2: Fallback to SPARQL exact match (in case Search API missed it)
+  for (const searchName of nameVariations.slice(0, 2)) {
     const results = await executeSparql<WikidataSoftwareResult>(
       querySoftwareByName(searchName)
     );
 
     if (results.length > 0) {
-      // Score and pick the best match
       const scored = results.map(r => ({
         result: r,
         score: scoreMatch(r, searchName),
@@ -180,11 +357,11 @@ async function enrichProduct(stub: StubProduct): Promise<WikidataEnrichment | nu
       scored.sort((a, b) => b.score - a.score);
 
       const best = scored[0];
-      if (best.score >= 100) { // Require exact name match
-        log(`  ✓ Found exact match: ${best.result.itemLabel.value} (score: ${best.score})`);
+      if (best.score >= 50) {
+        log(`  ✓ Found via SPARQL: ${best.result.itemLabel.value}`);
         const enrichment = mapSoftwareResult(best.result, stub.identifier, fetchedAt);
 
-        // If we have a developer ID, fetch company details
+        // Fetch company details if we have developer ID
         if (best.result.developerId?.value) {
           await sleep(RATE_LIMIT_MS);
           const companyResults = await executeSparql<WikidataCompanyResult>(
@@ -201,30 +378,6 @@ async function enrichProduct(stub: StubProduct): Promise<WikidataEnrichment | nu
         }
 
         return enrichment;
-      }
-    }
-
-    await sleep(RATE_LIMIT_MS);
-  }
-
-  // Try fuzzy match if exact didn't work
-  for (const searchName of nameVariations.slice(0, 2)) { // Only try first 2 variations
-    const results = await executeSparql<WikidataSoftwareResult>(
-      querySoftwareByNameFuzzy(searchName)
-    );
-
-    if (results.length > 0) {
-      // Score and pick the best match
-      const scored = results.map(r => ({
-        result: r,
-        score: scoreMatch(r, searchName),
-      }));
-      scored.sort((a, b) => b.score - a.score);
-
-      const best = scored[0];
-      if (best.score >= 30) { // Lower threshold for fuzzy
-        log(`  ✓ Found fuzzy match: ${best.result.itemLabel.value} (score: ${best.score})`);
-        return mapSoftwareResult(best.result, stub.identifier, fetchedAt);
       }
     }
 
@@ -258,7 +411,7 @@ interface EnrichmentOutput {
   itemListElement: WikidataEnrichment[];
 }
 
-async function runScraper(testProduct?: string): Promise<void> {
+async function runScraper(testProduct?: string, retryNotFound = false): Promise<void> {
   log('Starting Wikidata enrichment scraper...');
 
   // Load stub products
@@ -286,18 +439,34 @@ async function runScraper(testProduct?: string): Promise<void> {
   // Load existing enrichments (to resume)
   let existingEnrichments: WikidataEnrichment[] = [];
   const existingIds = new Set<string>();
+  const notFoundIds = new Set<string>();
 
   if (!testProduct && fs.existsSync(OUTPUT_FILE)) {
     const existingData = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf-8'));
     existingEnrichments = existingData.itemListElement || [];
     for (const e of existingEnrichments) {
-      existingIds.add(e.identifier);
+      if (e._notFound) {
+        notFoundIds.add(e.identifier);
+      } else {
+        existingIds.add(e.identifier);
+      }
     }
-    log(`Found ${existingEnrichments.length} existing enrichments (will skip)`);
+    log(`Found ${existingIds.size} enriched, ${notFoundIds.size} not-found`);
+
+    // If retrying not-found, remove them from existing so they get reprocessed
+    if (retryNotFound && notFoundIds.size > 0) {
+      log(`Retrying ${notFoundIds.size} not-found products with new Search API...`);
+      existingEnrichments = existingEnrichments.filter(e => !e._notFound);
+    }
   }
 
-  // Filter out already enriched products
-  const toProcess = stubs.filter(s => !existingIds.has(s.identifier));
+  // Filter out already enriched products (skip not-found if retrying)
+  let toProcess: StubProduct[];
+  if (retryNotFound) {
+    toProcess = stubs.filter(s => !existingIds.has(s.identifier));
+  } else {
+    toProcess = stubs.filter(s => !existingIds.has(s.identifier) && !notFoundIds.has(s.identifier));
+  }
   log(`Processing ${toProcess.length} products...\n`);
 
   // Process products
@@ -435,15 +604,19 @@ function saveOutput(enrichments: WikidataEnrichment[]): void {
 
 const args = process.argv.slice(2);
 let testProduct: string | undefined;
+let retryNotFound = false;
 
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--test' && args[i + 1]) {
     testProduct = args[i + 1];
     i++;
   }
+  if (args[i] === '--retry-not-found') {
+    retryNotFound = true;
+  }
 }
 
-runScraper(testProduct).catch(error => {
+runScraper(testProduct, retryNotFound).catch(error => {
   logError(`Fatal error: ${error}`);
   process.exit(1);
 });

@@ -45,10 +45,13 @@ LIMIT 5
 
 /**
  * Get full details for a software item by Wikidata ID
+ * Includes label and description for enrichment
  */
 export function querySoftwareDetails(wikidataId: string): string {
   return `
-SELECT ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
+SELECT ?itemLabel ?itemDescription ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
+  wd:${wikidataId} rdfs:label ?itemLabel. FILTER(LANG(?itemLabel) = "en")
+  OPTIONAL { wd:${wikidataId} schema:description ?itemDescription. FILTER(LANG(?itemDescription) = "en") }
   OPTIONAL { wd:${wikidataId} wdt:P856 ?website. }
   OPTIONAL { wd:${wikidataId} wdt:P495 ?country. }
   OPTIONAL { wd:${wikidataId} wdt:P275 ?license. }
@@ -59,6 +62,37 @@ SELECT ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 LIMIT 1
+`;
+}
+
+/**
+ * Verify if a Wikidata item is a software/application type
+ * Returns the item if it matches software types, empty if not
+ */
+export function querySoftwareTypeCheck(wikidataId: string): string {
+  return `
+ASK {
+  VALUES ?type {
+    wd:Q7397       # software
+    wd:Q341        # free software
+    wd:Q1130645    # open-source software
+    wd:Q166142     # application software
+    wd:Q21127166   # web application
+    wd:Q619293     # SaaS
+    wd:Q1254596    # cloud computing
+    wd:Q241317     # computing platform
+    wd:Q218616     # web service
+    wd:Q131569     # database management system
+    wd:Q9135       # operating system
+    wd:Q2429814    # video game
+    wd:Q7889       # video game
+    wd:Q28057047   # productivity software
+    wd:Q185534     # social media
+    wd:Q193424     # web service
+  }
+  wd:${wikidataId} wdt:P31 ?actualType.
+  ?actualType wdt:P279* ?type.
+}
 `;
 }
 
