@@ -3,12 +3,12 @@
   "@type": "ItemList",
   "name": "Wikidata Vendor Enrichment",
   "description": "Vendor/company data enriched from Wikidata",
-  "generatedAt": "2026-01-04T21:20:47.901Z",
-  "numberOfItems": 106,
+  "generatedAt": "2026-01-04T22:17:34.460Z",
+  "numberOfItems": 522,
   "stats": {
-    "total": 106,
-    "found": 16,
-    "notFound": 70
+    "total": 522,
+    "found": 33,
+    "notFound": 167
   },
   "itemListElement": [
     {
@@ -685,6 +685,2673 @@
       "name": "Apollo Graphql",
       "fetchedAt": "2026-01-04T21:20:41.099Z",
       "_notFound": true
+    },
+    {
+      "identifier": "apolloconfig",
+      "name": "Apolloconfig",
+      "fetchedAt": "2026-01-04T21:25:46.069Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "app",
+      "wikidataId": "Q312",
+      "name": "Apple Inc.",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:25:52.965Z"
+    },
+    {
+      "identifier": "appdynamics",
+      "wikidataId": "Q4780783",
+      "name": "AppDynamics",
+      "country": "US",
+      "url": "http://www.appdynamics.com",
+      "description": "an American privately held application performance management (APM) and IT Operations Analytics (ITOA) company",
+      "fetchedAt": "2026-01-04T21:26:06.841Z"
+    },
+    {
+      "identifier": "appflow",
+      "name": "Appflow",
+      "fetchedAt": "2026-01-04T21:26:09.472Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appflowy",
+      "name": "Appflowy",
+      "fetchedAt": "2026-01-04T21:26:16.240Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appgate",
+      "name": "Appgate",
+      "fetchedAt": "2026-01-04T21:26:23.781Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apple-airdrop",
+      "name": "Apple Airdrop",
+      "fetchedAt": "2026-01-04T21:26:30.917Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apple-mail",
+      "wikidataId": "Q312",
+      "name": "Apple Inc.",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:26:37.732Z"
+    },
+    {
+      "identifier": "apple-notes",
+      "name": "Apple Notes",
+      "fetchedAt": "2026-01-04T21:26:46.854Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "applitools",
+      "wikidataId": "Q63461344",
+      "name": "Applitools",
+      "country": "IL",
+      "url": "http://applitools.com/",
+      "fetchedAt": "2026-01-04T21:27:00.566Z"
+    },
+    {
+      "identifier": "applytitan",
+      "name": "Applytitan",
+      "fetchedAt": "2026-01-04T21:27:03.029Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appneta",
+      "wikidataId": "Q4780796",
+      "name": "AppNeta",
+      "country": "US",
+      "url": "http://www.AppNeta.com",
+      "description": "Computer software company",
+      "fetchedAt": "2026-01-04T21:27:09.877Z"
+    },
+    {
+      "identifier": "appoptics",
+      "name": "Appoptics",
+      "fetchedAt": "2026-01-04T21:27:12.439Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appscale",
+      "wikidataId": "Q4780803",
+      "name": "AppScale",
+      "country": "US",
+      "url": "http://appscale.cs.ucsb.edu/",
+      "description": "software company offering cloud infrastructure software and services",
+      "fetchedAt": "2026-01-04T21:27:19.152Z"
+    },
+    {
+      "identifier": "appsmith",
+      "name": "Appsmith",
+      "fetchedAt": "2026-01-04T21:27:21.674Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appveyor",
+      "name": "Appveyor",
+      "fetchedAt": "2026-01-04T21:27:29.391Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appvia",
+      "name": "Appvia",
+      "fetchedAt": "2026-01-04T21:27:50.469Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "appwrite",
+      "name": "Appwrite",
+      "fetchedAt": "2026-01-04T21:27:57.420Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aptabase",
+      "name": "Aptabase",
+      "fetchedAt": "2026-01-04T21:28:08.954Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aqua-voice",
+      "name": "Aqua Voice",
+      "fetchedAt": "2026-01-04T21:28:15.669Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aquasec",
+      "name": "Aquasec",
+      "fetchedAt": "2026-01-04T21:28:22.421Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aquasecurity",
+      "name": "Aquasecurity",
+      "fetchedAt": "2026-01-04T21:28:29.590Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arangodb",
+      "name": "Arangodb",
+      "fetchedAt": "2026-01-04T21:28:36.485Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arc",
+      "name": "Arc",
+      "fetchedAt": "2026-01-04T21:28:46.176Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arcfra",
+      "name": "Arcfra",
+      "fetchedAt": "2026-01-04T21:28:52.992Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arcgis-online",
+      "wikidataId": "Q1045778",
+      "name": "Esri",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:29:02.077Z"
+    },
+    {
+      "identifier": "archive",
+      "name": "Archive",
+      "fetchedAt": "2026-01-04T21:29:11.445Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arctera",
+      "name": "Arctera",
+      "fetchedAt": "2026-01-04T21:29:18.504Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "areportingtool",
+      "name": "Areportingtool",
+      "fetchedAt": "2026-01-04T21:29:25.302Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "argos-ci",
+      "name": "Argos Ci",
+      "fetchedAt": "2026-01-04T21:29:32.600Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arkflow-rs",
+      "name": "Arkflow Rs",
+      "fetchedAt": "2026-01-04T21:29:39.465Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "armadaproject",
+      "name": "Armadaproject",
+      "fetchedAt": "2026-01-04T21:29:46.360Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "armosec",
+      "name": "Armosec",
+      "fetchedAt": "2026-01-04T21:29:53.116Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "arrikto",
+      "name": "Arrikto",
+      "fetchedAt": "2026-01-04T21:29:59.982Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "artie",
+      "name": "Artie",
+      "fetchedAt": "2026-01-04T21:30:06.754Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "artifacthub",
+      "name": "Artifacthub",
+      "fetchedAt": "2026-01-04T21:30:13.606Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "asana",
+      "wikidataId": "Q111411592",
+      "name": "Asana Inc.",
+      "country": "US",
+      "url": "http://www.asana.com/",
+      "description": "commercial business enterprise; maker of Asana software",
+      "fetchedAt": "2026-01-04T21:30:20.349Z"
+    },
+    {
+      "identifier": "aserto",
+      "name": "Aserto",
+      "fetchedAt": "2026-01-04T21:30:27.519Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ashledombos",
+      "name": "Ashledombos",
+      "fetchedAt": "2026-01-04T21:30:34.701Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "askorama",
+      "name": "Askorama",
+      "fetchedAt": "2026-01-04T21:30:41.513Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aspecto",
+      "name": "Aspecto",
+      "fetchedAt": "2026-01-04T21:30:48.227Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "asqatasun",
+      "name": "Asqatasun",
+      "fetchedAt": "2026-01-04T21:30:57.383Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "astian",
+      "name": "Astian",
+      "fetchedAt": "2026-01-04T21:31:06.510Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "astuto",
+      "name": "Astuto",
+      "fetchedAt": "2026-01-04T21:31:13.340Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "asuscloud",
+      "name": "Asuscloud",
+      "fetchedAt": "2026-01-04T21:31:20.126Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aternity",
+      "wikidataId": "Q4813120",
+      "name": "Aternity Inc.",
+      "country": "US",
+      "url": "http://www.aternity.com",
+      "fetchedAt": "2026-01-04T21:31:26.886Z"
+    },
+    {
+      "identifier": "athenz",
+      "name": "Athenz",
+      "fetchedAt": "2026-01-04T21:31:31.846Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "atlas",
+      "name": "Atlas",
+      "fetchedAt": "2026-01-04T21:31:38.570Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "atomist",
+      "name": "Atomist",
+      "fetchedAt": "2026-01-04T21:31:45.575Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "attio",
+      "name": "Attio",
+      "fetchedAt": "2026-01-04T21:31:52.468Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "audible",
+      "wikidataId": "Q366651",
+      "name": "Audible",
+      "country": "GB",
+      "url": "https://www.audible.com",
+      "description": "Amazon-owned seller and producer of spoken online audio content",
+      "fetchedAt": "2026-01-04T21:31:59.291Z"
+    },
+    {
+      "identifier": "auth0",
+      "wikidataId": "Q56072164",
+      "name": "Auth0",
+      "country": "US",
+      "url": "https://auth0.com/",
+      "description": "Identity-as-a-Service company",
+      "fetchedAt": "2026-01-04T21:32:04.133Z"
+    },
+    {
+      "identifier": "authelia",
+      "name": "Authelia",
+      "fetchedAt": "2026-01-04T21:32:06.619Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "authzed",
+      "name": "Authzed",
+      "fetchedAt": "2026-01-04T21:32:13.447Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "autocode",
+      "name": "Autocode",
+      "fetchedAt": "2026-01-04T21:32:24.795Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "automatisch",
+      "name": "Automatisch",
+      "fetchedAt": "2026-01-04T21:32:31.901Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "automq",
+      "name": "Automq",
+      "fetchedAt": "2026-01-04T21:32:38.830Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aviatrix",
+      "name": "Aviatrix",
+      "fetchedAt": "2026-01-04T21:32:45.575Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "avinetworks",
+      "name": "Avinetworks",
+      "fetchedAt": "2026-01-04T21:32:57.109Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "avisi",
+      "name": "Avisi",
+      "fetchedAt": "2026-01-04T21:33:03.877Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-cloudfront",
+      "name": "Aws Cloudfront",
+      "fetchedAt": "2026-01-04T21:33:10.636Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-cognito",
+      "name": "Aws Cognito",
+      "fetchedAt": "2026-01-04T21:33:17.503Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-elastic-beanstalk",
+      "name": "Aws Elastic Beanstalk",
+      "fetchedAt": "2026-01-04T21:33:24.342Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-guardduty",
+      "name": "Aws Guardduty",
+      "fetchedAt": "2026-01-04T21:33:35.818Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-rds",
+      "name": "Aws Rds",
+      "fetchedAt": "2026-01-04T21:33:42.629Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-route53",
+      "name": "Aws Route53",
+      "fetchedAt": "2026-01-04T21:33:49.414Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aws-s3",
+      "name": "Aws S3",
+      "fetchedAt": "2026-01-04T21:33:56.316Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "axiom",
+      "name": "Axiom",
+      "fetchedAt": "2026-01-04T21:34:05.408Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "azimutt",
+      "name": "Azimutt",
+      "fetchedAt": "2026-01-04T21:34:14.538Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "azure-app-service",
+      "name": "Azure App Service",
+      "fetchedAt": "2026-01-04T21:34:21.312Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "azure-blob-storage",
+      "name": "Azure Blob Storage",
+      "fetchedAt": "2026-01-04T21:34:28.052Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "azure-devops",
+      "wikidataId": "Q2283",
+      "name": "Microsoft",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:34:35.100Z"
+    },
+    {
+      "identifier": "b3log",
+      "name": "B3log",
+      "fetchedAt": "2026-01-04T21:34:46.535Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "backblaze-b2",
+      "name": "Backblaze B2",
+      "fetchedAt": "2026-01-04T21:34:53.300Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "backend",
+      "name": "Backend",
+      "fetchedAt": "2026-01-04T21:35:00.116Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "backstage",
+      "name": "Backstage",
+      "fetchedAt": "2026-01-04T21:35:13.466Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bagisto",
+      "name": "Bagisto",
+      "fetchedAt": "2026-01-04T21:35:20.379Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "baidu",
+      "wikidataId": "Q14772",
+      "name": "Baidu",
+      "country": "CN",
+      "url": "https://www.baidu.com/",
+      "description": "Chinese web services company",
+      "fetchedAt": "2026-01-04T21:35:32.101Z"
+    },
+    {
+      "identifier": "ballerine",
+      "name": "Ballerine",
+      "fetchedAt": "2026-01-04T21:35:34.813Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bandicam",
+      "name": "Bandicam",
+      "fetchedAt": "2026-01-04T21:35:43.970Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bank-vaults",
+      "name": "Bank Vaults",
+      "fetchedAt": "2026-01-04T21:35:55.278Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bareos",
+      "name": "Bareos",
+      "fetchedAt": "2026-01-04T21:36:02.166Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "base44",
+      "wikidataId": "Q134980661",
+      "name": "Base44",
+      "country": "IL",
+      "url": "https://base44.com/",
+      "description": "Israeli artificial intelligence company",
+      "fetchedAt": "2026-01-04T21:36:13.568Z"
+    },
+    {
+      "identifier": "beam",
+      "wikidataId": "Q2892812",
+      "name": "Suntory Global Spirits",
+      "country": "ES",
+      "url": "http://www.beamsuntory.com/",
+      "description": "American liquor manufacturer",
+      "fetchedAt": "2026-01-04T21:36:16.030Z"
+    },
+    {
+      "identifier": "beavernotes",
+      "name": "Beavernotes",
+      "fetchedAt": "2026-01-04T21:36:20.666Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "beehiiv",
+      "wikidataId": "Q123109401",
+      "name": "beehiiv Inc.",
+      "country": "US",
+      "url": "https://www.beehiiv.com",
+      "description": "company in the US",
+      "fetchedAt": "2026-01-04T21:36:27.375Z"
+    },
+    {
+      "identifier": "beekeeperstudio",
+      "name": "Beekeeperstudio",
+      "fetchedAt": "2026-01-04T21:36:29.980Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bench",
+      "name": "Bench",
+      "fetchedAt": "2026-01-04T21:36:37.274Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bentoml",
+      "name": "Bentoml",
+      "fetchedAt": "2026-01-04T21:36:44.121Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "beryju",
+      "name": "Beryju",
+      "fetchedAt": "2026-01-04T21:36:50.890Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "beszel",
+      "name": "Beszel",
+      "fetchedAt": "2026-01-04T21:36:57.688Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "better-auth",
+      "name": "Better Auth",
+      "fetchedAt": "2026-01-04T21:37:04.515Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "betterstack",
+      "name": "Betterstack",
+      "fetchedAt": "2026-01-04T21:37:11.331Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bfabiszewski",
+      "name": "Bfabiszewski",
+      "fetchedAt": "2026-01-04T21:37:18.159Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bfe-networks",
+      "name": "Bfe Networks",
+      "fetchedAt": "2026-01-04T21:37:24.971Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bigbluebutton",
+      "name": "Bigbluebutton",
+      "fetchedAt": "2026-01-04T21:37:31.771Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bigcapital",
+      "name": "Bigcapital",
+      "fetchedAt": "2026-01-04T21:37:41.256Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bigchaindb",
+      "name": "Bigchaindb",
+      "fetchedAt": "2026-01-04T21:37:48.041Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bigcommerce",
+      "wikidataId": "Q20313312",
+      "name": "Bigcommerce",
+      "country": "US",
+      "url": "http://www.bigcommerce.com",
+      "description": "e-commerce company",
+      "fetchedAt": "2026-01-04T21:37:57.330Z"
+    },
+    {
+      "identifier": "billabear",
+      "name": "Billabear",
+      "fetchedAt": "2026-01-04T21:38:00.081Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "billionmail",
+      "name": "Billionmail",
+      "fetchedAt": "2026-01-04T21:38:07.414Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bitbucket",
+      "wikidataId": "Q757307",
+      "name": "Atlassian",
+      "country": "AU",
+      "fetchedAt": "2026-01-04T21:38:14.220Z"
+    },
+    {
+      "identifier": "bitly",
+      "wikidataId": "Q21079",
+      "name": "Bitly",
+      "country": "US",
+      "url": "https://bitly.com/",
+      "description": "link management platform",
+      "fetchedAt": "2026-01-04T21:38:25.955Z"
+    },
+    {
+      "identifier": "bitwarden",
+      "name": "Bitwarden",
+      "fetchedAt": "2026-01-04T21:38:28.453Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bknd",
+      "name": "Bknd",
+      "fetchedAt": "2026-01-04T21:38:37.639Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "blackboard",
+      "wikidataId": "Q2905535",
+      "name": "Blackboard Inc.",
+      "country": "US",
+      "url": "https://www.blackboard.com",
+      "description": "business enterprise",
+      "fetchedAt": "2026-01-04T21:38:44.484Z"
+    },
+    {
+      "identifier": "bleachbit",
+      "name": "Bleachbit",
+      "fetchedAt": "2026-01-04T21:38:47.063Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "blender",
+      "wikidataId": "Q883799",
+      "name": "Blender Foundation",
+      "country": "NL",
+      "fetchedAt": "2026-01-04T21:38:58.352Z"
+    },
+    {
+      "identifier": "blinko",
+      "name": "Blinko",
+      "fetchedAt": "2026-01-04T21:39:09.819Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "blooft",
+      "name": "Blooft",
+      "fetchedAt": "2026-01-04T21:39:16.611Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bloombase",
+      "wikidataId": "Q50040511",
+      "name": "Bloombase (China)",
+      "country": "CN",
+      "url": "https://www.bloombase.com/",
+      "description": "company in Hong Kong, China",
+      "fetchedAt": "2026-01-04T21:39:23.492Z"
+    },
+    {
+      "identifier": "bloomberg-terminal",
+      "name": "Bloomberg Terminal",
+      "fetchedAt": "2026-01-04T21:39:26.054Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bluehost",
+      "wikidataId": "Q4930366",
+      "name": "Bluehost",
+      "country": "US",
+      "url": "http://bluehost.com/",
+      "description": "web hosting company",
+      "fetchedAt": "2026-01-04T21:39:37.982Z"
+    },
+    {
+      "identifier": "bluematador",
+      "name": "Bluematador",
+      "fetchedAt": "2026-01-04T21:39:40.659Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bmc",
+      "wikidataId": "Q463494",
+      "name": "BioMed Central",
+      "country": "GB",
+      "url": "https://www.biomedcentral.com/",
+      "description": "British academic publisher",
+      "fetchedAt": "2026-01-04T21:39:47.528Z"
+    },
+    {
+      "identifier": "bmrk",
+      "name": "Bmrk",
+      "fetchedAt": "2026-01-04T21:39:50.480Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bolt",
+      "wikidataId": "Q20529164",
+      "name": "Bolt",
+      "country": "EE",
+      "url": "https://bolt.eu/",
+      "description": "Estonian company in field of peer-to-peer ridesharing and food delivery",
+      "fetchedAt": "2026-01-04T21:40:07.576Z"
+    },
+    {
+      "identifier": "boltai",
+      "name": "Boltai",
+      "fetchedAt": "2026-01-04T21:40:10.474Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "borgbackup",
+      "name": "Borgbackup",
+      "fetchedAt": "2026-01-04T21:40:17.333Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bosh",
+      "name": "Bosh",
+      "fetchedAt": "2026-01-04T21:40:24.221Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "botkube",
+      "name": "Botkube",
+      "fetchedAt": "2026-01-04T21:40:33.553Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bouncycastle",
+      "name": "Bouncycastle",
+      "fetchedAt": "2026-01-04T21:40:41.220Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "boundaryproject",
+      "name": "Boundaryproject",
+      "fetchedAt": "2026-01-04T21:40:47.946Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "box",
+      "wikidataId": "Q4951483",
+      "name": "Box",
+      "country": "US",
+      "url": "http://www.box.com",
+      "description": "American public company",
+      "fetchedAt": "2026-01-04T21:40:54.752Z"
+    },
+    {
+      "identifier": "boxcryptor",
+      "name": "Boxcryptor",
+      "fetchedAt": "2026-01-04T21:40:59.461Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bpfman",
+      "name": "Bpfman",
+      "fetchedAt": "2026-01-04T21:41:12.539Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "brace",
+      "name": "Brace",
+      "fetchedAt": "2026-01-04T21:41:19.312Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "brandawg93",
+      "name": "Brandawg93",
+      "fetchedAt": "2026-01-04T21:41:26.115Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "brave",
+      "name": "Brave",
+      "fetchedAt": "2026-01-04T21:41:32.929Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "broadcom",
+      "wikidataId": "Q555925",
+      "name": "Broadcom Corporation",
+      "country": "US",
+      "url": "https://www.broadcom.com/",
+      "description": "American semiconductor company",
+      "fetchedAt": "2026-01-04T21:42:16.630Z"
+    },
+    {
+      "identifier": "browser-use",
+      "name": "Browser Use",
+      "fetchedAt": "2026-01-04T21:42:19.255Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "browserbase",
+      "name": "Browserbase",
+      "fetchedAt": "2026-01-04T21:42:25.975Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "browseroperator",
+      "name": "Browseroperator",
+      "fetchedAt": "2026-01-04T21:42:32.698Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bsky",
+      "wikidataId": "Q2033167",
+      "name": "Sky UK",
+      "country": "GB",
+      "url": "https://www.sky.com/",
+      "description": "British pay TV and telecommunications company which serves the United Kingdom",
+      "fetchedAt": "2026-01-04T21:42:39.704Z"
+    },
+    {
+      "identifier": "btw",
+      "name": "Btw",
+      "fetchedAt": "2026-01-04T21:42:42.209Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bucket",
+      "name": "Bucket",
+      "fetchedAt": "2026-01-04T21:42:48.953Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bucketeer",
+      "name": "Bucketeer",
+      "fetchedAt": "2026-01-04T21:42:55.791Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "budibase",
+      "name": "Budibase",
+      "fetchedAt": "2026-01-04T21:43:02.573Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "buffer",
+      "name": "Buffer",
+      "fetchedAt": "2026-01-04T21:43:14.382Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bugbot",
+      "name": "Bugbot",
+      "fetchedAt": "2026-01-04T21:43:23.501Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bugherd",
+      "name": "Bugherd",
+      "fetchedAt": "2026-01-04T21:43:30.558Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bugsink",
+      "name": "Bugsink",
+      "fetchedAt": "2026-01-04T21:43:38.089Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bugsnag",
+      "name": "Bugsnag",
+      "fetchedAt": "2026-01-04T21:43:45.137Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bugzilla",
+      "name": "Bugzilla",
+      "fetchedAt": "2026-01-04T21:43:54.524Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "buildbot",
+      "name": "Buildbot",
+      "fetchedAt": "2026-01-04T21:44:01.369Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "builder",
+      "name": "Builder",
+      "fetchedAt": "2026-01-04T21:44:13.041Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "buildkite",
+      "name": "Buildkite",
+      "fetchedAt": "2026-01-04T21:44:19.839Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "buildpacks",
+      "name": "Buildpacks",
+      "fetchedAt": "2026-01-04T21:44:31.257Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bunkerweb",
+      "name": "Bunkerweb",
+      "fetchedAt": "2026-01-04T21:44:40.283Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "buzzfeed",
+      "wikidataId": "Q5003490",
+      "name": "BuzzFeed",
+      "country": "US",
+      "url": "https://www.buzzfeed.com",
+      "description": "American internet media and news company",
+      "fetchedAt": "2026-01-04T21:44:51.818Z"
+    },
+    {
+      "identifier": "bytebase",
+      "name": "Bytebase",
+      "fetchedAt": "2026-01-04T21:44:54.227Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bytechef",
+      "name": "Bytechef",
+      "fetchedAt": "2026-01-04T21:45:00.976Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "bytecodealliance",
+      "name": "Bytecodealliance",
+      "fetchedAt": "2026-01-04T21:45:07.746Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "c15t",
+      "name": "C15t",
+      "fetchedAt": "2026-01-04T21:45:14.530Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cachethq",
+      "name": "Cachethq",
+      "fetchedAt": "2026-01-04T21:45:23.641Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "caddyserver",
+      "name": "Caddyserver",
+      "fetchedAt": "2026-01-04T21:45:30.453Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cadenceworkflow",
+      "name": "Cadenceworkflow",
+      "fetchedAt": "2026-01-04T21:45:37.223Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "caepe",
+      "name": "Caepe",
+      "fetchedAt": "2026-01-04T21:45:44.654Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cal",
+      "name": "Cal",
+      "fetchedAt": "2026-01-04T21:45:51.470Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "calendesk",
+      "name": "Calendesk",
+      "fetchedAt": "2026-01-04T21:45:58.398Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "calendly",
+      "name": "Calendly",
+      "fetchedAt": "2026-01-04T21:46:05.212Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "campaign-monitor",
+      "wikidataId": "Q104754670",
+      "name": "Campaign Monitor",
+      "country": "US",
+      "url": "http://www.campaignmonitor.com/",
+      "description": "Software company",
+      "fetchedAt": "2026-01-04T21:46:16.597Z"
+    },
+    {
+      "identifier": "camptocamp",
+      "wikidataId": "Q125501588",
+      "name": "Camptocamp SA",
+      "country": "CH",
+      "url": "https://www.camptocamp.com",
+      "description": "geospatial company in Switzerland, France and Germany",
+      "fetchedAt": "2026-01-04T21:46:19.088Z"
+    },
+    {
+      "identifier": "canny",
+      "name": "Canny",
+      "fetchedAt": "2026-01-04T21:46:21.862Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "canonical",
+      "wikidataId": "Q39064",
+      "name": "Canonical Ltd.",
+      "country": "GB",
+      "url": "https://www.canonical.com/",
+      "description": "London-based software company, developer of Ubuntu",
+      "fetchedAt": "2026-01-04T21:46:28.803Z"
+    },
+    {
+      "identifier": "canva",
+      "name": "Canva",
+      "fetchedAt": "2026-01-04T21:46:31.425Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "canvas",
+      "name": "Canvas",
+      "fetchedAt": "2026-01-04T21:46:40.470Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "capcut",
+      "wikidataId": "Q55606242",
+      "name": "ByteDance",
+      "country": "CN",
+      "fetchedAt": "2026-01-04T21:46:47.428Z"
+    },
+    {
+      "identifier": "capgo",
+      "name": "Capgo",
+      "fetchedAt": "2026-01-04T21:46:58.958Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "capsule8",
+      "name": "Capsule8",
+      "fetchedAt": "2026-01-04T21:47:05.797Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "captable",
+      "name": "Captable",
+      "fetchedAt": "2026-01-04T21:47:12.597Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "caronc",
+      "name": "Caronc",
+      "fetchedAt": "2026-01-04T21:47:21.752Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "carrd",
+      "name": "Carrd",
+      "fetchedAt": "2026-01-04T21:47:28.572Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "carta",
+      "name": "Carta",
+      "fetchedAt": "2026-01-04T21:47:37.698Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cartographer",
+      "name": "Cartographer",
+      "fetchedAt": "2026-01-04T21:47:44.821Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cartography",
+      "name": "Cartography",
+      "fetchedAt": "2026-01-04T21:47:53.988Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "carvel",
+      "name": "Carvel",
+      "fetchedAt": "2026-01-04T21:48:00.820Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "casaos",
+      "name": "Casaos",
+      "fetchedAt": "2026-01-04T21:48:07.774Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "casdoor",
+      "name": "Casdoor",
+      "fetchedAt": "2026-01-04T21:48:14.505Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "casper",
+      "name": "Casper",
+      "fetchedAt": "2026-01-04T21:48:21.277Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cast",
+      "name": "Cast",
+      "fetchedAt": "2026-01-04T21:48:28.079Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "catchpoint",
+      "name": "Catchpoint",
+      "fetchedAt": "2026-01-04T21:48:34.905Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "causely",
+      "name": "Causely",
+      "fetchedAt": "2026-01-04T21:48:41.705Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ccleaner",
+      "wikidataId": "Q670413",
+      "name": "Piriform",
+      "country": "GB",
+      "fetchedAt": "2026-01-04T21:48:48.859Z"
+    },
+    {
+      "identifier": "cdevents",
+      "name": "Cdevents",
+      "fetchedAt": "2026-01-04T21:48:57.983Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cdk8s",
+      "name": "Cdk8s",
+      "fetchedAt": "2026-01-04T21:49:04.799Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cedarpolicy",
+      "name": "Cedarpolicy",
+      "fetchedAt": "2026-01-04T21:49:11.596Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "centos",
+      "name": "Centos",
+      "fetchedAt": "2026-01-04T21:49:18.496Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "centreon",
+      "name": "Centreon",
+      "fetchedAt": "2026-01-04T21:49:25.335Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "ceph",
+      "wikidataId": "Q485593",
+      "name": "Red Hat",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:49:36.813Z"
+    },
+    {
+      "identifier": "cerbos",
+      "wikidataId": "Q137211704",
+      "name": "Cerbos",
+      "country": "GB",
+      "url": "https://www.cerbos.dev",
+      "description": "Commercial enterprise software",
+      "fetchedAt": "2026-01-04T21:49:48.320Z"
+    },
+    {
+      "identifier": "cert-manager",
+      "name": "Cert Manager",
+      "fetchedAt": "2026-01-04T21:49:51.171Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "certwarden",
+      "name": "Certwarden",
+      "fetchedAt": "2026-01-04T21:49:57.980Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chalk",
+      "name": "Chalk",
+      "fetchedAt": "2026-01-04T21:50:04.684Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chamilo",
+      "name": "Chamilo",
+      "fetchedAt": "2026-01-04T21:50:13.705Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "change.org",
+      "name": "Change.org",
+      "fetchedAt": "2026-01-04T21:50:25.433Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "changes",
+      "name": "Changes",
+      "fetchedAt": "2026-01-04T21:50:34.506Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chanty",
+      "name": "Chanty",
+      "fetchedAt": "2026-01-04T21:50:41.498Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chaos-mesh",
+      "name": "Chaos Mesh",
+      "fetchedAt": "2026-01-04T21:50:51.181Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chaosblade",
+      "name": "Chaosblade",
+      "fetchedAt": "2026-01-04T21:50:58.009Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chaostoolkit",
+      "name": "Chaostoolkit",
+      "fetchedAt": "2026-01-04T21:51:04.816Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chapril",
+      "name": "Chapril",
+      "fetchedAt": "2026-01-04T21:51:11.615Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chargebee",
+      "name": "Chargebee",
+      "fetchedAt": "2026-01-04T21:51:18.366Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "charlesabarnes",
+      "name": "Charlesabarnes",
+      "fetchedAt": "2026-01-04T21:51:25.197Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chartbrew",
+      "name": "Chartbrew",
+      "fetchedAt": "2026-01-04T21:51:32.213Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chaskiq",
+      "name": "Chaskiq",
+      "fetchedAt": "2026-01-04T21:51:39.035Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chat2db",
+      "name": "Chat2db",
+      "fetchedAt": "2026-01-04T21:51:46.173Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chatbase",
+      "name": "Chatbase",
+      "fetchedAt": "2026-01-04T21:51:53.478Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chatbot",
+      "wikidataId": "Q6658155",
+      "name": "Text",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:52:00.403Z"
+    },
+    {
+      "identifier": "chaterm",
+      "name": "Chaterm",
+      "fetchedAt": "2026-01-04T21:52:14.468Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chatgpt",
+      "wikidataId": "Q21708200",
+      "name": "OpenAI Foundation",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:52:21.270Z"
+    },
+    {
+      "identifier": "chatons",
+      "name": "Chatons",
+      "fetchedAt": "2026-01-04T21:52:32.636Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chatwoot",
+      "name": "Chatwoot",
+      "fetchedAt": "2026-01-04T21:52:39.454Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "checkmarble",
+      "name": "Checkmarble",
+      "fetchedAt": "2026-01-04T21:52:46.267Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "checkmate",
+      "name": "Checkmate",
+      "fetchedAt": "2026-01-04T21:52:52.990Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "checkmk",
+      "wikidataId": "Q107820251",
+      "name": "Tribe29 GmbH",
+      "country": "DE",
+      "fetchedAt": "2026-01-04T21:52:59.899Z"
+    },
+    {
+      "identifier": "checkov",
+      "name": "Checkov",
+      "fetchedAt": "2026-01-04T21:53:20.821Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "checkpoint",
+      "name": "Checkpoint",
+      "fetchedAt": "2026-01-04T21:53:27.683Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chef",
+      "wikidataId": "Q7098706",
+      "name": "Chef",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:53:34.502Z"
+    },
+    {
+      "identifier": "chelsio",
+      "wikidataId": "Q5090170",
+      "name": "Chelsio Communications",
+      "country": "US",
+      "url": "http://www.chelsio.com/",
+      "description": "American technology company",
+      "fetchedAt": "2026-01-04T21:53:43.648Z"
+    },
+    {
+      "identifier": "cherry-ai",
+      "name": "Cherry Ai",
+      "fetchedAt": "2026-01-04T21:53:46.750Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chinwag",
+      "name": "Chinwag",
+      "fetchedAt": "2026-01-04T21:53:53.893Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chirpy",
+      "name": "Chirpy",
+      "fetchedAt": "2026-01-04T21:54:02.991Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chocolatey",
+      "name": "Chocolatey",
+      "fetchedAt": "2026-01-04T21:54:09.845Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chroma-core",
+      "name": "Chroma Core",
+      "fetchedAt": "2026-01-04T21:54:21.371Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "chromatic",
+      "wikidataId": "Q7838306",
+      "name": "Chromatic Games",
+      "country": "US",
+      "url": "https://chromatic.games/",
+      "description": "American video game developer",
+      "fetchedAt": "2026-01-04T21:54:28.147Z"
+    },
+    {
+      "identifier": "chronosphere",
+      "name": "Chronosphere",
+      "fetchedAt": "2026-01-04T21:54:30.660Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cilium",
+      "name": "Cilium",
+      "fetchedAt": "2026-01-04T21:54:37.410Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "circle",
+      "wikidataId": "Q30255798",
+      "name": "Circle Incorporated (United States)",
+      "country": "US",
+      "description": "company in Burlington, United States",
+      "fetchedAt": "2026-01-04T21:54:44.228Z"
+    },
+    {
+      "identifier": "circleci",
+      "name": "Circleci",
+      "fetchedAt": "2026-01-04T21:54:48.948Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "circonus",
+      "name": "Circonus",
+      "fetchedAt": "2026-01-04T21:54:58.062Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cisco",
+      "wikidataId": "Q173395",
+      "name": "Cisco",
+      "country": "US",
+      "url": "https://www.cisco.com/",
+      "description": "American multinational technology company",
+      "fetchedAt": "2026-01-04T21:55:04.929Z"
+    },
+    {
+      "identifier": "cisco-secure-access",
+      "name": "Cisco Secure Access",
+      "fetchedAt": "2026-01-04T21:55:07.601Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cisco-webex",
+      "wikidataId": "Q498944",
+      "name": "Webex by Cisco",
+      "country": "US",
+      "url": "https://www.webcx.com",
+      "description": "American web conferencing and videoconferencing company by Cisco Systems",
+      "fetchedAt": "2026-01-04T21:55:14.364Z"
+    },
+    {
+      "identifier": "civicrm",
+      "name": "Civicrm",
+      "fetchedAt": "2026-01-04T21:55:16.870Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "civo",
+      "name": "Civo",
+      "fetchedAt": "2026-01-04T21:55:32.983Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clamav",
+      "wikidataId": "Q173395",
+      "name": "Cisco",
+      "country": "US",
+      "fetchedAt": "2026-01-04T21:55:39.803Z"
+    },
+    {
+      "identifier": "classroomio",
+      "name": "Classroomio",
+      "fetchedAt": "2026-01-04T21:55:51.331Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clastix",
+      "name": "Clastix",
+      "fetchedAt": "2026-01-04T21:55:58.146Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "claude",
+      "name": "Claude",
+      "fetchedAt": "2026-01-04T21:56:04.872Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "claude-code",
+      "name": "Claude Code",
+      "fetchedAt": "2026-01-04T21:56:11.779Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cleanshot",
+      "name": "Cleanshot",
+      "fetchedAt": "2026-01-04T21:56:18.497Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clearflask",
+      "name": "Clearflask",
+      "fetchedAt": "2026-01-04T21:56:25.249Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clerk",
+      "name": "Clerk",
+      "fetchedAt": "2026-01-04T21:56:32.032Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clickhouse",
+      "name": "Clickhouse",
+      "fetchedAt": "2026-01-04T21:56:38.767Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clickup",
+      "wikidataId": "Q123524232",
+      "name": "ClickUp",
+      "country": "US",
+      "url": "https://clickup.com/",
+      "description": "project management software company",
+      "fetchedAt": "2026-01-04T21:56:45.673Z"
+    },
+    {
+      "identifier": "cline",
+      "name": "Cline",
+      "fetchedAt": "2026-01-04T21:56:48.670Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cliss21",
+      "name": "Cliss21",
+      "fetchedAt": "2026-01-04T21:56:55.824Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clockify",
+      "name": "Clockify",
+      "fetchedAt": "2026-01-04T21:57:02.634Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clojure",
+      "name": "Clojure",
+      "fetchedAt": "2026-01-04T21:57:13.955Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "close",
+      "name": "Close",
+      "fetchedAt": "2026-01-04T21:57:20.838Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloud66",
+      "name": "Cloud66",
+      "fetchedAt": "2026-01-04T21:57:27.692Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudark",
+      "name": "Cloudark",
+      "fetchedAt": "2026-01-04T21:57:34.417Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudbees",
+      "wikidataId": "Q16827155",
+      "name": "CloudBees",
+      "country": "US",
+      "url": "http://www.cloudbees.com/",
+      "description": "continuous delivery software company",
+      "fetchedAt": "2026-01-04T21:57:41.145Z"
+    },
+    {
+      "identifier": "cloudberrydb",
+      "name": "Cloudberrydb",
+      "fetchedAt": "2026-01-04T21:57:43.954Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudcasa",
+      "name": "Cloudcasa",
+      "fetchedAt": "2026-01-04T21:57:51.056Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudcustodian",
+      "name": "Cloudcustodian",
+      "fetchedAt": "2026-01-04T21:57:58.211Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudevents",
+      "name": "Cloudevents",
+      "fetchedAt": "2026-01-04T21:58:04.888Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare",
+      "wikidataId": "Q4778915",
+      "name": "Cloudflare",
+      "country": "US",
+      "url": "https://www.cloudflare.com/",
+      "description": "American internet infrastructure and website security company",
+      "fetchedAt": "2026-01-04T21:58:14.295Z"
+    },
+    {
+      "identifier": "cloudflare-analytics",
+      "name": "Cloudflare Analytics",
+      "fetchedAt": "2026-01-04T21:58:16.901Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare-dns",
+      "name": "Cloudflare Dns",
+      "fetchedAt": "2026-01-04T21:58:23.614Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare-r2",
+      "name": "Cloudflare R2",
+      "fetchedAt": "2026-01-04T21:58:30.559Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare-turnstile",
+      "name": "Cloudflare Turnstile",
+      "fetchedAt": "2026-01-04T21:58:42.048Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudfoundry",
+      "name": "Cloudfoundry",
+      "fetchedAt": "2026-01-04T21:58:52.391Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudify",
+      "name": "Cloudify",
+      "fetchedAt": "2026-01-04T21:59:02.160Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudmark",
+      "wikidataId": "Q5135757",
+      "name": "Cloudmark",
+      "country": "US",
+      "url": "http://www.cloudmark.com",
+      "fetchedAt": "2026-01-04T21:59:11.299Z"
+    },
+    {
+      "identifier": "cloudmatos",
+      "name": "Cloudmatos",
+      "fetchedAt": "2026-01-04T21:59:13.758Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudnative-pg",
+      "name": "Cloudnative Pg",
+      "fetchedAt": "2026-01-04T21:59:20.582Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudops",
+      "name": "Cloudops",
+      "fetchedAt": "2026-01-04T21:59:27.325Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudpilot",
+      "name": "Cloudpilot",
+      "fetchedAt": "2026-01-04T21:59:36.437Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudquery",
+      "name": "Cloudquery",
+      "fetchedAt": "2026-01-04T21:59:43.292Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudsmith",
+      "name": "Cloudsmith",
+      "fetchedAt": "2026-01-04T21:59:50.228Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudwego",
+      "name": "Cloudwego",
+      "fetchedAt": "2026-01-04T21:59:57.572Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudzero",
+      "name": "Cloudzero",
+      "fetchedAt": "2026-01-04T22:00:04.379Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clush",
+      "name": "Clush",
+      "fetchedAt": "2026-01-04T22:00:11.188Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clusterlabs",
+      "name": "Clusterlabs",
+      "fetchedAt": "2026-01-04T22:00:17.998Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clusternet",
+      "name": "Clusternet",
+      "fetchedAt": "2026-01-04T22:00:24.853Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clusterpedia",
+      "name": "Clusterpedia",
+      "fetchedAt": "2026-01-04T22:00:33.905Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "clusterzx",
+      "name": "Clusterzx",
+      "fetchedAt": "2026-01-04T22:00:40.717Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cncf",
+      "wikidataId": "Q557969",
+      "name": "Companhia Nacional de Caminhos de Ferro",
+      "country": "PT",
+      "description": "railway company in Portugal (1885–1946)",
+      "fetchedAt": "2026-01-04T22:00:47.426Z"
+    },
+    {
+      "identifier": "cni",
+      "name": "Cni",
+      "fetchedAt": "2026-01-04T22:00:49.957Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cockpit-project",
+      "name": "Cockpit Project",
+      "fetchedAt": "2026-01-04T22:00:56.829Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cockroachlabs",
+      "name": "Cockroachlabs",
+      "fetchedAt": "2026-01-04T22:01:06.034Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cocktailcloud",
+      "name": "Cocktailcloud",
+      "fetchedAt": "2026-01-04T22:01:12.956Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cocoindex",
+      "name": "Cocoindex",
+      "fetchedAt": "2026-01-04T22:01:19.791Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coda",
+      "name": "Coda",
+      "fetchedAt": "2026-01-04T22:01:26.579Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codeberg",
+      "wikidataId": "Q106102182",
+      "name": "Codeberg",
+      "country": "DE",
+      "url": "https://codeberg.org/",
+      "description": "non-profit hosting service for software projects using Git",
+      "fetchedAt": "2026-01-04T22:01:33.408Z"
+    },
+    {
+      "identifier": "codecarrot",
+      "name": "Codecarrot",
+      "fetchedAt": "2026-01-04T22:01:36.286Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codecept",
+      "name": "Codecept",
+      "fetchedAt": "2026-01-04T22:01:42.986Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codeedit",
+      "name": "Codeedit",
+      "fetchedAt": "2026-01-04T22:01:52.556Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codefresh",
+      "name": "Codefresh",
+      "fetchedAt": "2026-01-04T22:01:59.503Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codegpt",
+      "name": "Codegpt",
+      "fetchedAt": "2026-01-04T22:02:06.369Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "codeigniter",
+      "name": "Codeigniter",
+      "fetchedAt": "2026-01-04T22:02:13.261Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coder",
+      "name": "Coder",
+      "fetchedAt": "2026-01-04T22:02:22.306Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coderabbit",
+      "wikidataId": "Q135181505",
+      "name": "CodeRabbit",
+      "country": "US",
+      "url": "https://www.coderabbit.ai",
+      "description": "AI tool for generating and reviewing code",
+      "fetchedAt": "2026-01-04T22:02:38.508Z"
+    },
+    {
+      "identifier": "codezero",
+      "name": "Codezero",
+      "fetchedAt": "2026-01-04T22:02:41.080Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "colanode",
+      "name": "Colanode",
+      "fetchedAt": "2026-01-04T22:02:47.913Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "collaboraonline",
+      "name": "Collaboraonline",
+      "fetchedAt": "2026-01-04T22:02:55.686Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "collectiveaccess",
+      "name": "Collectiveaccess",
+      "fetchedAt": "2026-01-04T22:03:02.554Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "combodo",
+      "name": "Combodo",
+      "fetchedAt": "2026-01-04T22:03:13.837Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "comet",
+      "wikidataId": "Q124333951",
+      "name": "Perplexity AI",
+      "country": "US",
+      "fetchedAt": "2026-01-04T22:03:20.531Z"
+    },
+    {
+      "identifier": "comma",
+      "name": "Comma",
+      "fetchedAt": "2026-01-04T22:03:29.793Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "commento",
+      "name": "Commento",
+      "fetchedAt": "2026-01-04T22:03:38.853Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "commercetools",
+      "name": "Commercetools",
+      "fetchedAt": "2026-01-04T22:03:46.010Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "commvault",
+      "wikidataId": "Q5152058",
+      "name": "CommVault Systems",
+      "country": "US",
+      "url": "https://www.commvault.com",
+      "description": "data management and information management software company",
+      "fetchedAt": "2026-01-04T22:03:58.215Z"
+    },
+    {
+      "identifier": "componentsoft",
+      "name": "Componentsoft",
+      "fetchedAt": "2026-01-04T22:04:00.728Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "conar",
+      "name": "Conar",
+      "fetchedAt": "2026-01-04T22:04:07.475Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "concourse-ci",
+      "name": "Concourse Ci",
+      "fetchedAt": "2026-01-04T22:04:14.403Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "concrete5",
+      "name": "Concrete5",
+      "fetchedAt": "2026-01-04T22:04:21.364Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "confidentialcontainers",
+      "name": "Confidentialcontainers",
+      "fetchedAt": "2026-01-04T22:04:32.682Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "confluence",
+      "name": "Confluence",
+      "fetchedAt": "2026-01-04T22:04:39.459Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "conjur",
+      "wikidataId": "Q5197666",
+      "name": "CyberArk",
+      "country": "US",
+      "fetchedAt": "2026-01-04T22:04:46.371Z"
+    },
+    {
+      "identifier": "connectrpc",
+      "name": "Connectrpc",
+      "fetchedAt": "2026-01-04T22:04:58.492Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "constant-contact",
+      "wikidataId": "Q5163620",
+      "name": "Constant Contact",
+      "country": "US",
+      "url": "http://www.constantcontact.com/",
+      "description": "online marketing company",
+      "fetchedAt": "2026-01-04T22:05:05.338Z"
+    },
+    {
+      "identifier": "consul",
+      "name": "Consul",
+      "fetchedAt": "2026-01-04T22:05:07.954Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "container-storage-interface",
+      "name": "Container Storage Interface",
+      "fetchedAt": "2026-01-04T22:05:14.759Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "container2wasm",
+      "name": "Container2wasm",
+      "fetchedAt": "2026-01-04T22:05:21.609Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "containerd",
+      "name": "Containerd",
+      "fetchedAt": "2026-01-04T22:05:28.393Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "containers",
+      "name": "Containers",
+      "fetchedAt": "2026-01-04T22:05:35.255Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "containerssh",
+      "name": "Containerssh",
+      "fetchedAt": "2026-01-04T22:05:42.055Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "containrrr",
+      "name": "Containrrr",
+      "fetchedAt": "2026-01-04T22:05:48.845Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "contentful",
+      "name": "Contentful",
+      "fetchedAt": "2026-01-04T22:05:56.027Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "contentport",
+      "name": "Contentport",
+      "fetchedAt": "2026-01-04T22:06:03.002Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "continue",
+      "name": "Continue",
+      "fetchedAt": "2026-01-04T22:06:09.830Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "control-plane",
+      "name": "Control Plane",
+      "fetchedAt": "2026-01-04T22:06:16.871Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "controlplane",
+      "name": "Controlplane",
+      "fetchedAt": "2026-01-04T22:06:23.712Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "controltheory",
+      "name": "Controltheory",
+      "fetchedAt": "2026-01-04T22:06:30.438Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "convertkit",
+      "name": "Convertkit",
+      "fetchedAt": "2026-01-04T22:06:37.245Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "convex",
+      "name": "Convex",
+      "fetchedAt": "2026-01-04T22:06:44.065Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cookie-control",
+      "name": "Cookie Control",
+      "fetchedAt": "2026-01-04T22:06:50.928Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cookieyes",
+      "name": "Cookieyes",
+      "fetchedAt": "2026-01-04T22:06:58.410Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coolify",
+      "name": "Coolify",
+      "fetchedAt": "2026-01-04T22:07:05.470Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "copilotkit",
+      "name": "Copilotkit",
+      "fetchedAt": "2026-01-04T22:07:12.375Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "copper",
+      "name": "Copper",
+      "fetchedAt": "2026-01-04T22:07:19.077Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cora",
+      "name": "Cora",
+      "fetchedAt": "2026-01-04T22:07:33.735Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coralogix",
+      "wikidataId": "Q134986554",
+      "name": "Coralogix",
+      "country": "IL",
+      "url": "https://coralogix.com/",
+      "fetchedAt": "2026-01-04T22:07:42.794Z"
+    },
+    {
+      "identifier": "coredge",
+      "name": "Coredge",
+      "fetchedAt": "2026-01-04T22:07:45.308Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coredns",
+      "name": "Coredns",
+      "fetchedAt": "2026-01-04T22:07:52.104Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "corentinth",
+      "name": "Corentinth",
+      "fetchedAt": "2026-01-04T22:08:04.037Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coreweave",
+      "wikidataId": "Q121875386",
+      "name": "CoreWeave",
+      "country": "US",
+      "url": "https://www.coreweave.com/",
+      "description": "American cloud computing company",
+      "fetchedAt": "2026-01-04T22:08:10.853Z"
+    },
+    {
+      "identifier": "coroot",
+      "name": "Coroot",
+      "fetchedAt": "2026-01-04T22:08:13.456Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cortexmetrics",
+      "name": "Cortexmetrics",
+      "fetchedAt": "2026-01-04T22:08:22.518Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cosmonic",
+      "name": "Cosmonic",
+      "fetchedAt": "2026-01-04T22:08:29.262Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cosmos-cloud",
+      "name": "Cosmos Cloud",
+      "fetchedAt": "2026-01-04T22:08:35.991Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cosmwasm",
+      "name": "Cosmwasm",
+      "fetchedAt": "2026-01-04T22:08:42.812Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cossistant",
+      "name": "Cossistant",
+      "fetchedAt": "2026-01-04T22:08:49.609Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coturn",
+      "name": "Coturn",
+      "fetchedAt": "2026-01-04T22:08:56.358Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "couchbase",
+      "wikidataId": "Q5175946",
+      "name": "Couchbase, Inc.",
+      "country": "US",
+      "url": "https://www.couchbase.com/",
+      "description": "US company",
+      "fetchedAt": "2026-01-04T22:09:08.873Z"
+    },
+    {
+      "identifier": "countly",
+      "name": "Countly",
+      "fetchedAt": "2026-01-04T22:09:11.449Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "courier",
+      "name": "Courier",
+      "fetchedAt": "2026-01-04T22:09:18.198Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "courselit",
+      "name": "Courselit",
+      "fetchedAt": "2026-01-04T22:09:25.009Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "coursera",
+      "wikidataId": "Q499962",
+      "name": "Coursera",
+      "country": "US",
+      "url": "https://www.coursera.org",
+      "description": "online education technology company",
+      "fetchedAt": "2026-01-04T22:09:31.704Z"
+    },
+    {
+      "identifier": "coveo",
+      "wikidataId": "Q5179138",
+      "name": "Coveo",
+      "country": "CA",
+      "url": "https://www.coveo.com/fr",
+      "description": "company",
+      "fetchedAt": "2026-01-04T22:09:34.242Z"
+    },
+    {
+      "identifier": "cozy",
+      "wikidataId": "Q19559831",
+      "name": "Cozy",
+      "country": "FR",
+      "url": "https://cozy.io",
+      "description": "French company",
+      "fetchedAt": "2026-01-04T22:09:37.112Z"
+    },
+    {
+      "identifier": "cozystack",
+      "name": "Cozystack",
+      "fetchedAt": "2026-01-04T22:09:39.580Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cpanel",
+      "wikidataId": "Q87063489",
+      "name": "cPanel, LLC",
+      "country": "US",
+      "description": "company established in 1997",
+      "fetchedAt": "2026-01-04T22:09:46.377Z"
+    },
+    {
+      "identifier": "craft",
+      "name": "Craft",
+      "fetchedAt": "2026-01-04T22:09:48.909Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "craftcms",
+      "name": "Craftcms",
+      "fetchedAt": "2026-01-04T22:09:55.694Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crate",
+      "name": "Crate",
+      "fetchedAt": "2026-01-04T22:10:34.741Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cratedb",
+      "name": "Cratedb",
+      "fetchedAt": "2026-01-04T22:10:41.575Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crater",
+      "name": "Crater",
+      "fetchedAt": "2026-01-04T22:10:51.237Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "craterapp",
+      "name": "Craterapp",
+      "fetchedAt": "2026-01-04T22:10:58.163Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crates",
+      "name": "Crates",
+      "fetchedAt": "2026-01-04T22:11:05.671Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crawl4ai",
+      "name": "Crawl4ai",
+      "fetchedAt": "2026-01-04T22:11:12.485Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crazymax",
+      "name": "Crazymax",
+      "fetchedAt": "2026-01-04T22:11:19.627Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "creationline",
+      "name": "Creationline",
+      "fetchedAt": "2026-01-04T22:11:26.422Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cri-o",
+      "name": "Cri O",
+      "fetchedAt": "2026-01-04T22:11:35.032Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cronicle",
+      "name": "Cronicle",
+      "fetchedAt": "2026-01-04T22:11:41.845Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crossplane",
+      "name": "Crossplane",
+      "fetchedAt": "2026-01-04T22:11:48.660Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crowdin",
+      "name": "Crowdin",
+      "fetchedAt": "2026-01-04T22:11:55.479Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "crunchydata",
+      "name": "Crunchydata",
+      "fetchedAt": "2026-01-04T22:12:04.612Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cube",
+      "name": "Cube",
+      "fetchedAt": "2026-01-04T22:12:11.388Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cubefs",
+      "name": "Cubefs",
+      "fetchedAt": "2026-01-04T22:12:20.733Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cuemby",
+      "name": "Cuemby",
+      "fetchedAt": "2026-01-04T22:12:27.452Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cursor",
+      "name": "Cursor",
+      "fetchedAt": "2026-01-04T22:12:34.272Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "customer-io",
+      "name": "Customer Io",
+      "fetchedAt": "2026-01-04T22:12:41.085Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cyberark",
+      "wikidataId": "Q5197666",
+      "name": "CyberArk",
+      "country": "US",
+      "url": "https://www.cyberark.com/",
+      "description": "publicly traded information security company",
+      "fetchedAt": "2026-01-04T22:12:48.111Z"
+    },
+    {
+      "identifier": "cybozu-go",
+      "name": "Cybozu Go",
+      "fetchedAt": "2026-01-04T22:12:50.601Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cyclops-ui",
+      "name": "Cyclops Ui",
+      "fetchedAt": "2026-01-04T22:12:57.341Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cypress",
+      "name": "Cypress",
+      "fetchedAt": "2026-01-04T22:13:04.346Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cyso",
+      "name": "Cyso",
+      "fetchedAt": "2026-01-04T22:13:11.489Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "d2iq",
+      "name": "D2iq",
+      "fetchedAt": "2026-01-04T22:13:18.310Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "d7y",
+      "name": "D7y",
+      "fetchedAt": "2026-01-04T22:13:25.196Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dafont",
+      "name": "Dafont",
+      "fetchedAt": "2026-01-04T22:13:31.942Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "daocloud",
+      "name": "Daocloud",
+      "fetchedAt": "2026-01-04T22:13:38.788Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dapr",
+      "name": "Dapr",
+      "fetchedAt": "2026-01-04T22:13:45.573Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "darktable",
+      "name": "Darktable",
+      "fetchedAt": "2026-01-04T22:13:52.384Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "darkwrite",
+      "name": "Darkwrite",
+      "fetchedAt": "2026-01-04T22:14:04.638Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dart",
+      "name": "Dart",
+      "fetchedAt": "2026-01-04T22:14:11.534Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "darxkies",
+      "name": "Darxkies",
+      "fetchedAt": "2026-01-04T22:14:18.431Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dash0",
+      "name": "Dash0",
+      "fetchedAt": "2026-01-04T22:14:25.217Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dashbird",
+      "name": "Dashbird",
+      "fetchedAt": "2026-01-04T22:14:32.036Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "databend",
+      "name": "Databend",
+      "fetchedAt": "2026-01-04T22:14:38.923Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "databuddy",
+      "name": "Databuddy",
+      "fetchedAt": "2026-01-04T22:14:48.044Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "datacore",
+      "wikidataId": "Q44076893",
+      "name": "DataCore",
+      "country": "US",
+      "url": "http://www.datacore.com/",
+      "description": "American software-designed storage developer",
+      "fetchedAt": "2026-01-04T22:14:54.777Z"
+    },
+    {
+      "identifier": "datadog",
+      "wikidataId": "Q16248637",
+      "name": "Datadog",
+      "country": "US",
+      "url": "https://www.datadoghq.com/",
+      "description": "US IT company",
+      "fetchedAt": "2026-01-04T22:14:57.499Z"
+    },
+    {
+      "identifier": "datadoghq",
+      "name": "Datadoghq",
+      "fetchedAt": "2026-01-04T22:14:59.927Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "datagrip",
+      "wikidataId": "Q1688472",
+      "name": "JetBrains",
+      "country": "CZ",
+      "fetchedAt": "2026-01-04T22:15:06.833Z"
+    },
+    {
+      "identifier": "datalens",
+      "name": "Datalens",
+      "fetchedAt": "2026-01-04T22:15:18.240Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "datascienceonaws",
+      "name": "Datascienceonaws",
+      "fetchedAt": "2026-01-04T22:15:24.993Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dataset",
+      "name": "Dataset",
+      "fetchedAt": "2026-01-04T22:15:31.867Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "datera",
+      "wikidataId": "Q96375977",
+      "name": "Datera",
+      "country": "US",
+      "description": "company headquartered in Santa Clara, California",
+      "fetchedAt": "2026-01-04T22:15:38.673Z"
+    },
+    {
+      "identifier": "davical",
+      "name": "Davical",
+      "fetchedAt": "2026-01-04T22:15:42.032Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "davinci-resolve",
+      "wikidataId": "Q2498553",
+      "name": "Blackmagic Design",
+      "country": "AU",
+      "fetchedAt": "2026-01-04T22:15:51.205Z"
+    },
+    {
+      "identifier": "davinci-systems",
+      "wikidataId": "Q5207328",
+      "name": "DaVinci Systems",
+      "country": "US",
+      "description": "former American digital cinema company based in Coral Springs, Florida",
+      "fetchedAt": "2026-01-04T22:16:03.676Z"
+    },
+    {
+      "identifier": "daytona",
+      "name": "Daytona",
+      "fetchedAt": "2026-01-04T22:16:06.792Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dbeaver",
+      "name": "Dbeaver",
+      "fetchedAt": "2026-01-04T22:16:13.939Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "decagon",
+      "name": "Decagon",
+      "fetchedAt": "2026-01-04T22:16:25.298Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "decidim",
+      "name": "Decidim",
+      "fetchedAt": "2026-01-04T22:16:32.093Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "deel",
+      "name": "Deel",
+      "fetchedAt": "2026-01-04T22:16:48.157Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "deepchecks",
+      "name": "Deepchecks",
+      "fetchedAt": "2026-01-04T22:16:54.927Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "deepfence",
+      "name": "Deepfence",
+      "fetchedAt": "2026-01-04T22:17:01.822Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "deepstream",
+      "name": "Deepstream",
+      "fetchedAt": "2026-01-04T22:17:08.733Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "defguard",
+      "name": "Defguard",
+      "fetchedAt": "2026-01-04T22:17:17.915Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "deidentifier",
+      "name": "Deidentifier",
+      "fetchedAt": "2026-01-04T22:17:24.713Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "dell",
+      "wikidataId": "Q30873",
+      "name": "Dell",
+      "country": "US",
+      "url": "https://www.dell.com/",
+      "description": "American multinational computer technology corporation",
+      "fetchedAt": "2026-01-04T22:17:31.530Z"
     }
   ]
 }
