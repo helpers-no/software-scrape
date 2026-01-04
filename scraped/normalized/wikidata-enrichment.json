@@ -3,14 +3,14 @@
   "@type": "ItemList",
   "name": "Wikidata Enrichment",
   "description": "Product data enriched from Wikidata",
-  "generatedAt": "2025-12-31T08:56:17.689Z",
-  "numberOfItems": 254,
+  "generatedAt": "2026-01-04T16:53:54.268Z",
+  "numberOfItems": 346,
   "stats": {
-    "total": 254,
-    "enriched": 254,
-    "failed": 0,
+    "total": 346,
+    "enriched": 256,
+    "notFound": 90,
     "withUrl": 176,
-    "withDescription": 250,
+    "withDescription": 252,
     "withManufacturer": 81,
     "withCountry": 23
   },
@@ -50,6 +50,18 @@
       }
     },
     {
+      "identifier": "adobe-analytics",
+      "name": "Adobe Analytics",
+      "fetchedAt": "2026-01-04T16:22:10.895Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "adobe-commerce",
+      "name": "Adobe Commerce",
+      "fetchedAt": "2026-01-04T16:22:33.223Z",
+      "_notFound": true
+    },
+    {
       "identifier": "adobe-illustrator",
       "wikidataId": "Q215016",
       "name": "Adobe Illustrator",
@@ -82,6 +94,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T20:55:55.912Z"
       }
+    },
+    {
+      "identifier": "adobe-lightroom",
+      "name": "Adobe Lightroom",
+      "fetchedAt": "2026-01-04T16:22:48.460Z",
+      "_notFound": true
     },
     {
       "identifier": "adobe-premiere-pro",
@@ -136,6 +154,12 @@
       "url": "https://airtable.com"
     },
     {
+      "identifier": "akamai",
+      "name": "Akamai",
+      "fetchedAt": "2026-01-04T16:23:00.474Z",
+      "_notFound": true
+    },
+    {
       "identifier": "akeneo",
       "wikidataId": "Q21125716",
       "name": "Akeneo",
@@ -164,11 +188,47 @@
       "isOpenSource": true
     },
     {
+      "identifier": "amazon-codecatalyst",
+      "name": "Amazon Codecatalyst",
+      "fetchedAt": "2026-01-04T16:23:13.052Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-goodreads",
+      "name": "Amazon Goodreads",
+      "fetchedAt": "2026-01-04T16:23:29.934Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-rds",
+      "name": "Amazon RDS",
+      "fetchedAt": "2026-01-04T16:23:52.047Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-s3",
+      "name": "Amazon S3",
+      "fetchedAt": "2026-01-04T16:24:03.245Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "amazon-sqs",
+      "name": "Amazon Sqs",
+      "fetchedAt": "2026-01-04T16:24:26.747Z",
+      "_notFound": true
+    },
+    {
       "identifier": "amazon-timestream",
       "wikidataId": "Q110658259",
       "name": "Amazon Timestream",
       "fetchedAt": "2025-12-30T21:01:40.972Z",
       "description": "time series database offered by Amazon Web Services"
+    },
+    {
+      "identifier": "amazon-web-services-aws",
+      "name": "Amazon Web Services (AWS)",
+      "fetchedAt": "2026-01-04T16:24:48.014Z",
+      "_notFound": true
     },
     {
       "identifier": "amplitude",
@@ -184,6 +244,24 @@
         "country": "US",
         "fetchedAt": "2025-12-30T21:01:42.550Z"
       }
+    },
+    {
+      "identifier": "appflow",
+      "name": "Appflow",
+      "fetchedAt": "2026-01-04T16:25:05.532Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apple-airdrop",
+      "name": "Apple Airdrop",
+      "fetchedAt": "2026-01-04T16:25:17.315Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "apple-notes",
+      "name": "Apple Notes",
+      "fetchedAt": "2026-01-04T16:25:31.664Z",
+      "_notFound": true
     },
     {
       "identifier": "arc",
@@ -249,6 +327,12 @@
       "url": "https://auth0.com/"
     },
     {
+      "identifier": "aws-guardduty",
+      "name": "Aws Guardduty",
+      "fetchedAt": "2026-01-04T16:25:42.389Z",
+      "_notFound": true
+    },
+    {
       "identifier": "axiom",
       "wikidataId": "Q509474",
       "name": "Axiom",
@@ -264,6 +348,18 @@
       "name": "Azure",
       "fetchedAt": "2025-12-30T21:14:42.844Z",
       "description": "2020 video game"
+    },
+    {
+      "identifier": "azure-active-directory",
+      "name": "Azure Active Directory",
+      "fetchedAt": "2026-01-04T16:25:54.090Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "azure-app-service",
+      "name": "Azure App Service",
+      "fetchedAt": "2026-01-04T16:26:08.892Z",
+      "_notFound": true
     },
     {
       "identifier": "bandicam",
@@ -417,6 +513,12 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "chatgpt",
+      "name": "Chatgpt",
+      "fetchedAt": "2026-01-04T16:26:21.813Z",
+      "_notFound": true
+    },
+    {
       "identifier": "chromatic",
       "wikidataId": "Q122378383",
       "name": "Chromatic",
@@ -438,6 +540,18 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "cisco-secure-access",
+      "name": "Cisco Secure Access",
+      "fetchedAt": "2026-01-04T16:26:33.217Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cisco-webex",
+      "name": "Cisco Webex",
+      "fetchedAt": "2026-01-04T16:26:46.365Z",
+      "_notFound": true
+    },
+    {
       "identifier": "claude",
       "wikidataId": "Q118876059",
       "name": "Claude",
@@ -451,6 +565,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T21:29:08.056Z"
       }
+    },
+    {
+      "identifier": "claude-code",
+      "name": "Claude Code",
+      "fetchedAt": "2026-01-04T16:26:58.802Z",
+      "_notFound": true
     },
     {
       "identifier": "clerk",
@@ -472,6 +592,24 @@
       "name": "Close",
       "fetchedAt": "2025-12-30T21:30:54.733Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "cloudflare-analytics",
+      "name": "Cloudflare Analytics",
+      "fetchedAt": "2026-01-04T16:27:10.391Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare-r2",
+      "name": "Cloudflare R2",
+      "fetchedAt": "2026-01-04T16:27:21.944Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "cloudflare-turnstile",
+      "name": "Cloudflare Turnstile",
+      "fetchedAt": "2026-01-04T16:28:54.611Z",
+      "_notFound": true
     },
     {
       "identifier": "coda",
@@ -521,6 +659,12 @@
         "country": "AU",
         "fetchedAt": "2025-12-30T21:36:07.219Z"
       }
+    },
+    {
+      "identifier": "constant-contact",
+      "name": "Constant Contact",
+      "fetchedAt": "2026-01-04T16:29:08.217Z",
+      "_notFound": true
     },
     {
       "identifier": "contentful",
@@ -593,6 +737,18 @@
       "name": "Customer",
       "fetchedAt": "2025-12-30T21:52:12.401Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "davinci-resolve",
+      "name": "Davinci Resolve",
+      "fetchedAt": "2026-01-04T16:29:19.727Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "decagon",
+      "name": "Decagon",
+      "fetchedAt": "2026-01-04T16:29:31.979Z",
+      "_notFound": true
     },
     {
       "identifier": "deel",
@@ -668,6 +824,12 @@
       "isOpenSource": false
     },
     {
+      "identifier": "docsend",
+      "name": "Docsend",
+      "fetchedAt": "2026-01-04T16:29:46.660Z",
+      "_notFound": true
+    },
+    {
       "identifier": "doodle",
       "wikidataId": "Q413612",
       "name": "Doodle",
@@ -680,6 +842,12 @@
       "name": "Doppler",
       "fetchedAt": "2025-12-30T22:06:35.001Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "drata",
+      "name": "Drata",
+      "fetchedAt": "2026-01-04T16:29:57.742Z",
+      "_notFound": true
     },
     {
       "identifier": "dropbox",
@@ -726,6 +894,12 @@
         "url": "http://voronkov.com/",
         "fetchedAt": "2025-12-30T22:08:22.246Z"
       }
+    },
+    {
+      "identifier": "eden-ai",
+      "name": "Eden Ai",
+      "fetchedAt": "2026-01-04T16:30:18.252Z",
+      "_notFound": true
     },
     {
       "identifier": "emby",
@@ -804,6 +978,12 @@
       "country": "US"
     },
     {
+      "identifier": "facebook-messenger",
+      "name": "Facebook Messenger",
+      "fetchedAt": "2026-01-04T16:30:29.357Z",
+      "_notFound": true
+    },
+    {
       "identifier": "fathom-analytics",
       "wikidataId": "Q113576688",
       "name": "Fathom Analytics",
@@ -817,6 +997,12 @@
       "name": "Fauna",
       "fetchedAt": "2025-12-30T22:13:10.200Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "featurebase",
+      "name": "Featurebase",
+      "fetchedAt": "2026-01-04T16:30:42.788Z",
+      "_notFound": true
     },
     {
       "identifier": "figma",
@@ -908,6 +1094,24 @@
       "url": "https://www.gather.town/"
     },
     {
+      "identifier": "gcp-dns",
+      "name": "Google Cloud DNS",
+      "fetchedAt": "2026-01-04T16:31:23.291Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "gcp-functions",
+      "name": "Google Cloud Functions",
+      "fetchedAt": "2026-01-04T16:31:54.734Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "gcp-sql",
+      "name": "Google Cloud SQL",
+      "fetchedAt": "2026-01-04T16:32:20.612Z",
+      "_notFound": true
+    },
+    {
       "identifier": "gemini",
       "wikidataId": "Q123688361",
       "name": "Gemini",
@@ -925,6 +1129,12 @@
       }
     },
     {
+      "identifier": "getscreen-me",
+      "name": "Getscreen Me",
+      "fetchedAt": "2026-01-04T16:32:31.811Z",
+      "_notFound": true
+    },
+    {
       "identifier": "github",
       "wikidataId": "Q82066181",
       "name": "GitHub",
@@ -934,6 +1144,12 @@
         "name": "Q28771536",
         "wikidataId": "Q28771536"
       }
+    },
+    {
+      "identifier": "gitlab-ci",
+      "name": "GitLab CI",
+      "fetchedAt": "2026-01-04T16:32:55.246Z",
+      "_notFound": true
     },
     {
       "identifier": "glean",
@@ -974,6 +1190,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T22:24:54.051Z"
       }
+    },
+    {
+      "identifier": "godaddy",
+      "name": "GoDaddy",
+      "fetchedAt": "2026-01-04T16:33:26.241Z",
+      "_notFound": true
     },
     {
       "identifier": "goodreads",
@@ -1071,6 +1293,48 @@
       }
     },
     {
+      "identifier": "google-cloud-dns",
+      "name": "Google Cloud DNS",
+      "fetchedAt": "2026-01-04T16:33:50.132Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-functions",
+      "name": "Google Cloud Functions",
+      "fetchedAt": "2026-01-04T16:34:01.333Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-identity",
+      "name": "Google Cloud Identity",
+      "fetchedAt": "2026-01-04T16:34:15.464Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-platform",
+      "name": "Google Cloud Platform",
+      "fetchedAt": "2026-01-04T16:34:29.278Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-platform-gcp",
+      "name": "Google Cloud Platform (GCP)",
+      "fetchedAt": "2026-01-04T16:34:49.646Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-sql",
+      "name": "Google Cloud SQL",
+      "fetchedAt": "2026-01-04T16:35:23.588Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "google-cloud-storage",
+      "name": "Google Cloud Storage",
+      "fetchedAt": "2026-01-04T16:35:49.445Z",
+      "_notFound": true
+    },
+    {
       "identifier": "google-docs",
       "wikidataId": "Q125464341",
       "name": "Google Docs",
@@ -1087,6 +1351,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T22:26:54.197Z"
       }
+    },
+    {
+      "identifier": "google-domains",
+      "name": "Google Domains",
+      "fetchedAt": "2026-01-04T16:36:02.479Z",
+      "_notFound": true
     },
     {
       "identifier": "google-drive",
@@ -1147,6 +1417,12 @@
       }
     },
     {
+      "identifier": "google-keep",
+      "name": "Google Keep",
+      "fetchedAt": "2026-01-04T16:36:13.669Z",
+      "_notFound": true
+    },
+    {
       "identifier": "google-maps",
       "wikidataId": "Q4558504",
       "name": "Google Maps",
@@ -1159,6 +1435,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T22:28:13.760Z"
       }
+    },
+    {
+      "identifier": "google-maps-platform",
+      "name": "Google Maps Platform",
+      "fetchedAt": "2026-01-04T16:36:30.428Z",
+      "_notFound": true
     },
     {
       "identifier": "google-meet",
@@ -1220,6 +1502,12 @@
       }
     },
     {
+      "identifier": "google-recaptcha",
+      "name": "Google reCAPTCHA",
+      "fetchedAt": "2026-01-04T16:38:14.756Z",
+      "_notFound": true
+    },
+    {
       "identifier": "google-search",
       "wikidataId": "Q9366",
       "name": "Google Search",
@@ -1246,6 +1534,12 @@
       }
     },
     {
+      "identifier": "google-translate",
+      "name": "Google Translate",
+      "fetchedAt": "2026-01-04T16:38:25.837Z",
+      "_notFound": true
+    },
+    {
       "identifier": "google-workspace",
       "wikidataId": "Q509284",
       "name": "Google Workspace",
@@ -1261,6 +1555,12 @@
         "country": "US",
         "fetchedAt": "2025-12-30T22:31:42.905Z"
       }
+    },
+    {
+      "identifier": "googleforms",
+      "name": "Googleforms",
+      "fetchedAt": "2026-01-04T16:38:45.194Z",
+      "_notFound": true
     },
     {
       "identifier": "grammarly",
@@ -1415,6 +1715,12 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "kajabi-communities",
+      "name": "Kajabi Communities",
+      "fetchedAt": "2026-01-04T16:39:09.386Z",
+      "_notFound": true
+    },
+    {
       "identifier": "keeper",
       "wikidataId": "Q22906104",
       "name": "Keeper",
@@ -1451,11 +1757,29 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "kong-ai-gateway",
+      "name": "Kong Ai Gateway",
+      "fetchedAt": "2026-01-04T16:39:25.291Z",
+      "_notFound": true
+    },
+    {
       "identifier": "korbit",
       "wikidataId": "Q131306977",
       "name": "Korbit",
       "fetchedAt": "2025-12-30T23:12:06.528Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "langsmith",
+      "name": "Langsmith",
+      "fetchedAt": "2026-01-04T16:39:36.938Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "leetcode",
+      "name": "Leetcode",
+      "fetchedAt": "2026-01-04T16:39:54.649Z",
+      "_notFound": true
     },
     {
       "identifier": "linear",
@@ -1584,12 +1908,24 @@
       "url": "http://www.manageengine.com"
     },
     {
+      "identifier": "manageengine-opmanager",
+      "name": "ManageEngine OpManager",
+      "fetchedAt": "2026-01-04T16:40:22.961Z",
+      "_notFound": true
+    },
+    {
       "identifier": "manus",
       "wikidataId": "Q133102805",
       "name": "Manus",
       "fetchedAt": "2025-12-30T23:22:23.258Z",
       "description": "AI agent",
       "url": "https://manus.im/"
+    },
+    {
+      "identifier": "manychat",
+      "name": "Manychat",
+      "fetchedAt": "2026-01-04T16:40:44.191Z",
+      "_notFound": true
     },
     {
       "identifier": "marketo",
@@ -1639,6 +1975,43 @@
         "country": "US",
         "fetchedAt": "2025-12-30T23:44:14.533Z"
       }
+    },
+    {
+      "identifier": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "fetchedAt": "2026-01-04T16:40:57.762Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "microsoft-azure-active-directory",
+      "name": "Microsoft Azure Active Directory",
+      "fetchedAt": "2026-01-04T16:41:11.204Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "microsoft-dev-box",
+      "name": "Microsoft Dev Box",
+      "fetchedAt": "2026-01-04T16:41:49.750Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "microsoft-dynamics-365",
+      "wikidataId": "Q27556059",
+      "name": "Microsoft Dynamics 365",
+      "fetchedAt": "2026-01-04T16:41:52.750Z",
+      "description": "enterprise resource planning software from Microsoft"
+    },
+    {
+      "identifier": "microsoft-office",
+      "name": "Microsoft Office",
+      "fetchedAt": "2026-01-04T16:42:23.153Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "microsoft-onedrive",
+      "name": "Microsoft OneDrive",
+      "fetchedAt": "2026-01-04T16:42:46.618Z",
+      "_notFound": true
     },
     {
       "identifier": "microsoft-onenote",
@@ -1756,11 +2129,23 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "monday-com",
+      "name": "Monday.com",
+      "fetchedAt": "2026-01-04T16:43:10.211Z",
+      "_notFound": true
+    },
+    {
       "identifier": "monologue",
       "wikidataId": "Q6901704",
       "name": "Monologue",
       "fetchedAt": "2025-12-31T00:20:00.765Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "namecheap",
+      "name": "Namecheap",
+      "fetchedAt": "2026-01-04T16:43:21.825Z",
+      "_notFound": true
     },
     {
       "identifier": "navicat",
@@ -1778,6 +2163,13 @@
       "description": "American subscription video on-demand over-the-top streaming service",
       "url": "https://www.netflix.com/",
       "country": "US"
+    },
+    {
+      "identifier": "nordvpn",
+      "wikidataId": "Q48816099",
+      "name": "NordVPN",
+      "fetchedAt": "2026-01-04T16:43:24.826Z",
+      "description": "virtual private network provider"
     },
     {
       "identifier": "notion",
@@ -1852,6 +2244,18 @@
       }
     },
     {
+      "identifier": "onenote",
+      "name": "Onenote",
+      "fetchedAt": "2026-01-04T16:43:41.736Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "openshift-dev-spaces",
+      "name": "Openshift Dev Spaces",
+      "fetchedAt": "2026-01-04T16:43:52.743Z",
+      "_notFound": true
+    },
+    {
       "identifier": "opera",
       "wikidataId": "Q41242",
       "name": "Opera",
@@ -1865,6 +2269,12 @@
         "country": "NO",
         "fetchedAt": "2025-12-31T00:25:22.130Z"
       }
+    },
+    {
+      "identifier": "oracle-netsuite",
+      "name": "Oracle NetSuite",
+      "fetchedAt": "2026-01-04T16:44:16.274Z",
+      "_notFound": true
     },
     {
       "identifier": "orb",
@@ -1917,6 +2327,12 @@
       "fetchedAt": "2025-12-31T01:22:21.728Z",
       "description": "American worldwide online payments system",
       "url": "https://www.paypal.com/"
+    },
+    {
+      "identifier": "paypal-braintree",
+      "name": "Paypal Braintree",
+      "fetchedAt": "2026-01-04T16:44:31.476Z",
+      "_notFound": true
     },
     {
       "identifier": "percy",
@@ -2040,6 +2456,18 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "premiere-pro",
+      "name": "Premiere Pro",
+      "fetchedAt": "2026-01-04T16:44:43.538Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "prtg-network-monitor",
+      "name": "PRTG Network Monitor",
+      "fetchedAt": "2026-01-04T16:45:03.848Z",
+      "_notFound": true
+    },
+    {
       "identifier": "pulley",
       "wikidataId": "Q15841220",
       "name": "Pulley",
@@ -2069,6 +2497,12 @@
       }
     },
     {
+      "identifier": "qualtrics",
+      "name": "Qualtrics",
+      "fetchedAt": "2026-01-04T16:45:15.567Z",
+      "_notFound": true
+    },
+    {
       "identifier": "rasa",
       "wikidataId": "Q397319",
       "name": "Rasa",
@@ -2082,6 +2516,12 @@
       "fetchedAt": "2025-12-31T03:07:08.090Z",
       "description": "application launcher and productivity application for macOS",
       "url": "https://www.raycast.com/"
+    },
+    {
+      "identifier": "red-hat-ansible",
+      "name": "Red Hat Ansible",
+      "fetchedAt": "2026-01-04T16:45:28.248Z",
+      "_notFound": true
     },
     {
       "identifier": "reddit",
@@ -2172,6 +2612,12 @@
       "url": "https://www.sanity.io/"
     },
     {
+      "identifier": "savvycal",
+      "name": "Savvycal",
+      "fetchedAt": "2026-01-04T16:45:40.152Z",
+      "_notFound": true
+    },
+    {
       "identifier": "segment",
       "wikidataId": "Q258480",
       "name": "Segment",
@@ -2193,6 +2639,12 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "servicenow",
+      "name": "ServiceNow",
+      "fetchedAt": "2026-01-04T16:46:00.623Z",
+      "_notFound": true
+    },
+    {
       "identifier": "sessions",
       "wikidataId": "Q450164",
       "name": "Sessions",
@@ -2205,6 +2657,12 @@
       "name": "SharePoint",
       "fetchedAt": "2025-12-31T05:09:09.056Z",
       "description": "Stack Exchange site for SharePoint enthusiasts"
+    },
+    {
+      "identifier": "shareworks",
+      "name": "Shareworks",
+      "fetchedAt": "2026-01-04T16:46:25.866Z",
+      "_notFound": true
     },
     {
       "identifier": "skype",
@@ -2239,6 +2697,18 @@
         "country": "US",
         "fetchedAt": "2025-12-31T05:49:44.636Z"
       }
+    },
+    {
+      "identifier": "solarwinds",
+      "name": "SolarWinds",
+      "fetchedAt": "2026-01-04T16:46:45.697Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "solarwinds-network-performance-monitor",
+      "name": "SolarWinds Network Performance Monitor",
+      "fetchedAt": "2026-01-04T16:47:23.138Z",
+      "_notFound": true
     },
     {
       "identifier": "speedtest.net",
@@ -2329,11 +2799,23 @@
       }
     },
     {
+      "identifier": "stepzen",
+      "name": "Stepzen",
+      "fetchedAt": "2026-01-04T16:47:45.465Z",
+      "_notFound": true
+    },
+    {
       "identifier": "stripe",
       "wikidataId": "Q342029",
       "name": "Stripe",
       "fetchedAt": "2025-12-31T06:43:02.654Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "stripe-billing",
+      "name": "Stripe Billing",
+      "fetchedAt": "2026-01-04T16:49:13.584Z",
+      "_notFound": true
     },
     {
       "identifier": "substack",
@@ -2350,6 +2832,12 @@
       "fetchedAt": "2025-12-31T07:02:09.069Z",
       "description": "Global online survey, forms and feedback SaaS platform used by businesses, researchers (and students) and individuals",
       "url": "https://www.surveymonkey.com/"
+    },
+    {
+      "identifier": "switching.software",
+      "name": "switching.software",
+      "fetchedAt": "2026-01-04T16:49:44.432Z",
+      "_notFound": true
     },
     {
       "identifier": "tableau",
@@ -2404,6 +2892,12 @@
         "country": "US",
         "fetchedAt": "2025-12-31T08:10:51.816Z"
       }
+    },
+    {
+      "identifier": "tl-dv",
+      "name": "Tl Dv",
+      "fetchedAt": "2026-01-04T16:49:58.989Z",
+      "_notFound": true
     },
     {
       "identifier": "todoist",
@@ -2467,6 +2961,12 @@
       }
     },
     {
+      "identifier": "twitter",
+      "name": "Twitter",
+      "fetchedAt": "2026-01-04T16:50:10.127Z",
+      "_notFound": true
+    },
+    {
       "identifier": "udemy",
       "wikidataId": "Q7877165",
       "name": "Udemy",
@@ -2485,6 +2985,18 @@
       "isOpenSource": true
     },
     {
+      "identifier": "unreal-engine",
+      "name": "Unreal Engine",
+      "fetchedAt": "2026-01-04T16:50:23.803Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "upsource",
+      "name": "Upsource",
+      "fetchedAt": "2026-01-04T16:50:44.232Z",
+      "_notFound": true
+    },
+    {
       "identifier": "v0",
       "wikidataId": "Q1903993",
       "name": "V0",
@@ -2492,11 +3004,23 @@
       "description": "Wikimedia disambiguation page"
     },
     {
+      "identifier": "valentina-studio",
+      "name": "Valentina Studio",
+      "fetchedAt": "2026-01-04T16:50:55.529Z",
+      "_notFound": true
+    },
+    {
       "identifier": "vanta",
       "wikidataId": "Q7915194",
       "name": "Vanta",
       "fetchedAt": "2025-12-31T08:40:56.255Z",
       "description": "Wikimedia disambiguation page"
+    },
+    {
+      "identifier": "vercel-ai-gateway",
+      "name": "Vercel Ai Gateway",
+      "fetchedAt": "2026-01-04T16:51:08.106Z",
+      "_notFound": true
     },
     {
       "identifier": "warp",
@@ -2524,6 +3048,18 @@
         "wikidataId": "Q114688252",
         "fetchedAt": "2025-12-31T08:44:29.784Z"
       }
+    },
+    {
+      "identifier": "weglot",
+      "name": "Weglot",
+      "fetchedAt": "2026-01-04T16:51:21.496Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "weights-and-biases",
+      "name": "Weights And Biases",
+      "fetchedAt": "2026-01-04T16:51:32.845Z",
+      "_notFound": true
     },
     {
       "identifier": "wetransfer",
@@ -2565,12 +3101,24 @@
       "url": "https://wpengine.com"
     },
     {
+      "identifier": "x-twitter",
+      "name": "X Twitter",
+      "fetchedAt": "2026-01-04T16:51:45.785Z",
+      "_notFound": true
+    },
+    {
       "identifier": "xero",
       "wikidataId": "Q8043794",
       "name": "Xero",
       "fetchedAt": "2025-12-31T08:50:15.017Z",
       "description": "Accounting software company",
       "url": "https://www.xero.com/"
+    },
+    {
+      "identifier": "xray-test-management-for-jira",
+      "name": "Xray Test Management for Jira",
+      "fetchedAt": "2026-01-04T16:53:34.893Z",
+      "_notFound": true
     },
     {
       "identifier": "youtube",
@@ -2635,6 +3183,12 @@
       "name": "Zoho Mail",
       "fetchedAt": "2025-12-31T08:55:35.050Z",
       "url": "https://www.zoho.com/"
+    },
+    {
+      "identifier": "zohocrm",
+      "name": "Zohocrm",
+      "fetchedAt": "2026-01-04T16:53:51.266Z",
+      "_notFound": true
     },
     {
       "identifier": "zoom",

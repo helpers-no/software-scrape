@@ -43,8 +43,9 @@ const WIKIDATA_ENDPOINT = 'https://query.wikidata.org/sparql';
 const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/terchris/software-scrape; terchris@sovereignsky.eu)';
 const SOURCE_NAME = 'wikidata';
 
-// Rate limiting: 1 request per second to be polite
-const RATE_LIMIT_MS = 1000;
+// Rate limiting: 3 seconds between requests to avoid 504/429 errors
+const RATE_LIMIT_MS = 3000;
+const MAX_RETRIES = 3;
 
 // Directories
 const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
@@ -81,33 +82,60 @@ interface SparqlResponse<T> {
   };
 }
 
-async function executeSparql<T>(query: string): Promise<T[]> {
+async function executeSparql<T>(query: string, retryCount = 0, totalAttempts = 0): Promise<T[]> {
+  // Limit total attempts to prevent infinite loops
+  const MAX_TOTAL_ATTEMPTS = 5;
+  if (totalAttempts >= MAX_TOTAL_ATTEMPTS) {
+    logError(`Max total attempts (${MAX_TOTAL_ATTEMPTS}) reached. Giving up.`);
+    return [];
+  }
+
   try {
-    const response = await axios.get<SparqlResponse<T>>(WIKIDATA_ENDPOINT, {
-      params: {
-        query: query.trim(),
-        format: 'json',
-      },
+    // Use POST with form-urlencoded body (more reliable than GET with query params)
+    const params = new URLSearchParams();
+    params.append('query', query.trim());
+    params.append('format', 'json');
+
+    // Debug: log request details
+    if (totalAttempts === 0) {
+      log(`  DEBUG: POST to ${WIKIDATA_ENDPOINT}, body length: ${params.toString().length}`);
+    }
+
+    const response = await axios.post<SparqlResponse<T>>(WIKIDATA_ENDPOINT, params, {
       headers: {
         'User-Agent': USER_AGENT,
         'Accept': 'application/sparql-results+json',
+        'Content-Type': 'application/x-www-form-urlencoded',
       },
-      timeout: 30000, // 30 second timeout
+      timeout: 90000, // 90 second timeout (Wikidata can be slow)
     });
 
     return response.data.results.bindings;
   } catch (error) {
     if (axios.isAxiosError(error)) {
-      if (error.response?.status === 429) {
+      const status = error.response?.status;
+
+      // Rate limited - wait 60s and retry (but count toward total attempts)
+      if (status === 429) {
         logError('Rate limited by Wikidata. Waiting 60 seconds...');
         await sleep(60000);
-        return executeSparql(query); // Retry
+        return executeSparql(query, 0, totalAttempts + 1);
       }
-      if (error.response?.status === 500) {
-        logError(`Wikidata server error for query. Skipping.`);
+
+      // Server errors (502, 503, 504) - retry with exponential backoff
+      if ((status === 502 || status === 503 || status === 504) && retryCount < MAX_RETRIES) {
+        const waitTime = Math.pow(2, retryCount) * 10000; // 10s, 20s, 40s
+        log(`  Server error (${status}), retrying in ${waitTime / 1000}s... (attempt ${retryCount + 1}/${MAX_RETRIES})`);
+        await sleep(waitTime);
+        return executeSparql(query, retryCount + 1, totalAttempts + 1);
+      }
+
+      if (status === 500 || status === 502 || status === 503 || status === 504) {
+        logError(`Wikidata server error (${status}). Skipping after ${totalAttempts + 1} total attempts.`);
         return [];
       }
-      logError(`HTTP error: ${error.response?.status} - ${error.message}`);
+
+      logError(`HTTP error: ${status} - ${error.message}`);
     } else {
       logError(`Query error: ${error}`);
     }
@@ -221,7 +249,7 @@ interface EnrichmentOutput {
   stats: {
     total: number;
     enriched: number;
-    failed: number;
+    notFound: number;
     withUrl: number;
     withDescription: number;
     withManufacturer: number;
@@ -276,33 +304,84 @@ async function runScraper(testProduct?: string): Promise<void> {
   const enrichments: WikidataEnrichment[] = [...existingEnrichments];
   let enriched = 0;
   let failed = 0;
+  const startTime = Date.now();
+  let lastStatusTime = startTime;
+  const STATUS_INTERVAL_MS = 5 * 60 * 1000; // 5 minutes
+
+  function printStatus(current: number, total: number): void {
+    const elapsed = Date.now() - startTime;
+    const elapsedMin = Math.floor(elapsed / 60000);
+    const elapsedSec = Math.floor((elapsed % 60000) / 1000);
+    const avgPerItem = current > 0 ? elapsed / current : 0;
+    const remaining = total - current;
+    const etaMs = avgPerItem * remaining;
+    const etaMin = Math.floor(etaMs / 60000);
+    const etaSec = Math.floor((etaMs % 60000) / 1000);
+
+    log('');
+    log('═══════════════════════════════════════════════════════════════');
+    log(`STATUS UPDATE - ${new Date().toISOString()}`);
+    log('───────────────────────────────────────────────────────────────');
+    log(`Progress: ${current}/${total} products (${((current/total)*100).toFixed(1)}%)`);
+    log(`Enriched: ${enriched} | Failed: ${failed}`);
+    log(`Elapsed: ${elapsedMin}m ${elapsedSec}s | ETA: ${etaMin}m ${etaSec}s`);
+    log(`Total enrichments in cache: ${enrichments.length}`);
+    log('═══════════════════════════════════════════════════════════════');
+    log('');
+  }
 
   for (let i = 0; i < toProcess.length; i++) {
     const stub = toProcess[i];
     log(`[${i + 1}/${toProcess.length}] Processing: ${stub.identifier} (${stub.name})`);
+
+    // Print status every 5 minutes
+    const now = Date.now();
+    if (now - lastStatusTime >= STATUS_INTERVAL_MS) {
+      printStatus(i, toProcess.length);
+      lastStatusTime = now;
+    }
 
     try {
       const result = await enrichProduct(stub);
       if (result) {
         enrichments.push(result);
         enriched++;
-
-        // Save progress periodically (every 10 products)
-        if (!testProduct && enriched % 10 === 0) {
-          saveOutput(enrichments);
-          log(`  Saved progress: ${enrichments.length} enrichments`);
-        }
       } else {
+        // Record "not found" entry so we track that this stub was attempted
+        const notFoundEntry: WikidataEnrichment = {
+          identifier: stub.identifier,
+          name: stub.name,
+          fetchedAt: getTimestamp(),
+          _notFound: true,
+        };
+        enrichments.push(notFoundEntry);
         failed++;
+      }
+
+      // Save progress periodically (every 10 products)
+      if (!testProduct && (enriched + failed) % 10 === 0) {
+        saveOutput(enrichments);
+        log(`  Saved progress: ${enrichments.length} enrichments`);
       }
     } catch (error) {
       logError(`Failed to enrich ${stub.identifier}: ${error}`);
+      // Also record failed attempts due to errors
+      const errorEntry: WikidataEnrichment = {
+        identifier: stub.identifier,
+        name: stub.name,
+        fetchedAt: getTimestamp(),
+        _notFound: true,
+      };
+      enrichments.push(errorEntry);
       failed++;
     }
 
     // Rate limiting
     await sleep(RATE_LIMIT_MS);
   }
+
+  // Final status
+  printStatus(toProcess.length, toProcess.length);
 
   // Final save
   if (!testProduct) {
@@ -322,14 +401,17 @@ async function runScraper(testProduct?: string): Promise<void> {
 }
 
 function saveOutput(enrichments: WikidataEnrichment[]): void {
+  const found = enrichments.filter(e => !e._notFound);
+  const notFound = enrichments.filter(e => e._notFound);
+
   const stats = {
     total: enrichments.length,
-    enriched: enrichments.length,
-    failed: 0, // TODO: track this
-    withUrl: enrichments.filter(e => e.url).length,
-    withDescription: enrichments.filter(e => e.description).length,
-    withManufacturer: enrichments.filter(e => e.manufacturer).length,
-    withCountry: enrichments.filter(e => e.country).length,
+    enriched: found.length,
+    notFound: notFound.length,
+    withUrl: found.filter(e => e.url).length,
+    withDescription: found.filter(e => e.description).length,
+    withManufacturer: found.filter(e => e.manufacturer).length,
+    withCountry: found.filter(e => e.country).length,
   };
 
   const output: EnrichmentOutput = {

@@ -110,6 +110,45 @@ for (const result of results) {
   }
 }
 
+// Stub enrichment validation
+const stubsPath = path.join(__dirname, "../../scraped/normalized/stub-products.json");
+const wikidataPath = path.join(__dirname, "../../scraped/normalized/wikidata-enrichment.json");
+
+if (fs.existsSync(stubsPath) && fs.existsSync(wikidataPath)) {
+  const stubsResult = loadJson(stubsPath);
+  const wikidataResult = loadJson(wikidataPath);
+
+  if (!stubsResult.error && !wikidataResult.error) {
+    const stubIds = new Set(stubsResult.data.itemListElement.map(s => s.identifier));
+    const enrichments = wikidataResult.data.itemListElement || [];
+    const enrichedIds = new Set(enrichments.map(e => e.identifier));
+
+    // Count found vs not-found
+    const foundCount = enrichments.filter(e => !e._notFound).length;
+    const notFoundCount = enrichments.filter(e => e._notFound).length;
+
+    // Stubs that haven't been attempted yet
+    const unattempted = [...stubIds].filter(id => !enrichedIds.has(id));
+
+    if (unattempted.length === 0) {
+      results.push({ file: "stub-enrichment", status: "PASS" });
+      console.log(`✓ stub-enrichment (${stubIds.size} stubs: ${foundCount} found, ${notFoundCount} not in Wikidata)`);
+    } else {
+      results.push({
+        file: "stub-enrichment",
+        status: "FAIL",
+        errors: `    ${unattempted.length} of ${stubIds.size} stubs not attempted:\n    - ${unattempted.slice(0, 10).join("\n    - ")}${unattempted.length > 10 ? `\n    ... and ${unattempted.length - 10} more` : ""}`,
+        errorCount: unattempted.length,
+      });
+      hasErrors = true;
+      console.log(`✗ stub-enrichment (${unattempted.length}/${stubIds.size} stubs NOT attempted)`);
+      console.log(`    Run: npm run scrape:wikidata`);
+    }
+  }
+} else {
+  console.log(`⚠ stub-enrichment (skipped - files not found)`);
+}
+
 // Summary
 console.log("\n" + "─".repeat(50));
 const passed = results.filter((r) => r.status === "PASS").length;

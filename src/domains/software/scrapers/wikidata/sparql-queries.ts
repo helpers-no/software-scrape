@@ -31,67 +31,52 @@ export function querySoftwareByName(name: string): string {
   // Escape special characters for SPARQL
   const escapedName = name.replace(/"/g, '\\"').replace(/\\/g, '\\\\');
 
+  // Minimal query - just find if item exists (fast)
   return `
-SELECT DISTINCT ?item ?itemLabel ?itemDescription ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
-  # Find software with matching label
+SELECT ?item ?itemLabel ?itemDescription WHERE {
   ?item rdfs:label "${escapedName}"@en.
-
-  # Must be an instance of software or subclass
-  ?item wdt:P31/wdt:P279* wd:Q7397.
-
-  # Optional: official website
-  OPTIONAL { ?item wdt:P856 ?website. }
-
-  # Optional: country of origin
-  OPTIONAL { ?item wdt:P495 ?country. }
-
-  # Optional: license
-  OPTIONAL { ?item wdt:P275 ?license. }
-
-  # Optional: developer/manufacturer
-  OPTIONAL {
-    ?item wdt:P178 ?developer.
-    BIND(REPLACE(STR(?developer), "http://www.wikidata.org/entity/", "") AS ?developerId)
-  }
-
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+  VALUES ?type { wd:Q7397 wd:Q341 wd:Q1130645 wd:Q166142 wd:Q21127166 wd:Q619293 }
+  ?item wdt:P31 ?type.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 LIMIT 5
 `;
 }
 
 /**
+ * Get full details for a software item by Wikidata ID
+ */
+export function querySoftwareDetails(wikidataId: string): string {
+  return `
+SELECT ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
+  OPTIONAL { wd:${wikidataId} wdt:P856 ?website. }
+  OPTIONAL { wd:${wikidataId} wdt:P495 ?country. }
+  OPTIONAL { wd:${wikidataId} wdt:P275 ?license. }
+  OPTIONAL {
+    wd:${wikidataId} wdt:P178 ?developer.
+    BIND(REPLACE(STR(?developer), "http://www.wikidata.org/entity/", "") AS ?developerId)
+  }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+LIMIT 1
+`;
+}
+
+/**
  * Search for software by fuzzy name match (contains)
+ * Simplified to avoid slow subclass traversal and OPTIONAL clauses
  */
 export function querySoftwareByNameFuzzy(name: string): string {
   const escapedName = name.replace(/"/g, '\\"').replace(/\\/g, '\\\\').toLowerCase();
 
   return `
-SELECT DISTINCT ?item ?itemLabel ?itemDescription ?website ?countryLabel ?licenseLabel ?developerLabel ?developerId WHERE {
-  # Find software with label containing the search term
+SELECT ?item ?itemLabel ?itemDescription WHERE {
   ?item rdfs:label ?label.
   FILTER(LANG(?label) = "en")
   FILTER(CONTAINS(LCASE(?label), "${escapedName}"))
-
-  # Must be an instance of software or subclass
-  ?item wdt:P31/wdt:P279* wd:Q7397.
-
-  # Optional: official website
-  OPTIONAL { ?item wdt:P856 ?website. }
-
-  # Optional: country of origin
-  OPTIONAL { ?item wdt:P495 ?country. }
-
-  # Optional: license
-  OPTIONAL { ?item wdt:P275 ?license. }
-
-  # Optional: developer/manufacturer
-  OPTIONAL {
-    ?item wdt:P178 ?developer.
-    BIND(REPLACE(STR(?developer), "http://www.wikidata.org/entity/", "") AS ?developerId)
-  }
-
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+  VALUES ?type { wd:Q7397 wd:Q341 wd:Q1130645 wd:Q166142 wd:Q21127166 wd:Q619293 }
+  ?item wdt:P31 ?type.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 LIMIT 10
 `;

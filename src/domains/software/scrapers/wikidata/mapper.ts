@@ -27,8 +27,8 @@ export interface WikidataCompanyResult {
 // Our enrichment output format
 export interface WikidataEnrichment {
   identifier: string;           // Our product identifier (slug)
-  wikidataId: string;           // Wikidata Q-ID
-  name: string;                 // Wikidata label
+  wikidataId?: string;          // Wikidata Q-ID (undefined if not found)
+  name: string;                 // Wikidata label (or our name if not found)
   description?: string;         // Wikidata description
   url?: string;                 // Official website
   country?: string;             // Country code
@@ -41,6 +41,7 @@ export interface WikidataEnrichment {
     url?: string;
   };
   fetchedAt: string;
+  _notFound?: boolean;          // True if searched but not in Wikidata
 }
 
 // Open source license patterns (case-insensitive match)
