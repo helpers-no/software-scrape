@@ -52,6 +52,7 @@ const SILL_FRANCE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'sill-france-alternat
 // Enrichment files (for stub products)
 const WIKIDATA_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 const HOMEPAGE_META_ENRICHMENT = path.join(NORMALIZED_DIR, 'homepage-meta.json');
+const WEB_SEARCH_ENRICHMENT = path.join(NORMALIZED_DIR, 'web-search-enrichment.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -206,6 +207,15 @@ interface HomepageMetaEnrichment {
   description?: string;
   ogDescription?: string;
   ogImage?: string;
+  fetchedAt: string;
+}
+
+interface WebSearchEnrichment {
+  identifier: string;
+  name: string;
+  url?: string;
+  description?: string;
+  source: string;
   fetchedAt: string;
 }
 
@@ -1923,7 +1933,7 @@ function buildCatalog() {
   }
   console.log(`  - Added proprietary stubs from SILL France: ${addedProprietaryFromSillFrance}`);
 
-  // === APPLY ENRICHMENTS (Wikidata + Homepage Meta) ===
+  // === APPLY ENRICHMENTS (Wikidata + Homepage Meta + Web Search) ===
   console.log('\nApplying enrichments to stub products...');
 
   // Load Wikidata enrichments
@@ -1942,6 +1952,14 @@ function buildCatalog() {
     console.log(`  - Loaded ${homepageMetaEnrichments.length} Homepage Meta enrichments`);
   }
 
+  // Load Web Search enrichments (fallback for products not in Wikidata)
+  let webSearchEnrichments: WebSearchEnrichment[] = [];
+  if (fs.existsSync(WEB_SEARCH_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(WEB_SEARCH_ENRICHMENT, 'utf-8'));
+    webSearchEnrichments = data.itemListElement || [];
+    console.log(`  - Loaded ${webSearchEnrichments.length} Web Search enrichments`);
+  }
+
   // Build enrichment lookup maps
   const wikidataLookup = new Map<string, WikidataEnrichment>();
   for (const e of wikidataEnrichments) {
@@ -1953,17 +1971,25 @@ function buildCatalog() {
     homepageMetaLookup.set(e.identifier, e);
   }
 
-  // Apply enrichments to products (priority: Wikidata > Homepage Meta)
+  const webSearchLookup = new Map<string, WebSearchEnrichment>();
+  for (const e of webSearchEnrichments) {
+    webSearchLookup.set(e.identifier, e);
+  }
+
+  // Apply enrichments to products (priority: Wikidata > Homepage Meta > Web Search)
   let enrichedWithWikidata = 0;
   let enrichedWithHomepageMeta = 0;
+  let enrichedWithWebSearch = 0;
   let enrichedUrl = 0;
   let enrichedDescription = 0;
 
   for (const [identifier, product] of productMap) {
     const wikidata = wikidataLookup.get(identifier);
     const homepage = homepageMetaLookup.get(identifier);
+    const webSearch = webSearchLookup.get(identifier);
 
     let wasEnriched = false;
+    let enrichmentSource: 'wikidata' | 'homepage-meta' | 'web-search' | null = null;
 
     // Enrich URL (only if product doesn't have one)
     if (!product.url) {
@@ -1971,10 +1997,17 @@ function buildCatalog() {
         product.url = wikidata.url;
         enrichedUrl++;
         wasEnriched = true;
+        enrichmentSource = 'wikidata';
       } else if (homepage?.url) {
         product.url = homepage.url;
         enrichedUrl++;
         wasEnriched = true;
+        enrichmentSource = 'homepage-meta';
+      } else if (webSearch?.url) {
+        product.url = webSearch.url;
+        enrichedUrl++;
+        wasEnriched = true;
+        enrichmentSource = 'web-search';
       }
     }
 
@@ -1994,6 +2027,7 @@ function buildCatalog() {
         };
         enrichedDescription++;
         wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'wikidata';
       } else if (homepage?.description || homepage?.ogDescription) {
         product.description = homepage.description || homepage.ogDescription || '';
         product.descriptionSource = {
@@ -2004,6 +2038,18 @@ function buildCatalog() {
         };
         enrichedDescription++;
         wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'homepage-meta';
+      } else if (webSearch?.description) {
+        product.description = webSearch.description;
+        product.descriptionSource = {
+          sourceName: 'web-search',
+          sourceUrl: webSearch.url || '',
+          license: 'verify',
+          fetchedAt: webSearch.fetchedAt,
+        };
+        enrichedDescription++;
+        wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'web-search';
       }
     }
 
@@ -2013,7 +2059,7 @@ function buildCatalog() {
     }
 
     // Add Wikidata as source
-    if (wikidata && wasEnriched) {
+    if (wikidata && enrichmentSource === 'wikidata') {
       product.sources = product.sources || [];
       const hasWikidataSource = product.sources.some(s => s.sourceName === 'wikidata');
       if (!hasWikidataSource) {
@@ -2027,7 +2073,7 @@ function buildCatalog() {
     }
 
     // Add homepage-meta as source
-    if (homepage && wasEnriched && !wikidata) {
+    if (homepage && enrichmentSource === 'homepage-meta') {
       product.sources = product.sources || [];
       const hasHomepageSource = product.sources.some(s => s.sourceName === 'homepage-meta');
       if (!hasHomepageSource) {
@@ -2039,10 +2085,25 @@ function buildCatalog() {
         enrichedWithHomepageMeta++;
       }
     }
+
+    // Add web-search as source
+    if (webSearch && enrichmentSource === 'web-search') {
+      product.sources = product.sources || [];
+      const hasWebSearchSource = product.sources.some(s => s.sourceName === 'web-search');
+      if (!hasWebSearchSource) {
+        product.sources.push({
+          sourceName: 'web-search',
+          sourceUrl: webSearch.url || '',
+          fetchedAt: webSearch.fetchedAt,
+        });
+        enrichedWithWebSearch++;
+      }
+    }
   }
 
   console.log(`  - Enriched with Wikidata: ${enrichedWithWikidata}`);
   console.log(`  - Enriched with Homepage Meta: ${enrichedWithHomepageMeta}`);
+  console.log(`  - Enriched with Web Search: ${enrichedWithWebSearch}`);
   console.log(`  - URLs added: ${enrichedUrl}`);
   console.log(`  - Descriptions added: ${enrichedDescription}`);
 

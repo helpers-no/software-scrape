@@ -4,15 +4,20 @@
  * Runs the full automated pipeline:
  * 1. Scrape all implemented sources (or a single source)
  * 2. Build catalog (merge, deduplicate, generate vendors)
- * 3. Run enrichment (Wikidata, homepage-meta)
- * 4. Generate output to data/software/
- * 5. Generate reports (per-scraper and aggregate)
+ * 3. Run enrichment (Wikidata, homepage-meta) - optional, can be slow
+ * 4. Rebuild catalog with enrichments
+ * 5. Check for duplicates (suggest-canonical)
+ * 6. Generate output to data/software/
+ * 7. Validate output (catalog:validate, data:validate)
+ * 8. Generate reports (per-scraper and aggregate)
  *
  * Non-blocking: continues on errors, reports all issues at end.
  *
  * Usage:
- *   npm run pipeline              # Run all implemented sources
- *   npm run pipeline sill-france  # Run single source
+ *   npm run pipeline                    # Full pipeline (with enrichment)
+ *   npm run pipeline -- --quick         # Skip enrichment (faster)
+ *   npm run pipeline sill-france        # Single source (full)
+ *   npm run pipeline sill-france --quick # Single source (quick)
  */
 
 import * as fs from 'fs';
@@ -44,6 +49,7 @@ interface PipelineReport {
   $schema: string;
   timestamp: string;
   duration: number;
+  mode: 'full' | 'quick';
   scrapers: {
     total: number;
     succeeded: number;
@@ -58,13 +64,26 @@ interface PipelineReport {
     vendorsGenerated: number;
   };
   enrichment?: {
-    wikidata: { enriched: number; total: number };
-    homepageMeta: { enriched: number; total: number };
+    skipped: boolean;
+    wikidata?: { enriched: number; total: number };
+    webSearch?: { enriched: number; total: number };
+    homepageMeta?: { enriched: number; total: number };
+  };
+  duplicates?: {
+    checked: boolean;
+    suggestionsFound: number;
+  };
+  validation: {
+    catalogValid: boolean;
+    dataValid: boolean;
+    errors: string[];
   };
   gaps: {
     failedScrapers: Array<{ source: string; error: string }>;
     unmappedCategories: Array<{ name: string; source: string; productCount: number }>;
     unenrichedStubs: string[];
+    duplicateSuggestions: number;
+    validationErrors: string[];
   };
   exitCode: number;
 }
@@ -94,7 +113,7 @@ async function runScraper(source: string): Promise<ScraperResult> {
   return new Promise((resolve) => {
     console.log(`  [${source}] Starting...`);
 
-    const child = spawn('npm', ['run', 'scrape:run', source], {
+    const child = spawn('npm', ['run', 'scrape', source], {
       cwd: ROOT_DIR,
       stdio: ['ignore', 'pipe', 'pipe'],
       shell: true,
@@ -197,7 +216,7 @@ function printPipelineSummary(report: PipelineReport): void {
 
   console.log('');
   console.log(divider);
-  console.log(` PIPELINE ${report.exitCode === 0 ? 'COMPLETE' : 'COMPLETE (with issues)'} - ${(report.duration / 1000).toFixed(1)}s`);
+  console.log(` PIPELINE ${report.exitCode === 0 ? 'COMPLETE' : 'COMPLETE (with issues)'} - ${(report.duration / 1000).toFixed(1)}s [${report.mode.toUpperCase()}]`);
   console.log(divider);
   console.log('');
 
@@ -209,7 +228,33 @@ function printPipelineSummary(report: PipelineReport): void {
     console.log(` CATALOG: ${report.catalog.totalProducts} products (+${report.catalog.newProducts} new)`);
   }
 
-  // Gaps
+  // Enrichment
+  if (report.enrichment) {
+    if (report.enrichment.skipped) {
+      console.log(` ENRICHMENT: skipped (--quick mode)`);
+    } else {
+      const wikiStats = report.enrichment.wikidata
+        ? `${report.enrichment.wikidata.enriched}/${report.enrichment.wikidata.total}`
+        : 'N/A';
+      const metaStats = report.enrichment.homepageMeta
+        ? `${report.enrichment.homepageMeta.enriched}/${report.enrichment.homepageMeta.total}`
+        : 'N/A';
+      console.log(` ENRICHMENT: Wikidata ${wikiStats}, Homepage ${metaStats}`);
+    }
+  }
+
+  // Validation
+  if (report.validation) {
+    const validIcon = report.validation.catalogValid && report.validation.dataValid ? '✓' : '✗';
+    console.log(` VALIDATION: ${validIcon} catalog=${report.validation.catalogValid ? 'valid' : 'INVALID'}, data=${report.validation.dataValid ? 'valid' : 'INVALID'}`);
+  }
+
+  // Duplicates
+  if (report.duplicates && report.duplicates.suggestionsFound > 0) {
+    console.log(` DUPLICATES: ${report.duplicates.suggestionsFound} new suggestions found`);
+  }
+
+  // Gaps/Issues
   const gaps = report.gaps;
   const issues: string[] = [];
 
@@ -221,6 +266,12 @@ function printPipelineSummary(report: PipelineReport): void {
   }
   if (gaps.unenrichedStubs.length > 0) {
     issues.push(`${gaps.unenrichedStubs.length} unenriched stubs`);
+  }
+  if (gaps.duplicateSuggestions > 0) {
+    issues.push(`${gaps.duplicateSuggestions} duplicate suggestions (run: npm run catalog:suggest-canonical -- --apply)`);
+  }
+  if (gaps.validationErrors.length > 0) {
+    issues.push(`${gaps.validationErrors.length} validation errors`);
   }
 
   if (issues.length > 0) {
@@ -268,13 +319,13 @@ function savePipelineReport(report: PipelineReport): string {
 /**
  * Main pipeline function
  */
-async function runPipeline(singleSource?: string): Promise<void> {
+async function runPipeline(singleSource?: string, quickMode: boolean = false): Promise<void> {
   const startTime = Date.now();
   const timestamp = new Date().toISOString();
 
   console.log('');
   console.log('═'.repeat(79));
-  console.log(` PIPELINE START - ${timestamp}`);
+  console.log(` PIPELINE START - ${timestamp} [${quickMode ? 'QUICK' : 'FULL'}]`);
   console.log('═'.repeat(79));
 
   // Get sources to run
@@ -312,11 +363,8 @@ async function runPipeline(singleSource?: string): Promise<void> {
     }
   }
 
-  // Build catalog
-  const buildResult = runCommand('npm run catalog:build', 'Building catalog');
-
-  // Generate output
-  const outputResult = runCommand('npm run catalog:output', 'Generating output');
+  // Build catalog (first pass - creates stubs)
+  const buildResult = runCommand('npm run catalog:build', 'Building catalog (pass 1)');
 
   // Read build stats (written by build-catalog.ts)
   const buildStatsPath = path.join(REPORTS_DIR, 'build-stats.json');
@@ -332,8 +380,76 @@ async function runPipeline(singleSource?: string): Promise<void> {
     };
   }
 
-  // TODO: Run enrichment (Wikidata, homepage-meta) - skip for now, can be slow
-  // For now, we'll skip enrichment in the pipeline and let users run it manually
+  // Enrichment (optional - can be slow)
+  let enrichmentStats: PipelineReport['enrichment'] = { skipped: quickMode };
+  if (!quickMode) {
+    console.log('\nRunning enrichment (use --quick to skip)...');
+
+    // Export stubs first
+    runCommand('npm run catalog:export-stubs', '  Exporting stubs');
+
+    // Wikidata enrichment
+    const wikidataResult = runCommand('npm run scrape:wikidata', '  Enriching from Wikidata');
+    if (wikidataResult.success) {
+      const match = wikidataResult.output.match(/Enriched: (\d+)\/(\d+)/);
+      if (match) {
+        enrichmentStats.wikidata = { enriched: parseInt(match[1]), total: parseInt(match[2]) };
+      }
+    }
+
+    // Web search enrichment (for products not found in Wikidata)
+    const webSearchResult = runCommand('npm run scrape:wikidata:web-search', '  Web search enrichment (fallback)');
+    if (webSearchResult.success) {
+      const match = webSearchResult.output.match(/Pass 2 web search enrichment: (\d+)/);
+      if (match) {
+        enrichmentStats.webSearch = { enriched: parseInt(match[1]), total: parseInt(match[1]) };
+      }
+    }
+
+    // Homepage meta enrichment
+    const homepageResult = runCommand('npm run scrape:homepage-meta', '  Enriching from homepage meta');
+    if (homepageResult.success) {
+      const match = homepageResult.output.match(/Enriched: (\d+)\/(\d+)/);
+      if (match) {
+        enrichmentStats.homepageMeta = { enriched: parseInt(match[1]), total: parseInt(match[2]) };
+      }
+    }
+
+    // Rebuild catalog with enrichments
+    runCommand('npm run catalog:build', 'Building catalog (pass 2 - with enrichments)');
+  } else {
+    console.log('\nSkipping enrichment (--quick mode)');
+  }
+
+  // Check for duplicates
+  console.log('\nChecking for duplicates...');
+  let duplicateStats: PipelineReport['duplicates'] = { checked: true, suggestionsFound: 0 };
+  const duplicateResult = runCommand('npm run catalog:suggest-canonical', '  Running duplicate detection');
+  if (duplicateResult.success) {
+    const match = duplicateResult.output.match(/Found (\d+) new suggestion/);
+    if (match) {
+      duplicateStats.suggestionsFound = parseInt(match[1]);
+    }
+  }
+
+  // Generate output
+  const outputResult = runCommand('npm run catalog:output', 'Generating output');
+
+  // Validate
+  console.log('\nValidating output...');
+  const validationErrors: string[] = [];
+
+  const catalogValidResult = runCommand('npm run catalog:validate', '  Validating catalog');
+  const catalogValid = catalogValidResult.success;
+  if (!catalogValid) {
+    validationErrors.push(`Catalog validation failed: ${catalogValidResult.output.split('\n')[0]}`);
+  }
+
+  const dataValidResult = runCommand('npm run data:validate', '  Validating data output');
+  const dataValid = dataValidResult.success;
+  if (!dataValid) {
+    validationErrors.push(`Data validation failed: ${dataValidResult.output.split('\n')[0]}`);
+  }
 
   // Collect gaps
   const failedScrapers = scraperResults
@@ -345,12 +461,16 @@ async function runPipeline(singleSource?: string): Promise<void> {
   // Create pipeline report
   const duration = Date.now() - startTime;
   const succeeded = scraperResults.filter((r) => r.status === 'success').length;
-  const hasIssues = failedScrapers.length > 0 || unmappedCategories.length > 0;
+  const hasIssues = failedScrapers.length > 0 ||
+                    unmappedCategories.length > 0 ||
+                    duplicateStats.suggestionsFound > 0 ||
+                    validationErrors.length > 0;
 
   const pipelineReport: PipelineReport = {
     $schema: '../catalog/schemas/pipeline-report.schema.json',
     timestamp,
     duration,
+    mode: quickMode ? 'quick' : 'full',
     scrapers: {
       total: scraperResults.length,
       succeeded,
@@ -358,10 +478,19 @@ async function runPipeline(singleSource?: string): Promise<void> {
       results: scraperResults,
     },
     catalog: catalogStats,
+    enrichment: enrichmentStats,
+    duplicates: duplicateStats,
+    validation: {
+      catalogValid,
+      dataValid,
+      errors: validationErrors,
+    },
     gaps: {
       failedScrapers,
       unmappedCategories,
-      unenrichedStubs: [], // TODO: populate after enrichment
+      unenrichedStubs: [], // Could be populated from stub-products.json
+      duplicateSuggestions: duplicateStats.suggestionsFound,
+      validationErrors,
     },
     exitCode: hasIssues ? 1 : 0,
   };
@@ -384,27 +513,39 @@ async function main(): Promise<void> {
 
   if (args.includes('--help') || args.includes('-h')) {
     console.log(`
-Usage: npm run pipeline [source]
+Usage: npm run pipeline [source] [--quick]
 
 Run the full automated pipeline:
   1. Scrape all implemented sources (or a single source)
   2. Build catalog (merge, deduplicate, generate vendors)
-  3. Generate output to data/software/
-  4. Generate reports (per-scraper and aggregate)
+  3. Run enrichment - Wikidata, homepage-meta (unless --quick)
+  4. Rebuild catalog with enrichments (unless --quick)
+  5. Check for duplicates (suggest-canonical)
+  6. Generate output to data/software/
+  7. Validate output (catalog:validate, data:validate)
+  8. Generate reports (per-scraper and aggregate)
+
+Options:
+  --quick    Skip enrichment step (faster, but stubs won't be enriched)
 
 Examples:
-  npm run pipeline              # Run all implemented sources
-  npm run pipeline sill-france  # Run single source
+  npm run pipeline                     # Full pipeline with enrichment
+  npm run pipeline -- --quick          # Skip enrichment (faster)
+  npm run pipeline sill-france         # Single source, full pipeline
+  npm run pipeline sill-france --quick # Single source, skip enrichment
 
 Exit codes:
   0 = All tasks completed successfully
-  1 = Completed but has issues for human review
+  1 = Completed but has issues for human review (duplicates, unmapped categories, etc.)
     `);
     return;
   }
 
-  const singleSource = args[0];
-  await runPipeline(singleSource);
+  const quickMode = args.includes('--quick');
+  const nonFlagArgs = args.filter(a => !a.startsWith('--'));
+  const singleSource = nonFlagArgs[0];
+
+  await runPipeline(singleSource, quickMode);
 }
 
 // Run if executed directly

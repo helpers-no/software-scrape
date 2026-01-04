@@ -4,100 +4,97 @@ This document explains how data flows through the software-scrape system, from s
 
 ## Overview
 
-```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                           WEEKLY SCRAPER RUNS                                │
-└─────────────────────────────────────────────────────────────────────────────┘
+The pipeline runs in 8 steps. Use `npm run pipeline` for full automation or `npm run pipeline -- --quick` to skip enrichment.
 
-  ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐
-  │   euro-stack     │   │ switching-software│   │  cncf-landscape  │   │ cloud-service-map│
-  │     scraper      │   │     scraper       │   │     scraper      │   │     scraper      │
-  └────────┬─────────┘   └────────┬──────────┘   └────────┬─────────┘   └────────┬─────────┘
-           │                      │                       │                      │
-           │ Fetches HTML/YAML    │ Fetches HTML          │ Fetches YAML         │ Fetches HTML
-           │ from source sites    │ from source site      │ from GitHub          │ from Google
-           ▼                      ▼                       ▼                      ▼
-  ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐
-  │ scraped/raw/     │   │ scraped/raw/     │   │ scraped/raw/     │   │ scraped/raw/     │
-  │ euro-stack/      │   │ switching-soft/  │   │ cncf-landscape/  │   │ cloud-service-   │
-  │ *.html           │   │ *.html           │   │ landscape.yml    │   │ map/*.html       │
-  └────────┬─────────┘   └────────┬──────────┘   └────────┬─────────┘   └────────┬─────────┘
-           │                      │                       │                      │
-           │ Parse & normalize    │ Parse & normalize     │ Parse & normalize    │ Parse & normalize
-           ▼                      ▼                       ▼                      ▼
-  ┌──────────────────────────────────────────────────────────────────────────────────────────┐
-  │                          scraped/normalized/                                              │
-  │  ┌─────────────────┐  ┌─────────────────────┐  ┌─────────────────┐  ┌──────────────────┐ │
-  │  │ euro-stack.json │  │switching-software.  │  │cncf-landscape.  │  │cloud-service-map │ │
-  │  │ (1103 products) │  │json (130 products)  │  │json (1354 prods)│  │.json (575 prods) │ │
-  │  │                 │  │                     │  │                 │  │                  │ │
-  │  │ id: "ms-teams"  │  │ id: "signal"        │  │ id: "kubernetes"│  │ id: "amazon-s3"  │ │
-  │  └─────────────────┘  └─────────────────────┘  └─────────────────┘  └──────────────────┘ │
-  └──────────────────────────────────────────────────────────────────────────────────────────┘
-                                            │
-                                            │ npm run catalog:build
-                                            ▼
+```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│                          build-catalog.ts                                                    │
+│                              FULL PIPELINE (npm run pipeline)                                │
 │                                                                                              │
-│  ┌─────────────────────────────────────────────────────────────────────────────────────┐    │
-│  │                     canonical-products.json (single source of truth)                 │    │
-│  │                                                                                      │    │
-│  │  "microsoft-teams": { aliases: ["ms-teams"] }                                        │    │
-│  │  "aws-s3": { aliases: ["amazon-s3"] }                                                │    │
-│  │  "aws-rds": { aliases: ["amazon-rds"] }                                              │    │
-│  └─────────────────────────────────────────────────────────────────────────────────────┘    │
-│                                            │                                                 │
-│                                            ▼                                                 │
-│  ┌─────────────────────────────────────────────────────────────────────────────────────┐    │
-│  │  mapProductId(id)  →  canonicalLookup.resolve(id)                                    │    │
-│  │                                                                                      │    │
-│  │  "ms-teams"    →  "microsoft-teams"  ✓                                               │    │
-│  │  "amazon-s3"   →  "aws-s3"           ✓                                               │    │
-│  │  "kubernetes"  →  "kubernetes"       (no mapping, keep as-is)                        │    │
-│  └─────────────────────────────────────────────────────────────────────────────────────┘    │
-│                                            │                                                 │
-│                                            ▼                                                 │
-│  ┌─────────────────────────────────────────────────────────────────────────────────────┐    │
-│  │  MERGE LOGIC                                                                         │    │
-│  │                                                                                      │    │
-│  │  1. Load existing catalog products                                                   │    │
-│  │  2. Apply mapProductId() to all IDs                                                  │    │
-│  │  3. For each scraper output:                                                         │    │
-│  │     - If product exists → merge sources                                              │    │
-│  │     - If product is new → add to catalog                                             │    │
-│  │  4. Deduplicate by canonical ID                                                      │    │
-│  └─────────────────────────────────────────────────────────────────────────────────────┘    │
-└─────────────────────────────────────────────────────────────────────────────────────────────┘
-                                            │
-                                            ▼
-┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                    catalog/                                                  │
+│  Step 1: SCRAPE                          Step 2: BUILD CATALOG (pass 1)                      │
+│  ─────────────────                       ──────────────────────────────                      │
+│  ┌────────────┐ ┌────────────┐           ┌─────────────────────────────┐                    │
+│  │euro-stack  │ │switching-  │           │ build-catalog.ts            │                    │
+│  │cncf-land.. │ │software    │ ────────► │ • Merge all sources         │                    │
+│  │openaltern..│ │sill-france │           │ • Apply canonical IDs       │                    │
+│  │cloud-svc.. │ │            │           │ • Create STUBS for missing  │                    │
+│  └────────────┘ └────────────┘           │   products in alternatives  │                    │
+│        │                                 │ • Generate vendors          │                    │
+│        ▼                                 └──────────────┬──────────────┘                    │
+│  scraped/normalized/*.json                              │                                    │
+│                                                         ▼                                    │
+│                                          catalog/software-products.json                      │
+│                                          (includes stub products)                            │
 │                                                                                              │
-│  ┌─────────────────────┐  ┌─────────────────────┐  ┌─────────────────────┐                  │
-│  │software-products.   │  │software-vendors.    │  │software-alternatives│                  │
-│  │json                 │  │json                 │  │.json                │                  │
-│  │                     │  │                     │  │                     │                  │
-│  │ All IDs canonical:  │  │                     │  │ All IDs canonical   │                  │
-│  │ "microsoft-teams"   │  │                     │  │                     │                  │
-│  │ "aws-s3"            │  │                     │  │                     │                  │
-│  └─────────────────────┘  └─────────────────────┘  └─────────────────────┘                  │
-└─────────────────────────────────────────────────────────────────────────────────────────────┘
-                                            │
-                                            │ npm run catalog:output
-                                            ▼
-┌─────────────────────────────────────────────────────────────────────────────────────────────┐
-│                               data/software/                                                 │
-│                        (Deliverable output for Hugo/PWA)                                     │
+│  Step 3: ENRICHMENT (skipped with --quick)                                                   │
+│  ─────────────────────────────────────────                                                   │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ npm run catalog:export-stubs    → stub-products.json                │                    │
+│  │ npm run scrape:wikidata         → wikidata-enrichment.json          │                    │
+│  │ npm run scrape:wikidata:web-search → web-search-enrichment.json     │                    │
+│  │ npm run scrape:homepage-meta    → homepage-meta.json                │                    │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
+│                                                         │                                    │
+│  Step 4: BUILD CATALOG (pass 2)                         │                                    │
+│  ──────────────────────────────                         ▼                                    │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ Rebuild with enrichments applied to stub products                   │                    │
+│  │ • Stubs now have descriptions from Wikidata (308 products)          │                    │
+│  │ • Stubs now have URLs/descriptions from Web Search (38 products)    │                    │
+│  │ • Stubs now have URLs from homepage scraping                        │                    │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
+│                                                         │                                    │
+│  Step 5: DUPLICATE DETECTION                            ▼                                    │
+│  ───────────────────────────                                                                 │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ npm run catalog:suggest-canonical                                    │                    │
+│  │ • Finds products that may be duplicates (same URL, similar name)    │                    │
+│  │ • Reports suggestions for human review                               │                    │
+│  │ • Use --apply to auto-add to canonical-products.json                │                    │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
+│                                                         │                                    │
+│  Step 6: GENERATE OUTPUT                                ▼                                    │
+│  ───────────────────────                                                                     │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ npm run catalog:output                                               │                    │
+│  │ • Generates data/software/*.json for Hugo/PWA                       │                    │
+│  │ • Enriches with vendor details, risk scores                          │                    │
+│  │ • Creates products-lite.json for fast PWA loading                    │                    │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
+│                                                         │                                    │
+│  Step 7: VALIDATION                                     ▼                                    │
+│  ──────────────────                                                                          │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ npm run catalog:validate    → Validate catalog/ against schemas     │                    │
+│  │ npm run data:validate       → Validate data/software/ against schemas│                   │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
+│                                                         │                                    │
+│  Step 8: REPORT                                         ▼                                    │
+│  ─────────────                                                                               │
+│  ┌─────────────────────────────────────────────────────────────────────┐                    │
+│  │ scraped/reports/pipeline-latest.json                                 │                    │
+│  │ • Scraper success/failure counts                                     │                    │
+│  │ • Catalog statistics                                                 │                    │
+│  │ • Enrichment results                                                 │                    │
+│  │ • Validation status                                                  │                    │
+│  │ • Gaps requiring human review                                        │                    │
+│  └─────────────────────────────────────────────────────────────────────┘                    │
 │                                                                                              │
-│  ┌─────────────────────────────────────────────────────────────────────────────────────┐    │
-│  │ products.json           - Enriched with vendor details, risk scores, alternatives    │    │
-│  │ products-lite.json      - Minimal data for PWA search/filtering                      │    │
-│  │ taxonomies.json         - Merged taxonomies with product counts                      │    │
-│  │ vendors.json, alternatives.json, assessments.json, tags.json, personas.json, etc.    │    │
-│  └─────────────────────────────────────────────────────────────────────────────────────┘    │
+│  EXIT CODE: 0 = success, 1 = has issues for human review                                     │
 └─────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+### Data Consistency Guarantees
+
+The pipeline ensures data consistency by:
+
+| Step | Guarantee |
+|------|-----------|
+| Canonical IDs | All product IDs normalized via `canonical-products.json` |
+| Stub enrichment | Products referenced in alternatives have descriptions |
+| Duplicate detection | New duplicates flagged for review before next run |
+| Validation | All output conforms to JSON schemas |
+
+**Quick mode (`--quick`)** skips enrichment but still runs duplicate detection and validation.
 
 ## Scraper Reports & Gap Tracking
 
@@ -216,13 +213,38 @@ When alternatives data references products that don't exist in scraped sources, 
   }
 
 
-  STEP 5: Apply Enrichments
+  STEP 5: Web Search Enrichment (for products not in Wikidata)
+  ────────────────────────────────────────────────────────────
+
+  npm run scrape:wikidata:web-search
+           │
+           ├── Reads: wikidata-enrichment.json (finds _notFound products)
+           ├── Pass 1: Search for canonical names, retry Wikidata
+           ├── Pass 2: Web search for truly missing products
+           │
+           ▼
+  scraped/normalized/web-search-enrichment.json
+  {
+    "identifier": "adobe-analytics",
+    "name": "Adobe Analytics",
+    "url": "https://business.adobe.com/products/adobe-analytics.html",
+    "description": "Digital analytics solution for marketing insights",
+    "source": "web-search"
+  }
+
+  This step provides 100% coverage for stub products:
+  • Wikidata: 308 products (with structured data, Wikidata IDs)
+  • Web Search: 38 products (URL + description fallback)
+
+
+  STEP 6: Apply Enrichments
   ─────────────────────────
 
   npm run catalog:build
            │
            ├── Reads: wikidata-enrichment.json
            ├── Reads: homepage-meta.json
+           ├── Reads: web-search-enrichment.json
            │
            ▼
   catalog/software-products.json
@@ -233,13 +255,16 @@ When alternatives data references products that don't exist in scraped sources, 
     "url": "https://www.dropbox.com",           ← From Wikidata
     "descriptionSource": { "sourceName": "wikidata" }
   }
+
+  Enrichment priority: Wikidata > Homepage Meta > Web Search
 ```
 
 **Commands:**
 | Command | Purpose |
 |---------|---------|
 | `npm run catalog:export-stubs` | Identify stubs needing enrichment |
-| `npm run scrape:wikidata` | Enrich stubs from Wikidata |
+| `npm run scrape:wikidata` | Enrich stubs from Wikidata (308 products) |
+| `npm run scrape:wikidata:web-search` | Web search fallback for products not in Wikidata (38 products) |
 | `npm run scrape:homepage-meta` | Enrich stubs from homepage meta |
 | `npm run catalog:build` | Apply enrichments to catalog |
 
@@ -506,6 +531,23 @@ The rename takes effect immediately on rebuild because:
 
 ## Weekly Workflow
 
+### Automated (Recommended)
+
+```bash
+# Full pipeline - scrape, build, enrich, validate
+npm run pipeline
+
+# Quick mode - skip enrichment (faster, ~5 min vs ~30 min)
+npm run pipeline -- --quick
+
+# Review the report
+cat scraped/reports/pipeline-latest.json | jq '.gaps'
+```
+
+The pipeline handles all steps automatically and reports issues for human review.
+
+### Manual (Step-by-Step)
+
 ```bash
 # 1. Run all scrapers (fetches latest data)
 npm run scrape
@@ -513,19 +555,28 @@ npm run scrape
 # 2. Run tests (validates scraper outputs automatically)
 npm test
 
-# 3. Check for unmapped categories
-cat scraped/normalized/unmapped-categories.json | jq 'group_by(.source) | map({source: .[0].source, count: length})'
-
-# 4. Build catalog (merges and deduplicates)
+# 3. Build catalog (merges and deduplicates)
 npm run catalog:build
 
-# 5. Validate catalog schemas
+# 4. Run enrichment (optional but recommended)
+npm run catalog:export-stubs
+npm run scrape:wikidata
+npm run scrape:homepage-meta
+npm run catalog:build  # rebuild with enrichments
+
+# 5. Check for new duplicates
+npm run catalog:suggest-canonical
+# Apply if appropriate: npm run catalog:suggest-canonical -- --apply
+
+# 6. Generate output
+npm run catalog:output
+
+# 7. Validate
 npm run catalog:validate
+npm run data:validate
 
-# 6. Check for new duplicates
-npm run catalog:check-duplicates
-
-# 7. If duplicates found, update canonical-products.json and rebuild
+# 8. Check for unmapped categories
+cat scraped/normalized/unmapped-categories.json | jq 'group_by(.source) | map({source: .[0].source, count: length})'
 ```
 
 ## Test Suite

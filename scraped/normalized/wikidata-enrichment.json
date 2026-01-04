@@ -3,14 +3,14 @@
   "@type": "ItemList",
   "name": "Wikidata Enrichment",
   "description": "Product data enriched from Wikidata",
-  "generatedAt": "2026-01-04T19:46:35.428Z",
+  "generatedAt": "2026-01-04T20:16:27.210Z",
   "numberOfItems": 346,
   "stats": {
     "total": 346,
-    "enriched": 304,
-    "notFound": 42,
-    "withUrl": 215,
-    "withDescription": 300,
+    "enriched": 308,
+    "notFound": 38,
+    "withUrl": 217,
+    "withDescription": 304,
     "withManufacturer": 110,
     "withCountry": 101
   },
@@ -385,9 +385,10 @@
     },
     {
       "identifier": "aws-guardduty",
-      "name": "Aws Guardduty",
-      "fetchedAt": "2026-01-04T19:33:33.162Z",
-      "_notFound": true
+      "wikidataId": "Q110659313",
+      "name": "Amazon GuardDuty",
+      "description": "threat detection service provided by Amazon Web Services",
+      "fetchedAt": "2026-01-04T20:14:29.573Z"
     },
     {
       "identifier": "axiom",
@@ -1762,9 +1763,11 @@
     },
     {
       "identifier": "googleforms",
-      "name": "Googleforms",
-      "fetchedAt": "2026-01-04T19:39:05.930Z",
-      "_notFound": true
+      "wikidataId": "Q47014869",
+      "name": "Google Forms",
+      "description": "cloud-based survey software",
+      "url": "https://forms.google.com/",
+      "fetchedAt": "2026-01-04T20:15:19.139Z"
     },
     {
       "identifier": "grammarly",
@@ -3409,9 +3412,11 @@
     },
     {
       "identifier": "x-twitter",
-      "name": "X Twitter",
-      "fetchedAt": "2026-01-04T19:44:33.976Z",
-      "_notFound": true
+      "wikidataId": "Q918",
+      "name": "X",
+      "description": "American social networking service founded in 2006",
+      "url": "https://x.com",
+      "fetchedAt": "2026-01-04T20:16:22.149Z"
     },
     {
       "identifier": "xero",
@@ -3504,9 +3509,10 @@
     },
     {
       "identifier": "zohocrm",
-      "name": "Zohocrm",
-      "fetchedAt": "2026-01-04T19:45:02.692Z",
-      "_notFound": true
+      "wikidataId": "Q135558078",
+      "name": "Zoho CRM",
+      "description": "customer relationship management software",
+      "fetchedAt": "2026-01-04T20:16:25.209Z"
     },
     {
       "identifier": "zoom",
