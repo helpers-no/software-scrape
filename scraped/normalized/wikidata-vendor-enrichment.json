@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Wikidata Vendor Enrichment",
+  "description": "Vendor/company data enriched from Wikidata",
+  "generatedAt": "2026-01-04T21:03:05.914Z",
+  "numberOfItems": 20,
+  "stats": {
+    "total": 20,
+    "found": 4,
+    "notFound": 16
+  },
+  "itemListElement": [
+    {
+      "identifier": "0",
+      "name": "0",
+      "fetchedAt": "2026-01-04T21:00:48.974Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "10086",
+      "name": "10086",
+      "fetchedAt": "2026-01-04T21:00:55.942Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "1771technologies",
+      "name": "1771technologies",
+      "fetchedAt": "2026-01-04T21:01:02.978Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "1panel",
+      "name": "1panel",
+      "fetchedAt": "2026-01-04T21:01:09.798Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "1password",
+      "wikidataId": "Q55858235",
+      "name": "AgileBits",
+      "country": "CA",
+      "fetchedAt": "2026-01-04T21:01:16.517Z"
+    },
+    {
+      "identifier": "3commas",
+      "name": "3commas",
+      "fetchedAt": "2026-01-04T21:01:28.082Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "3scale",
+      "wikidataId": "Q4637023",
+      "name": "3scale",
+      "country": "ES",
+      "url": "http://www.3scale.net/",
+      "description": "former technology company",
+      "fetchedAt": "2026-01-04T21:01:34.781Z"
+    },
+    {
+      "identifier": "42wim",
+      "name": "42wim",
+      "fetchedAt": "2026-01-04T21:01:37.285Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "5ire",
+      "wikidataId": "Q121289122",
+      "name": "5ire",
+      "country": "IN",
+      "url": "https://www.5ire.org",
+      "description": "Blockchain ecosystem",
+      "fetchedAt": "2026-01-04T21:01:44.010Z"
+    },
+    {
+      "identifier": "aapanel",
+      "name": "Aapanel",
+      "fetchedAt": "2026-01-04T21:01:46.564Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "abantecart",
+      "name": "Abantecart",
+      "fetchedAt": "2026-01-04T21:01:55.563Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "abstra",
+      "name": "Abstra",
+      "fetchedAt": "2026-01-04T21:02:06.809Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "accesstomemory",
+      "name": "Accesstomemory",
+      "fetchedAt": "2026-01-04T21:02:13.631Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aceberg",
+      "name": "Aceberg",
+      "fetchedAt": "2026-01-04T21:02:20.403Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aceeric",
+      "name": "Aceeric",
+      "fetchedAt": "2026-01-04T21:02:29.596Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "acend",
+      "name": "Acend",
+      "fetchedAt": "2026-01-04T21:02:36.273Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "aci",
+      "name": "Aci",
+      "fetchedAt": "2026-01-04T21:02:43.180Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "activecampaign",
+      "wikidataId": "Q65063411",
+      "name": "ActiveCampaign",
+      "country": "US",
+      "url": "http://www.activecampaign.com/",
+      "description": "American software company",
+      "fetchedAt": "2026-01-04T21:02:49.928Z"
+    },
+    {
+      "identifier": "activeloop",
+      "name": "Activeloop",
+      "fetchedAt": "2026-01-04T21:02:52.471Z",
+      "_notFound": true
+    },
+    {
+      "identifier": "activepieces",
+      "name": "Activepieces",
+      "fetchedAt": "2026-01-04T21:02:59.217Z",
+      "_notFound": true
+    }
+  ]
+}

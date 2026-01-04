@@ -53,6 +53,7 @@ const SILL_FRANCE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'sill-france-alternat
 const WIKIDATA_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 const HOMEPAGE_META_ENRICHMENT = path.join(NORMALIZED_DIR, 'homepage-meta.json');
 const WEB_SEARCH_ENRICHMENT = path.join(NORMALIZED_DIR, 'web-search-enrichment.json');
+const WIKIDATA_VENDOR_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-vendor-enrichment.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -217,6 +218,44 @@ interface WebSearchEnrichment {
   description?: string;
   source: string;
   fetchedAt: string;
+}
+
+interface VendorEnrichment {
+  identifier: string;
+  wikidataId?: string;
+  name: string;
+  country?: string;
+  url?: string;
+  description?: string;
+  fetchedAt: string;
+  _notFound?: boolean;
+}
+
+// TLD to country code mapping for vendors
+const TLD_TO_COUNTRY: Record<string, string> = {
+  'de': 'DE', 'fr': 'FR', 'uk': 'GB', 'nl': 'NL', 'se': 'SE', 'ch': 'CH',
+  'at': 'AT', 'be': 'BE', 'dk': 'DK', 'fi': 'FI', 'ie': 'IE', 'it': 'IT',
+  'es': 'ES', 'pt': 'PT', 'pl': 'PL', 'cz': 'CZ', 'no': 'NO', 'jp': 'JP',
+  'cn': 'CN', 'in': 'IN', 'br': 'BR', 'mx': 'MX', 'ru': 'RU', 'kr': 'KR',
+  'il': 'IL', 'sg': 'SG', 'hk': 'HK', 'tw': 'TW', 'nz': 'NZ', 'za': 'ZA',
+  'ee': 'EE', 'lv': 'LV', 'lt': 'LT', 'ua': 'UA', 'ro': 'RO', 'bg': 'BG',
+  'hu': 'HU', 'gr': 'GR', 'hr': 'HR', 'si': 'SI', 'sk': 'SK', 'lu': 'LU',
+  'au': 'AU', 'ca': 'CA',
+};
+
+/**
+ * Infer country from URL TLD
+ */
+function inferCountryFromTLD(url: string | undefined): string | undefined {
+  if (!url) return undefined;
+  try {
+    const hostname = new URL(url).hostname;
+    const parts = hostname.split('.');
+    const tld = parts[parts.length - 1];
+    return TLD_TO_COUNTRY[tld];
+  } catch {
+    return undefined;
+  }
 }
 
 // Software catalog format (Schema.org aligned)
@@ -2286,6 +2325,61 @@ function buildCatalog() {
     }
   }
   console.log(`  - Generated new from Wikidata: ${generatedFromWikidata}`);
+
+  // === APPLY VENDOR ENRICHMENTS ===
+  console.log('\nApplying vendor enrichments...');
+
+  // Load Wikidata vendor enrichments
+  let vendorEnrichments: VendorEnrichment[] = [];
+  if (fs.existsSync(WIKIDATA_VENDOR_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(WIKIDATA_VENDOR_ENRICHMENT, 'utf-8'));
+    vendorEnrichments = (data.itemListElement || []).filter((e: VendorEnrichment) => !e._notFound && e.country);
+    console.log(`  - Loaded ${vendorEnrichments.length} Wikidata vendor enrichments`);
+  }
+
+  // Build vendor enrichment lookup
+  const vendorEnrichmentLookup = new Map<string, VendorEnrichment>();
+  for (const e of vendorEnrichments) {
+    vendorEnrichmentLookup.set(e.identifier, e);
+  }
+
+  // Apply enrichments to vendors with XX country
+  let enrichedFromWikidata = 0;
+  let enrichedFromTLD = 0;
+  let stillXX = 0;
+
+  for (const [vendorId, vendor] of vendorMap) {
+    if (vendor.addressCountry !== 'XX') {
+      continue; // Already has country
+    }
+
+    // Try Wikidata enrichment first
+    const enrichment = vendorEnrichmentLookup.get(vendorId);
+    if (enrichment?.country) {
+      vendor.addressCountry = enrichment.country;
+      if (enrichment.url && !vendor.url) {
+        vendor.url = enrichment.url;
+      }
+      vendor.dateModified = TODAY;
+      enrichedFromWikidata++;
+      continue;
+    }
+
+    // Fallback: Try TLD inference
+    const tldCountry = inferCountryFromTLD(vendor.url);
+    if (tldCountry) {
+      vendor.addressCountry = tldCountry;
+      vendor.dateModified = TODAY;
+      enrichedFromTLD++;
+      continue;
+    }
+
+    stillXX++;
+  }
+
+  console.log(`  - Enriched from Wikidata: ${enrichedFromWikidata}`);
+  console.log(`  - Enriched from TLD: ${enrichedFromTLD}`);
+  console.log(`  - Still XX: ${stillXX}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');

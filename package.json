@@ -22,6 +22,7 @@
     "catalog:export-stubs": "ts-node src/catalog/export-stubs.ts",
     "scrape:wikidata": "ts-node src/domains/software/scrapers/wikidata/index.ts",
     "scrape:wikidata:web-search": "ts-node src/domains/software/scrapers/web-search/index.ts",
+    "scrape:wikidata:vendors": "ts-node src/domains/software/scrapers/wikidata-vendors/index.ts",
     "scrape:homepage-meta": "ts-node src/domains/software/scrapers/homepage-meta/index.ts",
     "scrape:report": "ts-node src/catalog/scraper-report.ts",
     "catalog:generate-vendors": "ts-node src/catalog/generate-vendors.ts",

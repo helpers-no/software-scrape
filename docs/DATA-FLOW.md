@@ -265,8 +265,14 @@ When alternatives data references products that don't exist in scraped sources, 
 | `npm run catalog:export-stubs` | Identify stubs needing enrichment |
 | `npm run scrape:wikidata` | Enrich stubs from Wikidata (308 products) |
 | `npm run scrape:wikidata:web-search` | Web search fallback for products not in Wikidata (38 products) |
+| `npm run scrape:wikidata:vendors` | Enrich vendors with country from Wikidata (~20% success rate) |
 | `npm run scrape:homepage-meta` | Enrich stubs from homepage meta |
-| `npm run catalog:build` | Apply enrichments to catalog |
+| `npm run catalog:build` | Apply enrichments (products + vendors with TLD fallback) |
+
+**Vendor Enrichment:**
+- Wikidata vendor enrichment can run in background (takes ~7 hours for all vendors)
+- Use `--limit N` to process in batches: `npm run scrape:wikidata:vendors -- --limit 100`
+- TLD inference provides fallback for country-specific domains (.de, .fr, etc.)
 
 ---
 
