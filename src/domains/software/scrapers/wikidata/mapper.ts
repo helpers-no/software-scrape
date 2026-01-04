@@ -204,21 +204,94 @@ export function mapCompanyResult(
 }
 
 /**
- * Generate search name variations for a product identifier
- * E.g., "google-docs" -> ["Google Docs", "Google docs", "google docs"]
+ * Common vendor prefixes that should be stripped to find the product name
  */
-export function generateNameVariations(identifier: string): string[] {
+const VENDOR_PREFIXES = [
+  'amazon', 'aws', 'google', 'gcp', 'microsoft', 'azure', 'apple',
+  'adobe', 'oracle', 'ibm', 'cisco', 'red-hat', 'redhat', 'cloudflare',
+  'salesforce', 'sap', 'vmware', 'atlassian', 'jetbrains', 'gitlab',
+  'github', 'facebook', 'meta', 'stripe', 'paypal', 'shopify', 'twilio',
+  'vercel', 'netlify', 'heroku', 'digitalocean', 'linode', 'vultr',
+];
+
+/**
+ * Generate search name variations for a product identifier
+ * Tries multiple strategies to find the product in Wikidata:
+ * 1. Full name as-is
+ * 2. Without vendor prefix (e.g., "Amazon Goodreads" -> "Goodreads")
+ * 3. Without common suffixes (e.g., "Slack App" -> "Slack")
+ * 4. Camel case variations for compound words
+ */
+export function generateNameVariations(identifier: string, productName?: string): string[] {
+  const variations: string[] = [];
+
   // Convert slug to title case
   const titleCase = identifier
     .split('-')
     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ');
 
-  // Also try with common prefixes/suffixes stripped
-  const variations = [titleCase];
+  variations.push(titleCase);
 
-  // Try without common suffixes
-  const suffixes = ['app', 'io', 'software', 'cloud', 'online'];
+  // If we have an actual product name, add it
+  if (productName && productName !== titleCase) {
+    variations.push(productName);
+  }
+
+  // Strategy 1: Strip vendor prefix
+  for (const prefix of VENDOR_PREFIXES) {
+    if (identifier.startsWith(`${prefix}-`)) {
+      const withoutPrefix = identifier.slice(prefix.length + 1);
+      const withoutPrefixTitle = withoutPrefix
+        .split('-')
+        .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+        .join(' ');
+      variations.push(withoutPrefixTitle);
+
+      // Also try without the prefix but with special casing
+      // e.g., "google-recaptcha" -> "reCAPTCHA"
+      const specialCases: Record<string, string> = {
+        'recaptcha': 'reCAPTCHA',
+        'goodreads': 'Goodreads',
+        'airdrop': 'AirDrop',
+        'netsuite': 'NetSuite',
+        'codecatalyst': 'CodeCatalyst',
+        'guardduty': 'GuardDuty',
+        'devbox': 'Dev Box',
+        'onedrive': 'OneDrive',
+        'onenote': 'OneNote',
+        'sharepoint': 'SharePoint',
+        'powerbi': 'Power BI',
+        'linkedin': 'LinkedIn',
+        'youtube': 'YouTube',
+        'github': 'GitHub',
+        'gitlab': 'GitLab',
+        'bitbucket': 'Bitbucket',
+        'elasticsearch': 'Elasticsearch',
+        'mongodb': 'MongoDB',
+        'postgresql': 'PostgreSQL',
+        'mysql': 'MySQL',
+        'sqlite': 'SQLite',
+        'graphql': 'GraphQL',
+        'openai': 'OpenAI',
+        'chatgpt': 'ChatGPT',
+        'javascript': 'JavaScript',
+        'typescript': 'TypeScript',
+        'nodejs': 'Node.js',
+        'vuejs': 'Vue.js',
+        'reactjs': 'React',
+        'nextjs': 'Next.js',
+      };
+
+      if (specialCases[withoutPrefix]) {
+        variations.push(specialCases[withoutPrefix]);
+      }
+      break;
+    }
+  }
+
+  // Strategy 2: Strip common suffixes
+  const suffixes = ['app', 'io', 'software', 'cloud', 'online', 'platform', 'service', 'services'];
   for (const suffix of suffixes) {
     if (identifier.endsWith(`-${suffix}`)) {
       const stripped = identifier.slice(0, -(suffix.length + 1));
@@ -230,6 +303,37 @@ export function generateNameVariations(identifier: string): string[] {
     }
   }
 
+  // Strategy 3: Try last word(s) for compound names
+  // e.g., "google-cloud-storage" -> "Cloud Storage"
+  // But avoid overly generic terms that cause false positives
+  const GENERIC_WORDS = new Set([
+    'app', 'service', 'services', 'platform', 'cloud', 'online', 'web',
+    'box', 'spaces', 'gateway', 'monitor', 'access', 'studio', 'hub',
+    'analytics', 'billing', 'storage', 'dns', 'sql', 'functions',
+    'identity', 'forms', 'maps', 'translate', 'keep', 'notes', 'drive',
+    'ci', 'cd', 'ai', 'ml', 'api', 'sdk', 'cli', 'for', 'and', 'the',
+  ]);
+
+  const parts = identifier.split('-');
+  if (parts.length >= 3) {
+    // Try last 2 words (only if not generic)
+    const lastTwo = parts.slice(-2)
+      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(' ');
+    const lastTwoLower = lastTwo.toLowerCase().replace(' ', '');
+    if (!GENERIC_WORDS.has(parts[parts.length - 1]) && !GENERIC_WORDS.has(parts[parts.length - 2])) {
+      variations.push(lastTwo);
+    }
+  }
+
+  // Strategy 4: Handle parenthetical suffixes like "(AWS)" or "(GCP)"
+  // These should be removed for searching
+  const withoutParens = titleCase.replace(/\s*\([^)]+\)\s*$/, '').trim();
+  if (withoutParens !== titleCase) {
+    variations.push(withoutParens);
+  }
+
+  // Deduplicate and return
   return [...new Set(variations)];
 }
 
