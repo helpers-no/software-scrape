@@ -49,7 +49,8 @@
         "Remote Procedure Call",
         "API Management",
         "api-management",
-        "api-infrastructure"
+        "api-infrastructure",
+        "api-integration"
       ]
     },
     "automation": {
@@ -129,7 +130,8 @@
         "survey",
         "business-software",
         "productivity-utilities",
-        "Enterprise"
+        "Enterprise",
+        "SAP development"
       ]
     },
     "business-intelligence": {
@@ -302,7 +304,8 @@
         "Orchestration",
         "Container & Kubernetes",
         "kubernetes",
-        "Container services"
+        "Container services",
+        "Cluster management"
       ]
     },
     "container-registry": {
@@ -351,7 +354,8 @@
         "headless-cms",
         "website-builder",
         "website-builders",
-        "blogging-platforms"
+        "blogging-platforms",
+        "traditional-flat-file-cms"
       ]
     },
     "customer-relationship-management": {
@@ -368,7 +372,8 @@
         "crm",
         "customer-management",
         "Engage",
-        "crm-systems"
+        "crm-systems",
+        "helpdesk-software"
       ]
     },
     "data-analytics": {
@@ -440,7 +445,8 @@
         "infrastructure-as-code",
         "version-control",
         "DevOps",
-        "Feature Flagging"
+        "Feature Flagging",
+        "feature-flags"
       ]
     },
     "distributed-tracing": {
@@ -520,7 +526,8 @@
       "aliases": [
         "ecommerce",
         "online-store",
-        "invoicing-payments"
+        "invoicing-payments",
+        "subscription-billing-management"
       ]
     },
     "e-learning": {
@@ -570,7 +577,8 @@
         "email",
         "email-client",
         "mail-server",
-        "gmail"
+        "gmail",
+        "email-platforms"
       ]
     },
     "file-sharing": {
@@ -653,7 +661,8 @@
         "sso",
         "Identity",
         "identity-management",
-        "authentication-sso"
+        "authentication-sso",
+        "authorization-permissions"
       ]
     },
     "infrastructure-as-a-service-iaas": {
@@ -668,7 +677,8 @@
       },
       "aliases": [
         "iaas",
-        "cloud-infrastructure"
+        "cloud-infrastructure",
+        "Cloud services"
       ]
     },
     "infrastructure-as-code": {
@@ -845,7 +855,8 @@
       },
       "aliases": [
         "Media",
-        "media-processing"
+        "media-processing",
+        "screen-recording"
       ]
     },
     "media-management": {
@@ -920,7 +931,8 @@
         "customer-communication-platforms",
         "chat",
         "instant-messaging",
-        "team-chat-messaging"
+        "team-chat-messaging",
+        "encrypted-communication"
       ]
     },
     "metrics-monitoring": {
@@ -960,7 +972,10 @@
         "Artificial intelligence & machine learning",
         "Generative AI services",
         "ML platform",
-        "Distributed Training"
+        "Distributed Training",
+        "AI/Machine Learning",
+        "ai-data-platforms",
+        "Model/LLM Observability"
       ]
     },
     "monitoring": {
@@ -985,7 +1000,10 @@
         "infrastructure-monitoring",
         "product-analytics",
         "network-monitoring",
-        "network-testing"
+        "network-testing",
+        "monitoring-observability",
+        "status-pages",
+        "uptime-monitoring"
       ]
     },
     "network-security": {
@@ -1039,7 +1057,8 @@
       },
       "aliases": [
         "Object Storage",
-        "s3-compatible"
+        "s3-compatible",
+        "distributed-storage"
       ]
     },
     "observability": {
@@ -1158,7 +1177,8 @@
         "Database",
         "Relational Database",
         "sql-database",
-        "rdbms"
+        "rdbms",
+        "RDBMS, Multi-model"
       ]
     },
     "search-engine": {
@@ -1174,7 +1194,8 @@
       "aliases": [
         "google-search",
         "full-text-search",
-        "elasticsearch"
+        "elasticsearch",
+        "search-servers"
       ]
     },
     "secrets-management": {
@@ -1218,7 +1239,9 @@
         "cybersecurity",
         "Security & identity",
         "Security and risk management",
-        "Governance, Policy & Security"
+        "Governance, Policy & Security",
+        "security-privacy",
+        "Compliance and data sovereignty"
       ]
     },
     "serverless-functions": {
@@ -1297,7 +1320,9 @@
         "Tooling",
         "ai-coding-assistants",
         "Build",
-        "frontend-developer"
+        "frontend-developer",
+        "development-environments",
+        "api-clients"
       ]
     },
     "static-site-generator": {
@@ -1446,7 +1471,8 @@
       },
       "aliases": [
         "Security",
-        "web-firewall"
+        "web-firewall",
+        "WAF and DDoS"
       ]
     },
     "web-analytics": {
@@ -1478,7 +1504,9 @@
         "browser",
         "Web Browsers & Extensions",
         "browser-extension",
-        "google-chrome"
+        "google-chrome",
+        "web-browsers",
+        "browser-extensions"
       ]
     },
     "web-framework": {
