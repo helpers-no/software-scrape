@@ -205,7 +205,8 @@
         "DevOps",
         "CI/CD",
         "ci-cd-platforms",
-        "Release & monitor"
+        "Release & monitor",
+        "CI/CD - Delivery"
       ]
     },
     "cloud-storage": {
@@ -307,7 +308,8 @@
         "Container & Kubernetes",
         "kubernetes",
         "Container services",
-        "Cluster management"
+        "Cluster management",
+        "Distributed cloud"
       ]
     },
     "container-registry": {
@@ -323,7 +325,9 @@
       "aliases": [
         "Container Registry",
         "Application Definition & Image Build",
-        "docker-registry"
+        "docker-registry",
+        "Packaging, Registries & Application Delivery",
+        "Artifact management"
       ]
     },
     "container-runtime": {
@@ -495,7 +499,8 @@
       "aliases": [
         "NoSQL",
         "nosql",
-        "mongodb"
+        "mongodb",
+        "nosql-document-databases"
       ]
     },
     "document-management": {
@@ -632,7 +637,8 @@
         "invoicing",
         "billing",
         "payments",
-        "budgeting-apps"
+        "budgeting-apps",
+        "expense-management"
       ]
     },
     "geospatial": {
@@ -649,7 +655,8 @@
         "gis",
         "mapping",
         "GeoSpatial",
-        "geographic-information-system"
+        "geographic-information-system",
+        "google-maps"
       ]
     },
     "identity-and-access-management": {
@@ -731,7 +738,8 @@
         "server-control-panel",
         "Storage migration",
         "control-panels",
-        "Infrastructure modernization"
+        "Infrastructure modernization",
+        "Multi-cloud"
       ]
     },
     "iot": {
@@ -766,7 +774,8 @@
         "notes",
         "bookmark-managers",
         "evernote",
-        "google-keep"
+        "google-keep",
+        "microsoft-onenote"
       ]
     },
     "llm-inference": {
@@ -836,7 +845,8 @@
         "form-builder",
         "no-code",
         "google-forms",
-        "form-builders"
+        "form-builders",
+        "ai-app-website-builders"
       ]
     },
     "marketing-automation": {
@@ -1020,7 +1030,8 @@
         "monitoring-observability",
         "status-pages",
         "uptime-monitoring",
-        "Resource monitoring"
+        "Resource monitoring",
+        "Workload Observability"
       ]
     },
     "network-security": {
@@ -1060,7 +1071,8 @@
         "network-management",
         "Network connectivity",
         "Premium networking",
-        "Virtual networks"
+        "Virtual networks",
+        "Wireless networking"
       ]
     },
     "object-storage": {
@@ -1125,7 +1137,9 @@
       "aliases": [
         "os",
         "linux-distribution",
-        "Operating Systems"
+        "Operating Systems",
+        "mac-os",
+        "windows"
       ]
     },
     "paas": {
@@ -1265,7 +1279,8 @@
         "Security and risk management",
         "Governance, Policy & Security",
         "security-privacy",
-        "Compliance and data sovereignty"
+        "Compliance and data sovereignty",
+        "application-security"
       ]
     },
     "serverless-functions": {
@@ -1445,7 +1460,8 @@
       },
       "aliases": [
         "Vector Database",
-        "embeddings-database"
+        "embeddings-database",
+        "vector-databases"
       ]
     },
     "video-conferencing": {
