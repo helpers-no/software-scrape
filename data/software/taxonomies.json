@@ -135,7 +135,7 @@
       "termCode": "container-orchestration",
       "name": "Container Orchestration",
       "description": "Container scheduling and management (alternatives to EKS, AKS, GKE)",
-      "productCount": 224
+      "productCount": 226
     },
     {
       "termCode": "container-registry",
@@ -201,7 +201,7 @@
       "termCode": "secrets-management",
       "name": "Secrets Management",
       "description": "Secure storage for credentials and keys (alternatives to Secrets Manager, Key Vault, Secret Manager)",
-      "productCount": 132
+      "productCount": 133
     },
     {
       "termCode": "identity-provider",
@@ -1149,7 +1149,7 @@
       "termCode": "container-management",
       "name": "Container Management",
       "description": "Tools for automating and managing the deployment, operation, and monitoring of containerized applications.",
-      "productCount": 351
+      "productCount": 353
     },
     {
       "termCode": "content-delivery-network",
@@ -1161,7 +1161,7 @@
       "termCode": "content-management-system",
       "name": "Content Management System",
       "description": "Software for creating, managing, and publishing digital content.",
-      "productCount": 63
+      "productCount": 64
     },
     {
       "termCode": "customer-relationship-management",
@@ -1305,7 +1305,7 @@
       "termCode": "monitoring",
       "name": "Monitoring",
       "description": "Real-time tracking of system health, performance, and availability.",
-      "productCount": 245
+      "productCount": 246
     },
     {
       "termCode": "network-management",
@@ -1383,7 +1383,7 @@
       "termCode": "security",
       "name": "Security",
       "description": "Protective software and hardware for digital assets.",
-      "productCount": 173
+      "productCount": 174
     },
     {
       "termCode": "server-control-panel",
@@ -1425,7 +1425,7 @@
       "termCode": "url-shortening",
       "name": "URL Shortening",
       "description": "Tools to create shortened and customized URLs for easier sharing.",
-      "productCount": 13
+      "productCount": 14
     },
     {
       "termCode": "video-conferencing",

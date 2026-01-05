@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Products (Lite)",
   "description": "Minimal product data for PWA search, filtering, and selection",
-  "numberOfItems": 4635,
+  "numberOfItems": 4639,
   "itemListElement": [
     {
       "identifier": "0-finance",
@@ -14993,6 +14993,29 @@
       }
     },
     {
+      "identifier": "canonical-kubernetes",
+      "name": "Canonical Kubernetes",
+      "manufacturer": "ubuntu",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "canoprof",
       "name": "Canoprof",
       "manufacturer": "canoprof",
@@ -15754,6 +15777,29 @@
         ],
         "business": [
           "development"
+        ]
+      }
+    },
+    {
+      "identifier": "cedar",
+      "name": "Cedar",
+      "manufacturer": "cedarpolicy",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "secrets-management"
+        ],
+        "technical": [
+          "security"
+        ],
+        "business": [
+          "security"
         ]
       }
     },
@@ -35344,6 +35390,14 @@
           "macos",
           "linux",
           "web"
+        ],
+        "technical": [
+          "url-shortening",
+          "content-management-system"
+        ],
+        "business": [
+          "productivity",
+          "content-management"
         ]
       }
     },
@@ -39494,6 +39548,29 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
+    },
+    {
+      "identifier": "holmesgpt",
+      "name": "HolmesGPT",
+      "manufacturer": "holmesgpt",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "observability"
+        ],
+        "technical": [
+          "monitoring"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "homebrew",
@@ -88452,6 +88529,29 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
+    },
+    {
+      "identifier": "unicom-cloud-container-service-for-kubernetes-csk",
+      "name": "Unicom Cloud Container Service for Kubernetes (CSK)",
+      "manufacturer": "cucloud",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
     },
     {
       "identifier": "unikraft",
