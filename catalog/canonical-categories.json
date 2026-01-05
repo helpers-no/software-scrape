@@ -409,7 +409,8 @@
         "customer-feedback-tools",
         "intercom-alternatives",
         "hubspot-alternatives",
-        "zendesk-alternatives"
+        "zendesk-alternatives",
+        "community-feedback-platforms"
       ]
     },
     "data-analytics": {
@@ -799,7 +800,8 @@
         "Storage migration",
         "control-panels",
         "Infrastructure modernization",
-        "Multi-cloud"
+        "Multi-cloud",
+        "cloud-cost-optimization"
       ]
     },
     "iot": {
@@ -973,7 +975,8 @@
         "design-tools",
         "font-tools",
         "design-prototyping",
-        "ui-ux-design"
+        "ui-ux-design",
+        "video-editors"
       ]
     },
     "media-server": {
@@ -1042,7 +1045,8 @@
         "live-chat-messaging",
         "notification-infrastructure",
         "slack-alternatives",
-        "twilio-alternatives"
+        "twilio-alternatives",
+        "push-notification"
       ]
     },
     "metrics-monitoring": {
@@ -1356,7 +1360,8 @@
         "Key Management",
         "vault",
         "key-management",
-        "Encryption"
+        "Encryption",
+        "secrets-platforms"
       ]
     },
     "security": {
@@ -1725,7 +1730,8 @@
         "wiki",
         "knowledge-base",
         "collaborative-notes-wikis",
-        "knowledge-bases"
+        "knowledge-bases",
+        "internal-knowledge-bases"
       ]
     },
     "workflow-automation": {
