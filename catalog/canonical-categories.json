@@ -16,7 +16,8 @@
         "erp",
         "accounting",
         "accounting-software",
-        "erp-software"
+        "erp-software",
+        "inventory-management"
       ]
     },
     "analytics": {
@@ -137,7 +138,9 @@
         "Enterprise",
         "SAP development",
         "clipboard-managers",
-        "recruiting-hiring-software"
+        "recruiting-hiring-software",
+        "survey-tools",
+        "app-launchers"
       ]
     },
     "business-intelligence": {
@@ -387,7 +390,8 @@
         "Engage",
         "crm-systems",
         "helpdesk-software",
-        "Customer support assistance"
+        "Customer support assistance",
+        "customer-data-platforms"
       ]
     },
     "data-analytics": {
@@ -410,7 +414,8 @@
         "Data analytics",
         "etl-data-integration",
         "Data processing",
-        "web-scraping-tools"
+        "web-scraping-tools",
+        "data-pipeline-tools"
       ]
     },
     "database": {
@@ -530,7 +535,8 @@
         "dms",
         "file-management",
         "secure-encrypted-notes",
-        "pdf-editors"
+        "pdf-editors",
+        "documentation-platforms"
       ]
     },
     "e-commerce": {
@@ -568,7 +574,8 @@
         "lms",
         "learning-management-system",
         "education",
-        "E-Learning & Education"
+        "E-Learning & Education",
+        "learning-platforms"
       ]
     },
     "e-signature": {
@@ -618,7 +625,8 @@
       },
       "aliases": [
         "wetransfer",
-        "file-transfer"
+        "file-transfer",
+        "file-managers"
       ]
     },
     "file-storage": {
@@ -879,7 +887,9 @@
         "email-marketing",
         "marketing-software",
         "social-media-management",
-        "email-marketing-newsletters"
+        "email-marketing-newsletters",
+        "audience-engagement-tools",
+        "social-media-schedulers"
       ]
     },
     "media": {
@@ -915,7 +925,8 @@
         "digital-asset-management",
         "dam",
         "photo-editing-software",
-        "video-editing-software"
+        "video-editing-software",
+        "design-tools"
       ]
     },
     "media-server": {
@@ -1144,7 +1155,8 @@
       "aliases": [
         "microsoft-office",
         "office-productivity",
-        "spreadsheet-applications"
+        "spreadsheet-applications",
+        "presentations-slides"
       ]
     },
     "operating-system": {
@@ -1391,7 +1403,9 @@
         "Cloud development IDE plugin",
         "ai-powered-editors",
         "terminal-emulators",
-        "testing-frameworks"
+        "testing-frameworks",
+        "code-review-tools",
+        "text-editors"
       ]
     },
     "static-site-generator": {
@@ -1560,7 +1574,8 @@
       },
       "aliases": [
         "website-analytics",
-        "traffic-analytics"
+        "traffic-analytics",
+        "website-performance-tools"
       ]
     },
     "web-browser": {
@@ -1648,7 +1663,8 @@
         "workflow-orchestration",
         "business-process-automation",
         "bpm",
-        "Workflow orchestration"
+        "Workflow orchestration",
+        "automation-platforms"
       ]
     }
   }
