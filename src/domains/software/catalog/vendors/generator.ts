@@ -141,15 +141,21 @@ export function generateFromManufacturer(
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 
-  return {
+  const vendor: CatalogVendor = {
     '@type': 'Organization',
     identifier: vendorId,
     name,
     addressCountry: country || 'XX',
-    url: url || '',
     _needs_review: true,
     dateModified: TODAY,
   };
+
+  // Only set URL if valid (non-empty)
+  if (url) {
+    vendor.url = url;
+  }
+
+  return vendor;
 }
 
 /**

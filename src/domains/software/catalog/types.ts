@@ -86,7 +86,7 @@ export interface CatalogVendor {
   identifier: string;
   name: string;
   addressCountry: string;
-  url: string;
+  url?: string;
   description?: string;
   _needs_review?: boolean;
   dateModified: string;

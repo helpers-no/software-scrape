@@ -27,7 +27,7 @@ Run all unit tests to verify core functionality.
 | Task | Command | Expected Result | Status |
 |------|---------|-----------------|--------|
 | 2.1 Run all tests | `npm test` | All tests pass | ⬜ |
-| 2.2 Check test count | `npm test 2>&1 \| grep "tests pass"` | 63+ tests pass | ⬜ |
+| 2.2 Check test count | `npm test 2>&1 \| grep "tests pass"` | 135+ tests pass | ⬜ |
 
 **Phase 2 Verification:** All tests green, no failures
 
@@ -149,7 +149,7 @@ Run all validators to ensure data conforms to schemas.
 |------|---------|-----------------|--------|
 | 8.1 Validate catalog | `npm run catalog:validate` | All validations pass | ⬜ |
 | 8.2 Validate data output | `npm run data:validate` | All validations pass | ⬜ |
-| 8.3 Run test suite | `npm test` | All 63+ tests pass | ⬜ |
+| 8.3 Run test suite | `npm test` | All 135+ tests pass | ⬜ |
 
 **Phase 8 Verification:** Zero validation errors
 
