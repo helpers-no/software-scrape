@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-01-04T11:00:36.258Z",
+  "generatedAt": "2026-01-05T16:57:19.861Z",
   "summary": {
-    "totalUnmapped": 400,
+    "totalUnmapped": 376,
     "bySource": {
-      "cncf-landscape": 18,
-      "cloud-service-map": 135,
-      "openalternative": 199,
-      "switching-software": 48
+      "cncf-landscape": 14,
+      "openalternative": 189,
+      "cloud-service-map": 128,
+      "switching-software": 45
     }
   },
   "unmapped": [
@@ -23,54 +23,6 @@
       ]
     },
     {
-      "category": "Languages",
-      "source": "cncf-landscape",
-      "productCount": 18,
-      "exampleProducts": [
-        "net",
-        "c",
-        "c",
-        "componentize-js",
-        "dart"
-      ]
-    },
-    {
-      "category": "Engage",
-      "source": "cloud-service-map",
-      "productCount": 14,
-      "exampleProducts": [
-        "firebase-cloud-messaging",
-        "amazon-device-messaging-adm",
-        "amazon-simple-notification-service-sns",
-        "azure-notification-hubs",
-        "firebase-messaging-campaigns-firebase-cloud-messaging-or-firebase-in-app-messaging"
-      ]
-    },
-    {
-      "category": "Feature Flagging",
-      "source": "cncf-landscape",
-      "productCount": 11,
-      "exampleProducts": [
-        "featurehub",
-        "bucket",
-        "bucketeer",
-        "devcycle",
-        "flagsmith"
-      ]
-    },
-    {
-      "category": "Storage migration",
-      "source": "cloud-service-map",
-      "productCount": 10,
-      "exampleProducts": [
-        "storage-transfer-service",
-        "aws-storage-gateway",
-        "aws-datasync",
-        "azure-data-factory",
-        "azure-storage-mover"
-      ]
-    },
-    {
       "category": "Decentralized Platforms",
       "source": "cncf-landscape",
       "productCount": 9,
@@ -83,174 +35,6 @@
       ]
     },
     {
-      "category": "Distributed Training",
-      "source": "cncf-landscape",
-      "productCount": 9,
-      "exampleProducts": [
-        "kubeflow-training-operator",
-        "pytorch-distributeddataparallel-ddp",
-        "torchx",
-        "tensorflow-distributed",
-        "open-mpi"
-      ]
-    },
-    {
-      "category": "etl-data-integration",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "airbyte",
-        "artie",
-        "cloudquery",
-        "cocoindex",
-        "impler"
-      ]
-    },
-    {
-      "category": "invoicing-payments",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "akaunting",
-        "billabear",
-        "crater",
-        "flexile",
-        "frappe-books"
-      ]
-    },
-    {
-      "category": "secure-encrypted-notes",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "beaver-notes",
-        "darkwrite",
-        "joplin",
-        "justnote",
-        "keepassxc"
-      ]
-    },
-    {
-      "category": "email-marketing-newsletters",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "billion-mail",
-        "hyvor-post",
-        "keila",
-        "listmonk",
-        "plunk"
-      ]
-    },
-    {
-      "category": "blogging-platforms",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "btw",
-        "comma",
-        "fountain",
-        "ghost",
-        "nucelo"
-      ]
-    },
-    {
-      "category": "api-infrastructure",
-      "source": "openalternative",
-      "productCount": 9,
-      "exampleProducts": [
-        "gravitee",
-        "hive",
-        "livekit",
-        "mockoon",
-        "tailcall"
-      ]
-    },
-    {
-      "category": "gmail",
-      "source": "switching-software",
-      "productCount": 8,
-      "exampleProducts": [
-        "tuta",
-        "protonmail",
-        "posteo",
-        "fastmail",
-        "soverin"
-      ]
-    },
-    {
-      "category": "Governance, Policy & Security",
-      "source": "cncf-landscape",
-      "productCount": 8,
-      "exampleProducts": [
-        "keycloak",
-        "kyverno",
-        "higress",
-        "spicedb",
-        "opa-gatekeeper"
-      ]
-    },
-    {
-      "category": "Data processing",
-      "source": "cloud-service-map",
-      "productCount": 8,
-      "exampleProducts": [
-        "dataproc",
-        "amazon-elastic-mapreduce-emr",
-        "aws-batch",
-        "aws-glue",
-        "azure-data-lake-analytics"
-      ]
-    },
-    {
-      "category": "Stream data processing",
-      "source": "cloud-service-map",
-      "productCount": 8,
-      "exampleProducts": [
-        "dataflow",
-        "aws-kinesis-data-streams-with-amazon-managed-service-for-apache-flink",
-        "azure-stream-analytics",
-        "datastream",
-        "aws-database-migration-service"
-      ]
-    },
-    {
-      "category": "Premium networking",
-      "source": "cloud-service-map",
-      "productCount": 8,
-      "exampleProducts": [
-        "network-service-tiers",
-        "premium-tier",
-        "aws-global-accelerator",
-        "internet-egress-routed-over-the-premium-microsoft-global-network",
-        "network-service-tiers"
-      ]
-    },
-    {
-      "category": "Security and risk management",
-      "source": "cloud-service-map",
-      "productCount": 8,
-      "exampleProducts": [
-        "security-command-center",
-        "amazon-guard-duty",
-        "aws-security-hub",
-        "aws-audit-manager",
-        "aws-config"
-      ]
-    },
-    {
-      "category": "Serverless apps",
-      "source": "cloud-service-map",
-      "productCount": 8,
-      "exampleProducts": [
-        "vertex-ai-in-firebase",
-        "azure-ai-studio",
-        "firebase-app-hosting",
-        "aws-amplify-hosting",
-        "github-pages"
-      ]
-    },
-    {
       "category": "api-integration",
       "source": "openalternative",
       "productCount": 8,
@@ -260,54 +44,6 @@
         "automatisch",
         "hook0",
         "nango"
-      ]
-    },
-    {
-      "category": "frontend-developer",
-      "source": "openalternative",
-      "productCount": 8,
-      "exampleProducts": [
-        "alokai",
-        "lytenyte-grid",
-        "nordcraft",
-        "onlook",
-        "plasmic"
-      ]
-    },
-    {
-      "category": "crm-systems",
-      "source": "openalternative",
-      "productCount": 8,
-      "exampleProducts": [
-        "atomic-crm",
-        "erxes",
-        "espocrm",
-        "ever-gauzy",
-        "frappe-crm"
-      ]
-    },
-    {
-      "category": "bookmark-managers",
-      "source": "openalternative",
-      "productCount": 8,
-      "exampleProducts": [
-        "bookmark-it",
-        "brace-to",
-        "cloudmark",
-        "faved",
-        "karakeep"
-      ]
-    },
-    {
-      "category": "ci-cd-platforms",
-      "source": "openalternative",
-      "productCount": 8,
-      "exampleProducts": [
-        "bytebase",
-        "digger",
-        "gitlab",
-        "harness",
-        "hatchet"
       ]
     },
     {
@@ -656,18 +392,6 @@
         "onyx",
         "orama",
         "scira"
-      ]
-    },
-    {
-      "category": "evernote",
-      "source": "switching-software",
-      "productCount": 6,
-      "exampleProducts": [
-        "handwritten-notes",
-        "standard-notes",
-        "joplin",
-        "nextcloud-notes",
-        "cryptpad"
       ]
     },
     {
@@ -1028,18 +752,6 @@
         "local-bookshops",
         "online-bookshops",
         "public-domain-ebooks"
-      ]
-    },
-    {
-      "category": "google-forms",
-      "source": "switching-software",
-      "productCount": 5,
-      "exampleProducts": [
-        "cryptpad",
-        "framaforms",
-        "liberaforms",
-        "limesurvey",
-        "nextcloud-forms"
       ]
     },
     {

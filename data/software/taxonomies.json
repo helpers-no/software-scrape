@@ -47,7 +47,7 @@
       "name": "Sales & CRM",
       "description": "CRM and sales tools",
       "icon": "handshake",
-      "productCount": 2
+      "productCount": 19
     },
     {
       "termCode": "dev",
@@ -171,7 +171,7 @@
       "termCode": "api-gateway",
       "name": "API Gateway",
       "description": "API management and routing (alternatives to AWS API Gateway, Azure API Management, Apigee)",
-      "productCount": 51
+      "productCount": 58
     },
     {
       "termCode": "service-mesh",
@@ -201,7 +201,7 @@
       "termCode": "secrets-management",
       "name": "Secrets Management",
       "description": "Secure storage for credentials and keys (alternatives to Secrets Manager, Key Vault, Secret Manager)",
-      "productCount": 133
+      "productCount": 138
     },
     {
       "termCode": "identity-provider",
@@ -249,7 +249,7 @@
       "termCode": "ci-cd",
       "name": "CI/CD Pipeline",
       "description": "Continuous integration and deployment (alternatives to CodePipeline, Azure DevOps, GitHub Actions)",
-      "productCount": 88
+      "productCount": 104
     },
     {
       "termCode": "gitops",
@@ -303,7 +303,7 @@
       "termCode": "ml-platform",
       "name": "ML Platform",
       "description": "Machine learning training and deployment (alternatives to SageMaker, Azure ML, Vertex AI)",
-      "productCount": 18
+      "productCount": 27
     },
     {
       "termCode": "llm-inference",
@@ -1083,13 +1083,13 @@
       "termCode": "api-gateway",
       "name": "API Gateway",
       "description": "Centralized management and routing for client-backend interactions.",
-      "productCount": 55
+      "productCount": 62
     },
     {
       "termCode": "automation",
       "name": "Automation",
       "description": "Software and hardware for automating tasks and processes.",
-      "productCount": 85
+      "productCount": 94
     },
     {
       "termCode": "baas",
@@ -1161,19 +1161,19 @@
       "termCode": "content-management-system",
       "name": "Content Management System",
       "description": "Software for creating, managing, and publishing digital content.",
-      "productCount": 64
+      "productCount": 71
     },
     {
       "termCode": "customer-relationship-management",
       "name": "Customer Relationship Management",
       "description": "Software for managing and analyzing customer interactions and data.",
-      "productCount": 24
+      "productCount": 31
     },
     {
       "termCode": "data-analytics",
       "name": "Data Analytics",
       "description": "Software and hardware for extracting meaningful insights from data.",
-      "productCount": 23
+      "productCount": 32
     },
     {
       "termCode": "data-management-platform",
@@ -1197,19 +1197,19 @@
       "termCode": "devops",
       "name": "DevOps",
       "description": "Tools and technologies for automating software development and IT operations.",
-      "productCount": 193
+      "productCount": 209
     },
     {
       "termCode": "document-management",
       "name": "Document Management",
       "description": "Software and hardware for managing digital documents.",
-      "productCount": 17
+      "productCount": 26
     },
     {
       "termCode": "e-commerce",
       "name": "E-commerce",
       "description": "Software for online buying and selling of goods and services.",
-      "productCount": 14
+      "productCount": 23
     },
     {
       "termCode": "e-signature",
@@ -1263,7 +1263,7 @@
       "termCode": "knowledge-management",
       "name": "Knowledge Management",
       "description": "Software and systems for creating, organizing, and sharing information and knowledge.",
-      "productCount": 43
+      "productCount": 51
     },
     {
       "termCode": "live-video-streaming",
@@ -1281,7 +1281,7 @@
       "termCode": "marketing-automation",
       "name": "Marketing Automation",
       "description": "Software and tools that automate repetitive marketing tasks to increase efficiency and effectiveness.",
-      "productCount": 26
+      "productCount": 32
     },
     {
       "termCode": "media-management",
@@ -1383,7 +1383,7 @@
       "termCode": "security",
       "name": "Security",
       "description": "Protective software and hardware for digital assets.",
-      "productCount": 174
+      "productCount": 179
     },
     {
       "termCode": "server-control-panel",
@@ -1407,7 +1407,7 @@
       "termCode": "software-development-tool",
       "name": "Software Development Tool",
       "description": "Applications and systems for building and maintaining software.",
-      "productCount": 166
+      "productCount": 174
     },
     {
       "termCode": "static-site-generator",

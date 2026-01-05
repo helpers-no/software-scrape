@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Wikidata Enrichment",
   "description": "Product data enriched from Wikidata",
-  "generatedAt": "2026-01-04T20:16:27.210Z",
+  "generatedAt": "2026-01-05T16:09:19.183Z",
   "numberOfItems": 346,
   "stats": {
     "total": 346,
@@ -12,7 +12,7 @@
     "withUrl": 217,
     "withDescription": 304,
     "withManufacturer": 110,
-    "withCountry": 101
+    "withCountry": 25
   },
   "itemListElement": [
     {

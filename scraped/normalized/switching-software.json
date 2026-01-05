@@ -4,7 +4,14 @@
     "name": "Xournal++",
     "description": "Xournal++ (/ˌzɚnl̟ˌplʌsˈplʌs/) is a FLOSS note-taking software for PDF\ndocuments. It is a modern rewrite of\nXournal which is extremely\nfeatureful.",
     "homepage": "https://xournalpp.github.io/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "knowledge-management"
+      ],
+      "business": [
+        "content-management"
+      ]
+    },
     "tags": [
       "open-source"
     ],
@@ -14,28 +21,28 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "okular",
@@ -52,10 +59,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-acrobat/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "friction",
@@ -75,10 +82,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "blender",
@@ -99,10 +106,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "glaxnimate",
@@ -124,10 +131,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-after-effects/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "inkscape",
@@ -144,10 +151,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "krita",
@@ -166,16 +173,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-illustrator/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "scribus",
@@ -194,10 +201,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-indesign/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "rawtherapee",
@@ -216,10 +223,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "darktable",
@@ -238,10 +245,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-lightroom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "gnu-image-manipulation-program-gimp",
@@ -260,10 +267,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-photoshop/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "kdenlive",
@@ -284,10 +291,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "shotcut",
@@ -308,10 +315,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "flowblade",
@@ -330,10 +337,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/adobe-premiere-pro/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "public-libraries",
@@ -347,16 +354,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "online-libraries",
@@ -374,10 +381,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "local-bookshops",
@@ -392,10 +399,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "online-bookshops",
@@ -415,10 +422,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "public-domain-ebooks",
@@ -435,10 +442,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "bookwyrm",
@@ -455,10 +462,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "open-library",
@@ -477,10 +484,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "libreture",
@@ -499,10 +506,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "inventaire",
@@ -519,10 +526,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-goodreads/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "librivox",
@@ -537,10 +544,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "libro-fm",
@@ -555,10 +562,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/audible/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "governmental-petition-portals",
@@ -575,10 +582,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/change.org/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "element-matrix",
@@ -612,28 +619,28 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/discord/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/slack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "mumble",
@@ -656,10 +663,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/discord/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "framadate",
@@ -677,10 +684,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "cryptpad",
@@ -689,11 +696,15 @@
     "homepage": "https://cryptpad.org",
     "applicationCategory": {
       "technical": [
+        "knowledge-management",
         "cloud-storage",
+        "low-code-platform",
         "office-suite"
       ],
       "business": [
+        "content-management",
         "storage",
+        "development",
         "productivity"
       ]
     },
@@ -708,34 +719,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "nextcloud-polls",
@@ -750,10 +761,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/doodle/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "nextcloud",
@@ -781,22 +792,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/dropbox/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "syncthing",
@@ -822,16 +833,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/dropbox/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "indico",
@@ -848,10 +859,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/easychair/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "zotero",
@@ -875,17 +886,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/endnote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "handwritten-notes",
     "name": "Handwritten Notes",
     "description": "Handwritten Notes offer significant advantages in a lot of use cases.\nThey are fast, easy and distraction-free while also never running out of battery.\nPlus, you can format and arrange your notes however you like. Of course, they don’t offer backups, automatic reminders and search/share features.\nBut this might be fine for your short-term or spontaneous notes.\nAlso, it might help you remember your notes better.",
     "homepage": "https://doist.com/blog/pen-and-paper-productivity/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "knowledge-management"
+      ],
+      "business": [
+        "content-management"
+      ]
+    },
     "tags": [],
     "platforms": [
       "linux"
@@ -895,29 +913,36 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "standard-notes",
     "name": "Standard Notes",
     "description": "Standard Notes is a simple open source notes app focussing on simplicity.\nBy creating an account, you can easily sync your notes across devices with end-to-end-encryption. Advanced users might be interested in the paid extended version or in hosting the sync server themselves.",
     "homepage": "https://standardnotes.org/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "knowledge-management"
+      ],
+      "business": [
+        "content-management"
+      ]
+    },
     "tags": [
       "open-source"
     ],
@@ -933,29 +958,36 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "joplin",
     "name": "Joplin",
     "description": "Joplin is a libre note taking and to-do app.\nNotes are organized into notebooks and can be searched, tagged, exported and synced across devices.",
     "homepage": "https://joplinapp.org/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "knowledge-management"
+      ],
+      "business": [
+        "content-management"
+      ]
+    },
     "tags": [
       "open-source"
     ],
@@ -971,29 +1003,36 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "nextcloud-notes",
     "name": "Nextcloud Notes",
     "description": "If you are using Nextcloud, the Notes extension is a good option for organizing your notes.\nYou can edit them with every Nextcloud client and many third-party apps.",
     "homepage": "https://apps.nextcloud.com/apps/notes",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "knowledge-management"
+      ],
+      "business": [
+        "content-management"
+      ]
+    },
     "tags": [],
     "platforms": [
       "android",
@@ -1004,22 +1043,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/evernote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-keep/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-onenote/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "mastodon",
@@ -1039,16 +1078,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/twitter/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "friendica",
@@ -1065,22 +1104,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/linkedin/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/twitter/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "mobilizon",
@@ -1099,16 +1138,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "signal",
@@ -1136,16 +1175,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "snikket",
@@ -1176,16 +1215,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "xmpp",
@@ -1216,16 +1255,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "delta-chat",
@@ -1258,16 +1297,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "jami",
@@ -1303,53 +1342,60 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/whatsapp/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "tuta",
     "name": "Tuta",
     "description": "Tuta (formerly Tutanota) is an encrypted email and calendar service based in Germany, with no advertising and the emphasis on privacy. The basic account is free, with paid-for accounts that have more features and storage. They also have their own apps for Android and iPhone.",
     "homepage": "https://tuta.com/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [
       "android",
@@ -1360,23 +1406,30 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "protonmail",
     "name": "ProtonMail",
     "description": "ProtonMail is a Swiss-based email service with no advertising and maximum possible privacy for its users, funded entirely by donations and subscriptions. The basic account is free, with paid-for accounts that have more features and storage.",
     "homepage": "https://protonmail.com/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [
       "android",
@@ -1387,17 +1440,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "posteo",
     "name": "Posteo",
     "description": "Posteo is an email service with no advertising, maximum privacy and powered entirely by green electricity. The service is paid for by its users. Posteo doesn’t make its own mobile apps, but you can use their service through your phone’s own built-in email app (or through any email app that supports the IMAP standard).",
     "homepage": "https://posteo.de",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [],
     "sources": [
@@ -1405,17 +1465,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "fastmail",
     "name": "Fastmail",
     "description": "Fastmail is an Australian company that offers private email funded entirely by its users, with no advertising or tracking. There’s a free trial, after which accounts cost various different prices for different features and amounts of storage space.",
     "homepage": "https://fastmail.com",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [
       "android",
@@ -1426,17 +1493,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "soverin",
     "name": "Soverin",
     "description": "Soverin is based in the Netherlands and offers privacy-oriented email including custom domain name and optional web page too.",
     "homepage": "https://soverin.net/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [],
     "sources": [
@@ -1444,17 +1518,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "thexyz",
     "name": "Thexyz",
     "description": "Thexyz is a Canadian company offering privacy-conscious business email. There are low-price paid basic accounts with additional paid options for professional services such as MS Exchange and calendar sync. As well as the apps below, the service can also be used through any phone or computer app that supports IMAP (or Exchange if you’ve paid extra).",
     "homepage": "https://www.thexyz.com",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [
       "ios"
@@ -1464,17 +1545,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "kolab-now",
     "name": "Kolab Now",
     "description": "Kolab Now is a Swiss email provider with lots of extra services aimed at business people, including a calendar, file sharing, tasks and more. There’s a free trial, after which you pay a fee to continue using the service.",
     "homepage": "https://kolabnow.com/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [],
     "sources": [
@@ -1482,23 +1570,30 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "mailbox",
     "name": "mailbox",
     "description": "The German company mailbox offers email, online file storage and online office features such as calendars.",
     "homepage": "https://mailbox.org/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "email-server"
+      ],
+      "business": [
+        "communication"
+      ]
+    },
     "tags": [],
     "platforms": [
       "web"
@@ -1508,10 +1603,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/gmail/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "matomo",
@@ -1538,10 +1633,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "plausible-analytics",
@@ -1565,10 +1660,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "umami",
@@ -1593,10 +1688,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "goatcounter",
@@ -1621,10 +1716,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "statify-for-wordpress",
@@ -1646,10 +1741,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-analytics/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "etesync",
@@ -1669,10 +1764,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-calendar/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "firefox",
@@ -1700,10 +1795,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "librewolf",
@@ -1727,10 +1822,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "tor-browser",
@@ -1756,10 +1851,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-chrome/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "etherpad",
@@ -1785,10 +1880,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-drive/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "self-hosted-fonts",
@@ -1805,10 +1900,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-fonts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "system-fonts",
@@ -1823,17 +1918,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-fonts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "framaforms",
     "name": "Framaforms",
     "description": "Framaforms is an online survey service provided by the French\nFramasoft\ncollective based on the free and open source\nYakforms software.",
     "homepage": "https://framaforms.org/abc/en/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "low-code-platform"
+      ],
+      "business": [
+        "development"
+      ]
+    },
     "tags": [
       "open-source"
     ],
@@ -1845,17 +1947,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "liberaforms",
     "name": "Liberaforms",
     "description": "Liberaforms is a free and open source survey\nsoftware. You can either use free instances on the web or self-host\nit.",
     "homepage": "https://liberaforms.org/en",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "low-code-platform"
+      ],
+      "business": [
+        "development"
+      ]
+    },
     "tags": [
       "open-source"
     ],
@@ -1865,17 +1974,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "limesurvey",
     "name": "LimeSurvey",
     "description": "LimeSurvey is a free open source survey software, it can be used on the LimeSurvey.org site, or you can install it on your own server if you have one. The self-hosted version is completely free of charge, while the version hosted by LimeSurvey comes in free and paid versions.",
     "homepage": "https://limesurvey.org/",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "low-code-platform"
+      ],
+      "business": [
+        "development"
+      ]
+    },
     "tags": [
       "open-source",
       "self-hosted"
@@ -1886,17 +2002,24 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "nextcloud-forms",
     "name": "Nextcloud Forms",
     "description": "If you are using Nextcloud, the Forms extension is a good option for creating simple surveys and questionnaires.\nSurvey info and responses are kept private on your Nextcloud instance.",
     "homepage": "https://apps.nextcloud.com/apps/forms",
-    "applicationCategory": {},
+    "applicationCategory": {
+      "technical": [
+        "low-code-platform"
+      ],
+      "business": [
+        "development"
+      ]
+    },
     "tags": [],
     "platforms": [],
     "sources": [
@@ -1904,10 +2027,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-forms/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "jitsi-meet",
@@ -1935,34 +2058,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "bigbluebutton",
@@ -1989,34 +2112,34 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-hangouts/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-meet/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-teams/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/skype/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/zoom/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "openstreetmap",
@@ -2035,10 +2158,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "navigation-orientation-websites-based-on-osm",
@@ -2056,10 +2179,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "openstreetmap-based-mobile-apps",
@@ -2077,10 +2200,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "custom-maps-with-osm",
@@ -2095,10 +2218,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "osm-editors",
@@ -2119,10 +2242,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-maps/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "rss-really-simple-syndication",
@@ -2141,10 +2264,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-news/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "f-droid",
@@ -2163,10 +2286,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-play/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "do-you-really-need-recaptcha",
@@ -2191,10 +2314,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "honeypots",
@@ -2219,10 +2342,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "non-google-captchas",
@@ -2250,10 +2373,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-recaptcha/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "searx",
@@ -2279,10 +2402,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "mojeek",
@@ -2306,10 +2429,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "qwant",
@@ -2335,10 +2458,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "duckduckgo",
@@ -2365,10 +2488,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-search/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "deepl",
@@ -2389,10 +2512,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "libretranslate",
@@ -2412,10 +2535,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "apertium",
@@ -2435,10 +2558,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-translate/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "lutim",
@@ -2455,16 +2578,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/imgur/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/photobucket/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "pixelfed",
@@ -2483,10 +2606,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/instagram/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "wheretofind-me",
@@ -2503,10 +2626,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/keybase/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "keyoxide",
@@ -2527,10 +2650,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/keybase/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "distrochooser",
@@ -2547,16 +2670,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "ubuntu",
@@ -2573,16 +2696,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "linux-mint",
@@ -2599,16 +2722,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "elementary-os",
@@ -2626,16 +2749,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "zorin-os",
@@ -2654,16 +2777,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/mac-os/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/windows/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "write-freely",
@@ -2683,16 +2806,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "plume",
@@ -2709,16 +2832,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "ghost",
@@ -2736,22 +2859,22 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/substack/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "wordpress-federated",
@@ -2766,10 +2889,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/medium/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "gathio",
@@ -2786,10 +2909,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "gettogether",
@@ -2808,10 +2931,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/meetup/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "libreoffice",
@@ -2840,10 +2963,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "thunderbird",
@@ -2867,10 +2990,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/microsoft-office/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "luanti",
@@ -2893,10 +3016,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/minecraft/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "liberapay",
@@ -2913,10 +3036,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "open-collective",
@@ -2931,10 +3054,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/patreon/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "wallabag",
@@ -2954,10 +3077,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/pocket/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "tildes",
@@ -2974,10 +3097,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "postmill",
@@ -2995,10 +3118,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "lemmy",
@@ -3017,10 +3140,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/reddit/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "funkwhale",
@@ -3040,10 +3163,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/soundcloud/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "librespeed",
@@ -3060,10 +3183,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/speedtest.net/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "spliit-app",
@@ -3087,16 +3210,16 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/splitwise/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       },
       {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/tricount/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "good-old-games-gog",
@@ -3113,10 +3236,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "itch-io",
@@ -3137,10 +3260,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "humble-store",
@@ -3157,10 +3280,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "open-source-games",
@@ -3179,10 +3302,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/steam/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "prism-break",
@@ -3199,10 +3322,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "privacyguides",
@@ -3219,10 +3342,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "delightful-lists",
@@ -3239,10 +3362,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "free-software-directory",
@@ -3259,10 +3382,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "opensource-builders",
@@ -3279,10 +3402,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "surveillance-self-defense",
@@ -3299,10 +3422,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/switching.software/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "lufi",
@@ -3324,10 +3447,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/wetransfer/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "send",
@@ -3349,10 +3472,10 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/wetransfer/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   },
   {
     "id": "peertube",
@@ -3373,9 +3496,9 @@
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/youtube/",
         "license": "CC-BY-SA-4.0",
-        "fetchedAt": "2026-01-04T10:57:31.651Z"
+        "fetchedAt": "2026-01-05T16:53:56.392Z"
       }
     ],
-    "updatedAt": "2026-01-04"
+    "updatedAt": "2026-01-05"
   }
 ]

@@ -48,7 +48,8 @@
         "API Gateway",
         "Remote Procedure Call",
         "API Management",
-        "api-management"
+        "api-management",
+        "api-infrastructure"
       ]
     },
     "automation": {
@@ -199,7 +200,8 @@
         "continuous-integration",
         "continuous-delivery",
         "DevOps",
-        "CI/CD"
+        "CI/CD",
+        "ci-cd-platforms"
       ]
     },
     "cloud-storage": {
@@ -348,7 +350,8 @@
         "cms",
         "headless-cms",
         "website-builder",
-        "website-builders"
+        "website-builders",
+        "blogging-platforms"
       ]
     },
     "customer-relationship-management": {
@@ -363,7 +366,9 @@
       },
       "aliases": [
         "crm",
-        "customer-management"
+        "customer-management",
+        "Engage",
+        "crm-systems"
       ]
     },
     "data-analytics": {
@@ -383,7 +388,9 @@
         "Analytics",
         "Big Data",
         "Data Warehouse",
-        "Data analytics"
+        "Data analytics",
+        "etl-data-integration",
+        "Data processing"
       ]
     },
     "database": {
@@ -432,7 +439,8 @@
         "gitops",
         "infrastructure-as-code",
         "version-control",
-        "DevOps"
+        "DevOps",
+        "Feature Flagging"
       ]
     },
     "distributed-tracing": {
@@ -495,7 +503,8 @@
         "documentation",
         "document-management-system",
         "dms",
-        "file-management"
+        "file-management",
+        "secure-encrypted-notes"
       ]
     },
     "e-commerce": {
@@ -510,7 +519,8 @@
       },
       "aliases": [
         "ecommerce",
-        "online-store"
+        "online-store",
+        "invoicing-payments"
       ]
     },
     "e-learning": {
@@ -559,7 +569,8 @@
       "aliases": [
         "email",
         "email-client",
-        "mail-server"
+        "mail-server",
+        "gmail"
       ]
     },
     "file-sharing": {
@@ -698,7 +709,8 @@
         "Operations",
         "General Orchestration",
         "Management tools",
-        "server-control-panel"
+        "server-control-panel",
+        "Storage migration"
       ]
     },
     "iot": {
@@ -730,7 +742,9 @@
         "note-taking",
         "personal-knowledge-management-pkm",
         "pkm",
-        "notes"
+        "notes",
+        "bookmark-managers",
+        "evernote"
       ]
     },
     "llm-inference": {
@@ -798,7 +812,8 @@
       "aliases": [
         "low-code-no-code",
         "form-builder",
-        "no-code"
+        "no-code",
+        "google-forms"
       ]
     },
     "marketing-automation": {
@@ -814,7 +829,8 @@
       "aliases": [
         "email-marketing",
         "marketing-software",
-        "social-media-management"
+        "social-media-management",
+        "email-marketing-newsletters"
       ]
     },
     "media": {
@@ -881,7 +897,8 @@
         "Streaming & Messaging",
         "Messaging",
         "message-broker",
-        "mq"
+        "mq",
+        "Stream data processing"
       ]
     },
     "messaging": {
@@ -942,7 +959,8 @@
         "mlops",
         "Artificial intelligence & machine learning",
         "Generative AI services",
-        "ML platform"
+        "ML platform",
+        "Distributed Training"
       ]
     },
     "monitoring": {
@@ -1005,7 +1023,8 @@
         "dns",
         "network-infrastructure",
         "network-management",
-        "Network connectivity"
+        "Network connectivity",
+        "Premium networking"
       ]
     },
     "object-storage": {
@@ -1105,7 +1124,8 @@
         "language",
         "compiler",
         "interpreter",
-        "Programming Languages"
+        "Programming Languages",
+        "Languages"
       ]
     },
     "project-management": {
@@ -1196,7 +1216,9 @@
         "secrets-management",
         "password-manager",
         "cybersecurity",
-        "Security & identity"
+        "Security & identity",
+        "Security and risk management",
+        "Governance, Policy & Security"
       ]
     },
     "serverless-functions": {
@@ -1221,7 +1243,8 @@
         "faas",
         "lambda",
         "Embedded Functions",
-        "Hosted Platforms"
+        "Hosted Platforms",
+        "Serverless apps"
       ]
     },
     "service-mesh": {
@@ -1273,7 +1296,8 @@
         "Developer tools",
         "Tooling",
         "ai-coding-assistants",
-        "Build"
+        "Build",
+        "frontend-developer"
       ]
     },
     "static-site-generator": {

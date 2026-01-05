@@ -80,7 +80,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CA"
     },
     {
       "identifier": "3commas",
@@ -103,6 +104,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "ES",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -139,6 +141,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "automation",
@@ -529,6 +532,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -673,6 +677,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {}
     },
     {
@@ -743,7 +748,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "activeloop",
@@ -937,7 +943,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "adobe-after-effects",
@@ -947,7 +954,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "adobe-analytics",
@@ -997,7 +1005,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "adobe-lightroom",
@@ -1037,7 +1046,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "adobe-sign",
@@ -1170,7 +1180,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "GB"
     },
     {
       "identifier": "afi-ai",
@@ -1239,6 +1250,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -1434,6 +1446,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ml-platform",
@@ -1576,13 +1589,17 @@
       "applicationCategory": {
         "technical": [
           "etl-data-integration",
-          "change-data-capture-cdc"
+          "change-data-capture-cdc",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -1692,7 +1709,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "akamas",
@@ -1729,6 +1747,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -1754,7 +1773,8 @@
           "accounting-and-erp",
           "invoicing-payments",
           "accounting-software",
-          "expense-management"
+          "expense-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
@@ -1763,7 +1783,8 @@
           "web"
         ],
         "business": [
-          "finance"
+          "finance",
+          "sales"
         ]
       },
       "tags": [
@@ -1787,7 +1808,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "FR"
     },
     {
       "identifier": "akka",
@@ -1800,6 +1822,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -1910,6 +1933,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -1934,6 +1958,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -2059,7 +2084,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "FR"
     },
     {
       "identifier": "algorithmia",
@@ -2363,13 +2389,17 @@
         "technical": [
           "frontend-developer",
           "headless-commerce",
-          "frontend-e-commerce-solutions"
+          "frontend-e-commerce-solutions",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -2470,6 +2500,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "FR",
       "applicationCategory": {}
     },
     {
@@ -3797,7 +3828,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "amazon-textract",
@@ -4034,7 +4066,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "angular",
@@ -4048,6 +4081,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4071,6 +4105,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4095,6 +4130,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "devops",
@@ -4257,6 +4293,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "CA",
       "applicationCategory": {
         "technical": [
           "security"
@@ -4354,6 +4391,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "workflow-automation"
@@ -4374,6 +4412,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "knowledge-management",
@@ -4437,6 +4476,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -4457,6 +4497,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -4481,6 +4522,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -4503,6 +4545,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4521,6 +4564,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -4545,6 +4589,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4573,6 +4618,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "remote-device-management"
@@ -4593,6 +4639,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -4614,6 +4661,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "database"
@@ -4661,6 +4709,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4683,6 +4732,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -4705,6 +4755,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4731,6 +4782,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4752,6 +4804,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -4777,6 +4830,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4804,6 +4858,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -4828,6 +4883,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -4852,6 +4908,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "database"
@@ -4875,6 +4932,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4900,6 +4958,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -4922,6 +4981,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4949,6 +5009,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4973,6 +5034,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -4998,6 +5060,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "business-intelligence",
@@ -5041,6 +5104,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -5062,6 +5126,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -5084,6 +5149,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -5097,6 +5163,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ml-platform",
@@ -5121,6 +5188,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -5346,6 +5414,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -5462,6 +5531,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "software-development-tool",
@@ -5510,6 +5580,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -5601,7 +5672,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "apple-notes",
@@ -5710,6 +5782,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -5730,7 +5803,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IL"
     },
     {
       "identifier": "appneta",
@@ -5743,6 +5817,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -5806,6 +5881,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -6176,7 +6252,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "arcgis-server",
@@ -6354,6 +6431,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ci-cd",
@@ -6577,13 +6655,17 @@
         "technical": [
           "etl-data-integration",
           "stream-processing",
-          "change-data-capture-cdc"
+          "change-data-capture-cdc",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -6763,7 +6845,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "aserto",
@@ -6977,6 +7060,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -7024,6 +7108,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {}
     },
     {
@@ -7105,13 +7190,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "crm-systems"
+          "crm-systems",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -7198,7 +7287,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "GB"
     },
     {
       "identifier": "autenti",
@@ -7226,7 +7316,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "authelia",
@@ -7282,6 +7373,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -7599,6 +7691,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -9490,6 +9583,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "devops"
@@ -10295,6 +10389,7 @@
       "vettedBy": [
         "cloud-service-map"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions"
@@ -11858,6 +11953,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -11923,6 +12019,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -11947,6 +12044,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -12154,7 +12252,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IL"
     },
     {
       "identifier": "basebox",
@@ -12269,6 +12368,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -12315,6 +12415,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -12340,7 +12441,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -12370,7 +12472,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "beekeeper-studio",
@@ -12691,7 +12794,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "bigquery",
@@ -12772,13 +12876,17 @@
       "applicationCategory": {
         "technical": [
           "invoicing-payments",
-          "subscription-billing-management"
+          "subscription-billing-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -12806,13 +12914,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "email-marketing-newsletters"
+          "email-marketing-newsletters",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -12887,7 +12999,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "AU"
     },
     {
       "identifier": "bitly",
@@ -12897,7 +13010,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "bitwarden",
@@ -12989,6 +13103,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -13020,7 +13135,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "blazingcdn",
@@ -13108,6 +13224,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "NL",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -13195,6 +13312,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -13280,7 +13398,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "bluemind",
@@ -13317,6 +13436,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
           "decentralized-social-networks"
@@ -13340,6 +13460,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -13364,6 +13485,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -13388,6 +13510,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -13399,6 +13522,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "EE",
       "applicationCategory": {
         "technical": [
           "paas",
@@ -13471,13 +13595,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "bookmark-managers"
+          "bookmark-managers",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -13760,7 +13888,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "boxcryptor",
@@ -13809,7 +13938,8 @@
         "technical": [
           "link-management-shorteners",
           "bookmark-managers",
-          "url-shortening"
+          "url-shortening",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
@@ -13818,7 +13948,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "content-management"
         ]
       },
       "tags": [
@@ -14064,7 +14195,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "bucketeer",
@@ -14077,7 +14218,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "budibase",
@@ -14621,6 +14772,12 @@
       "applicationCategory": {
         "platforms": [
           "linux"
+        ],
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
         ]
       }
     },
@@ -14915,7 +15072,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "campfire",
@@ -14956,6 +15114,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {}
     },
     {
@@ -15101,7 +15260,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CN"
     },
     {
       "identifier": "capgo",
@@ -15313,6 +15473,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -15344,6 +15505,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -15357,6 +15519,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -15563,6 +15726,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -15614,6 +15778,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -15638,6 +15803,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "NZ",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -15730,7 +15896,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "GB"
     },
     {
       "identifier": "cdevents",
@@ -15886,6 +16053,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -15933,6 +16101,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -16065,6 +16234,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -16461,7 +16631,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "chaterm",
@@ -16503,7 +16674,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "chatmd",
@@ -16653,6 +16825,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "DE",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -16714,6 +16887,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -16735,6 +16909,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -16759,6 +16934,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -16783,6 +16959,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -16871,6 +17048,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -16895,6 +17073,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -16919,6 +17098,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -16943,6 +17123,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -16967,6 +17148,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -17052,6 +17234,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -17086,7 +17269,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "chrome-enterprise-premium",
@@ -17214,6 +17398,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "team-chat-messaging",
@@ -17254,7 +17439,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "circleci",
@@ -17288,7 +17474,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "cisco-secure-access",
@@ -17308,7 +17495,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "ciso-assistant-ce",
@@ -17495,6 +17683,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -17520,6 +17709,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -17863,7 +18053,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "cline",
@@ -18457,6 +18648,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "PT",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -18834,6 +19026,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ci-cd",
@@ -18993,7 +19186,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "cloudflare-analytics",
@@ -19046,6 +19240,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -19070,6 +19265,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "serverless-functions"
@@ -19093,6 +19289,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "network-security"
@@ -19168,16 +19365,21 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "bookmark-managers",
-          "browser-extensions"
+          "browser-extensions",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -19312,13 +19514,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "etl-data-integration"
+          "etl-data-integration",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -19385,6 +19591,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -19658,13 +19865,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "etl-data-integration"
+          "etl-data-integration",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -19878,7 +20089,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "codesys-automation-server",
@@ -20288,7 +20500,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "comma",
@@ -20301,13 +20514,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "blogging-platforms"
+          "blogging-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -20379,6 +20596,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -20464,7 +20682,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "compose-edge-computing",
@@ -20934,6 +21159,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {}
     },
     {
@@ -20947,6 +21173,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -20968,7 +21195,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "constellation",
@@ -21666,7 +21894,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IL"
     },
     {
       "identifier": "coredge-kubernetes-platform",
@@ -21724,6 +21953,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -21798,6 +22028,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -22063,6 +22294,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -22084,6 +22316,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -22191,7 +22424,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "coveo",
@@ -22201,7 +22435,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CA"
     },
     {
       "identifier": "cozy",
@@ -22212,6 +22447,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "cloud-storage",
@@ -22296,7 +22532,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "craft",
@@ -22424,7 +22661,8 @@
           "accounting-and-erp",
           "invoicing-payments",
           "accounting-software",
-          "fintech-infrastructure"
+          "fintech-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
@@ -22433,7 +22671,8 @@
           "web"
         ],
         "business": [
-          "finance"
+          "finance",
+          "sales"
         ]
       },
       "tags": [
@@ -22991,6 +23230,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -23013,6 +23253,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -23128,7 +23369,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "cyberark-conjur",
@@ -23141,6 +23383,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -23506,7 +23749,8 @@
       "applicationCategory": {
         "technical": [
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -23543,7 +23787,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "dash",
@@ -23657,6 +23908,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "web-analytics",
@@ -23843,7 +24095,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "datacore-puls8",
@@ -23856,6 +24109,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -23877,6 +24131,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -23923,7 +24178,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CZ"
     },
     {
       "identifier": "dataiku",
@@ -24098,6 +24354,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -24119,6 +24376,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -24140,6 +24398,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IE",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -24178,7 +24437,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "AU"
     },
     {
       "identifier": "dax-studio",
@@ -24319,6 +24579,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -24544,7 +24805,17 @@
         "cncf-landscape"
       ],
       "vendorCountry": "US",
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "deepstream",
@@ -24620,7 +24891,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DE"
     },
     {
       "identifier": "dell-emc",
@@ -24633,6 +24905,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -24761,6 +25034,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CA",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -24918,7 +25192,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "develocity",
@@ -24931,6 +25215,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -25291,7 +25576,8 @@
         "technical": [
           "workflow-automation",
           "ci-cd-platforms",
-          "infrastructure-as-code-iac"
+          "infrastructure-as-code-iac",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -25300,7 +25586,11 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
+        ],
+        "developer": [
+          "ci-cd"
         ]
       },
       "tags": [
@@ -25326,6 +25616,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "collaboration"
@@ -25368,6 +25659,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "_needs-review"
@@ -25403,6 +25695,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "content-management-system"
@@ -25472,6 +25765,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "_needs-review"
@@ -25569,7 +25863,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "discourse",
@@ -25846,6 +26141,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -25871,6 +26167,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -25902,6 +26199,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -25932,6 +26230,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -25956,6 +26255,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-management"
@@ -26160,6 +26460,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "static-site-generator"
@@ -26210,7 +26511,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "docuware",
@@ -26220,7 +26522,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DE"
     },
     {
       "identifier": "doit-kcntp",
@@ -26442,6 +26745,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -26506,6 +26810,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -26527,6 +26832,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -26551,6 +26857,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -26898,7 +27205,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "drivescale",
@@ -26911,6 +27219,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IE",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -26987,6 +27296,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "relational-database"
@@ -27091,6 +27401,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -27128,6 +27439,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "linux",
@@ -27261,6 +27573,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -27312,7 +27625,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "dynamics-365-commerce",
@@ -27364,6 +27678,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -27603,6 +27918,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -27651,6 +27967,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -27664,6 +27981,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -27685,7 +28003,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "eclipse-che",
@@ -27698,6 +28017,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -27745,6 +28065,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -27919,6 +28240,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -27942,6 +28264,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -27984,6 +28307,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -28023,6 +28347,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "relational-database"
@@ -28043,6 +28368,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "relational-database"
@@ -28145,6 +28471,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -28538,7 +28865,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "enpass",
@@ -28644,6 +28972,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "devops"
@@ -28906,6 +29235,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -28961,6 +29291,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -29058,7 +29389,8 @@
         "technical": [
           "messaging",
           "marketing-automation",
-          "crm-systems"
+          "crm-systems",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
@@ -29071,7 +29403,8 @@
         ],
         "business": [
           "communication",
-          "marketing"
+          "marketing",
+          "sales"
         ]
       },
       "tags": [
@@ -29132,6 +29465,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -29428,7 +29764,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "eventmesh",
@@ -29441,6 +29778,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -29464,13 +29802,17 @@
         "technical": [
           "crm-systems",
           "erp-systems",
-          "hr-management-systems-hrms"
+          "hr-management-systems-hrms",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -29536,7 +29878,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "evershop",
@@ -29834,6 +30177,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "accounting-software",
@@ -29953,6 +30297,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -30009,7 +30354,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "facebook-messenger",
@@ -30019,7 +30365,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "facette",
@@ -30178,6 +30525,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "llm-application-frameworks",
@@ -30214,7 +30562,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "fastly-compute-edge",
@@ -30227,6 +30576,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "serverless-functions"
@@ -30248,6 +30598,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "AU",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -30263,7 +30614,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "fathom",
@@ -30330,13 +30682,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "bookmark-managers"
+          "bookmark-managers",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -30451,7 +30807,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "featurevisor",
@@ -30823,7 +31189,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "finale",
@@ -30874,6 +31241,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "financial-data"
@@ -31153,6 +31521,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-runtime",
@@ -31260,6 +31629,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -31382,7 +31752,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "fiware",
@@ -31460,7 +31831,8 @@
       "applicationCategory": {
         "technical": [
           "paas",
-          "feature-flags"
+          "feature-flags",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -31469,10 +31841,12 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "ci-cd"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -31713,13 +32087,17 @@
         "technical": [
           "invoicing-payments",
           "cap-table-management",
-          "contractor-management"
+          "contractor-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       }
     },
@@ -31800,6 +32178,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "message-queue"
@@ -31825,13 +32204,20 @@
       ],
       "applicationCategory": {
         "technical": [
-          "feature-flags"
+          "feature-flags",
+          "devops"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -31946,6 +32332,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "linux"
@@ -32004,6 +32391,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -32073,6 +32461,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -32428,6 +32817,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "UA",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -32448,6 +32838,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "UA",
       "applicationCategory": {
         "technical": [
           "devops"
@@ -32655,6 +33046,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -32679,6 +33071,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -32700,13 +33093,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "blogging-platforms"
+          "blogging-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -32768,6 +33165,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "FR",
       "selfHostable": true
     },
     {
@@ -32835,7 +33233,8 @@
           "invoicing-payments",
           "accounting-software",
           "expense-management",
-          "accounting-and-erp"
+          "accounting-and-erp",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
@@ -32844,7 +33243,8 @@
           "web"
         ],
         "business": [
-          "finance"
+          "finance",
+          "sales"
         ]
       },
       "tags": [
@@ -32911,13 +33311,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "crm-systems"
+          "crm-systems",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -33017,7 +33421,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "freeats",
@@ -33094,6 +33499,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -33376,6 +33782,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -33862,6 +34269,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "cloud-storage",
@@ -33944,7 +34352,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "gatsby",
@@ -34475,13 +34884,17 @@
       "applicationCategory": {
         "technical": [
           "blogging-platforms",
-          "traditional-flat-file-cms"
+          "traditional-flat-file-cms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -34886,7 +35299,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "github-actions",
@@ -34986,6 +35400,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "devops",
@@ -35036,6 +35451,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "devops"
@@ -35248,6 +35664,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IE",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -35479,7 +35896,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "gnome",
@@ -35525,6 +35943,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -35763,6 +36182,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -35782,7 +36202,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "JP"
     },
     {
       "identifier": "go-feature-flag",
@@ -35795,7 +36216,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "go-zero",
@@ -35909,7 +36340,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "godel-scheduler",
@@ -36045,7 +36477,15 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "vendorCountry": "JP",
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "goldilocks",
@@ -36150,7 +36590,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-analytics-for-firebase",
@@ -36178,7 +36619,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-chat",
@@ -36188,7 +36630,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-chrome",
@@ -36198,7 +36641,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-cloud",
@@ -36208,7 +36652,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-cloud-app",
@@ -36577,7 +37022,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-domains",
@@ -36597,7 +37043,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-fonts",
@@ -36617,7 +37064,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-hangouts",
@@ -36627,7 +37075,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-keep",
@@ -36637,7 +37086,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-kubernetes-engine-gke",
@@ -36673,7 +37123,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-maps-platform",
@@ -36693,7 +37144,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-my-maps",
@@ -36745,7 +37197,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-play",
@@ -36755,7 +37208,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-recaptcha",
@@ -36811,7 +37265,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-stackdriver",
@@ -36855,7 +37310,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "google-workspace",
@@ -36865,7 +37321,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "googleforms",
@@ -36888,6 +37345,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -36909,7 +37367,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "goupile",
@@ -36942,6 +37401,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "AU",
       "applicationCategory": {
         "platforms": [
           "web"
@@ -36996,6 +37456,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -37183,7 +37644,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "grammalecte",
@@ -37476,6 +37944,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "security",
@@ -37542,6 +38011,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -37858,6 +38328,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -37919,6 +38390,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -37943,6 +38415,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "remote-device-management"
@@ -38002,17 +38475,22 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "invoicing-payments",
           "payment-infrastructure",
-          "course-creation-platforms"
+          "course-creation-platforms",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       }
     },
@@ -38107,6 +38585,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -38168,6 +38647,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "database"
@@ -38227,6 +38707,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -38260,6 +38741,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "CL",
       "applicationCategory": {
         "platforms": [
           "linux"
@@ -38338,6 +38820,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -38428,6 +38911,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -38451,6 +38935,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -38465,7 +38950,8 @@
       "applicationCategory": {
         "technical": [
           "paas",
-          "ci-cd-platforms"
+          "ci-cd-platforms",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -38474,10 +38960,12 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "ci-cd"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -38564,7 +39052,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "GB"
     },
     {
       "identifier": "hashicorp-consul-service-on-azure",
@@ -38595,7 +39084,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "hasura",
@@ -38644,7 +39140,8 @@
         "technical": [
           "paas",
           "ci-cd-platforms",
-          "infrastructure-as-code-iac"
+          "infrastructure-as-code-iac",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -38653,10 +39150,12 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "ci-cd"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -39055,7 +39554,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "helper",
@@ -39145,6 +39645,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -39169,6 +39670,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -39452,12 +39954,18 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "NG",
       "applicationCategory": {
         "technical": [
-          "api-gateway"
+          "api-gateway",
+          "security"
         ],
         "developer": [
-          "api-gateway"
+          "api-gateway",
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       }
     },
@@ -39496,6 +40004,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -39517,13 +40026,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-infrastructure"
+          "api-infrastructure",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -39845,7 +40358,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "hostgator",
@@ -39855,7 +40378,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "hostinger-vps",
@@ -40004,6 +40528,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -40028,6 +40553,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -40041,6 +40567,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -40120,6 +40647,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -40222,7 +40750,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "hugin",
@@ -40550,6 +41079,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -40694,13 +41224,17 @@
       "applicationCategory": {
         "technical": [
           "email-marketing-newsletters",
-          "content-publishing"
+          "content-publishing",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -40755,6 +41289,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -40779,6 +41314,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -40800,6 +41336,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -40824,6 +41361,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -40848,6 +41386,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -40889,6 +41428,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -40910,6 +41450,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -41142,7 +41683,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "iguazio",
@@ -41223,6 +41765,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "FR",
       "applicationCategory": {}
     },
     {
@@ -41373,13 +41916,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "etl-data-integration"
+          "etl-data-integration",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -41522,6 +42069,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "project-management"
@@ -41557,6 +42105,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -41578,6 +42127,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -41655,6 +42205,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -41679,6 +42230,7 @@
         "cncf-landscape",
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "low-code-platform",
@@ -41965,7 +42517,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "insights",
@@ -42078,6 +42631,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {}
     },
     {
@@ -42091,6 +42645,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -42213,6 +42768,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -42262,7 +42818,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "HU"
     },
     {
       "identifier": "interlink",
@@ -42348,6 +42905,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -42425,7 +42983,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "BE"
     },
     {
       "identifier": "invision-community",
@@ -42450,13 +43009,17 @@
         "technical": [
           "invoicing-payments",
           "expense-management",
-          "freelancer-tools"
+          "freelancer-tools",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -42820,6 +43383,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -43014,6 +43578,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "automation"
@@ -43068,6 +43633,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -43428,7 +43994,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "jawgmaps",
@@ -43645,7 +44218,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CZ"
     },
     {
       "identifier": "jetpero",
@@ -43668,6 +44242,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -43731,6 +44306,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -43764,6 +44340,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -43803,13 +44380,17 @@
       "applicationCategory": {
         "technical": [
           "etl-data-integration",
-          "integration-platforms"
+          "integration-platforms",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -43874,7 +44455,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "business": [
           "content-management"
@@ -43932,7 +44514,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "jottacloud",
@@ -44251,7 +44834,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -44314,6 +44898,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "KR",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -44540,6 +45125,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -44630,6 +45216,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ml-platform",
@@ -44651,7 +45238,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "kajabi-communities",
@@ -45066,13 +45654,17 @@
       "applicationCategory": {
         "technical": [
           "bookmark-managers",
-          "read-it-later-knowledge-hubs"
+          "read-it-later-knowledge-hubs",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -45315,7 +45907,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "KR"
     },
     {
       "identifier": "kde-plasma-5",
@@ -45548,13 +46141,17 @@
       "applicationCategory": {
         "technical": [
           "secure-encrypted-notes",
-          "password-managers"
+          "password-managers",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -45742,7 +46339,8 @@
           "workflow-automation",
           "container-orchestration",
           "etl-data-integration",
-          "container-management"
+          "container-management",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
@@ -45755,7 +46353,8 @@
         ],
         "business": [
           "operations",
-          "productivity"
+          "productivity",
+          "analytics"
         ]
       },
       "tags": [
@@ -46143,6 +46742,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "business-intelligence",
@@ -46198,6 +46798,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -46370,6 +46971,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IT",
       "applicationCategory": {}
     },
     {
@@ -46513,6 +47115,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "TW",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -46534,6 +47137,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -46932,7 +47536,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "kots",
@@ -47024,6 +47635,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -47046,6 +47658,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "ES",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -47118,7 +47731,8 @@
         "technical": [
           "marketing-automation",
           "crm-systems",
-          "sales-automation"
+          "sales-automation",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
@@ -47127,7 +47741,8 @@
           "web"
         ],
         "business": [
-          "marketing"
+          "marketing",
+          "sales"
         ]
       },
       "tags": [
@@ -47152,6 +47767,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "NL",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -47178,6 +47794,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -47202,6 +47819,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ml-platform",
@@ -47315,6 +47933,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ci-cd",
@@ -47521,6 +48140,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -47919,7 +48539,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "kubeflow-notebooks",
@@ -47992,7 +48622,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "kubegateway",
@@ -48411,6 +49051,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -48652,6 +49293,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -48711,6 +49353,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -48949,6 +49592,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IT",
       "applicationCategory": {
         "technical": [
           "link-management-shorteners",
@@ -49107,7 +49751,18 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "vendorCountry": "US",
+      "applicationCategory": {
+        "technical": [
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
     },
     {
       "identifier": "la-suite-drive",
@@ -49239,6 +49894,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "web-browsers"
@@ -49337,6 +49993,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "EE",
       "applicationCategory": {
         "technical": [
           "llm-application-frameworks",
@@ -49519,6 +50176,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "AR",
       "applicationCategory": {
         "technical": [
           "translation-management"
@@ -49581,7 +50239,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "latex",
@@ -49703,7 +50362,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "layotto",
@@ -50205,6 +50874,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "office-suite"
@@ -50229,6 +50899,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "office-suite"
@@ -50396,6 +51067,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -50739,7 +51411,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IE"
     },
     {
       "identifier": "linkerd",
@@ -50817,7 +51490,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "EE"
     },
     {
       "identifier": "linkwarden",
@@ -50832,13 +51506,17 @@
       "applicationCategory": {
         "technical": [
           "bookmark-managers",
-          "read-it-later-knowledge-hubs"
+          "read-it-later-knowledge-hubs",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -51334,7 +52012,8 @@
       "applicationCategory": {
         "technical": [
           "baas",
-          "api-infrastructure"
+          "api-infrastructure",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -51343,7 +52022,8 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "api-gateway"
         ]
       },
       "tags": [
@@ -51782,6 +52462,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -51822,6 +52503,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -51950,6 +52632,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -51957,7 +52640,8 @@
           "etl-data-integration",
           "monitoring",
           "stream-processing",
-          "software-development-tool"
+          "software-development-tool",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
@@ -52157,6 +52841,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "NO",
       "applicationCategory": {
         "technical": [
           "video-editors"
@@ -52451,6 +53136,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
           "container-management",
@@ -52502,13 +53188,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "frontend-developer"
+          "frontend-developer",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -52678,7 +53368,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "mackeeper",
@@ -52688,7 +53379,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "mackerel",
@@ -52758,7 +53450,8 @@
       "applicationCategory": {
         "technical": [
           "workflow-automation",
-          "etl-data-integration"
+          "etl-data-integration",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
@@ -52767,7 +53460,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "analytics"
         ]
       },
       "tags": [
@@ -53070,6 +53764,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -53124,7 +53819,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "manageengine-opmanager",
@@ -53134,7 +53830,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "manageiq",
@@ -53329,7 +54026,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "maple",
@@ -53595,7 +54293,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "mastodon",
@@ -53869,6 +54568,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "marketing-automation"
@@ -54318,7 +55018,18 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "vendorCountry": "US",
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "meilisearch",
@@ -54524,7 +55235,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -54715,6 +55427,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -54749,6 +55462,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-management"
@@ -54766,7 +55480,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "NL"
     },
     {
       "identifier": "messenger",
@@ -54790,6 +55505,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "business-intelligence",
@@ -54928,6 +55644,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "PL",
       "applicationCategory": {
         "technical": [
           "web-framework"
@@ -55190,7 +55907,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "microsoft-access",
@@ -55417,7 +56135,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "microsoft-outlook",
@@ -55553,7 +56272,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "microsoft-translator",
@@ -55573,7 +56293,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "microsoft-whiteboard",
@@ -55613,7 +56334,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "midday",
@@ -55629,7 +56351,8 @@
           "invoicing-payments",
           "accounting-software",
           "freelancer-tools",
-          "accounting-and-erp"
+          "accounting-and-erp",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
@@ -55638,7 +56361,8 @@
           "web"
         ],
         "business": [
-          "finance"
+          "finance",
+          "sales"
         ]
       },
       "tags": [
@@ -55913,7 +56637,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "GB"
     },
     {
       "identifier": "minecraft",
@@ -56110,6 +56835,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -56123,6 +56849,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -56217,7 +56944,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "mixpost",
@@ -56422,7 +57150,8 @@
       "applicationCategory": {
         "technical": [
           "low-code-platform",
-          "api-infrastructure"
+          "api-infrastructure",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -56432,6 +57161,9 @@
         ],
         "business": [
           "development"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -56507,6 +57239,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -56565,6 +57298,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "wiki-software"
@@ -56667,6 +57401,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "budgeting-apps"
@@ -56721,6 +57456,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -56862,7 +57598,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "moosefs",
@@ -56896,6 +57639,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -56979,6 +57723,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "BE",
       "applicationCategory": {
         "technical": [
           "messaging"
@@ -57215,6 +57960,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -57266,6 +58012,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -57386,6 +58133,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "business-intelligence"
@@ -57460,6 +58208,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "database",
@@ -57482,6 +58231,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "SE",
       "applicationCategory": {
         "technical": [
           "database-management"
@@ -57599,7 +58349,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "nanelo",
@@ -57696,6 +58447,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -57912,6 +58664,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-databases-sql",
@@ -57981,7 +58734,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "netapp",
@@ -57994,6 +58754,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -58100,7 +58861,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "netflix-eureka",
@@ -58113,6 +58875,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -58134,6 +58897,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -58211,7 +58975,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "netlify-functions",
@@ -58224,6 +58989,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -58248,6 +59014,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -58371,6 +59138,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -58436,6 +59204,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "DE",
       "selfHostable": true,
       "applicationCategory": {
         "business": [
@@ -58482,7 +59251,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DE"
     },
     {
       "identifier": "nextcloud-hub",
@@ -58495,6 +59265,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "collaboration"
@@ -58510,6 +59281,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -58525,7 +59297,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DE"
     },
     {
       "identifier": "nextcloud-signaling",
@@ -58555,6 +59328,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "social-networking"
@@ -58573,6 +59347,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -58597,6 +59372,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -58641,6 +59417,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "serverless-functions"
@@ -58750,6 +59527,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -58909,6 +59687,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-management"
@@ -59251,6 +60030,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-management",
@@ -59312,7 +60092,8 @@
         "technical": [
           "website-builders",
           "frontend-developer",
-          "content-management-system"
+          "content-management-system",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -59321,7 +60102,8 @@
           "web"
         ],
         "business": [
-          "content-management"
+          "content-management",
+          "development"
         ]
       },
       "tags": [
@@ -59394,7 +60176,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "notepad",
@@ -59434,7 +60217,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -59490,7 +60274,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "novu",
@@ -59631,13 +60416,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "blogging-platforms"
+          "blogging-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -59787,6 +60576,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -59808,6 +60598,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -59829,6 +60620,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -60053,6 +60845,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -60113,6 +60906,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -60136,6 +60930,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "CA",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -60428,13 +61223,17 @@
       "applicationCategory": {
         "technical": [
           "crm-systems",
-          "erp-systems"
+          "erp-systems",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -60479,6 +61278,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "accounting-and-erp"
@@ -60542,6 +61342,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "PL",
       "applicationCategory": {
         "technical": [
           "content-management-system"
@@ -60642,6 +61443,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -61131,7 +61933,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "onegeo-suite",
@@ -61161,7 +61964,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "onetrust",
@@ -61171,7 +61975,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "oneuptime",
@@ -61259,13 +62064,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "frontend-developer"
+          "frontend-developer",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -61382,7 +62191,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
     },
     {
       "identifier": "opale",
@@ -61561,6 +62380,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "linux"
@@ -61578,7 +62398,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "open-notebook",
@@ -61883,6 +62713,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "bi-platforms",
@@ -62275,7 +63106,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "openfga",
@@ -62733,6 +63574,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "KR",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -62934,7 +63776,8 @@
         "technical": [
           "knowledge-management",
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -63481,7 +64324,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "openssh",
@@ -63520,6 +64364,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -63886,6 +64731,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -64183,6 +65029,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -64238,7 +65085,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "optimoffice",
@@ -64299,6 +65147,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -64323,6 +65172,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -64344,6 +65194,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -64378,6 +65229,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -64399,7 +65251,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "orama",
@@ -64446,6 +65299,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "business-application"
@@ -64539,6 +65393,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IN",
       "applicationCategory": {
         "technical": [
           "project-management",
@@ -64984,7 +65839,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "overops",
@@ -64997,6 +65853,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IL",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -65169,6 +66026,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "file-management"
@@ -65186,6 +66044,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "data-management-platform"
@@ -65335,6 +66194,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -65439,6 +66299,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -65606,13 +66467,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "blogging-platforms"
+          "blogging-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -65628,7 +66493,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "pagure",
@@ -65787,6 +66653,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "CN",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -65818,7 +66685,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "pandoc",
@@ -65891,6 +66759,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -66395,7 +67264,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "paypal-braintree",
@@ -66758,6 +67628,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -66899,6 +67770,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -67441,7 +68313,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IN"
     },
     {
       "identifier": "pinecone",
@@ -67451,7 +68324,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IL"
     },
     {
       "identifier": "ping-identity",
@@ -67461,7 +68335,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "pingdom",
@@ -67536,6 +68411,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -67559,13 +68435,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "bookmark-managers"
+          "bookmark-managers",
+          "knowledge-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -67616,7 +68496,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "EE"
     },
     {
       "identifier": "pipelineai",
@@ -68031,7 +68912,8 @@
         "technical": [
           "low-code-platform",
           "frontend-developer",
-          "ui-ux-design"
+          "ui-ux-design",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -68258,7 +69140,8 @@
         "technical": [
           "messaging",
           "email-marketing-newsletters",
-          "email-platforms"
+          "email-platforms",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
@@ -68270,7 +69153,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "marketing"
         ]
       },
       "tags": [
@@ -68354,7 +69238,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "pocket-id",
@@ -68549,13 +69434,17 @@
       "applicationCategory": {
         "technical": [
           "invoicing-payments",
-          "payment-infrastructure"
+          "payment-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -68872,13 +69761,17 @@
         "technical": [
           "email-server",
           "email-marketing-newsletters",
-          "email-platforms"
+          "email-platforms",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -68944,6 +69837,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -69159,7 +70053,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "power-bi",
@@ -69169,7 +70064,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "powerarchiver",
@@ -69340,7 +70236,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "premium-tier",
@@ -69434,6 +70331,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "NL",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -69491,6 +70389,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -69517,6 +70416,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "waf"
@@ -70192,6 +71092,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -70502,6 +71403,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -70590,6 +71492,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -70800,7 +71703,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "pythagora",
@@ -70897,7 +71807,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "qbo",
@@ -71049,6 +71969,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -71081,7 +72002,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "qoder",
@@ -71169,7 +72091,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "quant-ux",
@@ -71379,7 +72302,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "quickpay",
@@ -71463,6 +72387,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -72205,6 +73130,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -72242,6 +73168,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -72386,6 +73313,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -72410,6 +73338,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -72434,6 +73363,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -72458,6 +73388,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -72527,7 +73458,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "redict",
@@ -72652,7 +73584,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DK"
     },
     {
       "identifier": "reevo-cloud-cybersecurity-kcntp",
@@ -72665,6 +73598,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "IT",
       "applicationCategory": {}
     },
     {
@@ -72676,17 +73610,22 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "frontend-developer",
           "control-panels",
-          "web-frameworks"
+          "web-frameworks",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -73016,7 +73955,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "resend",
@@ -73282,6 +74222,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -73884,6 +74825,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "linux",
@@ -74120,7 +75062,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "rustdesk",
@@ -74536,6 +75485,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -74557,6 +75507,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -75090,6 +76041,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -75229,6 +76181,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -75348,6 +76301,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "data-analytics"
@@ -75842,6 +76796,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -75863,6 +76818,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -76448,7 +77404,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "FR"
     },
     {
       "identifier": "sendportal",
@@ -76463,13 +77420,17 @@
       "applicationCategory": {
         "technical": [
           "email-marketing-newsletters",
-          "email-platforms"
+          "email-platforms",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -76875,6 +77836,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -76998,6 +77960,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -77016,7 +77979,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "shareworks",
@@ -77375,6 +78339,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CA",
       "applicationCategory": {
         "developer": [
           "serverless-functions"
@@ -77657,13 +78622,17 @@
       "applicationCategory": {
         "technical": [
           "blogging-platforms",
-          "web3-platforms"
+          "web3-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -77707,6 +78676,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -77767,6 +78737,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": [],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "android",
@@ -77785,6 +78756,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -78223,7 +79195,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "BG"
     },
     {
       "identifier": "sitemagic-cms",
@@ -78348,6 +79321,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -78404,7 +79378,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "LU"
     },
     {
       "identifier": "skype-for-business",
@@ -78465,6 +79440,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -78485,7 +79461,8 @@
       "riskLevel": 2,
       "assessmentMethod": "manual",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "slapos",
@@ -78653,6 +79630,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -78785,6 +79763,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "IT",
       "applicationCategory": {
         "technical": [
           "screen-recording"
@@ -78811,6 +79790,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -78886,6 +79866,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -78907,6 +79888,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -79297,7 +80279,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "solarwinds-network-performance-monitor",
@@ -79425,6 +80408,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "software-development-tool",
@@ -79453,6 +80437,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -79479,6 +80464,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -79505,6 +80491,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -79530,6 +80517,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -79949,7 +80937,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "spegel",
@@ -80003,10 +80992,15 @@
       "applicationCategory": {
         "technical": [
           "relational-database",
-          "database"
+          "database",
+          "security"
         ],
         "developer": [
-          "relational-database"
+          "relational-database",
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       }
     },
@@ -80021,6 +81015,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "web-framework"
@@ -80041,6 +81036,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -80136,6 +81132,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ci-cd",
@@ -80221,7 +81218,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "spliit",
@@ -80284,7 +81282,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "splitpro",
@@ -80324,7 +81332,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "splunk",
@@ -80337,6 +81346,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -80360,6 +81370,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "LU",
       "applicationCategory": {
         "technical": [
           "observability",
@@ -80381,7 +81392,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "SE"
     },
     {
       "identifier": "spree-commerce",
@@ -80446,6 +81458,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -80468,6 +81481,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -80489,6 +81503,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -80595,7 +81610,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "BE"
     },
     {
       "identifier": "squarespace",
@@ -80605,7 +81621,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "squash",
@@ -80835,6 +81852,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -80909,6 +81927,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -81122,7 +82141,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
     },
     {
       "identifier": "stackrox",
@@ -81135,6 +82164,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -81297,7 +82327,8 @@
         ],
         "technical": [
           "knowledge-management",
-          "secure-encrypted-notes"
+          "secure-encrypted-notes",
+          "document-management"
         ],
         "business": [
           "content-management"
@@ -81489,6 +82520,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -81655,7 +82687,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "stepzen",
@@ -81790,7 +82823,8 @@
       "applicationCategory": {
         "technical": [
           "paas",
-          "ci-cd-platforms"
+          "ci-cd-platforms",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -81799,10 +82833,12 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "ci-cd"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -82032,7 +83068,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IE"
     },
     {
       "identifier": "stripe-billing",
@@ -82170,7 +83207,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "subtitle-edit",
@@ -82501,7 +83539,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IE"
     },
     {
       "identifier": "superoffice",
@@ -82710,7 +83749,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CA"
     },
     {
       "identifier": "survio",
@@ -82759,6 +83799,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "DE",
       "applicationCategory": {}
     },
     {
@@ -82915,6 +83956,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "block-storage",
@@ -83000,6 +84042,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -83034,6 +84077,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -83318,6 +84362,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -83341,6 +84386,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -83653,13 +84699,17 @@
       "applicationCategory": {
         "technical": [
           "api-infrastructure",
-          "frameworks-platforms"
+          "frameworks-platforms",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -83686,6 +84736,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "CA",
       "applicationCategory": {
         "technical": [
           "networking",
@@ -83726,7 +84777,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "talend-data-streams",
@@ -83739,6 +84791,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "message-queue",
@@ -84028,6 +85081,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "relational-database",
@@ -84164,6 +85218,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CZ",
       "applicationCategory": {
         "technical": [
           "ci-cd",
@@ -84202,7 +85257,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "DE"
     },
     {
       "identifier": "teamviewer-remote",
@@ -84320,7 +85376,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "HR"
     },
     {
       "identifier": "telemetrydeck",
@@ -84538,6 +85595,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -84561,6 +85619,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -84585,6 +85644,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -84609,6 +85669,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "load-balancer",
@@ -84630,6 +85691,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -84654,6 +85716,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "ml-platform",
@@ -84678,7 +85741,18 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "vendorCountry": "US",
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "tensorflow-extended-tfx",
@@ -84691,6 +85765,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {}
     },
     {
@@ -84823,6 +85898,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -84849,7 +85925,8 @@
         "technical": [
           "workflow-automation",
           "ci-cd-platforms",
-          "infrastructure-as-code-iac"
+          "infrastructure-as-code-iac",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -84858,7 +85935,11 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
+        ],
+        "developer": [
+          "ci-cd"
         ]
       },
       "tags": [
@@ -85225,6 +86306,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -85312,7 +86394,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "threat-stack",
@@ -85492,6 +86575,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -86145,7 +87229,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "tinyurl",
@@ -86186,13 +87277,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "frontend-developer"
+          "frontend-developer",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -86361,7 +87456,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "CL"
     },
     {
       "identifier": "toggl",
@@ -86604,7 +87700,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "torizon",
@@ -86808,6 +87914,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -87038,7 +88145,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "AU"
     },
     {
       "identifier": "tremor",
@@ -87122,6 +88230,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -87200,7 +88309,8 @@
           "llm-application-frameworks",
           "api-infrastructure",
           "ai-search-tools",
-          "web-framework"
+          "web-framework",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -87209,7 +88319,8 @@
           "web"
         ],
         "developer": [
-          "web-framework"
+          "web-framework",
+          "api-gateway"
         ]
       },
       "tags": [
@@ -87234,6 +88345,7 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "baas",
@@ -87387,6 +88499,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -87443,6 +88556,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -87788,13 +88902,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "crm-systems"
+          "crm-systems",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -87819,7 +88937,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "twilio-functions",
@@ -87832,6 +88951,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -87903,7 +89023,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "tyk",
@@ -88101,6 +89222,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "ID",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -88136,6 +89258,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
           "content-management-system"
@@ -88313,7 +89436,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "ueli",
@@ -88541,6 +89665,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "developer": [
           "container-orchestration"
@@ -88693,7 +89818,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "univention-corporate-server",
@@ -88722,16 +89848,21 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": 2,
       "vettedBy": [],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "api-infrastructure",
-          "secrets-platforms"
+          "secrets-platforms",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -88760,13 +89891,20 @@
         "technical": [
           "feature-flags",
           "build-deployment",
-          "testing-quality-assurance"
+          "testing-quality-assurance",
+          "devops"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -89144,7 +90282,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "SK"
     },
     {
       "identifier": "uptimia",
@@ -89248,6 +90387,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
           "container-runtime",
@@ -89340,7 +90480,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "AT"
     },
     {
       "identifier": "usertour",
@@ -89430,7 +90571,8 @@
         "technical": [
           "messaging",
           "email-marketing-newsletters",
-          "push-notification"
+          "push-notification",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
@@ -89442,7 +90584,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "marketing"
         ]
       },
       "tags": [
@@ -89848,6 +90991,7 @@
         "euro-stack",
         "cncf-landscape"
       ],
+      "vendorCountry": "JP",
       "applicationCategory": {
         "technical": [
           "devops",
@@ -89892,6 +91036,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "secrets-management",
@@ -90076,6 +91221,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "serverless-functions",
@@ -91061,7 +92207,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "vmware-application-catalog",
@@ -91074,6 +92221,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -91095,6 +92243,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -91146,6 +92295,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "service-mesh",
@@ -91167,6 +92317,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "developer": [
           "observability"
@@ -91190,6 +92341,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -91214,6 +92366,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-as-code",
@@ -91238,6 +92391,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -91885,7 +93039,15 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "vendorCountry": "US",
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "waarp",
@@ -92054,7 +93216,11 @@
         ],
         "technical": [
           "bookmark-managers",
-          "read-it-later-knowledge-hubs"
+          "read-it-later-knowledge-hubs",
+          "knowledge-management"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -92180,7 +93346,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "JP"
     },
     {
       "identifier": "wasi-logging",
@@ -92265,6 +93432,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -92285,6 +93453,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "software-development-tool"
@@ -92425,7 +93594,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "wasmedge-runtime",
@@ -92577,6 +93753,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "monitoring"
@@ -92638,6 +93815,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-runtime",
@@ -92810,7 +93988,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "webex-by-cisco",
@@ -93012,7 +94197,8 @@
           "low-code-platform",
           "website-builders",
           "frontend-developer",
-          "content-management-system"
+          "content-management-system",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -93224,7 +94410,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "whereby",
@@ -93409,6 +94596,7 @@
       "vettedBy": [
         "euro-stack"
       ],
+      "vendorCountry": "JP",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -93744,7 +94932,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "wks-wiit-kubernetes-service",
@@ -93934,7 +95123,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "workday",
@@ -94103,7 +95293,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "wr-do",
@@ -94204,6 +95395,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "api-gateway"
@@ -94226,13 +95418,17 @@
         "technical": [
           "api-infrastructure",
           "api-integration",
-          "web-frameworks"
+          "web-frameworks",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -94532,6 +95728,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -95024,6 +96221,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-registry",
@@ -95078,6 +96276,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "container-runtime",
@@ -95134,7 +96333,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "yrcloudfile",
@@ -95189,6 +96389,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "infrastructure-management"
@@ -95263,6 +96464,7 @@
         "cncf-landscape",
         "sill-france"
       ],
+      "vendorCountry": "LV",
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
@@ -95349,7 +96551,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "zed",
@@ -95462,13 +96665,17 @@
       "applicationCategory": {
         "technical": [
           "blogging-platforms",
-          "technical-writing-platforms"
+          "technical-writing-platforms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -95496,7 +96703,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "zenkit-projects",
@@ -95647,7 +96855,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "programming-language"
+        ],
+        "developer": [
+          "programming-language"
+        ]
+      }
     },
     {
       "identifier": "zim",
@@ -95688,7 +96903,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "zimbra-core",
@@ -95702,6 +96918,7 @@
         "euro-stack",
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
           "collaboration",
@@ -95813,7 +97030,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "IN"
     },
     {
       "identifier": "zoho-corporation",
@@ -95979,6 +97197,7 @@
       "vettedBy": [
         "sill-france"
       ],
+      "vendorCountry": "US",
       "applicationCategory": {
         "platforms": [
           "windows",
@@ -96025,6 +97244,7 @@
       "vettedBy": [
         "cncf-landscape"
       ],
+      "vendorCountry": "CN",
       "applicationCategory": {
         "technical": [
           "container-orchestration",
@@ -96107,7 +97327,8 @@
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
-      "vettedBy": []
+      "vettedBy": [],
+      "vendorCountry": "US"
     },
     {
       "identifier": "zuplo",
