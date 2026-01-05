@@ -90,9 +90,11 @@ This is a TypeScript project that scrapes software catalogs and normalizes them 
 - `src/types/` - Shared TypeScript interfaces (Software, ApplicationCategory, SourceProvenance)
 - `src/domains/software/` - Software catalog domain
   - `scrapers/` - Individual scraper implementations
+  - `catalog/` - Modular catalog building (sources, enrichments, vendors)
   - `lib/` - Domain utilities (category-resolver, canonical-lookup)
   - `registry.ts` - Scraper registry
-- `src/catalog/` - Catalog build scripts
+- `src/commands/` - CLI tools (check-duplicates, suggest-canonical, etc.)
+- `src/catalog/` - Catalog build orchestration (build-catalog.ts, pipeline.ts)
 - `catalog/` - Canonical schemas and data files
 - `scraped/normalized/` - Scraper output files
 - `data/software/` - Output for Hugo/PWA consumption

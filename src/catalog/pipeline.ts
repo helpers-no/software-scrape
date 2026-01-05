@@ -23,7 +23,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { execSync, spawn } from 'child_process';
-import { generateReport, saveReport, printReport } from './scraper-report';
+import { generateReport, saveReport, printReport } from '../commands/scraper-report';
 
 // Directories
 const ROOT_DIR = path.join(__dirname, '../..');

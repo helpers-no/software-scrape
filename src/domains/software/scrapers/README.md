@@ -120,7 +120,7 @@ When merging products from multiple sources, prefer descriptions from higher tru
 
 ## Workflow
 
-**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../CLAUDE.md) for details.
+**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../../../CLAUDE.md) for details.
 
 ```bash
 # Step 1: Run scraper (outputs to scraped/normalized/)
@@ -164,7 +164,7 @@ Scrapers → scraped/normalized/*.json → build-catalog.ts → catalog/*.json
                                               └── vendors.json, alternatives.json, assessments.json, etc.
 ```
 
-For complete architecture, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
+For complete architecture, see [docs/DATA-FLOW.md](../../../../docs/DATA-FLOW.md).
 
 ### Available Scripts
 

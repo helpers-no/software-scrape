@@ -24,7 +24,8 @@ See [`catalog/software-sources.json`](catalog/software-sources.json) for the com
 - **Multi-taxonomy categorization** - Business, technical, developer, and platform categories
 - **Alternative mapping** - Connect proprietary tools to open-source alternatives
 - **Government focus** - Prioritize EU-based, GDPR-compliant solutions
-- **Automated validation** - 56 tests ensure data quality
+- **Automated validation** - 135 tests ensure data quality
+- **Modular architecture** - Domain-based structure for multi-domain support
 
 ## Quick Start
 
@@ -55,20 +56,25 @@ npm run catalog:validate
 | [docs/DATA-FLOW.md](docs/DATA-FLOW.md) | Data pipeline, scripts, test suite, weekly workflow |
 | [docs/FOLDER-STRUCTURE.md](docs/FOLDER-STRUCTURE.md) | Project directory organization |
 | [docs/software-catalog-spec.md](docs/software-catalog-spec.md) | Schema specification |
-| [src/scrapers/README.md](src/scrapers/README.md) | Scraper development guide |
+| [src/domains/software/scrapers/README.md](src/domains/software/scrapers/README.md) | Scraper development guide |
 | [catalog/README.md](catalog/README.md) | Catalog schema documentation |
 
 ## Project Structure
 
 ```
 src/
-├── scrapers/           # Individual scraper implementations
-├── utils/              # Shared utilities (CategoryResolver)
-├── catalog/            # Catalog build scripts
-└── core/               # Core interfaces and HTTP client
+├── domains/software/   # Software catalog domain
+│   ├── scrapers/       # Individual scraper implementations
+│   ├── catalog/        # Modular catalog building (sources, enrichments, vendors)
+│   └── lib/            # Domain utilities (category-resolver)
+├── lib/                # Shared utilities (http, logger, text, dates)
+├── types/              # Shared TypeScript interfaces
+├── commands/           # CLI tools (check-duplicates, suggest-canonical)
+└── catalog/            # Catalog build orchestration
 
 scraped/normalized/     # Scraper output (JSON files)
 catalog/                # Canonical catalog data and schemas
+data/software/          # Deliverable output (for Hugo/PWA)
 tests/                  # Integration tests
 docs/                   # Documentation
 ```
@@ -84,16 +90,17 @@ See [docs/FOLDER-STRUCTURE.md](docs/FOLDER-STRUCTURE.md) for complete structure.
 | cncf-landscape | 1,354 | Cloud-native infrastructure |
 | cloud-service-map | 575 | AWS/Azure/GCP equivalents |
 | openalternative | 656 | Open source alternatives |
+| sill-france | 625 | French government catalog |
 
 ## Adding a New Scraper
 
-1. Create folder `src/scrapers/<source>/`
+1. Create folder `src/domains/software/scrapers/<source>/`
 2. Implement `index.ts` with `run()` returning `Software[]`
 3. Use `CategoryResolver` for category mapping
-4. Add to test suite in `src/scrapers/output-validation.test.ts`
+4. Add to test suite in `src/domains/software/scrapers/output-validation.test.ts`
 5. Run `npm test` to validate
 
-See [src/scrapers/SCRAPER-TEMPLATE.md](src/scrapers/SCRAPER-TEMPLATE.md) for the full checklist.
+See [src/domains/software/scrapers/SCRAPER-TEMPLATE.md](src/domains/software/scrapers/SCRAPER-TEMPLATE.md) for the full checklist.
 
 ## Testing
 
@@ -107,7 +114,7 @@ See [docs/DATA-FLOW.md#test-suite](docs/DATA-FLOW.md#test-suite) for test detail
 
 ## In Development
 
-- [ ] SILL France scraper (government catalog)
+- [x] SILL France scraper (government catalog) - **Implemented**
 - [ ] openCode.de scraper (government catalog)
 - [ ] awesome-selfhosted scraper
 - [ ] CI/CD pipeline

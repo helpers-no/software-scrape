@@ -211,7 +211,7 @@ printScraperSummary({
 
 **IMPORTANT:** Copy `FIELD-MAPPING-TEMPLATE.md` to `{source-name}/FIELD-MAPPING.md` and fill in all mappings. This documents how source fields map to the catalog schema and must be kept up-to-date.
 
-**Note:** Product ID normalization is handled globally via `catalog/canonical-products.json`, not per-scraper. See [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md) for details.
+**Note:** Product ID normalization is handled globally via `catalog/canonical-products.json`, not per-scraper. See [docs/DATA-FLOW.md](../../../../docs/DATA-FLOW.md) for details.
 
 ### 6. Check Catalog Integration Requirements
 ```bash
@@ -378,7 +378,7 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 - [ ] 5.10 Verify all validations pass
 - [ ] 5.11 Verify mapped fields appear in catalog output (spot check)
 
-**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../CLAUDE.md).
+**IMPORTANT:** All commands must run inside the devcontainer. See [CLAUDE.md](../../../../CLAUDE.md).
 
 #### Phase 6: Duplicate Resolution
 - [ ] 6.1 Run `npm run catalog:suggest-canonical` to find new duplicates
@@ -412,7 +412,7 @@ grep -A 20 "CNCF\|switching\|euro" src/catalog/build-catalog.ts | head -60
 
 ### 6. Usage
 
-**All commands run inside devcontainer.** See [CLAUDE.md](../../CLAUDE.md).
+**All commands run inside devcontainer.** See [CLAUDE.md](../../../../CLAUDE.md).
 
 ```bash
 # Run scraper
@@ -445,7 +445,7 @@ rm -rf scraped/raw/{source-name}/
 npm run scrape {source-name}
 ```
 
-For the complete data flow, see [docs/DATA-FLOW.md](../../docs/DATA-FLOW.md).
+For the complete data flow, see [docs/DATA-FLOW.md](../../../../docs/DATA-FLOW.md).
 
 ---
 
