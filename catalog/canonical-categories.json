@@ -98,7 +98,8 @@
       },
       "aliases": [
         "backup-software",
-        "data-backup"
+        "data-backup",
+        "Backup & disaster recovery"
       ]
     },
     "block-storage": {
@@ -203,7 +204,8 @@
         "continuous-delivery",
         "DevOps",
         "CI/CD",
-        "ci-cd-platforms"
+        "ci-cd-platforms",
+        "Release & monitor"
       ]
     },
     "cloud-storage": {
@@ -373,7 +375,8 @@
         "customer-management",
         "Engage",
         "crm-systems",
-        "helpdesk-software"
+        "helpdesk-software",
+        "Customer support assistance"
       ]
     },
     "data-analytics": {
@@ -527,7 +530,8 @@
         "ecommerce",
         "online-store",
         "invoicing-payments",
-        "subscription-billing-management"
+        "subscription-billing-management",
+        "Monetization"
       ]
     },
     "e-learning": {
@@ -625,7 +629,8 @@
         "tricount",
         "invoicing",
         "billing",
-        "payments"
+        "payments",
+        "budgeting-apps"
       ]
     },
     "geospatial": {
@@ -662,7 +667,8 @@
         "Identity",
         "identity-management",
         "authentication-sso",
-        "authorization-permissions"
+        "authorization-permissions",
+        "Cloud provider access management"
       ]
     },
     "infrastructure-as-a-service-iaas": {
@@ -720,7 +726,9 @@
         "General Orchestration",
         "Management tools",
         "server-control-panel",
-        "Storage migration"
+        "Storage migration",
+        "control-panels",
+        "Infrastructure modernization"
       ]
     },
     "iot": {
@@ -888,7 +896,8 @@
       "aliases": [
         "streaming-server",
         "media-streaming",
-        "live-video-streaming"
+        "live-video-streaming",
+        "Encoding and streaming"
       ]
     },
     "message-queue": {
@@ -909,7 +918,8 @@
         "Messaging",
         "message-broker",
         "mq",
-        "Stream data processing"
+        "Stream data processing",
+        "Asynchronous task handling"
       ]
     },
     "messaging": {
@@ -1003,7 +1013,8 @@
         "network-testing",
         "monitoring-observability",
         "status-pages",
-        "uptime-monitoring"
+        "uptime-monitoring",
+        "Resource monitoring"
       ]
     },
     "network-security": {
@@ -1042,7 +1053,8 @@
         "network-infrastructure",
         "network-management",
         "Network connectivity",
-        "Premium networking"
+        "Premium networking",
+        "Virtual networks"
       ]
     },
     "object-storage": {
@@ -1126,7 +1138,8 @@
       "aliases": [
         "platform-as-a-service-paas",
         "paas-deployment-tools",
-        "app-platform"
+        "app-platform",
+        "Fully managed app platform"
       ]
     },
     "programming-language": {
@@ -1160,7 +1173,8 @@
       "aliases": [
         "project-management-suites",
         "scheduling",
-        "task-management"
+        "task-management",
+        "agile-project-management"
       ]
     },
     "relational-database": {
@@ -1195,7 +1209,9 @@
         "google-search",
         "full-text-search",
         "elasticsearch",
-        "search-servers"
+        "search-servers",
+        "ai-search-tools",
+        "Search assistance"
       ]
     },
     "secrets-management": {
@@ -1215,7 +1231,8 @@
         "Security & Compliance",
         "Key Management",
         "vault",
-        "key-management"
+        "key-management",
+        "Encryption"
       ]
     },
     "security": {
@@ -1322,7 +1339,8 @@
         "Build",
         "frontend-developer",
         "development-environments",
-        "api-clients"
+        "api-clients",
+        "Cloud development IDE plugin"
       ]
     },
     "static-site-generator": {
@@ -1385,7 +1403,8 @@
         "miscellaneous",
         "uncategorized",
         "general",
-        "unknown"
+        "unknown",
+        "switching.software"
       ]
     },
     "url-shortening": {
@@ -1572,7 +1591,8 @@
       "aliases": [
         "workflow-orchestration",
         "business-process-automation",
-        "bpm"
+        "bpm",
+        "Workflow orchestration"
       ]
     }
   }
