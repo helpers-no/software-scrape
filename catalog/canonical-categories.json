@@ -258,7 +258,9 @@
         "teamwork",
         "digital-whiteboard",
         "screen-share-apps",
-        "diagramming-tools"
+        "diagramming-tools",
+        "figma-alternatives",
+        "google-calendar"
       ]
     },
     "compute": {
@@ -452,7 +454,9 @@
         "cloud-database",
         "graph-databases",
         "time-series-databases",
-        "real-time-databases"
+        "real-time-databases",
+        "airtable-alternatives",
+        "firebase-alternatives"
       ]
     },
     "devops": {
@@ -598,7 +602,8 @@
       "aliases": [
         "electronic-signature",
         "digital-signature",
-        "docusign"
+        "docusign",
+        "digital-document-signing"
       ]
     },
     "email-server": {
@@ -808,7 +813,8 @@
         "google-keep",
         "microsoft-onenote",
         "read-it-later-apps",
-        "rss-readers"
+        "rss-readers",
+        "notion-alternatives"
       ]
     },
     "llm-inference": {
@@ -959,7 +965,8 @@
         "live-video-streaming",
         "Encoding and streaming",
         "music-streaming",
-        "podcast-hosting"
+        "podcast-hosting",
+        "youtube"
       ]
     },
     "message-queue": {
@@ -1006,7 +1013,8 @@
         "team-chat-messaging",
         "encrypted-communication",
         "live-chat-messaging",
-        "notification-infrastructure"
+        "notification-infrastructure",
+        "slack-alternatives"
       ]
     },
     "metrics-monitoring": {
@@ -1079,7 +1087,8 @@
         "status-pages",
         "uptime-monitoring",
         "Resource monitoring",
-        "Workload Observability"
+        "Workload Observability",
+        "session-replay"
       ]
     },
     "network-security": {
@@ -1189,7 +1198,10 @@
         "linux-distribution",
         "Operating Systems",
         "mac-os",
-        "windows"
+        "windows",
+        "windows-apps",
+        "linux-apps",
+        "mac-apps"
       ]
     },
     "paas": {
@@ -1209,7 +1221,8 @@
         "platform-as-a-service-paas",
         "paas-deployment-tools",
         "app-platform",
-        "Fully managed app platform"
+        "Fully managed app platform",
+        "heroku-alternatives"
       ]
     },
     "programming-language": {
@@ -1248,7 +1261,8 @@
         "feedback-feature-request-management",
         "scheduling-appointment-tools",
         "event-management",
-        "project-management-tools"
+        "project-management-tools",
+        "trello-alternatives"
       ]
     },
     "relational-database": {
@@ -1543,7 +1557,8 @@
         "zoom",
         "video-meetings",
         "video-conferencing-virtual-office",
-        "online-meeting"
+        "online-meeting",
+        "zoom-alternatives"
       ]
     },
     "vpn": {
@@ -1616,7 +1631,8 @@
         "browser-extension",
         "google-chrome",
         "web-browsers",
-        "browser-extensions"
+        "browser-extensions",
+        "chrome-extensions"
       ]
     },
     "web-framework": {
