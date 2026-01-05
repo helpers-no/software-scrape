@@ -2133,6 +2133,18 @@
         {
           "type": "statistics",
           "url": "https://aerakimesh.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.aeraki.net/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/aeraki-mesh"
+        },
+        {
+          "type": "statistics",
+          "url": "https://aerakimesh.devstats.cncf.io/"
         }
       ]
     },
@@ -2422,7 +2434,7 @@
       "@type": "SoftwareApplication",
       "identifier": "agileops-kcntp",
       "name": "AgileOps (KCNTP)",
-      "description": "AgileOps is a recognized Kubernetes Certified Service Provider (KCSP) and Kubernetes and Cloud Native Training Partner (KCNTP) in Vietnam. Our certified instructors bring real-world, hands-on experience to deliver world-class Kubernetes and DevSecOps training programs.  ",
+      "description": "AgileOps is a recognized Kubernetes Certified Service Provider (KCSP) and Kubernetes and Cloud Native Training Partner (KCNTP) in Vietnam. Our certified instructors bring real-world, hands-on experience to deliver world-class Kubernetes and DevSecOps training programs.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -3376,6 +3388,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://medium.com/akri"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/C01D9L7QE8Z"
+        },
+        {
+          "type": "statistics",
+          "url": "https://akri.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://medium.com/akri"
@@ -9598,6 +9622,10 @@
         {
           "type": "blog",
           "url": "https://dev.to/ciscoemerge"
+        },
+        {
+          "type": "blog",
+          "url": "https://dev.to/ciscoemerge"
         }
       ]
     },
@@ -9605,7 +9633,7 @@
       "@type": "SoftwareApplication",
       "identifier": "apicurio-registry",
       "name": "Apicurio Registry",
-      "description": "Apicurio Registry is a runtime server system that stores a specific set of artifacts as files. ",
+      "description": "Apicurio Registry is a runtime server system that stores a specific set of artifacts as files.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -11271,7 +11299,7 @@
       "@type": "SoftwareApplication",
       "identifier": "arcfra-kubernetes-engine",
       "name": "Arcfra Kubernetes Engine",
-      "description": "Arcfra Kubernetes Engine (AKE) is the Kubernetes service of Arcfra Enterprise Cloud Platform (AECP). It helps enterprises automate the complete production-ready Kubernetes infrastructure, simplifying deployment, management, and usage with an out-of-the-box experience.\n",
+      "description": "Arcfra Kubernetes Engine (AKE) is the Kubernetes service of Arcfra Enterprise Cloud Platform (AECP). It helps enterprises automate the complete production-ready Kubernetes infrastructure, simplifying deployment, management, and usage with an out-of-the-box experience.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -11683,6 +11711,18 @@
         {
           "type": "statistics",
           "url": "https://argo.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.argoproj.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://argoproj.github.io/community/join-slack"
+        },
+        {
+          "type": "statistics",
+          "url": "https://argo.devstats.cncf.io/"
         }
       ]
     },
@@ -11864,6 +11904,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://armada.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "http://slack.cncf.io/"
@@ -12150,6 +12198,10 @@
         {
           "type": "statistics",
           "url": "https://artifacthub.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://artifacthub.devstats.cncf.io/"
         }
       ]
     },
@@ -12421,6 +12473,10 @@
         "url": "https://github.com/aserto-dev/runtime"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://www.aserto.com/slack"
+        },
         {
           "type": "chat",
           "url": "https://www.aserto.com/slack"
@@ -12809,6 +12865,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://athenz.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://athenz.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://athenz.slack.com/"
@@ -19602,7 +19666,7 @@
       "@type": "SoftwareApplication",
       "identifier": "azure-event-hubs",
       "name": "Azure Event Hubs",
-      "description": "Event Hubs is a fully managed, real-time data ingestion service that’s simple, trusted, and scalable. ",
+      "description": "Event Hubs is a fully managed, real-time data ingestion service that’s simple, trusted, and scalable.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -22525,6 +22589,18 @@
         {
           "type": "statistics",
           "url": "https://backstage.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://backstage.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/backstage-687207715902193673"
+        },
+        {
+          "type": "statistics",
+          "url": "https://backstage.devstats.cncf.io/"
         }
       ]
     },
@@ -22971,6 +23047,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://bankvaults.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://bankvaults.devstats.cncf.io/"
@@ -23874,6 +23954,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://bfe.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://bfe.devstats.cncf.io/"
@@ -25629,6 +25713,10 @@
         {
           "type": "statistics",
           "url": "https://bootc.devstats.cncf.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://bootc.devstats.cncf.io"
         }
       ]
     },
@@ -26054,6 +26142,14 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://bpfman.io/main/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/C04UJBW2553"
+        },
         {
           "type": "blog",
           "url": "https://bpfman.io/main/blog/"
@@ -26550,6 +26646,14 @@
         {
           "type": "chat",
           "url": "https://bucketeer-workspace.slack.com"
+        },
+        {
+          "type": "blog",
+          "url": "https://bucketeer.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://bucketeer-workspace.slack.com"
         }
       ],
       "applicationCategory": {}
@@ -27010,6 +27114,14 @@
         {
           "type": "statistics",
           "url": "https://buildpacks.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://buildpacks.devstats.cncf.io/"
         }
       ]
     },
@@ -27410,6 +27522,10 @@
         {
           "type": "chat",
           "url": "https://discord.gg/huyw7gRsyA"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/huyw7gRsyA"
         }
       ],
       "tags": [
@@ -27741,6 +27857,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://cadence.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://cadence.devstats.cncf.io/"
@@ -28531,6 +28651,18 @@
         {
           "type": "statistics",
           "url": "https://capsule.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://capsule.clastix.io/docs/general/getting-started"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://capsule.devstats.cncf.io/"
         }
       ]
     },
@@ -28798,6 +28930,10 @@
         {
           "type": "statistics",
           "url": "https://carina.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://carina.devstats.cncf.io/"
         }
       ]
     },
@@ -28988,6 +29124,10 @@
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/archives/C02HKPSEKV1"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/C02HKPSEKV1"
         }
       ]
     },
@@ -29037,6 +29177,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://cartography.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://cartography.devstats.cncf.io/"
@@ -29115,6 +29259,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://carvel.dev/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/CH8KCCKA5"
+        },
+        {
+          "type": "statistics",
+          "url": "https://carvel.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://carvel.dev/blog/"
@@ -29359,6 +29515,10 @@
         {
           "type": "blog",
           "url": "https://catalyst.zoho.com/blog/?utm_source=cncf"
+        },
+        {
+          "type": "blog",
+          "url": "https://catalyst.zoho.com/blog/?utm_source=cncf"
         }
       ]
     },
@@ -29488,6 +29648,10 @@
         "root cause analysis"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.causely.ai/product"
+        },
         {
           "type": "video",
           "url": "https://www.causely.ai/product"
@@ -29637,6 +29801,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://cdk8s.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://cdk8s.devstats.cncf.io/"
@@ -30019,6 +30187,18 @@
         "x509"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://youtu.be/yINv8RUkW-E"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/cert-manager"
+        },
+        {
+          "type": "statistics",
+          "url": "https://certmanager.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://youtu.be/yINv8RUkW-E"
@@ -30447,6 +30627,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://chaos-mesh.org/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/cloud-native/shared_invite/zt-fyy3b8up-qHeDNVqbz1j8HDY6g1cY4w"
+        },
+        {
+          "type": "statistics",
+          "url": "https://chaosmesh.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://chaos-mesh.org/blog/"
@@ -30931,6 +31123,10 @@
         "url": "https://github.com/chaterm/Chaterm"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://chaterm.ai/blog/"
+        },
         {
           "type": "blog",
           "url": "https://chaterm.ai/blog/"
@@ -32078,6 +32274,14 @@
         "Multicloud"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cilium.herokuapp.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cilium.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cilium.herokuapp.com/"
@@ -33810,6 +34014,10 @@
         {
           "type": "statistics",
           "url": "https://cloudcustodian.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cloudcustodian.devstats.cncf.io/"
         }
       ]
     },
@@ -35452,6 +35660,18 @@
         {
           "type": "statistics",
           "url": "https://cloudevents.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://github.com/cloudevents/spec/blob/main/cloudevents/primer.md"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/cloudevents"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cloudevents.devstats.cncf.io/"
         }
       ]
     },
@@ -35955,6 +36175,10 @@
         {
           "type": "statistics",
           "url": "https://cloudnativepg.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cloudnativepg.devstats.cncf.io/"
         }
       ],
       "selfHostable": true
@@ -36425,6 +36649,14 @@
         {
           "type": "statistics",
           "url": "https://clusternet.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/clusternet"
+        },
+        {
+          "type": "statistics",
+          "url": "https://clusternet.devstats.cncf.io/"
         }
       ]
     },
@@ -36474,6 +36706,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/clusterpedia"
+        },
+        {
+          "type": "statistics",
+          "url": "https://clusterpedia.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/clusterpedia"
@@ -37007,6 +37247,10 @@
         "fetchedAt": "2025-12-29T10:34:56.175Z"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://coder.com/blog"
+        },
         {
           "type": "blog",
           "url": "https://coder.com/blog"
@@ -38224,6 +38468,10 @@
         {
           "type": "statistics",
           "url": "https://composefs.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://composefs.devstats.cncf.io/"
         }
       ]
     },
@@ -38672,6 +38920,18 @@
         {
           "type": "statistics",
           "url": "https://confidentialcontainers.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://confidentialcontainers.org/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://confidentialcontainers.devstats.cncf.io/"
         }
       ]
     },
@@ -38925,6 +39185,14 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://buf.build/blog"
+        },
+        {
+          "type": "statistics",
+          "url": "https://connect.devstats.cncf.io"
+        },
         {
           "type": "blog",
           "url": "https://buf.build/blog"
@@ -39282,6 +39550,14 @@
         {
           "type": "statistics",
           "url": "https://cni.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://containernetworking.slack.com"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cni.devstats.cncf.io/"
         }
       ]
     },
@@ -39459,6 +39735,14 @@
         {
           "type": "statistics",
           "url": "https://containerd.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://containerd.devstats.cncf.io/"
         }
       ]
     },
@@ -39542,6 +39826,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://containerssh.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/"
@@ -39761,6 +40053,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/contour"
+        },
+        {
+          "type": "statistics",
+          "url": "https://contour.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/contour"
@@ -40215,6 +40515,14 @@
         {
           "type": "statistics",
           "url": "https://copacetic.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://copacetic.devstats.cncf.io/"
         }
       ]
     },
@@ -40455,6 +40763,18 @@
         {
           "type": "statistics",
           "url": "https://coredns.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://coredns.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/coredns/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://coredns.devstats.cncf.io/"
         }
       ]
     },
@@ -40682,6 +41002,14 @@
         "prometheus"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/cortex/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cortex.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/cortex/"
@@ -41416,6 +41744,10 @@
         {
           "type": "statistics",
           "url": "https://cozystack.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cozystack.devstats.cncf.io/"
         }
       ],
       "selfHostable": true
@@ -41826,7 +42158,7 @@
       "@type": "SoftwareApplication",
       "identifier": "cri-o",
       "name": "CRI-O",
-      "description": "CRI-O is a secure, performant, and stable Container Runtime Interface (CRI) implementation for the Kubelet to orchestrate Open Container Initiative (OCI) containers in production Kubernetes environments. CRI-O's scope is only targeted at Kubernetes, and thus can be performance optimized, rigorously tested and securely tuned for running containers, pods and images in Kubernetes clusters.\n",
+      "description": "CRI-O is a secure, performant, and stable Container Runtime Interface (CRI) implementation for the Kubelet to orchestrate Open Container Initiative (OCI) containers in production Kubernetes environments. CRI-O's scope is only targeted at Kubernetes, and thus can be performance optimized, rigorously tested and securely tuned for running containers, pods and images in Kubernetes clusters.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=runtime--container-runtime--cri-o",
@@ -41881,6 +42213,22 @@
         "Runtime"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://github.com/cri-o/cri-o/blob/main/awesome.md"
+        },
+        {
+          "type": "blog",
+          "url": "https://medium.com/cri-o"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/CAZH62UR1"
+        },
+        {
+          "type": "statistics",
+          "url": "https://crio.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://github.com/cri-o/cri-o/blob/main/awesome.md"
@@ -42052,6 +42400,14 @@
         "multi-cloud"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://youtu.be/Op7usZdqN3Q"
+        },
+        {
+          "type": "statistics",
+          "url": "https://crossplane.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://youtu.be/Op7usZdqN3Q"
@@ -42595,6 +42951,14 @@
         {
           "type": "statistics",
           "url": "https://chubaofs.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cubefs.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://chubaofs.devstats.cncf.io/"
         }
       ]
     },
@@ -43023,7 +43387,7 @@
       "@type": "SoftwareApplication",
       "identifier": "cybers-curit",
       "name": "Cybersécurité",
-      "description": "Notre plateforme offre des informations sur les bonnes pratiques en matière de sécurité informatique, des conseils pour protéger ses données et sa vie privée, ainsi que des astuces pour détecter et contrer les menaces en ligne.  Nous proposons également des défis interactifs pour mettre à l'épreuve vos compétences en cybersécurité, vous permettant de vous entraîner tout en vous amusant. ",
+      "description": "Notre plateforme offre des informations sur les bonnes pratiques en matière de sécurité informatique, des conseils pour protéger ses données et sa vie privée, ainsi que des astuces pour détecter et contrer les menaces en ligne.  Nous proposons également des défis interactifs pour mettre à l'épreuve vos compétences en cybersécurité, vous permettant de vous entraîner tout en vous amusant.",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -43125,6 +43489,14 @@
         "url": "https://github.com/cyclops-ui/cyclops"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://cyclops-ui.com/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.com/invite/8ErnK3qDb3"
+        },
         {
           "type": "blog",
           "url": "https://cyclops-ui.com/blog"
@@ -43374,6 +43746,10 @@
         {
           "type": "statistics",
           "url": "https://dalec.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://dalec.devstats.cncf.io/"
         }
       ]
     },
@@ -43506,6 +43882,22 @@
         "CLI"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://youtu.be/9o9iDAgYBA8"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.dapr.io/posts"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.com/invite/ptHhX6jc34"
+        },
+        {
+          "type": "statistics",
+          "url": "https://dapr.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://youtu.be/9o9iDAgYBA8"
@@ -43780,6 +44172,10 @@
         "sre"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/@Dash0HQ/streams"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/@Dash0HQ/streams"
@@ -45908,6 +46304,10 @@
         {
           "type": "blog",
           "url": "https://depot.dev/blog"
+        },
+        {
+          "type": "blog",
+          "url": "https://depot.dev/blog"
         }
       ]
     },
@@ -46170,6 +46570,10 @@
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/devfile"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/devfile"
         }
       ]
     },
@@ -46281,6 +46685,10 @@
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/devspace"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/devspace"
         }
       ]
     },
@@ -46375,6 +46783,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://dex.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://dex.devstats.cncf.io/"
@@ -47568,7 +47980,7 @@
       "@type": "SoftwareApplication",
       "identifier": "do-doc",
       "name": "do•doc",
-      "description": "Logiciel collaboratif et modulaire pour documenter ses projets. do•doc permet de capturer des médias (photos, vidéos, sons et stop motion), de les éditer, de les mettre en page et de les publier. ",
+      "description": "Logiciel collaboratif et modulaire pour documenter ses projets. do•doc permet de capturer des médias (photos, vidéos, sons et stop motion), de les éditer, de les mettre en page et de les publier.",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -49211,6 +49623,18 @@
         "multi-threading"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=TsECBaAvm-g"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/dragonfly/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://dragonfly.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=TsECBaAvm-g"
@@ -51218,7 +51642,7 @@
       "@type": "SoftwareApplication",
       "identifier": "ejbca-community",
       "name": "EJBCA Community",
-      "description": "Issue certificates for all your Kubernetes workloads with the open-source public key infrastructure (PKI) and certificate authority (CA) software EJBCA. ",
+      "description": "Issue certificates for all your Kubernetes workloads with the open-source public key infrastructure (PKI) and certificate authority (CA) software EJBCA.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -52200,6 +52624,10 @@
         {
           "type": "statistics",
           "url": "https://emissaryingress.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://emissaryingress.devstats.cncf.io/"
         }
       ]
     },
@@ -52731,6 +53159,14 @@
         {
           "type": "statistics",
           "url": "https://envoy.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://envoyproxy.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://envoy.devstats.cncf.io/"
         }
       ]
     },
@@ -53113,6 +53549,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://eraser.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://eraser.devstats.cncf.io/"
@@ -53721,6 +54161,18 @@
         "reliability"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://etcd.io/docs/v3.6/learning/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://etcd.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://etcd.io/docs/v3.6/learning/"
@@ -54828,6 +55280,10 @@
         {
           "type": "statistics",
           "url": "https://externalsecretsoperator.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://externalsecretsoperator.devstats.cncf.io/"
         }
       ]
     },
@@ -55249,6 +55705,14 @@
         "Anomaly detection"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/falco"
+        },
+        {
+          "type": "statistics",
+          "url": "https://falco.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/falco"
@@ -55824,7 +56288,7 @@
       "@type": "SoftwareApplication",
       "identifier": "featurehub",
       "name": "FeatureHub",
-      "description": "FeatureHub is a Cloud Native Feature Flags, Remote Configuration and A/B Testing Platform suitable for mobile, web and server applications and available with the variety of SDKs. Self-hosted open source or SaaS options are available. ",
+      "description": "FeatureHub is a Cloud Native Feature Flags, Remote Configuration and A/B Testing Platform suitable for mobile, web and server applications and available with the variety of SDKs. Self-hosted open source or SaaS options are available.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -55846,6 +56310,14 @@
         "url": "https://github.com/featurehub-io/featurehub"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.featurehub.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://anyways-labs.slack.com"
+        },
         {
           "type": "blog",
           "url": "https://www.featurehub.io/blog"
@@ -57682,6 +58154,14 @@
         {
           "type": "chat",
           "url": "https://discord.gg/hFhxNtXzgm"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.flagsmith.com/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/hFhxNtXzgm"
         }
       ],
       "applicationCategory": {
@@ -57951,6 +58431,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://flatcar.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://flatcar.devstats.cncf.io/"
@@ -58329,6 +58813,10 @@
         "statsUpdatedAt": "2026-01-04T11:00:34.391Z"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://flipt.io/blog"
+        },
         {
           "type": "blog",
           "url": "https://flipt.io/blog"
@@ -58719,6 +59207,18 @@
         {
           "type": "statistics",
           "url": "https://fluentd.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "http://www.fluentd.org/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.fluentd.org/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://fluentd.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -58888,6 +59388,18 @@
         "API Gateway"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://fluxcd.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/flux"
+        },
+        {
+          "type": "statistics",
+          "url": "https://flux.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://fluxcd.io/blog/"
@@ -59257,6 +59769,10 @@
         }
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://discord.gg/bCtCmzP2ge"
+        },
         {
           "type": "chat",
           "url": "https://discord.gg/bCtCmzP2ge"
@@ -62374,6 +62890,10 @@
         {
           "type": "chat",
           "url": "https://discord.gg/8NTPMVPaKy"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/8NTPMVPaKy"
         }
       ]
     },
@@ -64377,6 +64897,14 @@
         {
           "type": "chat",
           "url": "https://discord.gg/SxH6KUCGH7"
+        },
+        {
+          "type": "blog",
+          "url": "https://glasskube.dev/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/SxH6KUCGH7"
         }
       ]
     },
@@ -65295,6 +65823,14 @@
         {
           "type": "chat",
           "url": "https://gophers.slack.com/messages/go-feature-flag"
+        },
+        {
+          "type": "blog",
+          "url": "https://gofeatureflag.org/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://gophers.slack.com/messages/go-feature-flag"
         }
       ],
       "applicationCategory": {}
@@ -65835,6 +66371,10 @@
         "url": "https://github.com/control-theory/gonzo"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://ctrltheorycommunity.slack.com/"
+        },
         {
           "type": "chat",
           "url": "https://ctrltheorycommunity.slack.com/"
@@ -69259,6 +69799,14 @@
         {
           "type": "statistics",
           "url": "https://grpc.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "http://www.grpc.io/blog/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://grpc.devstats.cncf.io/"
         }
       ]
     },
@@ -69329,6 +69877,14 @@
         }
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=-8x-mxeAEEo"
+        },
+        {
+          "type": "blog",
+          "url": "https://anchore.com/blog/"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=-8x-mxeAEEo"
@@ -70203,6 +70759,18 @@
         {
           "type": "statistics",
           "url": "https://harbor.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=adfPZAyozwc"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/harbor/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://harbor.devstats.cncf.io/"
         }
       ]
     },
@@ -70876,6 +71444,18 @@
         {
           "type": "statistics",
           "url": "https://headlamp.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://headlamp.dev/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/headlamp"
+        },
+        {
+          "type": "statistics",
+          "url": "https://headlamp.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -71331,6 +71911,14 @@
         {
           "type": "statistics",
           "url": "https://helm.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.k8s.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://helm.devstats.cncf.io/"
         }
       ]
     },
@@ -71686,6 +72274,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://hexapolicyorchestrator.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://hexapolicyorchestrator.devstats.cncf.io/"
@@ -73712,6 +74304,18 @@
         {
           "type": "statistics",
           "url": "https://hwameistor.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://hwameistor.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/hwameistor"
+        },
+        {
+          "type": "statistics",
+          "url": "https://hwameistor.devstats.cncf.io/"
         }
       ]
     },
@@ -73936,6 +74540,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://hyperlight.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://hyperlight.devstats.cncf.io/"
@@ -75497,6 +76105,18 @@
         {
           "type": "statistics",
           "url": "https://intoto.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://in-toto.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/in-toto"
+        },
+        {
+          "type": "statistics",
+          "url": "https://intoto.devstats.cncf.io/"
         }
       ]
     },
@@ -75630,6 +76250,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C02HJJ81BD5"
+        },
+        {
+          "type": "statistics",
+          "url": "https://inclavarecontainers.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/archives/C02HJJ81BD5"
@@ -76582,6 +77210,10 @@
         {
           "type": "statistics",
           "url": "https://inspektorgadget.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://inspektorgadget.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -77015,6 +77647,14 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://intertwin-eu.github.io/interLink/blog/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://interlink.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://intertwin-eu.github.io/interLink/blog/"
@@ -78056,6 +78696,22 @@
         {
           "type": "statistics",
           "url": "https://istio.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=hkR1M6qwpnw"
+        },
+        {
+          "type": "blog",
+          "url": "https://istio.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.istio.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://istio.devstats.cncf.io/"
         }
       ]
     },
@@ -78639,6 +79295,18 @@
         "tracing"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://medium.com/jaegertracing/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://jaeger.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://medium.com/jaegertracing/"
@@ -80639,6 +81307,10 @@
         {
           "type": "chat",
           "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
         }
       ]
     },
@@ -80695,6 +81367,14 @@
         "multitenancy"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://medium.com/k0sproject"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
+        },
         {
           "type": "blog",
           "url": "https://medium.com/k0sproject"
@@ -80796,6 +81476,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://k3s.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://k3s.devstats.cncf.io/"
@@ -80910,6 +81594,18 @@
         {
           "type": "statistics",
           "url": "https://k8gb.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=R590GO4glXw"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/k8gb"
+        },
+        {
+          "type": "statistics",
+          "url": "https://k8gb.devstats.cncf.io/"
         }
       ]
     },
@@ -81001,6 +81697,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/k8up"
+        },
+        {
+          "type": "statistics",
+          "url": "https://k8up.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/k8up"
@@ -81105,6 +81809,10 @@
         {
           "type": "statistics",
           "url": "https://kagent.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kagent.devstats.cncf.io/"
         }
       ]
     },
@@ -81184,6 +81892,18 @@
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/archives/C0707M8UEU8"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=WzKf6WrL3nE"
+        },
+        {
+          "type": "blog",
+          "url": "https://kairos.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C0707M8UEU8"
         }
       ]
     },
@@ -81233,6 +81953,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://kaito.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://kaito.devstats.cncf.io/"
@@ -81718,6 +82442,10 @@
         {
           "type": "statistics",
           "url": "https://kanister.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kanister.devstats.cncf.io/"
         }
       ]
     },
@@ -81890,6 +82618,10 @@
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=XZyy902adDo"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=XZyy902adDo"
         }
       ]
     },
@@ -82038,6 +82770,14 @@
         "hybrid cloud"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/karmada"
+        },
+        {
+          "type": "statistics",
+          "url": "https://karmada.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/karmada"
@@ -82313,6 +83053,10 @@
         {
           "type": "statistics",
           "url": "https://kcl.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kcl.devstats.cncf.io/"
         }
       ]
     },
@@ -82369,6 +83113,10 @@
         "multitenancy"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
+        },
         {
           "type": "chat",
           "url": "http://slack.k8s.io/"
@@ -82546,6 +83294,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://keda.sh/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/CKZJ36A5D"
+        },
+        {
+          "type": "statistics",
+          "url": "https://keda.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://keda.sh/blog"
@@ -83041,6 +83801,10 @@
         {
           "type": "statistics",
           "url": "https://kepler.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kepler.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -83152,6 +83916,14 @@
         "fetchedAt": "2025-12-29T10:34:56.175Z"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://kestra.io/blogs"
+        },
+        {
+          "type": "chat",
+          "url": "https://kestra.io/slack"
+        },
         {
           "type": "blog",
           "url": "https://kestra.io/blogs"
@@ -83399,6 +84171,10 @@
         {
           "type": "statistics",
           "url": "https://keycloak.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://keycloak.devstats.cncf.io/"
         }
       ],
       "selfHostable": true
@@ -83485,6 +84261,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://keylime.dev/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/keylime"
+        },
+        {
+          "type": "statistics",
+          "url": "https://keylime.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://keylime.dev/blog"
@@ -83695,6 +84483,10 @@
         "Cloud Native"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://kgateway.dev/blog"
+        },
         {
           "type": "blog",
           "url": "https://kgateway.dev/blog"
@@ -84316,6 +85108,10 @@
         {
           "type": "statistics",
           "url": "https://kitops.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kitops.devstats.cncf.io/"
         }
       ]
     },
@@ -84482,6 +85278,10 @@
         {
           "type": "chat",
           "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
         }
       ]
     },
@@ -84547,6 +85347,18 @@
         "Applications"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://knative.dev/docs/getting-started/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://knative.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://knative.dev/docs/getting-started/"
@@ -84748,6 +85560,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://slack.k8s.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://ko.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://slack.k8s.io"
@@ -85112,6 +85932,14 @@
         {
           "type": "statistics",
           "url": "https://konveyor.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.k8s.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://konveyor.devstats.cncf.io/"
         }
       ]
     },
@@ -85446,6 +86274,10 @@
         {
           "type": "statistics",
           "url": "https://kpt.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kpt.devstats.cncf.io/"
         }
       ]
     },
@@ -85528,7 +86360,7 @@
       "@type": "SoftwareApplication",
       "identifier": "kratix",
       "name": "Kratix",
-      "description": "Kratix is a framework for building composable internal developer platforms (IDPs).  Kratix enables platform teams to offer everything(X)-as-a-service to enable developers to ship code faster, safer, and at scale.\nThe three core components of Kratix are Promises, Workflows, and Fleet Management.                  A Kratix Promise is an API contract between the Platform and its users. Kratix Workflows define reusable actions (and \"aspects\") that hook into the Promise lifecycle.  Kratix implements fleet management using GitOps principles to continually reconcile desired cluster and platform states.\nKratix acts as a platform orchestrator, integrating and acting as the glue between app management UX (portals, APIs, CLI) and infrastructure as code (IaC). In addition to providing the ability to create platform/service APIs via Promises, Kratix also manages the lifecycle of the platform itself, supporting day 1, day 2, and day 2000 operations.\n",
+      "description": "Kratix is a framework for building composable internal developer platforms (IDPs).  Kratix enables platform teams to offer everything(X)-as-a-service to enable developers to ship code faster, safer, and at scale.\nThe three core components of Kratix are Promises, Workflows, and Fleet Management.                  A Kratix Promise is an API contract between the Platform and its users. Kratix Workflows define reusable actions (and \"aspects\") that hook into the Promise lifecycle.  Kratix implements fleet management using GitOps principles to continually reconcile desired cluster and platform states.\nKratix acts as a platform orchestrator, integrating and acting as the glue between app management UX (portals, APIs, CLI) and infrastructure as code (IaC). In addition to providing the ability to create platform/service APIs via Promises, Kratix also manages the lifecycle of the platform itself, supporting day 1, day 2, and day 2000 operations.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=provisioning--automation-configuration--kratix",
@@ -85576,6 +86408,10 @@
         ""
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/kratixworkspace/shared_invite/zt-2aqdyq16t-geFUqrQgaTFbcBaP1FlY4g"
+        },
         {
           "type": "chat",
           "url": "https://join.slack.com/t/kratixworkspace/shared_invite/zt-2aqdyq16t-geFUqrQgaTFbcBaP1FlY4g"
@@ -85780,6 +86616,14 @@
         {
           "type": "statistics",
           "url": "https://krknchaos.devstats.cncf.io"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/C05SFMHRWK1"
+        },
+        {
+          "type": "statistics",
+          "url": "https://krknchaos.devstats.cncf.io"
         }
       ]
     },
@@ -85829,6 +86673,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://kserve.github.io/website/blog"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kserve.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://kserve.github.io/website/blog"
@@ -85932,6 +86788,10 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://slack.cncf.io/"
@@ -86063,6 +86923,14 @@
         {
           "type": "statistics",
           "url": "https://kubeburner.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/kube-burner"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubeburner.devstats.cncf.io/"
         }
       ]
     },
@@ -86104,6 +86972,10 @@
         "url": "https://github.com/kube-green/kube-green"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://kube-green.dev/blog/"
+        },
         {
           "type": "blog",
           "url": "https://kube-green.dev/blog/"
@@ -86191,6 +87063,10 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://communityinviter.com/apps/kube-ovn/kube-ovn"
+        },
         {
           "type": "chat",
           "url": "https://communityinviter.com/apps/kube-ovn/kube-ovn"
@@ -86285,6 +87161,14 @@
         {
           "type": "statistics",
           "url": "https://kubers.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/tokio"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubers.devstats.cncf.io/"
         }
       ]
     },
@@ -86368,6 +87252,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://kubevip.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://kubevip.devstats.cncf.io/"
@@ -86461,6 +87349,10 @@
         {
           "type": "statistics",
           "url": "https://kubean.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubean.devstats.cncf.io/"
         }
       ]
     },
@@ -86522,6 +87414,22 @@
         "microsegmentation"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=NS8XC78wSME"
+        },
+        {
+          "type": "blog",
+          "url": "https://kubearmor.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "http://kubearmor.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubearmor.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=NS8XC78wSME"
@@ -86735,6 +87643,10 @@
         {
           "type": "statistics",
           "url": "https://kubeclipper.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubeclipper.devstats.cncf.io/"
         }
       ]
     },
@@ -86850,7 +87762,7 @@
       "@type": "SoftwareApplication",
       "identifier": "kubeedge",
       "name": "KubeEdge",
-      "description": "KubeEdge is an open source system for extending native containerized application orchestration capabilities to hosts at Edge.It is built upon kubernetes and provides fundamental infrastructure support for network, application deployment and metadata synchronization between cloud and edge.\nOur goal is to make an open platform to enable Edge computing, extending native containerized application orchestration capabilities to hosts at Edge\n",
+      "description": "KubeEdge is an open source system for extending native containerized application orchestration capabilities to hosts at Edge.It is built upon kubernetes and provides fundamental infrastructure support for network, application deployment and metadata synchronization between cloud and edge.\nOur goal is to make an open platform to enable Edge computing, extending native containerized application orchestration capabilities to hosts at Edge",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=provisioning--automation-configuration--kubeedge",
@@ -86903,6 +87815,14 @@
         "IoT Device"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubeedge.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubeedge.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://kubeedge.slack.com/"
@@ -87045,6 +87965,10 @@
         {
           "type": "chat",
           "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
         }
       ]
     },
@@ -87094,6 +88018,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://blog.kubeflow.org"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubeflow.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://blog.kubeflow.org"
@@ -87476,6 +88412,10 @@
         "url": "https://github.com/stackrox/kube-linter"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kube-linter.slack.com"
+        },
         {
           "type": "chat",
           "url": "https://kube-linter.slack.com"
@@ -87899,6 +88839,18 @@
         {
           "type": "statistics",
           "url": "https://k8s.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "http://blog.kubernetes.io/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://k8s.devstats.cncf.io/"
         }
       ],
       "selfHostable": true
@@ -88031,6 +88983,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/kubescape"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubescape.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/kubescape"
@@ -88171,6 +89131,10 @@
         {
           "type": "chat",
           "url": "http://slack.k8s.io/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
         }
       ]
     },
@@ -88306,6 +89270,10 @@
         {
           "type": "chat",
           "url": "http://slack.k8s.io/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.k8s.io/"
         }
       ]
     },
@@ -88335,6 +89303,14 @@
         "url": "https://github.com/kubetail-org/kubetail"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.kubetail.com/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/C08SHG1GR37"
+        },
         {
           "type": "blog",
           "url": "https://www.kubetail.com/blog"
@@ -88431,6 +89407,18 @@
         {
           "type": "statistics",
           "url": "https://kubevela.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://kubevela.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C01BLQ3HTJA"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubevela.devstats.cncf.io/"
         }
       ]
     },
@@ -88496,6 +89484,18 @@
         {
           "type": "statistics",
           "url": "https://kubevirt.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=uusM5SyK-vc"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/C8ED7RKFE"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubevirt.devstats.cncf.io/"
         }
       ]
     },
@@ -88538,7 +89538,7 @@
       "@type": "SoftwareApplication",
       "identifier": "kubewarden",
       "name": "Kubewarden",
-      "description": "Kubewarden is a Policy Engine powered by WebAssembly policies. Its policies can be written in CEL, Rego (OPA & Gatekeeper flavours), Rust, Go, YAML, and others. Kubewarden simplifies Policy-As-Code by allowing policy authors and consumers to use their preferred tooling and stack, develop and test policies out of cluster. ",
+      "description": "Kubewarden is a Policy Engine powered by WebAssembly policies. Its policies can be written in CEL, Rego (OPA & Gatekeeper flavours), Rust, Go, YAML, and others. Kubewarden simplifies Policy-As-Code by allowing policy authors and consumers to use their preferred tooling and stack, develop and test policies out of cluster.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -88601,6 +89601,22 @@
         "compliance"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://docs.kubewarden.io/quick-start"
+        },
+        {
+          "type": "blog",
+          "url": "https://kubewarden.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kubewarden.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://docs.kubewarden.io/quick-start"
@@ -88735,6 +89751,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://kudo.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://kudo.devstats.cncf.io/"
@@ -88884,6 +89904,14 @@
         {
           "type": "statistics",
           "url": "https://kuma.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://kuma.io/blog/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kuma.devstats.cncf.io/"
         }
       ]
     },
@@ -88933,6 +89961,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "http://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kured.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "http://slack.cncf.io/"
@@ -89325,6 +90361,18 @@
         "software supply chain"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://kyverno.io/docs/introduction/"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://kyverno.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://kyverno.io/docs/introduction/"
@@ -91835,6 +92883,14 @@
         {
           "type": "statistics",
           "url": "https://lima.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://lima.devstats.cncf.io/"
         }
       ]
     },
@@ -92270,6 +93326,18 @@
         {
           "type": "statistics",
           "url": "https://linkerd.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.linkerd.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.linkerd.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://linkerd.devstats.cncf.io/"
         }
       ]
     },
@@ -92534,7 +93602,7 @@
       "@type": "SoftwareApplication",
       "identifier": "linshare",
       "name": "LinShare",
-      "description": " LinShare est une solution de partage de fichiers sécurisée conçue pour faciliter la collaboration et l'échange de documents de manière confidentielle.",
+      "description": "LinShare est une solution de partage de fichiers sécurisée conçue pour faciliter la collaboration et l'échange de documents de manière confidentielle.",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -92755,6 +93823,10 @@
         "url": "https://github.com/liquibase/liquibase"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://discord.gg/Kk3MsFE2"
+        },
         {
           "type": "chat",
           "url": "https://discord.gg/Kk3MsFE2"
@@ -93102,6 +94174,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/CNXNB0ZTN"
+        },
+        {
+          "type": "statistics",
+          "url": "https://litmuschaos.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/CNXNB0ZTN"
@@ -93951,6 +95031,10 @@
         {
           "type": "statistics",
           "url": "https://loggingoperator.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://loggingoperator.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -94573,6 +95657,14 @@
         {
           "type": "statistics",
           "url": "https://longhorn.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=y0Rs6vghFaU"
+        },
+        {
+          "type": "statistics",
+          "url": "https://longhorn.devstats.cncf.io/"
         }
       ]
     },
@@ -94818,6 +95910,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/loxilb"
+        },
+        {
+          "type": "statistics",
+          "url": "https://loxilb.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/messages/loxilb"
@@ -97289,6 +98389,14 @@
         {
           "type": "blog",
           "url": "https://marimo.io/blog"
+        },
+        {
+          "type": "video",
+          "url": "https://docs.marimo.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://marimo.io/blog"
         }
       ]
     },
@@ -99122,6 +100230,14 @@
         {
           "type": "chat",
           "url": "https://slack.mergify.com"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.mergify.com"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.mergify.com"
         }
       ]
     },
@@ -99271,6 +100387,18 @@
         {
           "type": "statistics",
           "url": "https://meshery.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://meshery.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.meshery.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://meshery.devstats.cncf.io/"
         }
       ]
     },
@@ -99316,6 +100444,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://meshery.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.meshery.io"
+        },
+        {
+          "type": "statistics",
+          "url": "https://meshery.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://meshery.io/blog/"
@@ -99510,6 +100650,18 @@
         {
           "type": "statistics",
           "url": "https://metal3.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://metal3.io/blog/index.html"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/CHD49TLE7"
+        },
+        {
+          "type": "statistics",
+          "url": "https://metal3.devstats.cncf.io/"
         }
       ]
     },
@@ -99591,6 +100743,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://slack.k8s.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://metallb.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://slack.k8s.io/"
@@ -99916,6 +101076,10 @@
         {
           "type": "blog",
           "url": "https://mia-platform.eu/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://mia-platform.eu/blog/"
         }
       ]
     },
@@ -99978,6 +101142,22 @@
         "asyncapi"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=E8rjUwznO-Q"
+        },
+        {
+          "type": "blog",
+          "url": "https://microcks.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/microcks"
+        },
+        {
+          "type": "statistics",
+          "url": "https://microcks.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=E8rjUwznO-Q"
@@ -100067,6 +101247,10 @@
         "instrumentation"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://slack.micrometer.io"
+        },
         {
           "type": "chat",
           "url": "https://slack.micrometer.io"
@@ -102074,6 +103258,10 @@
         {
           "type": "chat",
           "url": "https://discord.com/invite/pSKEdmNZcK"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.com/invite/pSKEdmNZcK"
         }
       ]
     },
@@ -103201,6 +104389,10 @@
         "instrumentation"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/monocle2ai"
+        },
         {
           "type": "chat",
           "url": "https://join.slack.com/t/monocle2ai"
@@ -104771,6 +105963,18 @@
         {
           "type": "statistics",
           "url": "https://nats.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://rethink.synadia.com/episodes/1/"
+        },
+        {
+          "type": "chat",
+          "url": "https://natsio.slack.com/join/shared_invite/enQtMzE2NDkxNDI2NTE1LTc5ZDEzYTkwYWZkYWQ5YjY1MzBjMWZmYzA5OGQxMzlkMGQzMjYxNGM3MWYxMjNiYmNjNzIwMTVjMWE2ZDgxZGM"
+        },
+        {
+          "type": "statistics",
+          "url": "https://nats.devstats.cncf.io/"
         }
       ]
     },
@@ -105799,6 +107003,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/CHQNNUPN1/details/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://networkservicemesh.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/CHQNNUPN1/details/"
@@ -107183,7 +108395,7 @@
       "@type": "SoftwareApplication",
       "identifier": "nodejs",
       "name": "NodeJS",
-      "description": "JavaScript runtime. Exécution de JavaScript en dehors du navigateur.  ",
+      "description": "JavaScript runtime. Exécution de JavaScript en dehors du navigateur.",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -107575,6 +108787,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://notary.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://notary.devstats.cncf.io/"
@@ -108721,6 +109937,10 @@
         {
           "type": "statistics",
           "url": "https://oauth2-proxy.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://oauth2-proxy.devstats.cncf.io/"
         }
       ]
     },
@@ -109272,6 +110492,14 @@
         {
           "type": "chat",
           "url": "https://octopususergroup.slack.com/"
+        },
+        {
+          "type": "blog",
+          "url": "https://octopus.com/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://octopususergroup.slack.com/"
         }
       ]
     },
@@ -109308,6 +110536,10 @@
         "logs"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/odigos/shared_invite/zt-24u91yknm-0fLXu6qnqYfNHS_GSUgTJw"
+        },
         {
           "type": "chat",
           "url": "https://join.slack.com/t/odigos/shared_invite/zt-24u91yknm-0fLXu6qnqYfNHS_GSUgTJw"
@@ -109972,6 +111204,18 @@
         {
           "type": "chat",
           "url": "https://slack.dev.talos-systems.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://youtu.be/0gPF0_fLins"
+        },
+        {
+          "type": "blog",
+          "url": "https://siderolabs.com/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.dev.talos-systems.io/"
         }
       ]
     },
@@ -110263,6 +111507,14 @@
         "Agentic SaaS"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://blog.omnistrate.com/posts/152"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.omnistrate.com/"
+        },
         {
           "type": "video",
           "url": "https://blog.omnistrate.com/posts/152"
@@ -110930,7 +112182,7 @@
       "@type": "SoftwareApplication",
       "identifier": "onyxia",
       "name": "Onyxia",
-      "description": " Application web pour simplifier la configuration d'environnement datascience sur Kubernetes.",
+      "description": "Application web pour simplifier la configuration d'environnement datascience sur Kubernetes.",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -111125,7 +112377,7 @@
       "@type": "SoftwareApplication",
       "identifier": "open-capture",
       "name": "Open-Capture",
-      "description": "Gestion Electronique du Courrier ",
+      "description": "Gestion Electronique du Courrier",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -111206,6 +112458,10 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/archives/C01GE7YSUUF"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/archives/C01GE7YSUUF"
@@ -111419,6 +112675,10 @@
         {
           "type": "chat",
           "url": "https://io.permit.io/opal-slack"
+        },
+        {
+          "type": "chat",
+          "url": "https://io.permit.io/opal-slack"
         }
       ]
     },
@@ -111482,6 +112742,18 @@
         {
           "type": "statistics",
           "url": "https://opa.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.openpolicyagent.org/"
+        },
+        {
+          "type": "chat",
+          "url": "http://slack.openpolicyagent.org/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://opa.devstats.cncf.io/"
         }
       ]
     },
@@ -111531,6 +112803,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://www.aserto.com/slack"
+        },
+        {
+          "type": "statistics",
+          "url": "https://opcr.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://www.aserto.com/slack"
@@ -112245,6 +113525,10 @@
         {
           "type": "chat",
           "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
         }
       ]
     },
@@ -112510,6 +113794,14 @@
         {
           "type": "statistics",
           "url": "https://openebs.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/CSL0PJ8GN"
+        },
+        {
+          "type": "statistics",
+          "url": "https://openebs.devstats.cncf.io/"
         }
       ]
     },
@@ -112596,6 +113888,18 @@
         {
           "type": "statistics",
           "url": "https://openfeature.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://docs.openfeature.dev/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/openfeature"
+        },
+        {
+          "type": "statistics",
+          "url": "https://openfeature.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {}
@@ -112659,6 +113963,18 @@
         "Developers"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://github.com/openfga"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/openfga"
+        },
+        {
+          "type": "statistics",
+          "url": "https://openfga.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://github.com/openfga"
@@ -112805,6 +114121,22 @@
         {
           "type": "statistics",
           "url": "https://openfunction.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://openfunction.dev/docs/"
+        },
+        {
+          "type": "blog",
+          "url": "https://openfunction.dev/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://openfunction.devstats.cncf.io/"
         }
       ]
     },
@@ -112891,6 +114223,10 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/open-gemini"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/open-gemini"
@@ -113328,6 +114664,10 @@
         "url": "https://github.com/openlit/openlit"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/openlit/shared_invite/zt-2etnfttwg-TjP_7BZXfYg84oAukY8QRQ"
+        },
         {
           "type": "chat",
           "url": "https://join.slack.com/t/openlit/shared_invite/zt-2etnfttwg-TjP_7BZXfYg84oAukY8QRQ"
@@ -114433,6 +115773,10 @@
         {
           "type": "blog",
           "url": "https://opensearch.org/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://opensearch.org/blog/"
         }
       ],
       "tags": [
@@ -115032,6 +116376,18 @@
         {
           "type": "statistics",
           "url": "https://opentelemetry.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://opentelemetry.io/ecosystem/demo/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/opentelemetry"
+        },
+        {
+          "type": "statistics",
+          "url": "https://opentelemetry.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -115581,6 +116937,10 @@
         {
           "type": "statistics",
           "url": "https://openyurt.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://openyurt.devstats.cncf.io/"
         }
       ]
     },
@@ -115764,6 +117124,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://operatorframework.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://operatorframework.devstats.cncf.io/"
@@ -116247,6 +117611,10 @@
         {
           "type": "blog",
           "url": "https://blogs.oracle.com/cloud-infrastructure"
+        },
+        {
+          "type": "blog",
+          "url": "https://blogs.oracle.com/cloud-infrastructure"
         }
       ]
     },
@@ -116405,6 +117773,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://oras.land/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/oras"
+        },
+        {
+          "type": "statistics",
+          "url": "https://oras.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://oras.land/blog/"
@@ -116896,6 +118276,14 @@
         "fedramp"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://dzone.com/articles/compass-compliance-part-1"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C06F3PEPNBW"
+        },
         {
           "type": "blog",
           "url": "https://dzone.com/articles/compass-compliance-part-1"
@@ -117579,6 +118967,14 @@
         {
           "type": "statistics",
           "url": "https://ovn-kubernetes.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/C08452HR8V6/details/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://ovn-kubernetes.devstats.cncf.io/"
         }
       ]
     },
@@ -117946,6 +119342,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://oxia.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://oxia.devstats.cncf.io/"
@@ -119264,6 +120664,18 @@
         {
           "type": "statistics",
           "url": "https://paralus.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.paralus.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/paralus"
+        },
+        {
+          "type": "statistics",
+          "url": "https://paralus.devstats.cncf.io/"
         }
       ]
     },
@@ -119374,6 +120786,10 @@
         {
           "type": "blog",
           "url": "https://www.parseable.io/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.parseable.io/blog/"
         }
       ]
     },
@@ -119423,6 +120839,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://parsec.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://parsec.devstats.cncf.io/"
@@ -119994,7 +121414,7 @@
       "@type": "SoftwareApplication",
       "identifier": "pdfgear",
       "name": "PDFgear",
-      "description": "Traitement des documents PDF ",
+      "description": "Traitement des documents PDF",
       "descriptionSource": {
         "sourceName": "sill-france",
         "sourceUrl": "https://code.gouv.fr/sill/",
@@ -120770,7 +122190,7 @@
       "@type": "SoftwareApplication",
       "identifier": "permify",
       "name": "Permify",
-      "description": "Permify is an open-source authorization as a service inspired by Google Zanzibar, designed to build and manage fine-grained and scalable authorization systems for any application.\n",
+      "description": "Permify is an open-source authorization as a service inspired by Google Zanzibar, designed to build and manage fine-grained and scalable authorization systems for any application.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -120843,6 +122263,14 @@
         {
           "type": "chat",
           "url": "https://discord.gg/permify"
+        },
+        {
+          "type": "blog",
+          "url": "https://permify.co/post/"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/permify"
         }
       ]
     },
@@ -120881,6 +122309,14 @@
         }
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.permit.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://io.permit.io/slack"
+        },
         {
           "type": "blog",
           "url": "https://www.permit.io/blog"
@@ -120959,6 +122395,14 @@
         "monitoring"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/C07KQR95WBE"
+        },
+        {
+          "type": "statistics",
+          "url": "https://perses.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/C07KQR95WBE"
@@ -121985,6 +123429,18 @@
         {
           "type": "statistics",
           "url": "https://pipecd.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://pipecd.dev/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/pipecd"
+        },
+        {
+          "type": "statistics",
+          "url": "https://pipecd.devstats.cncf.io/"
         }
       ]
     },
@@ -122375,6 +123831,18 @@
         "profiling"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://blog.px.dev/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slackin.px.dev/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://pixie.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://blog.px.dev/"
@@ -123535,6 +125003,10 @@
         {
           "type": "statistics",
           "url": "https://podman.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://podman.devstats.cncf.io/"
         }
       ]
     },
@@ -123592,6 +125064,10 @@
         "development"
       ],
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://podmandesktop.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://podmandesktop.devstats.cncf.io/"
@@ -124050,6 +125526,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://getporter.org/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://getporter.org/community/#slack"
+        },
+        {
+          "type": "statistics",
+          "url": "https://porter.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://getporter.org/blog"
@@ -126438,6 +127926,18 @@
         {
           "type": "statistics",
           "url": "https://prometheus.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://prometheus.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://libera.chat/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://prometheus.devstats.cncf.io/"
         }
       ]
     },
@@ -126990,7 +128490,7 @@
       "@type": "SoftwareApplication",
       "identifier": "public-libraries",
       "name": "Public Libraries",
-      "description": "The most ethical way of getting your hands on a book is borrowing it from\nyour local public library. It’s free, it’s the best for the environment\nand libraries are perhaps the only public spaces left where you can sit,\nread and relax for as long as you want (i.e. exist) without buying anything. Modern libraries also lend ebooks, audiobooks, DVDs, Blu-rays, CDs and\nsometimes even video games. They usually cost nothing to join, your local\ncouncil’s website will tell you where your nearest library ",
+      "description": "The most ethical way of getting your hands on a book is borrowing it from\nyour local public library. It’s free, it’s the best for the environment\nand libraries are perhaps the only public spaces left where you can sit,\nread and relax for as long as you want (i.e. exist) without buying anything. Modern libraries also lend ebooks, audiobooks, DVDs, Blu-rays, CDs and\nsometimes even video games. They usually cost nothing to join, your local\ncouncil’s website will tell you where your nearest library",
       "descriptionSource": {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/amazon-books/",
@@ -128423,6 +129923,10 @@
         {
           "type": "blog",
           "url": "https://quarkus.io/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://quarkus.io/blog/"
         }
       ]
     },
@@ -129102,6 +130606,14 @@
         {
           "type": "statistics",
           "url": "https://radius.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.radapp.io/posts"
+        },
+        {
+          "type": "statistics",
+          "url": "https://radius.devstats.cncf.io/"
         }
       ]
     },
@@ -129749,6 +131261,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://ratify.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://ratify.devstats.cncf.io/"
@@ -132715,7 +134231,7 @@
       "@type": "SoftwareApplication",
       "identifier": "rook",
       "name": "Rook",
-      "description": " Rook is an open source cloud-native storage orchestrator, providing the platform, framework, and support for Ceph storage to integrate with cloud-native environments natively.\n Ceph is a distributed storage system that provides block, file, and object storage and is deployed in large-scale production clusters.\n Rook automates deployment and management of Ceph to provide self-managing, self-scaling, and self-healing storage services. The Rook operator builds on Kubernetes resources to deploy, configure, provision, scale, upgrade, and monitor Ceph.\n The storage cluster can be run hyper-converged beside your applications, in a cloud, or on bare metal. Rook provides a consistent storage platform anywhere Kubernetes runs.",
+      "description": "Rook is an open source cloud-native storage orchestrator, providing the platform, framework, and support for Ceph storage to integrate with cloud-native environments natively.\n Ceph is a distributed storage system that provides block, file, and object storage and is deployed in large-scale production clusters.\n Rook automates deployment and management of Ceph to provide self-managing, self-scaling, and self-healing storage services. The Rook operator builds on Kubernetes resources to deploy, configure, provision, scale, upgrade, and monitor Ceph.\n The storage cluster can be run hyper-converged beside your applications, in a cloud, or on bare metal. Rook provides a consistent storage platform anywhere Kubernetes runs.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=runtime--cloud-native-storage--rook",
@@ -132765,6 +134281,18 @@
         "Kubernetes"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://blog.rook.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://rook-io.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://rook.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://blog.rook.io/"
@@ -133091,7 +134619,7 @@
       "@type": "SoftwareApplication",
       "identifier": "rss-really-simple-syndication",
       "name": "RSS - Really Simple Syndication",
-      "description": "RSS stands for “Really Simple Syndication”, and is the most popular and well-established standard for distributing news on the internet. It has no tracking, no ads, no algorithms, and you have complete control over what you see in it. In effect, it lets you build your own private news site or app. Almost all major news providers, blogs, podcasts and many other sites have “RSS feeds”, which are lists of links to the site’s latest stories or articles. Some feeds may also include snippets of news, ",
+      "description": "RSS stands for “Really Simple Syndication”, and is the most popular and well-established standard for distributing news on the internet. It has no tracking, no ads, no algorithms, and you have complete control over what you see in it. In effect, it lets you build your own private news site or app. Almost all major news providers, blogs, podcasts and many other sites have “RSS feeds”, which are lists of links to the site’s latest stories or articles. Some feeds may also include snippets of news,",
       "descriptionSource": {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/google-news/",
@@ -133304,6 +134832,10 @@
         {
           "type": "blog",
           "url": "https://www.rudder.io/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.rudder.io/blog/"
         }
       ],
       "selfHostable": true
@@ -133484,6 +135016,10 @@
         "GitOps"
       ],
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://runme.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://runme.devstats.cncf.io/"
@@ -135362,6 +136898,14 @@
         {
           "type": "statistics",
           "url": "https://schemahero.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/messages/schemahero"
+        },
+        {
+          "type": "statistics",
+          "url": "https://schemahero.devstats.cncf.io/"
         }
       ]
     },
@@ -135580,6 +137124,14 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://score.dev/blog"
+        },
+        {
+          "type": "statistics",
+          "url": "https://score.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://score.dev/blog"
@@ -136037,6 +137589,10 @@
         }
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://scribesecurity.com/blog/"
+        },
         {
           "type": "blog",
           "url": "https://scribesecurity.com/blog/"
@@ -136804,6 +138360,10 @@
         {
           "type": "blog",
           "url": "https://www.securecodebox.io/blog"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.securecodebox.io/blog"
         }
       ]
     },
@@ -136853,7 +138413,7 @@
       "@type": "SoftwareApplication",
       "identifier": "secureframe",
       "name": "Secureframe",
-      "description": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
+      "description": "Get compliant, mitigate risk, and build trust with customers\nusing automation backed by world-class experts.",
       "descriptionSource": {
         "sourceName": "homepage-meta",
         "sourceUrl": "https://secureframe.com",
@@ -138269,6 +139829,10 @@
         {
           "type": "statistics",
           "url": "https://serverlessworkflow.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://serverlessworkflow.devstats.cncf.io/"
         }
       ]
     },
@@ -139677,6 +141241,10 @@
         {
           "type": "chat",
           "url": "https://discord.gg/bCtCmzP2ge"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/bCtCmzP2ge"
         }
       ],
       "applicationCategory": {
@@ -139843,6 +141411,14 @@
         "url": "https://github.com/siglens/siglens"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.siglens.com/blog/allblogs.html"
+        },
+        {
+          "type": "chat",
+          "url": "https://siglens-community.slack.com"
+        },
         {
           "type": "blog",
           "url": "https://www.siglens.com/blog/allblogs.html"
@@ -140222,6 +141798,10 @@
         "url": "https://github.com/sigstore/sigstore"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://blog.sigstore.dev/"
+        },
         {
           "type": "blog",
           "url": "https://blog.sigstore.dev/"
@@ -141399,6 +142979,14 @@
         {
           "type": "statistics",
           "url": "https://slimtoolkit.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://slimtoolkit.devstats.cncf.io/"
         }
       ]
     },
@@ -141801,7 +143389,7 @@
       "@type": "SoftwareApplication",
       "identifier": "snikket",
       "name": "Snikket",
-      "description": "Snikket is an open-source easy-to-use decentralized messaging app. It\nsupports encrypted chats, voice and video calls and group messaging. It does\nnot require a phone number, and allows you to add multiple devices on the same\naccount. Once you create your private Snikket instance (either hosted or\nself-hosted), you can invite your family and friends to join\nyou by sharing a simple link. Snikket is part of an open network based on the\nstandard messaging protocol XMPP, so you can also communicate\n",
+      "description": "Snikket is an open-source easy-to-use decentralized messaging app. It\nsupports encrypted chats, voice and video calls and group messaging. It does\nnot require a phone number, and allows you to add multiple devices on the same\naccount. Once you create your private Snikket instance (either hosted or\nself-hosted), you can invite your family and friends to join\nyou by sharing a simple link. Snikket is part of an open network based on the\nstandard messaging protocol XMPP, so you can also communicate",
       "descriptionSource": {
         "sourceName": "switching.software",
         "sourceUrl": "https://switching.software/replace/facebook-messenger/",
@@ -143002,6 +144590,10 @@
         {
           "type": "blog",
           "url": "https://www.sonatype.com/blog"
+        },
+        {
+          "type": "blog",
+          "url": "https://www.sonatype.com/blog"
         }
       ]
     },
@@ -143121,6 +144713,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com"
+        },
+        {
+          "type": "statistics",
+          "url": "https://sops.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com"
@@ -143821,7 +145421,7 @@
       "@type": "SoftwareApplication",
       "identifier": "spicedb",
       "name": "SpiceDB",
-      "description": "SpiceDB is an open source database optimized for storing and querying authorization data. SpiceDB sets the standard for scalable authorization by remaining true to the design of the system powering permissions at Google: Zanzibar.\n",
+      "description": "SpiceDB is an open source database optimized for storing and querying authorization data. SpiceDB sets the standard for scalable authorization by remaining true to the design of the system powering permissions at Google: Zanzibar.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -143852,6 +145452,14 @@
         "url": "https://github.com/authzed/spicedb"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://authzed.com/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.gg/spicedb"
+        },
         {
           "type": "blog",
           "url": "https://authzed.com/blog"
@@ -143946,6 +145554,14 @@
         {
           "type": "statistics",
           "url": "https://spiderpool.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/spiderpool"
+        },
+        {
+          "type": "statistics",
+          "url": "https://spiderpool.devstats.cncf.io/"
         }
       ]
     },
@@ -143953,7 +145569,7 @@
       "@type": "SoftwareApplication",
       "identifier": "spiffe",
       "name": "SPIFFE",
-      "description": "The Secure Production Identity Framework For Everyone (SPIFFE) Project defines a framework and set of standards for identifying and securing communications between application services. At its core, SPIFFE is:\n\nA standard defining how services identify themselves to each other. These are called SPIFFE IDs and are implemented as Uniform Resource Identifiers (URIs).\n\nA standard for encoding SPIFFE IDs in a cryptographically-verifiable document called a SPIFFE Verifiable Identity Document or SVIDs.\n\nAn API specification for issuing and/or retrieving SVIDs. This is the Workload API.\n\nThe SPIFFE Project has a reference implementation, the SPIRE (the SPIFFE Runtime Environment), that in addition to the above, it:\n\n- Performs node and workload attestation.\n\n- Implements a signing framework for securely issuing and renewing SVIDs.\n\n- Provides an API for registering nodes and workloads, along with their designated SPIFFE IDs.\n\n- Provides and manages the rotation of keys and certs for mutual authentication and encryption between workloads.\n\n- Simplifies access from identified services to secret stores, databases, services meshes and cloud provider services.\n\n- Interoperability and federation to SPIFFE compatible systems across heterogeneous environments and administrative trust boundaries\n\nThe SPIFFE Workload API can attest running software systems and issue SPIFFE IDs and SVIDs to them. This in turn allows two workloads to establish trust between each other, for example by establishing an mTLS connection or by signing and verifying a JWT token. Use of SPIFFE can also enable workloads to securely authenticate to a secret store, a database, or a cloud provider service.\n",
+      "description": "The Secure Production Identity Framework For Everyone (SPIFFE) Project defines a framework and set of standards for identifying and securing communications between application services. At its core, SPIFFE is:\n\nA standard defining how services identify themselves to each other. These are called SPIFFE IDs and are implemented as Uniform Resource Identifiers (URIs).\n\nA standard for encoding SPIFFE IDs in a cryptographically-verifiable document called a SPIFFE Verifiable Identity Document or SVIDs.\n\nAn API specification for issuing and/or retrieving SVIDs. This is the Workload API.\n\nThe SPIFFE Project has a reference implementation, the SPIRE (the SPIFFE Runtime Environment), that in addition to the above, it:\n\n- Performs node and workload attestation.\n\n- Implements a signing framework for securely issuing and renewing SVIDs.\n\n- Provides an API for registering nodes and workloads, along with their designated SPIFFE IDs.\n\n- Provides and manages the rotation of keys and certs for mutual authentication and encryption between workloads.\n\n- Simplifies access from identified services to secret stores, databases, services meshes and cloud provider services.\n\n- Interoperability and federation to SPIFFE compatible systems across heterogeneous environments and administrative trust boundaries\n\nThe SPIFFE Workload API can attest running software systems and issue SPIFFE IDs and SVIDs to them. This in turn allows two workloads to establish trust between each other, for example by establishing an mTLS connection or by signing and verifying a JWT token. Use of SPIFFE can also enable workloads to securely authenticate to a secret store, a database, or a cloud provider service.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=provisioning--key-management--spiffe",
@@ -144026,6 +145642,22 @@
         {
           "type": "statistics",
           "url": "https://spiffe.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Q2SiGeebRKY"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.spiffe.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.spiffe.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://spiffe.devstats.cncf.io/"
         }
       ]
     },
@@ -144063,6 +145695,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://spin.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://spin.devstats.cncf.io/"
@@ -144111,6 +145747,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://spinkube.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://spinkube.devstats.cncf.io/"
@@ -144276,6 +145916,18 @@
         {
           "type": "statistics",
           "url": "https://spire.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Q2SiGeebRKY"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.spiffe.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://spire.devstats.cncf.io/"
         }
       ]
     },
@@ -144426,6 +146078,14 @@
         }
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.split.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://splitcommunity.slack.com"
+        },
         {
           "type": "blog",
           "url": "https://www.split.io/blog/"
@@ -144941,6 +146601,10 @@
         }
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://spyderbatcommunity.slack.com/"
+        },
         {
           "type": "chat",
           "url": "https://spyderbatcommunity.slack.com/"
@@ -145924,6 +147588,10 @@
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/archives/C01TDE3GK0E"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C01TDE3GK0E"
         }
       ]
     },
@@ -146355,6 +148023,14 @@
         "url": "https://github.com/StarRocks/starrocks"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://www.starrocks.io/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/starrocks/shared_invite/zt-z5zxqr0k-U5lrTVlgypRIV8RbnCIAzg"
+        },
         {
           "type": "blog",
           "url": "https://www.starrocks.io/blog"
@@ -147487,6 +149163,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/strimzi"
+        },
+        {
+          "type": "statistics",
+          "url": "https://strimzi.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://cloud-native.slack.com/messages/strimzi"
@@ -149307,6 +150991,14 @@
         {
           "type": "blog",
           "url": "https://anchore.com/blog/"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9oj3BC3vOtc"
+        },
+        {
+          "type": "blog",
+          "url": "https://anchore.com/blog/"
         }
       ]
     },
@@ -149736,7 +151428,7 @@
       "@type": "SoftwareApplication",
       "identifier": "sysdig-secure",
       "name": "Sysdig Secure",
-      "description": "Sysdig Secure embeds security and compliance into the build, run and respond stages of the Kubernetes lifecycle. ",
+      "description": "Sysdig Secure embeds security and compliance into the build, run and respond stages of the Kubernetes lifecycle.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io",
@@ -150600,6 +152292,18 @@
         }
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://youtu.be/VKfE5BuqlSc"
+        },
+        {
+          "type": "blog",
+          "url": "https://siderolabs.com/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.dev.talos-systems.io/"
+        },
         {
           "type": "video",
           "url": "https://youtu.be/VKfE5BuqlSc"
@@ -151627,6 +153331,10 @@
         {
           "type": "statistics",
           "url": "https://telepresence.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://telepresence.devstats.cncf.io/"
         }
       ]
     },
@@ -152228,6 +153936,14 @@
         {
           "type": "chat",
           "url": "https://discord.com/invite/sktZ4W4hFk"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.terramate.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://discord.com/invite/sktZ4W4hFk"
         }
       ]
     },
@@ -152283,6 +153999,10 @@
         "appvia"
       ],
       "links": [
+        {
+          "type": "chat",
+          "url": "https://kubernetes.slack.com/channels/terranetes"
+        },
         {
           "type": "chat",
           "url": "https://kubernetes.slack.com/channels/terranetes"
@@ -152527,6 +154247,10 @@
         "statsUpdatedAt": "2026-01-04T11:00:34.391Z"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://tesseral.com/blog"
+        },
         {
           "type": "blog",
           "url": "https://tesseral.com/blog"
@@ -152777,6 +154501,14 @@
         {
           "type": "statistics",
           "url": "https://cilium.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cilium.herokuapp.com/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://cilium.devstats.cncf.io/"
         }
       ]
     },
@@ -152995,6 +154727,18 @@
         {
           "type": "statistics",
           "url": "https://thanos.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://thanos.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/CK5RSSC10"
+        },
+        {
+          "type": "statistics",
+          "url": "https://thanos.devstats.cncf.io/"
         }
       ],
       "applicationCategory": {
@@ -153099,6 +154843,14 @@
         "CLI"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://theupdateframework.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://tuf.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://theupdateframework.io/"
@@ -153844,6 +155596,14 @@
         "Raft-Engine"
       ],
       "links": [
+        {
+          "type": "blog",
+          "url": "https://tikv.org/blog/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://tikv.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://tikv.org/blog/"
@@ -154634,6 +156394,14 @@
         {
           "type": "statistics",
           "url": "https://tinkerbell.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://app.slack.com/client/T08PSQ7BQ/C01SRB41GMT"
+        },
+        {
+          "type": "statistics",
+          "url": "https://tinkerbell.devstats.cncf.io/"
         }
       ]
     },
@@ -155154,6 +156922,10 @@
         {
           "type": "statistics",
           "url": "https://tokenetes.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://tokenetes.devstats.cncf.io/"
         }
       ]
     },
@@ -155309,6 +157081,10 @@
         "url": "https://github.com/aserto-dev/topaz"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://www.aserto.com/slack"
+        },
         {
           "type": "chat",
           "url": "https://www.aserto.com/slack"
@@ -155986,6 +157762,18 @@
         {
           "type": "statistics",
           "url": "https://smi.devstats.cncf.io/"
+        },
+        {
+          "type": "blog",
+          "url": "https://smi-spec.io/blog/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/smi"
+        },
+        {
+          "type": "statistics",
+          "url": "https://smi.devstats.cncf.io/"
         }
       ]
     },
@@ -156280,6 +158068,10 @@
         {
           "type": "statistics",
           "url": "https://tremor.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://tremor.devstats.cncf.io/"
         }
       ]
     },
@@ -156450,6 +158242,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://trickster.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://trickster.devstats.cncf.io/"
@@ -159208,6 +161004,14 @@
         {
           "type": "chat",
           "url": "https://slack.unleash.run"
+        },
+        {
+          "type": "blog",
+          "url": "https://docs.openfeature.dev/blog"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.unleash.run"
         }
       ],
       "applicationCategory": {
@@ -160035,6 +161839,14 @@
         {
           "type": "statistics",
           "url": "https://urunc.devstats.cncf.io/"
+        },
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://urunc.devstats.cncf.io/"
         }
       ]
     },
@@ -160333,6 +162145,10 @@
         {
           "type": "video",
           "url": "https://youtu.be/WkcmNOmwAH8"
+        },
+        {
+          "type": "video",
+          "url": "https://youtu.be/WkcmNOmwAH8"
         }
       ]
     },
@@ -160584,6 +162400,14 @@
         "url": "https://github.com/vdaas/vald"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://vdaas-vald.medium.com/"
+        },
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/vald-community/shared_invite/zt-db2ky9o4-R_9p2sVp8xRwztVa8gfnPA"
+        },
         {
           "type": "blog",
           "url": "https://vdaas-vald.medium.com/"
@@ -162327,6 +164151,10 @@
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=p-falphSJq8&list=PLj6h78yzYM2NoiNaLVZxr-ERc1ifKP7n6"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=p-falphSJq8&list=PLj6h78yzYM2NoiNaLVZxr-ERc1ifKP7n6"
         }
       ]
     },
@@ -162490,6 +164318,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://virtualkubelet.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://virtualkubelet.devstats.cncf.io/"
@@ -162908,6 +164740,10 @@
         {
           "type": "statistics",
           "url": "https://vscodek8stools.devstats.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://vscodek8stools.devstats.cncf.io/"
         }
       ]
     },
@@ -163083,6 +164919,18 @@
         "database"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Sny8rITrdvE"
+        },
+        {
+          "type": "blog",
+          "url": "https://vitess.io/blog/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://vitess.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://www.youtube.com/watch?v=Sny8rITrdvE"
@@ -163827,6 +165675,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://volcano.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://volcano.devstats.cncf.io/"
@@ -165605,7 +167457,7 @@
       "@type": "SoftwareApplication",
       "identifier": "wasmedge-runtime",
       "name": "WasmEdge Runtime",
-      "description": "WasmEdge provides a high-performance, lightweight, secure, and extensible WebAssembly runtime for cloud-native applications. It is an OCI compliant container that is integrated into Docker, containerd, crun and many Kubernetes projects.  Compared with traditional Linux container apps, WasmEdge apps are more secure, more portable, cold-start 100x faster and only take 1/10 of the space.\n",
+      "description": "WasmEdge provides a high-performance, lightweight, secure, and extensible WebAssembly runtime for cloud-native applications. It is an OCI compliant container that is integrated into Docker, containerd, crun and many Kubernetes projects.  Compared with traditional Linux container apps, WasmEdge apps are more secure, more portable, cold-start 100x faster and only take 1/10 of the space.",
       "descriptionSource": {
         "sourceName": "cncf-landscape",
         "sourceUrl": "https://landscape.cncf.io/?item=runtime--container-runtime--wasmedge-runtime",
@@ -165675,6 +167527,14 @@
         {
           "type": "statistics",
           "url": "https://wasmedge.devstats.cncf.io/"
+        },
+        {
+          "type": "video",
+          "url": "https://youtu.be/Kg5z5A5wH0A"
+        },
+        {
+          "type": "statistics",
+          "url": "https://wasmedge.devstats.cncf.io/"
         }
       ]
     },
@@ -165713,6 +167573,10 @@
         "url": "https://github.com/wasmerio/wasmer"
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://discord.gg/rWkMNStrEW"
+        },
         {
           "type": "chat",
           "url": "https://discord.gg/rWkMNStrEW"
@@ -166156,6 +168020,14 @@
         "statsUpdatedAt": "2026-01-04T11:00:34.391Z"
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://medium.com/semi-technologies"
+        },
+        {
+          "type": "chat",
+          "url": "https://join.slack.com/t/weaviate/shared_invite/zt-goaoifjr-o8FuVz9b1HLzhlUfyfddhw"
+        },
         {
           "type": "blog",
           "url": "https://medium.com/semi-technologies"
@@ -166905,6 +168777,18 @@
         }
       },
       "links": [
+        {
+          "type": "blog",
+          "url": "https://blog.werf.io"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/messages/werf"
+        },
+        {
+          "type": "statistics",
+          "url": "https://werf.devstats.cncf.io/"
+        },
         {
           "type": "blog",
           "url": "https://blog.werf.io"
@@ -169369,6 +171253,10 @@
         {
           "type": "blog",
           "url": "https://xoap.io/blog/"
+        },
+        {
+          "type": "blog",
+          "url": "https://xoap.io/blog/"
         }
       ]
     },
@@ -169494,6 +171382,10 @@
         }
       },
       "links": [
+        {
+          "type": "statistics",
+          "url": "https://xregistry.devstats.cncf.io/"
+        },
         {
           "type": "statistics",
           "url": "https://xregistry.devstats.cncf.io/"
@@ -170094,6 +171986,10 @@
         {
           "type": "blog",
           "url": "https://blog.ydb.tech"
+        },
+        {
+          "type": "blog",
+          "url": "https://blog.ydb.tech"
         }
       ]
     },
@@ -170398,6 +172294,14 @@
         }
       },
       "links": [
+        {
+          "type": "chat",
+          "url": "https://slack.cncf.io/"
+        },
+        {
+          "type": "statistics",
+          "url": "https://youki.devstats.cncf.io/"
+        },
         {
           "type": "chat",
           "url": "https://slack.cncf.io/"
@@ -172011,6 +173915,18 @@
         "image-sync"
       ],
       "links": [
+        {
+          "type": "video",
+          "url": "https://zotregistry.dev/latest/general/concepts/"
+        },
+        {
+          "type": "chat",
+          "url": "https://cloud-native.slack.com/archives/C03EGRE4QGH"
+        },
+        {
+          "type": "statistics",
+          "url": "https://zot.devstats.cncf.io/"
+        },
         {
           "type": "video",
           "url": "https://zotregistry.dev/latest/general/concepts/"

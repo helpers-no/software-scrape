@@ -256,17 +256,13 @@ interface StubProduct {
 
 async function enrichProduct(stub: StubProduct): Promise<WikidataEnrichment | null> {
   const fetchedAt = getTimestamp();
-  const nameVariations = generateNameVariations(stub.identifier);
+  const nameVariations = generateNameVariations(stub.identifier, stub.name);
 
-  // Also use the actual name if different from variations
-  if (!nameVariations.includes(stub.name)) {
-    nameVariations.unshift(stub.name);
-  }
-
-  log(`  Searching for: ${nameVariations[0]}`);
+  log(`  Trying ${nameVariations.length} variations: ${nameVariations.slice(0, 4).join(', ')}${nameVariations.length > 4 ? '...' : ''}`);
 
   // Strategy 1: Use Wikidata Search API (best for fuzzy matching)
-  for (const searchName of nameVariations.slice(0, 2)) {
+  // Try up to 5 variations with the Search API
+  for (const searchName of nameVariations.slice(0, 5)) {
     const searchResults = await searchWikidataEntities(searchName, 5);
 
     if (searchResults.length > 0) {
