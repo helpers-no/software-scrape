@@ -75,7 +75,8 @@
         "browser-automation",
         "voice-assistants",
         "speech-synthesis",
-        "chatbot-platforms"
+        "chatbot-platforms",
+        "browser-automation-for-ai"
       ]
     },
     "baas": {
@@ -435,7 +436,8 @@
         "Data processing",
         "web-scraping-tools",
         "data-pipeline-tools",
-        "analytics-alternatives"
+        "analytics-alternatives",
+        "stream-processing"
       ]
     },
     "database": {
@@ -976,7 +978,8 @@
         "font-tools",
         "design-prototyping",
         "ui-ux-design",
-        "video-editors"
+        "video-editors",
+        "adobe-premiere-pro"
       ]
     },
     "media-server": {
@@ -996,7 +999,8 @@
         "Encoding and streaming",
         "music-streaming",
         "podcast-hosting",
-        "youtube"
+        "youtube",
+        "media-and-streaming"
       ]
     },
     "message-queue": {
@@ -1018,7 +1022,8 @@
         "message-broker",
         "mq",
         "Stream data processing",
-        "Asynchronous task handling"
+        "Asynchronous task handling",
+        "event-streaming-platforms"
       ]
     },
     "messaging": {
@@ -1391,7 +1396,8 @@
         "application-security",
         "password-managers",
         "privacy-tools",
-        "compliance-automation"
+        "compliance-automation",
+        "captcha-bot-protection"
       ]
     },
     "serverless-functions": {
@@ -1483,7 +1489,8 @@
         "localization-i18n",
         "api-testing-tools",
         "simulation-modeling",
-        "ai-coding-agents"
+        "ai-coding-agents",
+        "developer-tools"
       ]
     },
     "static-site-generator": {
