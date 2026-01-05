@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-01-03T22:23:39.816Z",
+  "generatedAt": "2026-01-04T11:00:36.258Z",
   "summary": {
     "totalUnmapped": 400,
     "bySource": {
@@ -167,6 +167,18 @@
       ]
     },
     {
+      "category": "gmail",
+      "source": "switching-software",
+      "productCount": 8,
+      "exampleProducts": [
+        "tuta",
+        "protonmail",
+        "posteo",
+        "fastmail",
+        "soverin"
+      ]
+    },
+    {
       "category": "Governance, Policy & Security",
       "source": "cncf-landscape",
       "productCount": 8,
@@ -320,18 +332,6 @@
         "meilisearch",
         "onyx",
         "opensearch"
-      ]
-    },
-    {
-      "category": "gmail",
-      "source": "switching-software",
-      "productCount": 8,
-      "exampleProducts": [
-        "tuta",
-        "protonmail",
-        "posteo",
-        "fastmail",
-        "soverin"
       ]
     },
     {
@@ -656,6 +656,30 @@
         "onyx",
         "orama",
         "scira"
+      ]
+    },
+    {
+      "category": "evernote",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "cryptpad"
+      ]
+    },
+    {
+      "category": "switching.software",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "prism-break",
+        "privacyguides",
+        "delightful-lists",
+        "free-software-directory",
+        "opensource-builders"
       ]
     },
     {
@@ -995,27 +1019,87 @@
       ]
     },
     {
-      "category": "evernote",
+      "category": "amazon-books",
       "source": "switching-software",
-      "productCount": 6,
+      "productCount": 5,
+      "exampleProducts": [
+        "public-libraries",
+        "online-libraries",
+        "local-bookshops",
+        "online-bookshops",
+        "public-domain-ebooks"
+      ]
+    },
+    {
+      "category": "google-forms",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "cryptpad",
+        "framaforms",
+        "liberaforms",
+        "limesurvey",
+        "nextcloud-forms"
+      ]
+    },
+    {
+      "category": "google-keep",
+      "source": "switching-software",
+      "productCount": 5,
       "exampleProducts": [
         "handwritten-notes",
         "standard-notes",
         "joplin",
         "nextcloud-notes",
-        "cryptpad"
+        "xournal"
       ]
     },
     {
-      "category": "switching.software",
+      "category": "google-maps",
       "source": "switching-software",
-      "productCount": 6,
+      "productCount": 5,
       "exampleProducts": [
-        "prism-break",
-        "privacyguides",
-        "delightful-lists",
-        "free-software-directory",
-        "opensource-builders"
+        "openstreetmap",
+        "navigation-orientation-websites-based-on-osm",
+        "openstreetmap-based-mobile-apps",
+        "custom-maps-with-osm",
+        "osm-editors"
+      ]
+    },
+    {
+      "category": "mac-os",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "elementary-os",
+        "zorin-os"
+      ]
+    },
+    {
+      "category": "microsoft-onenote",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "xournal"
+      ]
+    },
+    {
+      "category": "windows",
+      "source": "switching-software",
+      "productCount": 5,
+      "exampleProducts": [
+        "distrochooser",
+        "ubuntu",
+        "linux-mint",
+        "zorin-os",
+        "elementary-os"
       ]
     },
     {
@@ -1259,87 +1343,47 @@
       ]
     },
     {
-      "category": "amazon-books",
+      "category": "amazon-goodreads",
       "source": "switching-software",
-      "productCount": 5,
+      "productCount": 4,
       "exampleProducts": [
-        "public-libraries",
-        "online-libraries",
-        "local-bookshops",
-        "online-bookshops",
-        "public-domain-ebooks"
+        "bookwyrm",
+        "open-library",
+        "libreture",
+        "inventaire"
       ]
     },
     {
-      "category": "google-forms",
+      "category": "google-calendar",
       "source": "switching-software",
-      "productCount": 5,
+      "productCount": 4,
       "exampleProducts": [
-        "cryptpad",
-        "framaforms",
-        "liberaforms",
-        "limesurvey",
-        "nextcloud-forms"
+        "nextcloud",
+        "tuta",
+        "kolab-now",
+        "etesync"
       ]
     },
     {
-      "category": "google-keep",
+      "category": "medium",
       "source": "switching-software",
-      "productCount": 5,
+      "productCount": 4,
       "exampleProducts": [
-        "handwritten-notes",
-        "standard-notes",
-        "joplin",
-        "nextcloud-notes",
-        "xournal"
+        "write-freely",
+        "plume",
+        "ghost",
+        "wordpress-federated"
       ]
     },
     {
-      "category": "google-maps",
+      "category": "steam",
       "source": "switching-software",
-      "productCount": 5,
+      "productCount": 4,
       "exampleProducts": [
-        "openstreetmap",
-        "navigation-orientation-websites-based-on-osm",
-        "openstreetmap-based-mobile-apps",
-        "custom-maps-with-osm",
-        "osm-editors"
-      ]
-    },
-    {
-      "category": "mac-os",
-      "source": "switching-software",
-      "productCount": 5,
-      "exampleProducts": [
-        "distrochooser",
-        "ubuntu",
-        "linux-mint",
-        "elementary-os",
-        "zorin-os"
-      ]
-    },
-    {
-      "category": "microsoft-onenote",
-      "source": "switching-software",
-      "productCount": 5,
-      "exampleProducts": [
-        "handwritten-notes",
-        "standard-notes",
-        "joplin",
-        "nextcloud-notes",
-        "xournal"
-      ]
-    },
-    {
-      "category": "windows",
-      "source": "switching-software",
-      "productCount": 5,
-      "exampleProducts": [
-        "distrochooser",
-        "ubuntu",
-        "linux-mint",
-        "zorin-os",
-        "elementary-os"
+        "good-old-games-gog",
+        "itch-io",
+        "humble-store",
+        "open-source-games"
       ]
     },
     {
@@ -1728,47 +1772,103 @@
       ]
     },
     {
-      "category": "amazon-goodreads",
+      "category": "adobe-after-effects",
       "source": "switching-software",
-      "productCount": 4,
+      "productCount": 3,
       "exampleProducts": [
-        "bookwyrm",
-        "open-library",
-        "libreture",
-        "inventaire"
+        "friction",
+        "blender",
+        "glaxnimate"
       ]
     },
     {
-      "category": "google-calendar",
+      "category": "adobe-premiere-pro",
       "source": "switching-software",
-      "productCount": 4,
+      "productCount": 3,
       "exampleProducts": [
-        "nextcloud",
-        "tuta",
-        "kolab-now",
-        "etesync"
+        "kdenlive",
+        "shotcut",
+        "flowblade"
       ]
     },
     {
-      "category": "medium",
+      "category": "audible",
       "source": "switching-software",
-      "productCount": 4,
+      "productCount": 3,
       "exampleProducts": [
-        "write-freely",
-        "plume",
+        "librivox",
+        "libro-fm",
+        "public-libraries"
+      ]
+    },
+    {
+      "category": "doodle",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "framadate",
+        "cryptpad",
+        "nextcloud-polls"
+      ]
+    },
+    {
+      "category": "facebook",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mastodon",
+        "friendica",
+        "mobilizon"
+      ]
+    },
+    {
+      "category": "google-translate",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "deepl",
+        "libretranslate",
+        "apertium"
+      ]
+    },
+    {
+      "category": "meetup",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mobilizon",
+        "gathio",
+        "gettogether"
+      ]
+    },
+    {
+      "category": "patreon",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "liberapay",
+        "open-collective",
+        "ghost"
+      ]
+    },
+    {
+      "category": "reddit",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "tildes",
+        "postmill",
+        "lemmy"
+      ]
+    },
+    {
+      "category": "substack",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
         "ghost",
-        "wordpress-federated"
-      ]
-    },
-    {
-      "category": "steam",
-      "source": "switching-software",
-      "productCount": 4,
-      "exampleProducts": [
-        "good-old-games-gog",
-        "itch-io",
-        "humble-store",
-        "open-source-games"
+        "write-freely",
+        "plume"
       ]
     },
     {
@@ -2672,103 +2772,75 @@
       ]
     },
     {
-      "category": "adobe-after-effects",
+      "category": "adobe-acrobat",
       "source": "switching-software",
-      "productCount": 3,
+      "productCount": 2,
       "exampleProducts": [
-        "friction",
-        "blender",
-        "glaxnimate"
+        "xournal",
+        "okular"
       ]
     },
     {
-      "category": "adobe-premiere-pro",
+      "category": "adobe-illustrator",
       "source": "switching-software",
-      "productCount": 3,
+      "productCount": 2,
       "exampleProducts": [
-        "kdenlive",
-        "shotcut",
-        "flowblade"
+        "inkscape",
+        "krita"
       ]
     },
     {
-      "category": "audible",
+      "category": "adobe-lightroom",
       "source": "switching-software",
-      "productCount": 3,
+      "productCount": 2,
       "exampleProducts": [
-        "librivox",
-        "libro-fm",
-        "public-libraries"
+        "rawtherapee",
+        "darktable"
       ]
     },
     {
-      "category": "doodle",
+      "category": "adobe-photoshop",
       "source": "switching-software",
-      "productCount": 3,
+      "productCount": 2,
       "exampleProducts": [
-        "framadate",
-        "cryptpad",
-        "nextcloud-polls"
+        "gnu-image-manipulation-program-gimp",
+        "krita"
       ]
     },
     {
-      "category": "facebook",
+      "category": "discord",
       "source": "switching-software",
-      "productCount": 3,
+      "productCount": 2,
+      "exampleProducts": [
+        "element-matrix",
+        "mumble"
+      ]
+    },
+    {
+      "category": "google-fonts",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "self-hosted-fonts",
+        "system-fonts"
+      ]
+    },
+    {
+      "category": "keybase",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "wheretofind-me",
+        "keyoxide"
+      ]
+    },
+    {
+      "category": "twitter",
+      "source": "switching-software",
+      "productCount": 2,
       "exampleProducts": [
         "mastodon",
-        "friendica",
-        "mobilizon"
-      ]
-    },
-    {
-      "category": "google-translate",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "deepl",
-        "libretranslate",
-        "apertium"
-      ]
-    },
-    {
-      "category": "meetup",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "mobilizon",
-        "gathio",
-        "gettogether"
-      ]
-    },
-    {
-      "category": "patreon",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "liberapay",
-        "open-collective",
-        "ghost"
-      ]
-    },
-    {
-      "category": "reddit",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "tildes",
-        "postmill",
-        "lemmy"
-      ]
-    },
-    {
-      "category": "substack",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "ghost",
-        "write-freely",
-        "plume"
+        "friendica"
       ]
     },
     {
@@ -3312,75 +3384,131 @@
       ]
     },
     {
-      "category": "adobe-acrobat",
+      "category": "adobe-indesign",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "xournal",
-        "okular"
+        "scribus"
       ]
     },
     {
-      "category": "adobe-illustrator",
+      "category": "change.org",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "inkscape",
-        "krita"
+        "governmental-petition-portals"
       ]
     },
     {
-      "category": "adobe-lightroom",
+      "category": "easychair",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "rawtherapee",
-        "darktable"
+        "indico"
       ]
     },
     {
-      "category": "adobe-photoshop",
+      "category": "endnote",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "gnu-image-manipulation-program-gimp",
-        "krita"
+        "zotero"
       ]
     },
     {
-      "category": "discord",
+      "category": "google-news",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "element-matrix",
-        "mumble"
+        "rss-really-simple-syndication"
       ]
     },
     {
-      "category": "google-fonts",
+      "category": "google-play",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "self-hosted-fonts",
-        "system-fonts"
+        "f-droid"
       ]
     },
     {
-      "category": "keybase",
+      "category": "imgur",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "wheretofind-me",
-        "keyoxide"
+        "lutim"
       ]
     },
     {
-      "category": "twitter",
+      "category": "instagram",
       "source": "switching-software",
-      "productCount": 2,
+      "productCount": 1,
       "exampleProducts": [
-        "mastodon",
+        "pixelfed"
+      ]
+    },
+    {
+      "category": "linkedin",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
         "friendica"
+      ]
+    },
+    {
+      "category": "minecraft",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "luanti"
+      ]
+    },
+    {
+      "category": "photobucket",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "lutim"
+      ]
+    },
+    {
+      "category": "pocket",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "wallabag"
+      ]
+    },
+    {
+      "category": "slack",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "element-matrix"
+      ]
+    },
+    {
+      "category": "soundcloud",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "funkwhale"
+      ]
+    },
+    {
+      "category": "speedtest.net",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "librespeed"
+      ]
+    },
+    {
+      "category": "youtube",
+      "source": "switching-software",
+      "productCount": 1,
+      "exampleProducts": [
+        "peertube"
       ]
     },
     {
@@ -3909,134 +4037,6 @@
       "productCount": 1,
       "exampleProducts": [
         "wr-do"
-      ]
-    },
-    {
-      "category": "adobe-indesign",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "scribus"
-      ]
-    },
-    {
-      "category": "change.org",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "governmental-petition-portals"
-      ]
-    },
-    {
-      "category": "easychair",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "indico"
-      ]
-    },
-    {
-      "category": "endnote",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "zotero"
-      ]
-    },
-    {
-      "category": "google-news",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "rss-really-simple-syndication"
-      ]
-    },
-    {
-      "category": "google-play",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "f-droid"
-      ]
-    },
-    {
-      "category": "imgur",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "lutim"
-      ]
-    },
-    {
-      "category": "instagram",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "pixelfed"
-      ]
-    },
-    {
-      "category": "linkedin",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "friendica"
-      ]
-    },
-    {
-      "category": "minecraft",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "luanti"
-      ]
-    },
-    {
-      "category": "photobucket",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "lutim"
-      ]
-    },
-    {
-      "category": "pocket",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "wallabag"
-      ]
-    },
-    {
-      "category": "slack",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "element-matrix"
-      ]
-    },
-    {
-      "category": "soundcloud",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "funkwhale"
-      ]
-    },
-    {
-      "category": "speedtest.net",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "librespeed"
-      ]
-    },
-    {
-      "category": "youtube",
-      "source": "switching-software",
-      "productCount": 1,
-      "exampleProducts": [
-        "peertube"
       ]
     }
   ]
