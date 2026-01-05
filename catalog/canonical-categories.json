@@ -69,7 +69,8 @@
         "ai-personal-assistants",
         "process-automation",
         "transcription-services",
-        "ai-image-generators"
+        "ai-image-generators",
+        "ai-meeting-assistants"
       ]
     },
     "baas": {
@@ -134,7 +135,9 @@
         "business-software",
         "productivity-utilities",
         "Enterprise",
-        "SAP development"
+        "SAP development",
+        "clipboard-managers",
+        "recruiting-hiring-software"
       ]
     },
     "business-intelligence": {
@@ -245,7 +248,9 @@
         "collaborative-workspaces",
         "team-communication",
         "calendar",
-        "teamwork"
+        "teamwork",
+        "digital-whiteboard",
+        "screen-share-apps"
       ]
     },
     "compute": {
@@ -524,7 +529,8 @@
         "document-management-system",
         "dms",
         "file-management",
-        "secure-encrypted-notes"
+        "secure-encrypted-notes",
+        "pdf-editors"
       ]
     },
     "e-commerce": {
@@ -783,7 +789,9 @@
         "bookmark-managers",
         "evernote",
         "google-keep",
-        "microsoft-onenote"
+        "microsoft-onenote",
+        "read-it-later-apps",
+        "rss-readers"
       ]
     },
     "llm-inference": {
@@ -888,7 +896,8 @@
         "Media",
         "media-processing",
         "screen-recording",
-        "podcast-apps"
+        "podcast-apps",
+        "screenshots-apps"
       ]
     },
     "media-management": {
@@ -905,7 +914,8 @@
         "photo-management",
         "digital-asset-management",
         "dam",
-        "photo-editing-software"
+        "photo-editing-software",
+        "video-editing-software"
       ]
     },
     "media-server": {
@@ -969,7 +979,8 @@
         "instant-messaging",
         "team-chat-messaging",
         "encrypted-communication",
-        "live-chat-messaging"
+        "live-chat-messaging",
+        "notification-infrastructure"
       ]
     },
     "metrics-monitoring": {
@@ -1293,7 +1304,8 @@
         "Governance, Policy & Security",
         "security-privacy",
         "Compliance and data sovereignty",
-        "application-security"
+        "application-security",
+        "password-managers"
       ]
     },
     "serverless-functions": {
