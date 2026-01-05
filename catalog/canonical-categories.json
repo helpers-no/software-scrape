@@ -399,7 +399,9 @@
         "helpdesk-software",
         "Customer support assistance",
         "customer-data-platforms",
-        "customer-feedback-tools"
+        "customer-feedback-tools",
+        "intercom-alternatives",
+        "hubspot-alternatives"
       ]
     },
     "data-analytics": {
@@ -479,7 +481,8 @@
         "version-control",
         "DevOps",
         "Feature Flagging",
-        "feature-flags"
+        "feature-flags",
+        "github-alternatives"
       ]
     },
     "distributed-tracing": {
@@ -568,7 +571,9 @@
         "Monetization",
         "headless-commerce",
         "payment-infrastructure",
-        "headless-ecommerce-platforms"
+        "headless-ecommerce-platforms",
+        "stripe-alternatives",
+        "shopify-alternatives"
       ]
     },
     "e-learning": {
@@ -906,7 +911,8 @@
         "audience-engagement-tools",
         "social-media-schedulers",
         "seo-tools",
-        "lead-generation"
+        "lead-generation",
+        "mailchimp-alternatives"
       ]
     },
     "media": {
@@ -1222,7 +1228,8 @@
         "paas-deployment-tools",
         "app-platform",
         "Fully managed app platform",
-        "heroku-alternatives"
+        "heroku-alternatives",
+        "vercel-alternatives"
       ]
     },
     "programming-language": {
@@ -1262,7 +1269,8 @@
         "scheduling-appointment-tools",
         "event-management",
         "project-management-tools",
-        "trello-alternatives"
+        "trello-alternatives",
+        "jira-alternatives"
       ]
     },
     "relational-database": {
