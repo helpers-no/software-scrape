@@ -173,35 +173,133 @@ src/
 
 **Status:** NOT_STARTED
 **Depends on:** Phase 3 VALIDATED
-**Goal:** Break up the 2,754-line monolith into smaller, focused modules
+**Goal:** Break up the ~2,900-line monolith into smaller, focused modules
+
+### Design Decisions
+
+| Decision | Choice | Rationale |
+|----------|--------|-----------|
+| Organization | **By source** | All logic for one source in one folder, mirrors scraper structure |
+| Enrichments | **Separate folder** | Enrichments apply TO products, not sources OF products |
+| Shared types | **Single `types.ts`** | Catalog output types shared; source input types in each source |
+| Merge logic | **Separate `merger.ts`** | Complex logic deserves own file |
+| Vendor generation | **Separate `vendors/`** | Shared across all sources |
+| Alternatives | **Each source exports** | Keeps source logic together |
+| Output writing | **Separate `output.ts`** | Already partially exists |
+| Tests | **Co-located** | `*.test.ts` next to code |
+| Test data | **Fixtures for unit tests** | Predictable input for unit tests |
+
+### Target Structure
+
+```
+src/domains/software/catalog/
+├── sources/
+│   ├── euro-stack/
+│   │   ├── loader.ts
+│   │   ├── loader.test.ts
+│   │   ├── transformer.ts
+│   │   └── transformer.test.ts
+│   ├── cncf-landscape/
+│   │   └── ... (same pattern)
+│   ├── sill-france/
+│   ├── openalternative/
+│   ├── switching-software/
+│   ├── cloud-service-map/
+│   └── index.ts              # Re-export all sources
+├── enrichments/
+│   ├── wikidata.ts
+│   ├── wikidata.test.ts
+│   ├── homepage-meta.ts
+│   ├── web-search.ts
+│   └── index.ts
+├── vendors/
+│   ├── generator.ts
+│   ├── generator.test.ts
+│   └── index.ts
+├── types.ts                  # Shared catalog types
+├── helpers.ts                # Shared helper functions
+├── merger.ts                 # Product/vendor merge logic
+├── merger.test.ts
+├── output.ts                 # Write catalog files
+└── build.ts                  # Main orchestration (<300 lines)
+```
 
 ### Tasks
 
+#### 4.A: Setup & Preparation
+
 | # | Task | Status | Notes |
 |---|------|--------|-------|
-| 4.1 | Create `src/domains/software/catalog/loaders/` directory | ⬜ | |
-| 4.2 | Create `src/domains/software/catalog/transformers/` directory | ⬜ | |
-| 4.3 | Extract `loaders/euro-stack.ts` - load and type euro-stack data | ⬜ | |
-| 4.4 | Extract `loaders/sill-france.ts` - load and type sill-france data | ⬜ | |
-| 4.5 | Extract `loaders/cncf-landscape.ts` - load and type cncf data | ⬜ | |
-| 4.6 | Extract `loaders/openalternative.ts` - load and type openalternative data | ⬜ | |
-| 4.7 | Extract `loaders/switching-software.ts` - load and type switching-software data | ⬜ | |
-| 4.8 | Extract `loaders/cloud-service-map.ts` - load and type cloud-service-map data | ⬜ | |
-| 4.9 | Create `loaders/index.ts` - export all loaders | ⬜ | |
-| 4.10 | Extract `transformers/product.ts` - transform to catalog product format | ⬜ | |
-| 4.11 | Extract `transformers/vendor.ts` - vendor extraction and generation | ⬜ | |
-| 4.12 | Extract `transformers/alternative.ts` - alternative mapping | ⬜ | |
-| 4.13 | Create `transformers/index.ts` - export all transformers | ⬜ | |
-| 4.14 | Refactor `build-catalog.ts` to use loaders and transformers | ⬜ | Target: <300 lines |
-| 4.15 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
-| 4.16 | **VALIDATE:** Run `npm run catalog:build` - output must be identical | ⬜ | Compare before/after |
-| 4.17 | **VALIDATE:** Run `npm run catalog:validate` - must pass | ⬜ | |
+| 4.A.1 | Save current catalog output as golden snapshot | ⬜ | For comparison after refactor |
+| 4.A.2 | Create directory structure under `src/domains/software/catalog/` | ⬜ | sources/, enrichments/, vendors/ |
+| 4.A.3 | Create `types.ts` - extract catalog interfaces from build-catalog.ts | ⬜ | CatalogProduct, CatalogVendor, etc. |
+| 4.A.4 | Create `helpers.ts` - extract helper functions | ⬜ | extractVendorId, inferCountryFromTLD, etc. |
+
+#### 4.B: Extract Sources (loader + transformer per source)
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.B.1 | Create `sources/euro-stack/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.2 | Create `sources/euro-stack/*.test.ts` - unit tests | ⬜ | Use fixtures |
+| 4.B.3 | Create `sources/cncf-landscape/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.4 | Create `sources/cncf-landscape/*.test.ts` - unit tests | ⬜ | |
+| 4.B.5 | Create `sources/sill-france/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.6 | Create `sources/sill-france/*.test.ts` - unit tests | ⬜ | |
+| 4.B.7 | Create `sources/openalternative/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.8 | Create `sources/openalternative/*.test.ts` - unit tests | ⬜ | |
+| 4.B.9 | Create `sources/switching-software/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.10 | Create `sources/switching-software/*.test.ts` - unit tests | ⬜ | |
+| 4.B.11 | Create `sources/cloud-service-map/` - loader.ts, transformer.ts | ⬜ | |
+| 4.B.12 | Create `sources/cloud-service-map/*.test.ts` - unit tests | ⬜ | |
+| 4.B.13 | Create `sources/index.ts` - re-export all sources | ⬜ | |
+
+#### 4.C: Extract Enrichments
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.C.1 | Create `enrichments/wikidata.ts` - load and apply Wikidata enrichment | ⬜ | |
+| 4.C.2 | Create `enrichments/wikidata.test.ts` - unit tests | ⬜ | |
+| 4.C.3 | Create `enrichments/homepage-meta.ts` - load and apply homepage enrichment | ⬜ | |
+| 4.C.4 | Create `enrichments/web-search.ts` - load and apply web search enrichment | ⬜ | |
+| 4.C.5 | Create `enrichments/index.ts` - re-export and applyAllEnrichments() | ⬜ | |
+
+#### 4.D: Extract Vendors & Merger
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.D.1 | Create `vendors/generator.ts` - vendor extraction and generation | ⬜ | |
+| 4.D.2 | Create `vendors/generator.test.ts` - unit tests | ⬜ | |
+| 4.D.3 | Create `merger.ts` - product merge logic | ⬜ | |
+| 4.D.4 | Create `merger.test.ts` - unit tests | ⬜ | |
+| 4.D.5 | Create `output.ts` - write catalog JSON files | ⬜ | Refactor from build-output.ts |
+
+#### 4.E: Refactor Main Build
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.E.1 | Create `build.ts` - main orchestration using extracted modules | ⬜ | Target: <300 lines |
+| 4.E.2 | Update `src/catalog/build-catalog.ts` to import from new location | ⬜ | Wrapper for backward compat |
+| 4.E.3 | Update `package.json` scripts if needed | ⬜ | |
+
+#### 4.F: Validation
+
+| # | Task | Status | Notes |
+|---|------|--------|-------|
+| 4.F.1 | **VALIDATE:** Run `npx tsc --noEmit` - must have 0 errors | ⬜ | |
+| 4.F.2 | **VALIDATE:** Run `npm test` - all tests pass | ⬜ | Including new unit tests |
+| 4.F.3 | **VALIDATE:** Run `npm run catalog:build` - completes successfully | ⬜ | |
+| 4.F.4 | **VALIDATE:** Compare output to golden snapshot - must be identical | ⬜ | |
+| 4.F.5 | **VALIDATE:** Run `npm run catalog:validate` - must pass | ⬜ | |
+| 4.F.6 | **VALIDATE:** Run full test plan from `docs/FULL-TEST.md` Phase 4 | ⬜ | |
+| 4.F.7 | Update `docs/FULL-TEST.md` if any commands changed | ⬜ | |
 
 ### Validation Criteria
 - [ ] TypeScript compiles with no errors
-- [ ] `build-catalog.ts` is under 300 lines
-- [ ] Catalog output is identical to before refactor
+- [ ] All new unit tests pass
+- [ ] `build.ts` is under 300 lines
+- [ ] Catalog output is identical to golden snapshot (before refactor)
 - [ ] All catalog validations pass
+- [ ] `docs/FULL-TEST.md` Phase 4 passes
 
 ---
 
@@ -323,14 +421,14 @@ src/
 |-------|-------------|--------|-------|
 | 1 | Extract shared utilities to lib/ | VALIDATED | 14 |
 | 2 | Create types directory | VALIDATED | 8 |
-| 3 | Create domains structure | NOT_STARTED | 17 |
-| 4 | Split build-catalog.ts | NOT_STARTED | 17 |
+| 3 | Create domains structure | VALIDATED | 17 |
+| 4 | Split build-catalog.ts | NOT_STARTED | 37 |
 | 5 | Create commands directory | NOT_STARTED | 13 |
 | 6 | Archive migrations | NOT_STARTED | 7 |
 | 7 | Prepare for new domains | NOT_STARTED | 11 |
 | 8 | Final cleanup and documentation | NOT_STARTED | 9 |
 
-**Total Tasks:** 96
+**Total Tasks:** 116
 
 ---
 
@@ -341,6 +439,15 @@ src/
 | Domain naming | `software`, `datacenters`, `events`, `laws`, `media` | Clear, descriptive names |
 | Shared lib location | `src/lib/` | Standard convention |
 | Types location | `src/types/` | Centralized, easy to find |
+| Catalog organization | **By source** | All logic for one source in one folder, mirrors scraper structure |
+| Enrichments location | **Separate `enrichments/`** | Enrichments apply TO products, not sources OF products |
+| Catalog shared types | **Single `types.ts`** | Catalog output types shared; source input types in each source |
+| Merge logic | **Separate `merger.ts`** | Complex logic deserves own file |
+| Vendor generation | **Separate `vendors/`** | Shared across all sources |
+| Alternatives | **Each source exports** | Keeps source logic together |
+| Output writing | **Separate `output.ts`** | Already partially exists |
+| Test location | **Co-located** | `*.test.ts` next to code, easy to find |
+| Test data | **Fixtures for unit tests** | Predictable input; real data for integration |
 
 ## Open Questions
 
