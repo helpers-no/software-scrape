@@ -6,7 +6,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { OpenAlternativeProduct, OpenAlternativeAlternative, OpenAlternativeData } from './types';
 
-const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../../scraped/normalized');
 const PRODUCTS_PATH = path.join(NORMALIZED_DIR, 'openalternative.json');
 const ALTERNATIVES_PATH = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
 

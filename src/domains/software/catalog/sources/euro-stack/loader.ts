@@ -9,7 +9,7 @@ import * as path from 'path';
 import { EuroStackProduct, EuroStackAlternative, EuroStackCategory, EuroStackData } from './types';
 
 // Paths relative to this file
-const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../../scraped/normalized');
 const EURO_STACK_PRODUCTS = path.join(NORMALIZED_DIR, 'euro-stack.json');
 const EURO_STACK_ALTERNATIVES = path.join(NORMALIZED_DIR, 'euro-stack-alternatives.json');
 const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.json');

@@ -6,7 +6,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { SwitchingProduct, SwitchingAlternative, SwitchingData } from './types';
 
-const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../../scraped/normalized');
 const PRODUCTS_PATH = path.join(NORMALIZED_DIR, 'switching-software.json');
 const ALTERNATIVES_PATH = path.join(NORMALIZED_DIR, 'switching-software-alternatives.json');
 

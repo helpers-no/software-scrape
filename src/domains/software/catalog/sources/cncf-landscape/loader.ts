@@ -9,7 +9,7 @@ import * as path from 'path';
 import { CNCFProduct, CNCFData } from './types';
 
 // Paths relative to this file
-const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../../scraped/normalized');
 const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
 
 /**

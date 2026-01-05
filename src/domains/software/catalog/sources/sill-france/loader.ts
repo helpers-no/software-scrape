@@ -6,7 +6,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { SILLProduct, SILLAlternative, SILLData } from './types';
 
-const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
+const NORMALIZED_DIR = path.join(__dirname, '../../../../../../scraped/normalized');
 const PRODUCTS_PATH = path.join(NORMALIZED_DIR, 'sill-france.json');
 const ALTERNATIVES_PATH = path.join(NORMALIZED_DIR, 'sill-france-alternatives.json');
 
