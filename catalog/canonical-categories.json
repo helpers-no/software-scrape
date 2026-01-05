@@ -531,7 +531,9 @@
         "online-store",
         "invoicing-payments",
         "subscription-billing-management",
-        "Monetization"
+        "Monetization",
+        "headless-commerce",
+        "payment-infrastructure"
       ]
     },
     "e-learning": {
@@ -703,7 +705,8 @@
       "aliases": [
         "Automation & Configuration",
         "iac",
-        "terraform"
+        "terraform",
+        "infrastructure-as-code-iac"
       ]
     },
     "infrastructure-management": {
@@ -762,7 +765,8 @@
         "pkm",
         "notes",
         "bookmark-managers",
-        "evernote"
+        "evernote",
+        "google-keep"
       ]
     },
     "llm-inference": {
@@ -831,7 +835,8 @@
         "low-code-no-code",
         "form-builder",
         "no-code",
-        "google-forms"
+        "google-forms",
+        "form-builders"
       ]
     },
     "marketing-automation": {
@@ -942,7 +947,8 @@
         "chat",
         "instant-messaging",
         "team-chat-messaging",
-        "encrypted-communication"
+        "encrypted-communication",
+        "live-chat-messaging"
       ]
     },
     "metrics-monitoring": {
@@ -1174,7 +1180,8 @@
         "project-management-suites",
         "scheduling",
         "task-management",
-        "agile-project-management"
+        "agile-project-management",
+        "feedback-feature-request-management"
       ]
     },
     "relational-database": {
@@ -1315,7 +1322,8 @@
       },
       "aliases": [
         "forum",
-        "community-platform"
+        "community-platform",
+        "decentralized-social-networks"
       ]
     },
     "software-development-tool": {
@@ -1340,7 +1348,8 @@
         "frontend-developer",
         "development-environments",
         "api-clients",
-        "Cloud development IDE plugin"
+        "Cloud development IDE plugin",
+        "ai-powered-editors"
       ]
     },
     "static-site-generator": {
@@ -1454,7 +1463,8 @@
         "google-hangouts",
         "skype",
         "zoom",
-        "video-meetings"
+        "video-meetings",
+        "video-conferencing-virtual-office"
       ]
     },
     "vpn": {
@@ -1544,7 +1554,8 @@
         "backend-framework",
         "frontend-framework",
         "Application Frameworks",
-        "llm-application-frameworks"
+        "llm-application-frameworks",
+        "web-frameworks"
       ]
     },
     "web-server": {
@@ -1575,7 +1586,8 @@
       },
       "aliases": [
         "wiki",
-        "knowledge-base"
+        "knowledge-base",
+        "collaborative-notes-wikis"
       ]
     },
     "workflow-automation": {
