@@ -558,7 +558,8 @@
         "file-management",
         "secure-encrypted-notes",
         "pdf-editors",
-        "documentation-platforms"
+        "documentation-platforms",
+        "technical-writing-platforms"
       ]
     },
     "e-commerce": {
@@ -581,7 +582,9 @@
         "payment-infrastructure",
         "headless-ecommerce-platforms",
         "stripe-alternatives",
-        "shopify-alternatives"
+        "shopify-alternatives",
+        "full-stack-e-commerce",
+        "fintech-infrastructure"
       ]
     },
     "e-learning": {
@@ -599,7 +602,8 @@
         "learning-management-system",
         "education",
         "E-Learning & Education",
-        "learning-platforms"
+        "learning-platforms",
+        "course-creation-platforms"
       ]
     },
     "e-signature": {
@@ -962,7 +966,9 @@
         "photo-editing-software",
         "video-editing-software",
         "design-tools",
-        "font-tools"
+        "font-tools",
+        "design-prototyping",
+        "ui-ux-design"
       ]
     },
     "media-server": {
@@ -1372,7 +1378,8 @@
         "Compliance and data sovereignty",
         "application-security",
         "password-managers",
-        "privacy-tools"
+        "privacy-tools",
+        "compliance-automation"
       ]
     },
     "serverless-functions": {
@@ -1463,7 +1470,8 @@
         "text-editors",
         "localization-i18n",
         "api-testing-tools",
-        "simulation-modeling"
+        "simulation-modeling",
+        "ai-coding-agents"
       ]
     },
     "static-site-generator": {
