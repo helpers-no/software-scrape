@@ -74,7 +74,8 @@
         "ai-meeting-assistants",
         "browser-automation",
         "voice-assistants",
-        "speech-synthesis"
+        "speech-synthesis",
+        "chatbot-platforms"
       ]
     },
     "baas": {
@@ -383,7 +384,8 @@
         "website-builders",
         "blogging-platforms",
         "traditional-flat-file-cms",
-        "wordpress-alternatives"
+        "wordpress-alternatives",
+        "medium"
       ]
     },
     "customer-relationship-management": {
@@ -559,7 +561,8 @@
         "secure-encrypted-notes",
         "pdf-editors",
         "documentation-platforms",
-        "technical-writing-platforms"
+        "technical-writing-platforms",
+        "document-management-systems"
       ]
     },
     "e-commerce": {
@@ -620,7 +623,8 @@
         "electronic-signature",
         "digital-signature",
         "docusign",
-        "digital-document-signing"
+        "digital-document-signing",
+        "e-signature-platforms"
       ]
     },
     "email-server": {
@@ -691,7 +695,8 @@
         "payments",
         "budgeting-apps",
         "expense-management",
-        "personal-finance"
+        "personal-finance",
+        "investment-tracking"
       ]
     },
     "geospatial": {
@@ -1113,7 +1118,8 @@
         "Workload Observability",
         "session-replay",
         "grafana-alternatives",
-        "prometheus-alternatives"
+        "prometheus-alternatives",
+        "error-tracking"
       ]
     },
     "network-security": {
@@ -1290,7 +1296,8 @@
         "project-management-tools",
         "trello-alternatives",
         "jira-alternatives",
-        "asana-alternatives"
+        "asana-alternatives",
+        "project-work-management"
       ]
     },
     "relational-database": {
@@ -1608,7 +1615,8 @@
       "aliases": [
         "VPN",
         "virtual-private-network",
-        "vpn-services"
+        "vpn-services",
+        "vpn-secure-access"
       ]
     },
     "waf": {
