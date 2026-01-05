@@ -71,7 +71,9 @@
         "process-automation",
         "transcription-services",
         "ai-image-generators",
-        "ai-meeting-assistants"
+        "ai-meeting-assistants",
+        "browser-automation",
+        "voice-assistants"
       ]
     },
     "baas": {
@@ -232,7 +234,8 @@
         "dropbox",
         "cloud-file-sync-share",
         "storage",
-        "file-sync"
+        "file-sync",
+        "self-hosted-cloud"
       ]
     },
     "collaboration": {
@@ -391,7 +394,8 @@
         "crm-systems",
         "helpdesk-software",
         "Customer support assistance",
-        "customer-data-platforms"
+        "customer-data-platforms",
+        "customer-feedback-tools"
       ]
     },
     "data-analytics": {
@@ -626,7 +630,8 @@
       "aliases": [
         "wetransfer",
         "file-transfer",
-        "file-managers"
+        "file-managers",
+        "torrenting-clients"
       ]
     },
     "file-storage": {
@@ -889,7 +894,8 @@
         "social-media-management",
         "email-marketing-newsletters",
         "audience-engagement-tools",
-        "social-media-schedulers"
+        "social-media-schedulers",
+        "seo-tools"
       ]
     },
     "media": {
@@ -907,7 +913,8 @@
         "media-processing",
         "screen-recording",
         "podcast-apps",
-        "screenshots-apps"
+        "screenshots-apps",
+        "media-players"
       ]
     },
     "media-management": {
@@ -1231,7 +1238,8 @@
         "task-management",
         "agile-project-management",
         "feedback-feature-request-management",
-        "scheduling-appointment-tools"
+        "scheduling-appointment-tools",
+        "event-management"
       ]
     },
     "relational-database": {
@@ -1405,7 +1413,9 @@
         "terminal-emulators",
         "testing-frameworks",
         "code-review-tools",
-        "text-editors"
+        "text-editors",
+        "localization-i18n",
+        "api-testing-tools"
       ]
     },
     "static-site-generator": {
@@ -1646,7 +1656,8 @@
       "aliases": [
         "wiki",
         "knowledge-base",
-        "collaborative-notes-wikis"
+        "collaborative-notes-wikis",
+        "knowledge-bases"
       ]
     },
     "workflow-automation": {
