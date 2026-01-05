@@ -265,7 +265,8 @@
         "screen-share-apps",
         "diagramming-tools",
         "figma-alternatives",
-        "google-calendar"
+        "google-calendar",
+        "doodle"
       ]
     },
     "compute": {
@@ -567,7 +568,8 @@
         "pdf-editors",
         "documentation-platforms",
         "technical-writing-platforms",
-        "document-management-systems"
+        "document-management-systems",
+        "adobe-acrobat"
       ]
     },
     "e-commerce": {
@@ -983,7 +985,10 @@
         "ui-ux-design",
         "video-editors",
         "adobe-premiere-pro",
-        "adobe-after-effects"
+        "adobe-after-effects",
+        "adobe-photoshop",
+        "adobe-illustrator",
+        "adobe-lightroom"
       ]
     },
     "media-server": {
@@ -1004,7 +1009,9 @@
         "music-streaming",
         "podcast-hosting",
         "youtube",
-        "media-and-streaming"
+        "media-and-streaming",
+        "audible",
+        "steam"
       ]
     },
     "message-queue": {
@@ -1463,7 +1470,8 @@
         "decentralized-social-networks",
         "reddit",
         "facebook",
-        "twitter"
+        "twitter",
+        "meetup"
       ]
     },
     "software-development-tool": {
