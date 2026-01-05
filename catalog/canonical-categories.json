@@ -73,7 +73,8 @@
         "ai-image-generators",
         "ai-meeting-assistants",
         "browser-automation",
-        "voice-assistants"
+        "voice-assistants",
+        "speech-synthesis"
       ]
     },
     "baas": {
@@ -256,7 +257,8 @@
         "calendar",
         "teamwork",
         "digital-whiteboard",
-        "screen-share-apps"
+        "screen-share-apps",
+        "diagramming-tools"
       ]
     },
     "compute": {
@@ -449,7 +451,8 @@
         "database-tools-guis",
         "cloud-database",
         "graph-databases",
-        "time-series-databases"
+        "time-series-databases",
+        "real-time-databases"
       ]
     },
     "devops": {
@@ -665,7 +668,8 @@
         "billing",
         "payments",
         "budgeting-apps",
-        "expense-management"
+        "expense-management",
+        "personal-finance"
       ]
     },
     "geospatial": {
@@ -895,7 +899,8 @@
         "email-marketing-newsletters",
         "audience-engagement-tools",
         "social-media-schedulers",
-        "seo-tools"
+        "seo-tools",
+        "lead-generation"
       ]
     },
     "media": {
@@ -914,7 +919,8 @@
         "screen-recording",
         "podcast-apps",
         "screenshots-apps",
-        "media-players"
+        "media-players",
+        "music-production"
       ]
     },
     "media-management": {
@@ -933,7 +939,8 @@
         "dam",
         "photo-editing-software",
         "video-editing-software",
-        "design-tools"
+        "design-tools",
+        "font-tools"
       ]
     },
     "media-server": {
@@ -951,7 +958,8 @@
         "media-streaming",
         "live-video-streaming",
         "Encoding and streaming",
-        "music-streaming"
+        "music-streaming",
+        "podcast-hosting"
       ]
     },
     "message-queue": {
@@ -1239,7 +1247,8 @@
         "agile-project-management",
         "feedback-feature-request-management",
         "scheduling-appointment-tools",
-        "event-management"
+        "event-management",
+        "project-management-tools"
       ]
     },
     "relational-database": {
@@ -1325,7 +1334,8 @@
         "security-privacy",
         "Compliance and data sovereignty",
         "application-security",
-        "password-managers"
+        "password-managers",
+        "privacy-tools"
       ]
     },
     "serverless-functions": {
@@ -1415,7 +1425,8 @@
         "code-review-tools",
         "text-editors",
         "localization-i18n",
-        "api-testing-tools"
+        "api-testing-tools",
+        "simulation-modeling"
       ]
     },
     "static-site-generator": {
@@ -1531,7 +1542,8 @@
         "skype",
         "zoom",
         "video-meetings",
-        "video-conferencing-virtual-office"
+        "video-conferencing-virtual-office",
+        "online-meeting"
       ]
     },
     "vpn": {
