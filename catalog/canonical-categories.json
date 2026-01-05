@@ -67,7 +67,9 @@
         "ai-agent-platforms",
         "ai-chat-interfaces",
         "ai-personal-assistants",
-        "process-automation"
+        "process-automation",
+        "transcription-services",
+        "ai-image-generators"
       ]
     },
     "baas": {
@@ -402,7 +404,8 @@
         "Data Warehouse",
         "Data analytics",
         "etl-data-integration",
-        "Data processing"
+        "Data processing",
+        "web-scraping-tools"
       ]
     },
     "database": {
@@ -430,7 +433,9 @@
         "database-management",
         "relational-databases-sql",
         "database-tools-guis",
-        "cloud-database"
+        "cloud-database",
+        "graph-databases",
+        "time-series-databases"
       ]
     },
     "devops": {
@@ -483,7 +488,8 @@
       },
       "aliases": [
         "DNS",
-        "dns-management"
+        "dns-management",
+        "dns-hosting"
       ]
     },
     "document-database": {
@@ -538,7 +544,8 @@
         "subscription-billing-management",
         "Monetization",
         "headless-commerce",
-        "payment-infrastructure"
+        "payment-infrastructure",
+        "headless-ecommerce-platforms"
       ]
     },
     "e-learning": {
@@ -589,7 +596,8 @@
         "email-client",
         "mail-server",
         "gmail",
-        "email-platforms"
+        "email-platforms",
+        "email-clients"
       ]
     },
     "file-sharing": {
@@ -879,7 +887,8 @@
       "aliases": [
         "Media",
         "media-processing",
-        "screen-recording"
+        "screen-recording",
+        "podcast-apps"
       ]
     },
     "media-management": {
@@ -895,7 +904,8 @@
       "aliases": [
         "photo-management",
         "digital-asset-management",
-        "dam"
+        "dam",
+        "photo-editing-software"
       ]
     },
     "media-server": {
@@ -912,7 +922,8 @@
         "streaming-server",
         "media-streaming",
         "live-video-streaming",
-        "Encoding and streaming"
+        "Encoding and streaming",
+        "music-streaming"
       ]
     },
     "message-queue": {
@@ -1121,7 +1132,8 @@
       },
       "aliases": [
         "microsoft-office",
-        "office-productivity"
+        "office-productivity",
+        "spreadsheet-applications"
       ]
     },
     "operating-system": {
@@ -1195,7 +1207,8 @@
         "scheduling",
         "task-management",
         "agile-project-management",
-        "feedback-feature-request-management"
+        "feedback-feature-request-management",
+        "scheduling-appointment-tools"
       ]
     },
     "relational-database": {
@@ -1364,7 +1377,9 @@
         "development-environments",
         "api-clients",
         "Cloud development IDE plugin",
-        "ai-powered-editors"
+        "ai-powered-editors",
+        "terminal-emulators",
+        "testing-frameworks"
       ]
     },
     "static-site-generator": {
@@ -1498,7 +1513,8 @@
       },
       "aliases": [
         "VPN",
-        "virtual-private-network"
+        "virtual-private-network",
+        "vpn-services"
       ]
     },
     "waf": {
