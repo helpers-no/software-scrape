@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Platform Mappings",
+  "description": "Maps cloud sub-services to their parent platform's Wikidata ID for enrichment",
+  "generatedAt": "2026-01-04T17:30:00.000Z",
+  "mappings": {
+    "aws": {
+      "wikidataId": "Q456157",
+      "name": "Amazon Web Services",
+      "country": "US",
+      "manufacturer": "Amazon"
+    },
+    "azure": {
+      "wikidataId": "Q725967",
+      "name": "Microsoft Azure",
+      "country": "US",
+      "manufacturer": "Microsoft"
+    },
+    "gcp": {
+      "wikidataId": "Q17054505",
+      "name": "Google Cloud Platform",
+      "country": "US",
+      "manufacturer": "Google"
+    },
+    "cloudflare": {
+      "wikidataId": "Q5135735",
+      "name": "Cloudflare",
+      "country": "US",
+      "manufacturer": "Cloudflare"
+    }
+  },
+  "subServicePatterns": [
+    { "pattern": "amazon-s3", "parent": "aws" },
+    { "pattern": "amazon-sqs", "parent": "aws" },
+    { "pattern": "amazon-rds", "parent": "aws" },
+    { "pattern": "aws-*", "parent": "aws" },
+    { "pattern": "azure-*", "parent": "azure" },
+    { "pattern": "microsoft-azure*", "parent": "azure" },
+    { "pattern": "google-cloud-*", "parent": "gcp" },
+    { "pattern": "gcp-*", "parent": "gcp" },
+    { "pattern": "cloudflare-*", "parent": "cloudflare" }
+  ]
+}

@@ -11,8 +11,8 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { loadCanonicalLookup, CanonicalLookup } from '../core/canonical-lookup';
-import { LICENSE_TAGS } from '../scrapers/openalternative/types';
+import { loadCanonicalLookup, CanonicalLookup } from '../domains/software/lib/canonical-lookup';
+import { LICENSE_TAGS } from '../domains/software/scrapers/openalternative/types';
 
 // === PATHS ===
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -24,26 +24,26 @@ const EURO_STACK_ALTERNATIVES = path.join(NORMALIZED_DIR, 'euro-stack-alternativ
 const EURO_STACK_CATEGORIES = path.join(NORMALIZED_DIR, 'euro-stack-categories.json');
 
 // Category mapping files (per-scraper, maps source categories to taxonomy)
-const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../scrapers/euro-stack/euro-stack-category-map.json');
+const EURO_STACK_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/euro-stack/euro-stack-category-map.json');
 
 // Switching-software input files
 const SWITCHING_SOFTWARE_PRODUCTS = path.join(NORMALIZED_DIR, 'switching-software.json');
 const SWITCHING_SOFTWARE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'switching-software-alternatives.json');
-const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../scrapers/switching-software/switching-software-category-map.json');
+const SWITCHING_SOFTWARE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/switching-software/switching-software-category-map.json');
 
 // CNCF Landscape input files
 const CNCF_LANDSCAPE_PRODUCTS = path.join(NORMALIZED_DIR, 'cncf-landscape.json');
-const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../scrapers/cncf-landscape/cncf-landscape-category-map.json');
+const CNCF_LANDSCAPE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/cncf-landscape/cncf-landscape-category-map.json');
 
 // Cloud Service Map input files
 const CLOUD_SERVICE_MAP_PRODUCTS = path.join(NORMALIZED_DIR, 'cloud-service-map.json');
 const CLOUD_SERVICE_MAP_ALTERNATIVES = path.join(NORMALIZED_DIR, 'cloud-service-map-alternatives.json');
-const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../scrapers/cloud-service-map/cloud-service-map-category-map.json');
+const CLOUD_SERVICE_MAP_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/cloud-service-map/cloud-service-map-category-map.json');
 
 // OpenAlternative input files
 const OPENALTERNATIVE_PRODUCTS = path.join(NORMALIZED_DIR, 'openalternative.json');
 const OPENALTERNATIVE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'openalternative-alternatives.json');
-const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../scrapers/openalternative/openalternative-category-map.json');
+const OPENALTERNATIVE_CATEGORY_MAP = path.join(__dirname, '../domains/software/scrapers/openalternative/openalternative-category-map.json');
 
 // SILL France input files
 const SILL_FRANCE_PRODUCTS = path.join(NORMALIZED_DIR, 'sill-france.json');
@@ -52,6 +52,8 @@ const SILL_FRANCE_ALTERNATIVES = path.join(NORMALIZED_DIR, 'sill-france-alternat
 // Enrichment files (for stub products)
 const WIKIDATA_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');
 const HOMEPAGE_META_ENRICHMENT = path.join(NORMALIZED_DIR, 'homepage-meta.json');
+const WEB_SEARCH_ENRICHMENT = path.join(NORMALIZED_DIR, 'web-search-enrichment.json');
+const WIKIDATA_VENDOR_ENRICHMENT = path.join(NORMALIZED_DIR, 'wikidata-vendor-enrichment.json');
 
 // Output files (catalog - for maintenance)
 const OUTPUT_PRODUCTS = path.join(CATALOG_DIR, 'software-products.json');
@@ -209,6 +211,53 @@ interface HomepageMetaEnrichment {
   fetchedAt: string;
 }
 
+interface WebSearchEnrichment {
+  identifier: string;
+  name: string;
+  url?: string;
+  description?: string;
+  source: string;
+  fetchedAt: string;
+}
+
+interface VendorEnrichment {
+  identifier: string;
+  wikidataId?: string;
+  name: string;
+  country?: string;
+  url?: string;
+  description?: string;
+  fetchedAt: string;
+  _notFound?: boolean;
+}
+
+// TLD to country code mapping for vendors
+const TLD_TO_COUNTRY: Record<string, string> = {
+  'de': 'DE', 'fr': 'FR', 'uk': 'GB', 'nl': 'NL', 'se': 'SE', 'ch': 'CH',
+  'at': 'AT', 'be': 'BE', 'dk': 'DK', 'fi': 'FI', 'ie': 'IE', 'it': 'IT',
+  'es': 'ES', 'pt': 'PT', 'pl': 'PL', 'cz': 'CZ', 'no': 'NO', 'jp': 'JP',
+  'cn': 'CN', 'in': 'IN', 'br': 'BR', 'mx': 'MX', 'ru': 'RU', 'kr': 'KR',
+  'il': 'IL', 'sg': 'SG', 'hk': 'HK', 'tw': 'TW', 'nz': 'NZ', 'za': 'ZA',
+  'ee': 'EE', 'lv': 'LV', 'lt': 'LT', 'ua': 'UA', 'ro': 'RO', 'bg': 'BG',
+  'hu': 'HU', 'gr': 'GR', 'hr': 'HR', 'si': 'SI', 'sk': 'SK', 'lu': 'LU',
+  'au': 'AU', 'ca': 'CA',
+};
+
+/**
+ * Infer country from URL TLD
+ */
+function inferCountryFromTLD(url: string | undefined): string | undefined {
+  if (!url) return undefined;
+  try {
+    const hostname = new URL(url).hostname;
+    const parts = hostname.split('.');
+    const tld = parts[parts.length - 1];
+    return TLD_TO_COUNTRY[tld];
+  } catch {
+    return undefined;
+  }
+}
+
 // Software catalog format (Schema.org aligned)
 // Target audience normalization mapping (CNCF personas → normalized)
 const TARGET_AUDIENCE_MAP: Record<string, string> = {
@@ -361,6 +410,7 @@ interface CatalogProduct {
     fetchedAt?: string;
   };
   url?: string;
+  image?: string;                  // Product logo/image URL (from ogImage)
   manufacturer: string;            // was: vendor_id
   applicationCategory?: {          // was: taxonomies
     technical?: string[];
@@ -451,6 +501,7 @@ interface EnrichedProduct {
     fetchedAt?: string;
   };
   url?: string;
+  image?: string;                  // Product logo/image URL (from ogImage)
   applicationCategory?: string[];
   isOpenSource: boolean;
   maturity?: {
@@ -863,7 +914,7 @@ function createNonEuProduct(euroAlt: EuroStackAlternative): CatalogProduct {
       sourceName: 'generated',
       license: 'none', // Auto-generated description, no copyright
     },
-    manufacturer: mappedId, // Use product ID as manufacturer ID for now
+    manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
     isOpenSource: false,
     dateModified: TODAY,
     sources: [{
@@ -1416,7 +1467,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{
@@ -1789,7 +1840,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{
@@ -1908,7 +1959,7 @@ function buildCatalog() {
           sourceName: 'generated',
           license: 'none',
         },
-        manufacturer: mappedId,
+        manufacturer: 'unknown', // Placeholder - needs enrichment from Wikidata
         isOpenSource: false,
         dateModified: TODAY,
         sources: [{
@@ -1923,7 +1974,7 @@ function buildCatalog() {
   }
   console.log(`  - Added proprietary stubs from SILL France: ${addedProprietaryFromSillFrance}`);
 
-  // === APPLY ENRICHMENTS (Wikidata + Homepage Meta) ===
+  // === APPLY ENRICHMENTS (Wikidata + Homepage Meta + Web Search) ===
   console.log('\nApplying enrichments to stub products...');
 
   // Load Wikidata enrichments
@@ -1942,6 +1993,14 @@ function buildCatalog() {
     console.log(`  - Loaded ${homepageMetaEnrichments.length} Homepage Meta enrichments`);
   }
 
+  // Load Web Search enrichments (fallback for products not in Wikidata)
+  let webSearchEnrichments: WebSearchEnrichment[] = [];
+  if (fs.existsSync(WEB_SEARCH_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(WEB_SEARCH_ENRICHMENT, 'utf-8'));
+    webSearchEnrichments = data.itemListElement || [];
+    console.log(`  - Loaded ${webSearchEnrichments.length} Web Search enrichments`);
+  }
+
   // Build enrichment lookup maps
   const wikidataLookup = new Map<string, WikidataEnrichment>();
   for (const e of wikidataEnrichments) {
@@ -1953,17 +2012,26 @@ function buildCatalog() {
     homepageMetaLookup.set(e.identifier, e);
   }
 
-  // Apply enrichments to products (priority: Wikidata > Homepage Meta)
+  const webSearchLookup = new Map<string, WebSearchEnrichment>();
+  for (const e of webSearchEnrichments) {
+    webSearchLookup.set(e.identifier, e);
+  }
+
+  // Apply enrichments to products (priority: Wikidata > Homepage Meta > Web Search)
   let enrichedWithWikidata = 0;
   let enrichedWithHomepageMeta = 0;
+  let enrichedWithWebSearch = 0;
   let enrichedUrl = 0;
   let enrichedDescription = 0;
+  let enrichedImage = 0;
 
   for (const [identifier, product] of productMap) {
     const wikidata = wikidataLookup.get(identifier);
     const homepage = homepageMetaLookup.get(identifier);
+    const webSearch = webSearchLookup.get(identifier);
 
     let wasEnriched = false;
+    let enrichmentSource: 'wikidata' | 'homepage-meta' | 'web-search' | null = null;
 
     // Enrich URL (only if product doesn't have one)
     if (!product.url) {
@@ -1971,11 +2039,25 @@ function buildCatalog() {
         product.url = wikidata.url;
         enrichedUrl++;
         wasEnriched = true;
+        enrichmentSource = 'wikidata';
       } else if (homepage?.url) {
         product.url = homepage.url;
         enrichedUrl++;
         wasEnriched = true;
+        enrichmentSource = 'homepage-meta';
+      } else if (webSearch?.url) {
+        product.url = webSearch.url;
+        enrichedUrl++;
+        wasEnriched = true;
+        enrichmentSource = 'web-search';
       }
+    }
+
+    // Enrich image (from homepage-meta ogImage)
+    if (!product.image && homepage?.ogImage) {
+      product.image = homepage.ogImage;
+      enrichedImage++;
+      wasEnriched = true;
     }
 
     // Enrich description (only if product has placeholder/stub description)
@@ -1994,6 +2076,7 @@ function buildCatalog() {
         };
         enrichedDescription++;
         wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'wikidata';
       } else if (homepage?.description || homepage?.ogDescription) {
         product.description = homepage.description || homepage.ogDescription || '';
         product.descriptionSource = {
@@ -2004,6 +2087,18 @@ function buildCatalog() {
         };
         enrichedDescription++;
         wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'homepage-meta';
+      } else if (webSearch?.description) {
+        product.description = webSearch.description;
+        product.descriptionSource = {
+          sourceName: 'web-search',
+          sourceUrl: webSearch.url || '',
+          license: 'verify',
+          fetchedAt: webSearch.fetchedAt,
+        };
+        enrichedDescription++;
+        wasEnriched = true;
+        enrichmentSource = enrichmentSource || 'web-search';
       }
     }
 
@@ -2013,7 +2108,7 @@ function buildCatalog() {
     }
 
     // Add Wikidata as source
-    if (wikidata && wasEnriched) {
+    if (wikidata && enrichmentSource === 'wikidata') {
       product.sources = product.sources || [];
       const hasWikidataSource = product.sources.some(s => s.sourceName === 'wikidata');
       if (!hasWikidataSource) {
@@ -2027,7 +2122,7 @@ function buildCatalog() {
     }
 
     // Add homepage-meta as source
-    if (homepage && wasEnriched && !wikidata) {
+    if (homepage && enrichmentSource === 'homepage-meta') {
       product.sources = product.sources || [];
       const hasHomepageSource = product.sources.some(s => s.sourceName === 'homepage-meta');
       if (!hasHomepageSource) {
@@ -2039,12 +2134,28 @@ function buildCatalog() {
         enrichedWithHomepageMeta++;
       }
     }
+
+    // Add web-search as source
+    if (webSearch && enrichmentSource === 'web-search') {
+      product.sources = product.sources || [];
+      const hasWebSearchSource = product.sources.some(s => s.sourceName === 'web-search');
+      if (!hasWebSearchSource) {
+        product.sources.push({
+          sourceName: 'web-search',
+          sourceUrl: webSearch.url || '',
+          fetchedAt: webSearch.fetchedAt,
+        });
+        enrichedWithWebSearch++;
+      }
+    }
   }
 
   console.log(`  - Enriched with Wikidata: ${enrichedWithWikidata}`);
   console.log(`  - Enriched with Homepage Meta: ${enrichedWithHomepageMeta}`);
+  console.log(`  - Enriched with Web Search: ${enrichedWithWebSearch}`);
   console.log(`  - URLs added: ${enrichedUrl}`);
   console.log(`  - Descriptions added: ${enrichedDescription}`);
+  console.log(`  - Images added: ${enrichedImage}`);
 
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
@@ -2225,6 +2336,61 @@ function buildCatalog() {
     }
   }
   console.log(`  - Generated new from Wikidata: ${generatedFromWikidata}`);
+
+  // === APPLY VENDOR ENRICHMENTS ===
+  console.log('\nApplying vendor enrichments...');
+
+  // Load Wikidata vendor enrichments
+  let vendorEnrichments: VendorEnrichment[] = [];
+  if (fs.existsSync(WIKIDATA_VENDOR_ENRICHMENT)) {
+    const data = JSON.parse(fs.readFileSync(WIKIDATA_VENDOR_ENRICHMENT, 'utf-8'));
+    vendorEnrichments = (data.itemListElement || []).filter((e: VendorEnrichment) => !e._notFound && e.country);
+    console.log(`  - Loaded ${vendorEnrichments.length} Wikidata vendor enrichments`);
+  }
+
+  // Build vendor enrichment lookup
+  const vendorEnrichmentLookup = new Map<string, VendorEnrichment>();
+  for (const e of vendorEnrichments) {
+    vendorEnrichmentLookup.set(e.identifier, e);
+  }
+
+  // Apply enrichments to vendors with XX country
+  let enrichedFromWikidata = 0;
+  let enrichedFromTLD = 0;
+  let stillXX = 0;
+
+  for (const [vendorId, vendor] of vendorMap) {
+    if (vendor.addressCountry !== 'XX') {
+      continue; // Already has country
+    }
+
+    // Try Wikidata enrichment first
+    const enrichment = vendorEnrichmentLookup.get(vendorId);
+    if (enrichment?.country) {
+      vendor.addressCountry = enrichment.country;
+      if (enrichment.url && !vendor.url) {
+        vendor.url = enrichment.url;
+      }
+      vendor.dateModified = TODAY;
+      enrichedFromWikidata++;
+      continue;
+    }
+
+    // Fallback: Try TLD inference
+    const tldCountry = inferCountryFromTLD(vendor.url);
+    if (tldCountry) {
+      vendor.addressCountry = tldCountry;
+      vendor.dateModified = TODAY;
+      enrichedFromTLD++;
+      continue;
+    }
+
+    stillXX++;
+  }
+
+  console.log(`  - Enriched from Wikidata: ${enrichedFromWikidata}`);
+  console.log(`  - Enriched from TLD: ${enrichedFromTLD}`);
+  console.log(`  - Still XX: ${stillXX}`);
 
   // === BUILD ALTERNATIVES MAP ===
   console.log('\nBuilding alternatives catalog...');

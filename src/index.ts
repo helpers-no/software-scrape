@@ -1,8 +1,8 @@
 import fs from 'fs/promises';
 import path from 'path';
-import { getScraper, listScrapers } from './core/registry';
-import { Software } from './core/schema';
-import { sanitizeObject } from './utils/sanitize-text';
+import { getScraper, listScrapers } from './domains/software/registry';
+import { Software } from './types';
+import { sanitizeObject } from './lib';
 
 const DATA_DIR = path.join(process.cwd(), 'scraped', 'normalized');
 

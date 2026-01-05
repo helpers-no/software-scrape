@@ -672,14 +672,19 @@ The `links` array contains typed links:
 
 ### 11.2 ID Mapping
 
-Different sources may use different IDs. Mappings are defined in:
-- `src/scrapers/euro-stack/euro-stack-product-map.json`
+Different sources may use different IDs. The canonical registry maps aliases to canonical IDs:
+- `catalog/canonical-products.json`
 
 ```json
 {
-  "microsoft-teams": "ms-teams",
-  "microsoft-azure": "azure",
-  "amazon-web-services-aws": "aws"
+  "microsoft-teams": {
+    "name": "Microsoft Teams",
+    "aliases": ["ms-teams"]
+  },
+  "aws": {
+    "name": "Amazon Web Services",
+    "aliases": ["amazon-web-services-aws"]
+  }
 }
 ```
 

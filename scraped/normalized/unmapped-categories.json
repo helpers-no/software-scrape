@@ -1,28 +1,15 @@
 {
-  "generatedAt": "2026-01-02T10:47:30.252Z",
+  "generatedAt": "2026-01-04T11:00:36.258Z",
   "summary": {
-    "totalUnmapped": 401,
+    "totalUnmapped": 400,
     "bySource": {
-      "euro-stack": 1,
       "cncf-landscape": 18,
       "cloud-service-map": 135,
-      "switching-software": 48,
-      "openalternative": 199
+      "openalternative": 199,
+      "switching-software": 48
     }
   },
   "unmapped": [
-    {
-      "category": "other",
-      "source": "euro-stack",
-      "productCount": 57,
-      "exampleProducts": [
-        "ale-connect",
-        "almalinux",
-        "alpine-linux",
-        "apache-http-server",
-        "apache-solr"
-      ]
-    },
     {
       "category": "Kubernetes and Cloud Native Training Partner",
       "source": "cncf-landscape",
@@ -180,6 +167,18 @@
       ]
     },
     {
+      "category": "gmail",
+      "source": "switching-software",
+      "productCount": 8,
+      "exampleProducts": [
+        "tuta",
+        "protonmail",
+        "posteo",
+        "fastmail",
+        "soverin"
+      ]
+    },
+    {
       "category": "Governance, Policy & Security",
       "source": "cncf-landscape",
       "productCount": 8,
@@ -249,18 +248,6 @@
         "firebase-app-hosting",
         "aws-amplify-hosting",
         "github-pages"
-      ]
-    },
-    {
-      "category": "gmail",
-      "source": "switching-software",
-      "productCount": 8,
-      "exampleProducts": [
-        "tuta",
-        "protonmail",
-        "posteo",
-        "fastmail",
-        "soverin"
       ]
     },
     {
@@ -672,6 +659,30 @@
       ]
     },
     {
+      "category": "evernote",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "handwritten-notes",
+        "standard-notes",
+        "joplin",
+        "nextcloud-notes",
+        "cryptpad"
+      ]
+    },
+    {
+      "category": "switching.software",
+      "source": "switching-software",
+      "productCount": 6,
+      "exampleProducts": [
+        "prism-break",
+        "privacyguides",
+        "delightful-lists",
+        "free-software-directory",
+        "opensource-builders"
+      ]
+    },
+    {
       "category": "Backup & disaster recovery",
       "source": "cloud-service-map",
       "productCount": 6,
@@ -852,30 +863,6 @@
       ]
     },
     {
-      "category": "evernote",
-      "source": "switching-software",
-      "productCount": 6,
-      "exampleProducts": [
-        "handwritten-notes",
-        "standard-notes",
-        "joplin",
-        "nextcloud-notes",
-        "cryptpad"
-      ]
-    },
-    {
-      "category": "switching.software",
-      "source": "switching-software",
-      "productCount": 6,
-      "exampleProducts": [
-        "prism-break",
-        "privacyguides",
-        "delightful-lists",
-        "free-software-directory",
-        "opensource-builders"
-      ]
-    },
-    {
       "category": "control-panels",
       "source": "openalternative",
       "productCount": 6,
@@ -1032,78 +1019,6 @@
       ]
     },
     {
-      "category": "Packaging, Registries & Application Delivery",
-      "source": "cncf-landscape",
-      "productCount": 5,
-      "exampleProducts": [
-        "crates-io",
-        "docker-hub",
-        "harbor-wasm",
-        "warg",
-        "wasmer-registry"
-      ]
-    },
-    {
-      "category": "CI/CD - Delivery",
-      "source": "cncf-landscape",
-      "productCount": 5,
-      "exampleProducts": [
-        "kubeflow-pipelines",
-        "mlflow",
-        "tensorflow-extended-tfx",
-        "bentoml",
-        "mlrun"
-      ]
-    },
-    {
-      "category": "Distributed cloud",
-      "source": "cloud-service-map",
-      "productCount": 5,
-      "exampleProducts": [
-        "google-distributed-cloud",
-        "aws-outposts",
-        "azure-stack",
-        "google-distributed-cloud",
-        "azure-stack"
-      ]
-    },
-    {
-      "category": "Artifact management",
-      "source": "cloud-service-map",
-      "productCount": 5,
-      "exampleProducts": [
-        "artifact-registry",
-        "amazon-elastic-container-registry-ecr",
-        "aws-codeartifact",
-        "azure-container-registry",
-        "azure-artifacts"
-      ]
-    },
-    {
-      "category": "Solutions catalog",
-      "source": "cloud-service-map",
-      "productCount": 5,
-      "exampleProducts": [
-        "service-catalog",
-        "aws-service-catalog",
-        "azure-marketplace",
-        "azure-managed-applications",
-        "private-arm-template-gallery"
-      ]
-    },
-    {
-      "category": "Wireless networking",
-      "source": "cloud-service-map",
-      "productCount": 5,
-      "exampleProducts": [
-        "spectrum-access-system-sas",
-        "aws-private-5g",
-        "telecom-network-automation",
-        "aws-telco-network-builder",
-        "azure-for-operators"
-      ]
-    },
-    {
       "category": "amazon-books",
       "source": "switching-software",
       "productCount": 5,
@@ -1185,6 +1100,78 @@
         "linux-mint",
         "zorin-os",
         "elementary-os"
+      ]
+    },
+    {
+      "category": "Packaging, Registries & Application Delivery",
+      "source": "cncf-landscape",
+      "productCount": 5,
+      "exampleProducts": [
+        "crates-io",
+        "docker-hub",
+        "harbor-wasm",
+        "warg",
+        "wasmer-registry"
+      ]
+    },
+    {
+      "category": "CI/CD - Delivery",
+      "source": "cncf-landscape",
+      "productCount": 5,
+      "exampleProducts": [
+        "kubeflow-pipelines",
+        "mlflow",
+        "tensorflow-extended-tfx",
+        "bentoml",
+        "mlrun"
+      ]
+    },
+    {
+      "category": "Distributed cloud",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "google-distributed-cloud",
+        "aws-outposts",
+        "azure-stack",
+        "google-distributed-cloud",
+        "azure-stack"
+      ]
+    },
+    {
+      "category": "Artifact management",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "artifact-registry",
+        "amazon-elastic-container-registry-ecr",
+        "aws-codeartifact",
+        "azure-container-registry",
+        "azure-artifacts"
+      ]
+    },
+    {
+      "category": "Solutions catalog",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "service-catalog",
+        "aws-service-catalog",
+        "azure-marketplace",
+        "azure-managed-applications",
+        "private-arm-template-gallery"
+      ]
+    },
+    {
+      "category": "Wireless networking",
+      "source": "cloud-service-map",
+      "productCount": 5,
+      "exampleProducts": [
+        "spectrum-access-system-sas",
+        "aws-private-5g",
+        "telecom-network-automation",
+        "aws-telco-network-builder",
+        "azure-for-operators"
       ]
     },
     {
@@ -1356,6 +1343,50 @@
       ]
     },
     {
+      "category": "amazon-goodreads",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "bookwyrm",
+        "open-library",
+        "libreture",
+        "inventaire"
+      ]
+    },
+    {
+      "category": "google-calendar",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "nextcloud",
+        "tuta",
+        "kolab-now",
+        "etesync"
+      ]
+    },
+    {
+      "category": "medium",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "write-freely",
+        "plume",
+        "ghost",
+        "wordpress-federated"
+      ]
+    },
+    {
+      "category": "steam",
+      "source": "switching-software",
+      "productCount": 4,
+      "exampleProducts": [
+        "good-old-games-gog",
+        "itch-io",
+        "humble-store",
+        "open-source-games"
+      ]
+    },
+    {
       "category": "Workload Observability",
       "source": "cncf-landscape",
       "productCount": 4,
@@ -1518,50 +1549,6 @@
         "aws-amplify-hosting",
         "github-pages",
         "static-web-apps"
-      ]
-    },
-    {
-      "category": "amazon-goodreads",
-      "source": "switching-software",
-      "productCount": 4,
-      "exampleProducts": [
-        "bookwyrm",
-        "open-library",
-        "libreture",
-        "inventaire"
-      ]
-    },
-    {
-      "category": "google-calendar",
-      "source": "switching-software",
-      "productCount": 4,
-      "exampleProducts": [
-        "nextcloud",
-        "tuta",
-        "kolab-now",
-        "etesync"
-      ]
-    },
-    {
-      "category": "medium",
-      "source": "switching-software",
-      "productCount": 4,
-      "exampleProducts": [
-        "write-freely",
-        "plume",
-        "ghost",
-        "wordpress-federated"
-      ]
-    },
-    {
-      "category": "steam",
-      "source": "switching-software",
-      "productCount": 4,
-      "exampleProducts": [
-        "good-old-games-gog",
-        "itch-io",
-        "humble-store",
-        "open-source-games"
       ]
     },
     {
@@ -1782,6 +1769,106 @@
         "ntfy",
         "pushify",
         "usesend"
+      ]
+    },
+    {
+      "category": "adobe-after-effects",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "friction",
+        "blender",
+        "glaxnimate"
+      ]
+    },
+    {
+      "category": "adobe-premiere-pro",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "kdenlive",
+        "shotcut",
+        "flowblade"
+      ]
+    },
+    {
+      "category": "audible",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "librivox",
+        "libro-fm",
+        "public-libraries"
+      ]
+    },
+    {
+      "category": "doodle",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "framadate",
+        "cryptpad",
+        "nextcloud-polls"
+      ]
+    },
+    {
+      "category": "facebook",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mastodon",
+        "friendica",
+        "mobilizon"
+      ]
+    },
+    {
+      "category": "google-translate",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "deepl",
+        "libretranslate",
+        "apertium"
+      ]
+    },
+    {
+      "category": "meetup",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "mobilizon",
+        "gathio",
+        "gettogether"
+      ]
+    },
+    {
+      "category": "patreon",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "liberapay",
+        "open-collective",
+        "ghost"
+      ]
+    },
+    {
+      "category": "reddit",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "tildes",
+        "postmill",
+        "lemmy"
+      ]
+    },
+    {
+      "category": "substack",
+      "source": "switching-software",
+      "productCount": 3,
+      "exampleProducts": [
+        "ghost",
+        "write-freely",
+        "plume"
       ]
     },
     {
@@ -2445,106 +2532,6 @@
       ]
     },
     {
-      "category": "adobe-after-effects",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "friction",
-        "blender",
-        "glaxnimate"
-      ]
-    },
-    {
-      "category": "adobe-premiere-pro",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "kdenlive",
-        "shotcut",
-        "flowblade"
-      ]
-    },
-    {
-      "category": "audible",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "librivox",
-        "libro-fm",
-        "public-libraries"
-      ]
-    },
-    {
-      "category": "doodle",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "framadate",
-        "cryptpad",
-        "nextcloud-polls"
-      ]
-    },
-    {
-      "category": "facebook",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "mastodon",
-        "friendica",
-        "mobilizon"
-      ]
-    },
-    {
-      "category": "google-translate",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "deepl",
-        "libretranslate",
-        "apertium"
-      ]
-    },
-    {
-      "category": "meetup",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "mobilizon",
-        "gathio",
-        "gettogether"
-      ]
-    },
-    {
-      "category": "patreon",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "liberapay",
-        "open-collective",
-        "ghost"
-      ]
-    },
-    {
-      "category": "reddit",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "tildes",
-        "postmill",
-        "lemmy"
-      ]
-    },
-    {
-      "category": "substack",
-      "source": "switching-software",
-      "productCount": 3,
-      "exampleProducts": [
-        "ghost",
-        "write-freely",
-        "plume"
-      ]
-    },
-    {
       "category": "finance-fintech",
       "source": "openalternative",
       "productCount": 3,
@@ -2785,6 +2772,78 @@
       ]
     },
     {
+      "category": "adobe-acrobat",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "xournal",
+        "okular"
+      ]
+    },
+    {
+      "category": "adobe-illustrator",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "inkscape",
+        "krita"
+      ]
+    },
+    {
+      "category": "adobe-lightroom",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "rawtherapee",
+        "darktable"
+      ]
+    },
+    {
+      "category": "adobe-photoshop",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "gnu-image-manipulation-program-gimp",
+        "krita"
+      ]
+    },
+    {
+      "category": "discord",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "element-matrix",
+        "mumble"
+      ]
+    },
+    {
+      "category": "google-fonts",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "self-hosted-fonts",
+        "system-fonts"
+      ]
+    },
+    {
+      "category": "keybase",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "wheretofind-me",
+        "keyoxide"
+      ]
+    },
+    {
+      "category": "twitter",
+      "source": "switching-software",
+      "productCount": 2,
+      "exampleProducts": [
+        "mastodon",
+        "friendica"
+      ]
+    },
+    {
       "category": "Operating system",
       "source": "cloud-service-map",
       "productCount": 2,
@@ -2944,78 +3003,6 @@
       "exampleProducts": [
         "dataproc-metastore",
         "aws-glue-catalog"
-      ]
-    },
-    {
-      "category": "adobe-acrobat",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "xournal",
-        "okular"
-      ]
-    },
-    {
-      "category": "adobe-illustrator",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "inkscape",
-        "krita"
-      ]
-    },
-    {
-      "category": "adobe-lightroom",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "rawtherapee",
-        "darktable"
-      ]
-    },
-    {
-      "category": "adobe-photoshop",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "gnu-image-manipulation-program-gimp",
-        "krita"
-      ]
-    },
-    {
-      "category": "discord",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "element-matrix",
-        "mumble"
-      ]
-    },
-    {
-      "category": "google-fonts",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "self-hosted-fonts",
-        "system-fonts"
-      ]
-    },
-    {
-      "category": "keybase",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "wheretofind-me",
-        "keyoxide"
-      ]
-    },
-    {
-      "category": "twitter",
-      "source": "switching-software",
-      "productCount": 2,
-      "exampleProducts": [
-        "mastodon",
-        "friendica"
       ]
     },
     {
@@ -3397,102 +3384,6 @@
       ]
     },
     {
-      "category": "Installable Platforms",
-      "source": "cncf-landscape",
-      "productCount": 1,
-      "exampleProducts": [
-        "openfunction"
-      ]
-    },
-    {
-      "category": "Bare metal",
-      "source": "cncf-landscape",
-      "productCount": 1,
-      "exampleProducts": [
-        "flatcar-container-linux"
-      ]
-    },
-    {
-      "category": "Open Enterprise AI Blueprints",
-      "source": "cncf-landscape",
-      "productCount": 1,
-      "exampleProducts": [
-        "opea"
-      ]
-    },
-    {
-      "category": "Multi-cloud serverless",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "knative-serving"
-      ]
-    },
-    {
-      "category": "Container Security",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "binary-authorization"
-      ]
-    },
-    {
-      "category": "Error handling",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "error-reporting"
-      ]
-    },
-    {
-      "category": "Exfiltration prevention",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "vpc-service-controls"
-      ]
-    },
-    {
-      "category": "Zero trust & secure enterprise browser",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "chrome-enterprise-premium"
-      ]
-    },
-    {
-      "category": "User protection services",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "web-risk"
-      ]
-    },
-    {
-      "category": "Software supply chain",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "assured-open-source-software-assured-oss"
-      ]
-    },
-    {
-      "category": "Client development IDE plugin",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "cloud-code-for-cloud-shell"
-      ]
-    },
-    {
-      "category": "Data framework",
-      "source": "cloud-service-map",
-      "productCount": 1,
-      "exampleProducts": [
-        "google-cloud-cortex-framework"
-      ]
-    },
-    {
       "category": "adobe-indesign",
       "source": "switching-software",
       "productCount": 1,
@@ -3618,6 +3509,102 @@
       "productCount": 1,
       "exampleProducts": [
         "peertube"
+      ]
+    },
+    {
+      "category": "Installable Platforms",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "openfunction"
+      ]
+    },
+    {
+      "category": "Bare metal",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "flatcar-container-linux"
+      ]
+    },
+    {
+      "category": "Open Enterprise AI Blueprints",
+      "source": "cncf-landscape",
+      "productCount": 1,
+      "exampleProducts": [
+        "opea"
+      ]
+    },
+    {
+      "category": "Multi-cloud serverless",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "knative-serving"
+      ]
+    },
+    {
+      "category": "Container Security",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "binary-authorization"
+      ]
+    },
+    {
+      "category": "Error handling",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "error-reporting"
+      ]
+    },
+    {
+      "category": "Exfiltration prevention",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "vpc-service-controls"
+      ]
+    },
+    {
+      "category": "Zero trust & secure enterprise browser",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "chrome-enterprise-premium"
+      ]
+    },
+    {
+      "category": "User protection services",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "web-risk"
+      ]
+    },
+    {
+      "category": "Software supply chain",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "assured-open-source-software-assured-oss"
+      ]
+    },
+    {
+      "category": "Client development IDE plugin",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "cloud-code-for-cloud-shell"
+      ]
+    },
+    {
+      "category": "Data framework",
+      "source": "cloud-service-map",
+      "productCount": 1,
+      "exampleProducts": [
+        "google-cloud-cortex-framework"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Products (Lite)",
   "description": "Minimal product data for PWA search, filtering, and selection",
-  "numberOfItems": 4556,
+  "numberOfItems": 4639,
   "itemListElement": [
     {
       "identifier": "0-finance",
@@ -471,7 +471,7 @@
     {
       "identifier": "abiword",
       "name": "AbiWord",
-      "manufacturer": "abiword",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -728,7 +728,7 @@
     {
       "identifier": "acronis",
       "name": "Acronis",
-      "manufacturer": "acronis",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -972,7 +972,7 @@
     {
       "identifier": "adobe-dreamweaver",
       "name": "Adobe Dreamweaver",
-      "manufacturer": "adobe-dreamweaver",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -1022,7 +1022,7 @@
     {
       "identifier": "adobe-premiere-elements",
       "name": "Adobe Premiere Elements",
-      "manufacturer": "adobe-premiere-elements",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -1052,7 +1052,7 @@
     {
       "identifier": "adobe-xd",
       "name": "Adobe XD",
-      "manufacturer": "adobe-xd",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -1075,7 +1075,7 @@
     {
       "identifier": "advanced-package-tool",
       "name": "Advanced Package Tool",
-      "manufacturer": "advanced-package-tool",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -1205,6 +1205,30 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "agent-ocs",
+      "name": "Agent OCS",
+      "manufacturer": "ocsinventory-ng",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "euro-stack",
+        "sill-france"
+      ],
+      "selfHostable": true,
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management",
+          "low-code-platform"
+        ],
+        "business": [
+          "operations",
+          "development"
+        ]
+      }
     },
     {
       "identifier": "agenta",
@@ -1968,7 +1992,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -2322,7 +2346,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -2394,7 +2418,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -2516,6 +2540,21 @@
       "vendorCountry": "US"
     },
     {
+      "identifier": "amazon-appflow",
+      "name": "Amazon AppFlow",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {}
+    },
+    {
       "identifier": "amazon-athena",
       "name": "Amazon Athena",
       "manufacturer": "aws",
@@ -2527,6 +2566,28 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "amazon-aurora",
+      "name": "Amazon Aurora",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "developer": [
+          "relational-database"
+        ],
+        "technical": [
+          "database"
+        ]
+      }
     },
     {
       "identifier": "amazon-aurora-zero-etl-integration-with-amazon-redshift",
@@ -2609,6 +2670,31 @@
       }
     },
     {
+      "identifier": "amazon-cloudfront",
+      "name": "Amazon CloudFront",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "networking",
+          "cdn"
+        ],
+        "developer": [
+          "service-mesh",
+          "cdn"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "amazon-cloudwatch",
       "name": "Amazon CloudWatch",
       "manufacturer": "amazon",
@@ -2670,6 +2756,36 @@
       "vendorCountry": "US"
     },
     {
+      "identifier": "amazon-cognito",
+      "name": "Amazon Cognito",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "security",
+          "paas",
+          "software-development-tool"
+        ],
+        "developer": [
+          "secrets-management",
+          "serverless-functions"
+        ],
+        "business": [
+          "security",
+          "operations",
+          "development"
+        ]
+      }
+    },
+    {
       "identifier": "amazon-comprehend",
       "name": "Amazon Comprehend",
       "manufacturer": "aws",
@@ -2681,6 +2797,31 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "amazon-connect",
+      "name": "Amazon Connect",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "amazon-datazone",
@@ -2764,6 +2905,31 @@
       "applicationCategory": {
         "technical": [
           "compute"
+        ]
+      }
+    },
+    {
+      "identifier": "amazon-ec2-instance-connect",
+      "name": "Amazon EC2 Instance Connect",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "compute"
+        ],
+        "developer": [
+          "serverless-functions"
+        ],
+        "business": [
+          "operations"
         ]
       }
     },
@@ -3039,6 +3205,28 @@
       }
     },
     {
+      "identifier": "amazon-eventbridge",
+      "name": "Amazon EventBridge",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "software-development-tool"
+        ],
+        "business": [
+          "development"
+        ]
+      }
+    },
+    {
       "identifier": "amazon-fraud-detector",
       "name": "Amazon Fraud Detector",
       "manufacturer": "aws",
@@ -3122,6 +3310,57 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "amazon-identity",
+      "name": "Amazon Identity",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "security",
+          "identity-and-access-management"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
+    },
+    {
+      "identifier": "amazon-kendra",
+      "name": "Amazon Kendra",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "amazon-keyspaces",
@@ -3371,6 +3610,16 @@
       "vendorCountry": "US"
     },
     {
+      "identifier": "amazon-rds",
+      "name": "Amazon RDS",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "amazon-rds-for-oracle",
       "name": "Amazon RDS for Oracle",
       "manufacturer": "aws",
@@ -3449,6 +3698,39 @@
           "database"
         ]
       }
+    },
+    {
+      "identifier": "amazon-route-53",
+      "name": "Amazon Route 53",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "networking"
+        ],
+        "developer": [
+          "service-mesh"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "amazon-s3",
+      "name": "Amazon S3",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
     },
     {
       "identifier": "amazon-sagemaker",
@@ -3583,6 +3865,16 @@
           "networking"
         ]
       }
+    },
+    {
+      "identifier": "amazon-web-services-aws",
+      "name": "Amazon Web Services (AWS)",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
     },
     {
       "identifier": "amazontitan",
@@ -3823,7 +4115,7 @@
     {
       "identifier": "ansible-tower-cli",
       "name": "ansible-tower-cli",
-      "manufacturer": "ansible-tower-cli",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -4372,7 +4664,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "web-server"
         ],
         "developer": [
@@ -4611,7 +4903,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "database"
         ],
         "developer": [
@@ -5712,7 +6004,7 @@
     {
       "identifier": "apt-mirror",
       "name": "Apt-Mirror",
-      "manufacturer": "apt-mirror",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -5869,7 +6161,7 @@
     {
       "identifier": "arcgis",
       "name": "ArcGIS",
-      "manufacturer": "arcgis",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -5889,7 +6181,7 @@
     {
       "identifier": "arcgis-server",
       "name": "ArcGIS Server",
-      "manufacturer": "arcgis-server",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -6771,7 +7063,7 @@
     {
       "identifier": "atom",
       "name": "Atom",
-      "manufacturer": "atom",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -7023,7 +7315,7 @@
     {
       "identifier": "autodesk-revit",
       "name": "Autodesk Revit",
-      "manufacturer": "autodesk-revit",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -7319,7 +7611,7 @@
     {
       "identifier": "awk",
       "name": "Awk",
-      "manufacturer": "awk",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -7785,6 +8077,28 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "aws-code-commit",
+      "name": "AWS Code Commit",
+      "manufacturer": "aws",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "software-development-tool"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "aws-codeartifact",
@@ -9249,6 +9563,16 @@
       "vendorCountry": "US"
     },
     {
+      "identifier": "azure-active-directory",
+      "name": "Azure Active Directory",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "azure-active-directory-b2c",
       "name": "Azure Active Directory B2C",
       "manufacturer": "azure",
@@ -9648,7 +9972,7 @@
     {
       "identifier": "azure-cognitive-search",
       "name": "Azure Cognitive Search",
-      "manufacturer": "azure-cognitive-search",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -11544,7 +11868,7 @@
     {
       "identifier": "bacula",
       "name": "Bacula",
-      "manufacturer": "bacula",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -11817,7 +12141,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "backup"
+          "backup",
+          "_needs-review"
         ]
       }
     },
@@ -12620,7 +12945,7 @@
     {
       "identifier": "bizzdesign",
       "name": "Bizzdesign",
-      "manufacturer": "bizzdesign",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -12680,7 +13005,7 @@
     {
       "identifier": "blackarch-linux",
       "name": "BlackArch Linux",
-      "manufacturer": "blackarch-linux",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -12729,7 +13054,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -13236,7 +13561,7 @@
     {
       "identifier": "bootstrap",
       "name": "Bootstrap",
-      "manufacturer": "bootstrap",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -14015,7 +14340,7 @@
     {
       "identifier": "bullzip-pdf-printer",
       "name": "Bullzip PDF Printer",
-      "manufacturer": "bullzip-pdf-printer",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -14369,7 +14694,7 @@
     {
       "identifier": "cacti",
       "name": "Cacti",
-      "manufacturer": "cacti",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -14487,7 +14812,7 @@
     {
       "identifier": "caine-linux",
       "name": "CAINE Linux",
-      "manufacturer": "caine-linux",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -14575,7 +14900,7 @@
     {
       "identifier": "calepin",
       "name": "calepin",
-      "manufacturer": "calepin",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -14661,6 +14986,29 @@
         ],
         "developer": [
           "container-orchestration"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "canonical-kubernetes",
+      "name": "Canonical Kubernetes",
+      "manufacturer": "ubuntu",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
         ],
         "business": [
           "operations"
@@ -15329,7 +15677,7 @@
     {
       "identifier": "catmandu",
       "name": "Catmandu",
-      "manufacturer": "catmandu",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -15367,7 +15715,7 @@
     {
       "identifier": "cavalry",
       "name": "cavalry",
-      "manufacturer": "cavalry",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -15433,6 +15781,29 @@
       }
     },
     {
+      "identifier": "cedar",
+      "name": "Cedar",
+      "manufacturer": "cedarpolicy",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "secrets-management"
+        ],
+        "technical": [
+          "security"
+        ],
+        "business": [
+          "security"
+        ]
+      }
+    },
+    {
       "identifier": "celluloid",
       "name": "Celluloid",
       "manufacturer": "celluloid",
@@ -15466,7 +15837,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "operating-system"
         ],
         "business": [
@@ -17522,7 +17893,7 @@
     {
       "identifier": "clipchamp",
       "name": "Clipchamp",
-      "manufacturer": "clipchamp",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -18689,6 +19060,29 @@
       }
     },
     {
+      "identifier": "cloudflare-workers-wasm",
+      "name": "Cloudflare Workers (Wasm)",
+      "manufacturer": "cloudflare",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "cloudflared",
       "name": "Cloudflared",
       "manufacturer": "cloudflare",
@@ -19298,6 +19692,26 @@
       "vettedBy": []
     },
     {
+      "identifier": "code-server",
+      "name": "code-server",
+      "manufacturer": "coder",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "software-development-tool"
+        ],
+        "business": [
+          "development"
+        ]
+      }
+    },
+    {
       "identifier": "codeceptjs",
       "name": "CodeceptJS",
       "manufacturer": "codecept",
@@ -19826,7 +20240,7 @@
       "vendorCountry": "BE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -20188,7 +20602,7 @@
     {
       "identifier": "compress",
       "name": "compress",
-      "manufacturer": "compress",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -20789,6 +21203,26 @@
       ]
     },
     {
+      "identifier": "containerd-wasm",
+      "name": "containerd (Wasm)",
+      "manufacturer": "containerd",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "containerssh",
       "name": "ContainerSSH",
       "manufacturer": "containerssh",
@@ -20815,7 +21249,7 @@
     {
       "identifier": "content-delivery-network",
       "name": "content delivery network",
-      "manufacturer": "content-delivery-network",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -20843,13 +21277,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "social-media-management"
+          "social-media-management",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -21074,7 +21512,7 @@
       "vendorCountry": "NL",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -21363,7 +21801,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "devops"
+          "devops",
+          "_needs-review"
         ]
       }
     },
@@ -21469,6 +21908,29 @@
     {
       "identifier": "cosmonic",
       "name": "Cosmonic",
+      "manufacturer": "cosmonic",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "cosmonic-wasm",
+      "name": "Cosmonic (Wasm)",
       "manufacturer": "cosmonic",
       "isOpenSource": false,
       "riskLevel": null,
@@ -22088,6 +22550,26 @@
       ]
     },
     {
+      "identifier": "cri-o-wasm",
+      "name": "cri-o (Wasm)",
+      "manufacturer": "cri-o",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "crisp",
       "name": "Crisp",
       "manufacturer": "crisp",
@@ -22534,7 +23016,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "office-suite"
         ],
         "business": [
@@ -22631,7 +23113,7 @@
     {
       "identifier": "cutepdf",
       "name": "CutePDF",
-      "manufacturer": "cutepdf",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -22981,7 +23463,7 @@
     {
       "identifier": "darik-s-boot-and-nuke",
       "name": "Darik's Boot and Nuke",
-      "manufacturer": "darik-s-boot-and-nuke",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -23156,7 +23638,7 @@
     {
       "identifier": "dashlane",
       "name": "Dashlane",
-      "manufacturer": "dashlane",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -23446,7 +23928,7 @@
     {
       "identifier": "dataiku",
       "name": "Dataiku",
-      "manufacturer": "dataiku",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -23854,7 +24336,7 @@
     {
       "identifier": "dd",
       "name": "dd",
-      "manufacturer": "dd",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -24164,7 +24646,7 @@
     {
       "identifier": "dell-emc-unity",
       "name": "Dell EMC Unity",
-      "manufacturer": "dell-emc-unity",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -24683,7 +25165,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -24888,7 +25370,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -24992,7 +25474,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -25307,7 +25789,7 @@
     {
       "identifier": "docaposte",
       "name": "Docaposte",
-      "manufacturer": "docaposte",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -25457,6 +25939,26 @@
         ],
         "developer": [
           "container-orchestration"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "docker-wasm",
+      "name": "Docker (Wasm)",
+      "manufacturer": "docker",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
         ],
         "business": [
           "operations"
@@ -25909,6 +26411,27 @@
       }
     },
     {
+      "identifier": "dolibarr-erp-crm",
+      "name": "Dolibarr ERP/CRM",
+      "manufacturer": "dolibarr",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "vendorCountry": "FR",
+      "applicationCategory": {
+        "technical": [
+          "customer-relationship-management"
+        ],
+        "business": [
+          "sales"
+        ]
+      }
+    },
+    {
       "identifier": "dolphinscheduler",
       "name": "DolphinScheduler",
       "manufacturer": "apache",
@@ -25945,7 +26468,7 @@
     {
       "identifier": "dopdf",
       "name": "doPDF",
-      "manufacturer": "dopdf",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -25965,7 +26488,7 @@
     {
       "identifier": "dorico",
       "name": "Dorico",
-      "manufacturer": "dorico",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -26452,6 +26975,26 @@
       "maxSourceTrustLevel": null,
       "vettedBy": [],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "druid",
+      "name": "Druid",
+      "manufacturer": "apache",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "relational-database"
+        ],
+        "technical": [
+          "database"
+        ]
+      }
     },
     {
       "identifier": "drupal",
@@ -27025,7 +27568,7 @@
     {
       "identifier": "easeus-partition-master",
       "name": "EaseUS Partition Master",
-      "manufacturer": "easeus-partition-master",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -27266,7 +27809,7 @@
     {
       "identifier": "edx",
       "name": "edX",
-      "manufacturer": "edx",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -27300,7 +27843,7 @@
     {
       "identifier": "ekiga",
       "name": "Ekiga",
-      "manufacturer": "ekiga",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -27470,6 +28013,46 @@
       ]
     },
     {
+      "identifier": "elasticsearch-7",
+      "name": "ElasticSearch 7",
+      "manufacturer": "elastic",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "relational-database"
+        ],
+        "technical": [
+          "database"
+        ]
+      }
+    },
+    {
+      "identifier": "elasticsearch-8",
+      "name": "ElasticSearch 8",
+      "manufacturer": "elastic",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "relational-database"
+        ],
+        "technical": [
+          "database"
+        ]
+      }
+    },
+    {
       "identifier": "elastisys",
       "name": "Elastisys",
       "manufacturer": "elastisys",
@@ -27634,6 +28217,27 @@
       }
     },
     {
+      "identifier": "element-matrix",
+      "name": "Element / Matrix",
+      "manufacturer": "element",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": [],
+      "applicationCategory": {
+        "technical": [
+          "messaging"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication"
+        ]
+      }
+    },
+    {
       "identifier": "elementary-data",
       "name": "Elementary Data",
       "manufacturer": "elementary-data",
@@ -27754,7 +28358,7 @@
     {
       "identifier": "emc-isilon",
       "name": "EMC Isilon",
-      "manufacturer": "emc-isilon",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -27939,7 +28543,7 @@
     {
       "identifier": "enpass",
       "name": "Enpass",
-      "manufacturer": "enpass",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -28098,6 +28702,29 @@
       }
     },
     {
+      "identifier": "envoy-wasm",
+      "name": "Envoy (Wasm)",
+      "manufacturer": "envoyproxy",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "eole-amon",
       "name": "EOLE AMON",
       "manufacturer": "ac-dijon",
@@ -28137,7 +28764,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "operating-system"
         ],
         "business": [
@@ -28651,7 +29278,7 @@
     {
       "identifier": "etcher",
       "name": "Etcher",
-      "manufacturer": "etcher",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -28720,7 +29347,7 @@
       "vendorCountry": "BE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -29862,7 +30489,7 @@
     {
       "identifier": "fedora-linux",
       "name": "Fedora Linux",
-      "manufacturer": "fedora-linux",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -30092,7 +30719,8 @@
         "technical": [
           "file-management",
           "cloud-storage",
-          "storage"
+          "storage",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -30104,7 +30732,8 @@
           "block-storage"
         ],
         "business": [
-          "operations"
+          "operations",
+          "content-management"
         ]
       },
       "tags": [
@@ -30156,6 +30785,9 @@
           "windows",
           "macos",
           "linux"
+        ],
+        "technical": [
+          "_needs-review"
         ]
       },
       "tags": [
@@ -30196,7 +30828,7 @@
     {
       "identifier": "finale",
       "name": "Finale",
-      "manufacturer": "finale",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -30581,7 +31213,8 @@
         "technical": [
           "cloud-storage",
           "cloud-storage",
-          "file-management"
+          "file-management",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -30590,7 +31223,8 @@
           "web"
         ],
         "business": [
-          "storage"
+          "storage",
+          "content-management"
         ]
       },
       "tags": [
@@ -30753,7 +31387,7 @@
     {
       "identifier": "fiware",
       "name": "FIWARE",
-      "manufacturer": "fiware",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -31154,6 +31788,29 @@
       "tags": [
         "agpl-3"
       ]
+    },
+    {
+      "identifier": "flink",
+      "name": "Flink",
+      "manufacturer": "apache",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "message-queue"
+        ],
+        "technical": [
+          "messaging"
+        ],
+        "business": [
+          "communication"
+        ]
+      }
     },
     {
       "identifier": "flipt",
@@ -31932,7 +32589,7 @@
     {
       "identifier": "fortinet",
       "name": "Fortinet",
-      "manufacturer": "fortinet",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -32066,7 +32723,7 @@
     {
       "identifier": "foxit-phantompdf",
       "name": "Foxit PhantomPDF",
-      "manufacturer": "foxit-phantompdf",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -32076,7 +32733,7 @@
     {
       "identifier": "foxit-reader",
       "name": "Foxit Reader",
-      "manufacturer": "foxit-reader",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -33578,7 +34235,7 @@
     {
       "identifier": "geoconcept",
       "name": "GeoConcept",
-      "manufacturer": "geoconcept",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -33693,7 +34350,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -33712,7 +34369,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "geospatial"
         ],
         "platforms": [
@@ -33876,7 +34533,7 @@
     {
       "identifier": "ghostscript",
       "name": "Ghostscript",
-      "manufacturer": "ghostscript",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -34719,6 +35376,32 @@
       }
     },
     {
+      "identifier": "glow",
+      "name": "Linky",
+      "manufacturer": "lin",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 2,
+      "vettedBy": [],
+      "applicationCategory": {
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ],
+        "technical": [
+          "url-shortening",
+          "content-management-system"
+        ],
+        "business": [
+          "productivity",
+          "content-management"
+        ]
+      }
+    },
+    {
       "identifier": "glpi",
       "name": "GLPI",
       "manufacturer": "glpi-project",
@@ -34781,7 +35464,7 @@
     {
       "identifier": "glusterfs",
       "name": "GlusterFS",
-      "manufacturer": "glusterfs",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -34823,7 +35506,7 @@
     {
       "identifier": "gnu-bash",
       "name": "GNU Bash",
-      "manufacturer": "gnu-bash",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -34927,9 +35610,20 @@
       ]
     },
     {
+      "identifier": "gnu-image-manipulation-program-gimp",
+      "name": "GNU Image Manipulation Program (GIMP)",
+      "manufacturer": "gimp",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": [],
+      "applicationCategory": {}
+    },
+    {
       "identifier": "gnu-make",
       "name": "GNU Make",
-      "manufacturer": "gnu-make",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -35016,7 +35710,7 @@
     {
       "identifier": "gnu-screen",
       "name": "GNU Screen",
-      "manufacturer": "gnu-screen",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -35026,7 +35720,7 @@
     {
       "identifier": "gnu-sed",
       "name": "GNU sed",
-      "manufacturer": "gnu-sed",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -35172,7 +35866,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "low-code-platform"
         ],
         "platforms": [
@@ -35647,6 +36341,26 @@
       }
     },
     {
+      "identifier": "google-cloud-dns",
+      "name": "Google Cloud DNS",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "google-cloud-functions",
+      "name": "Google Cloud Functions",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "google-cloud-hyperdisk",
       "name": "Google Cloud Hyperdisk",
       "manufacturer": "gcp",
@@ -35725,6 +36439,26 @@
       }
     },
     {
+      "identifier": "google-cloud-platform",
+      "name": "Google Cloud Platform",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "google-cloud-platform-gcp",
+      "name": "Google Cloud Platform (GCP)",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "google-cloud-run",
       "name": "Google Cloud Run",
       "manufacturer": "google",
@@ -35761,6 +36495,26 @@
         "cloud-service-map"
       ],
       "vendorCountry": "US"
+    },
+    {
+      "identifier": "google-cloud-sql",
+      "name": "Google Cloud SQL",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "google-cloud-storage",
+      "name": "Google Cloud Storage",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
     },
     {
       "identifier": "google-cloud-vmware-engine",
@@ -35922,6 +36676,16 @@
       "vettedBy": []
     },
     {
+      "identifier": "google-maps-platform",
+      "name": "Google Maps Platform",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "google-meet",
       "name": "Google Meet",
       "manufacturer": "google-meet",
@@ -35934,7 +36698,7 @@
     {
       "identifier": "google-my-maps",
       "name": "Google My Maps",
-      "manufacturer": "google-my-maps",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -36076,7 +36840,7 @@
     {
       "identifier": "google-talk",
       "name": "Google Talk",
-      "manufacturer": "google-talk",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -36100,6 +36864,16 @@
       "isOpenSource": false,
       "riskLevel": 2,
       "assessmentMethod": "manual",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "googleforms",
+      "name": "Googleforms",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
     },
@@ -36533,7 +37307,7 @@
     {
       "identifier": "graphpad-prism",
       "name": "GraphPad Prism",
-      "manufacturer": "graphpad-prism",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -36543,7 +37317,7 @@
     {
       "identifier": "graphql",
       "name": "GraphQL",
-      "manufacturer": "graphql",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -36654,6 +37428,26 @@
       }
     },
     {
+      "identifier": "gravitee-io",
+      "name": "Gravitee.io",
+      "manufacturer": "gravitee",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "api-gateway"
+        ],
+        "developer": [
+          "api-gateway"
+        ]
+      }
+    },
+    {
       "identifier": "gravity",
       "name": "Gravity",
       "manufacturer": "beryju",
@@ -36698,7 +37492,7 @@
     {
       "identifier": "graylog2",
       "name": "Graylog2",
-      "manufacturer": "graylog2",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -36730,7 +37524,7 @@
     {
       "identifier": "greenstone",
       "name": "Greenstone",
-      "manufacturer": "greenstone",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -37356,7 +38150,7 @@
     {
       "identifier": "hackmd",
       "name": "HackMD",
-      "manufacturer": "hackmd",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -37450,7 +38244,7 @@
     {
       "identifier": "handbrake",
       "name": "HandBrake",
-      "manufacturer": "handbrake",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -37592,6 +38386,19 @@
       ]
     },
     {
+      "identifier": "harbor-wasm",
+      "name": "Harbor (Wasm)",
+      "manufacturer": "goharbor",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {}
+    },
+    {
       "identifier": "hardensysvol",
       "name": "Hardensysvol",
       "manufacturer": "hardensysvol",
@@ -37632,6 +38439,19 @@
           "analytics"
         ]
       }
+    },
+    {
+      "identifier": "harmonycloud-kcntp",
+      "name": "HarmonyCloud (KCNTP)",
+      "manufacturer": "harmonycloud",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {}
     },
     {
       "identifier": "harness",
@@ -37886,7 +38706,7 @@
     {
       "identifier": "hd-tune",
       "name": "HD Tune",
-      "manufacturer": "hd-tune",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -37896,7 +38716,7 @@
     {
       "identifier": "hddscan",
       "name": "HDDScan",
-      "manufacturer": "hddscan",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -38564,7 +39384,7 @@
     {
       "identifier": "high-performance-storage-system",
       "name": "High Performance Storage System",
-      "manufacturer": "high-performance-storage-system",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -38728,6 +39548,29 @@
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
+    },
+    {
+      "identifier": "holmesgpt",
+      "name": "HolmesGPT",
+      "manufacturer": "holmesgpt",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "observability"
+        ],
+        "technical": [
+          "monitoring"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "homebrew",
@@ -39623,7 +40466,7 @@
     {
       "identifier": "hyper-v",
       "name": "Hyper-V",
-      "manufacturer": "hyper-v",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -40018,7 +40861,7 @@
     {
       "identifier": "ibm-general-parallel-file-system",
       "name": "IBM General Parallel File System",
-      "manufacturer": "ibm-general-parallel-file-system",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -40028,7 +40871,7 @@
     {
       "identifier": "ibm-infosphere-datastage",
       "name": "IBM InfoSphere DataStage",
-      "manufacturer": "ibm-infosphere-datastage",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -40150,6 +40993,32 @@
       }
     },
     {
+      "identifier": "identity",
+      "name": "Identity",
+      "manufacturer": "gcp",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "cloud-service-map"
+      ],
+      "vendorCountry": "US",
+      "selfHostable": false,
+      "applicationCategory": {
+        "technical": [
+          "security",
+          "identity-and-access-management"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
+    },
+    {
       "identifier": "identity-aware-proxy-iap",
       "name": "Identity-Aware Proxy (IAP)",
       "manufacturer": "gcp",
@@ -40191,7 +41060,7 @@
     {
       "identifier": "idle",
       "name": "IDLE",
-      "manufacturer": "idle",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -40720,6 +41589,29 @@
       }
     },
     {
+      "identifier": "infinyon",
+      "name": "Infinyon",
+      "manufacturer": "fluvio",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "infisical",
       "name": "Infisical",
       "manufacturer": "infisical",
@@ -40751,6 +41643,29 @@
         "secret-management",
         "secret-manager"
       ]
+    },
+    {
+      "identifier": "influxdata",
+      "name": "InfluxData",
+      "manufacturer": "influxdata",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "observability"
+        ],
+        "technical": [
+          "monitoring"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "influxdb",
@@ -40828,7 +41743,7 @@
       "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -40907,7 +41822,7 @@
     {
       "identifier": "informatica",
       "name": "Informatica",
-      "manufacturer": "informatica",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -41030,6 +41945,9 @@
       "applicationCategory": {
         "platforms": [
           "web"
+        ],
+        "technical": [
+          "_needs-review"
         ]
       },
       "tags": [
@@ -41311,7 +42229,7 @@
     {
       "identifier": "intellij-idea",
       "name": "IntelliJ IDEA",
-      "manufacturer": "intellij-idea",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -41412,7 +42330,7 @@
     {
       "identifier": "internet-map-server",
       "name": "Internet Map Server",
-      "manufacturer": "internet-map-server",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -41585,7 +42503,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -41970,6 +42888,29 @@
       ]
     },
     {
+      "identifier": "istio-wasm",
+      "name": "Istio (Wasm)",
+      "manufacturer": "istio",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "istsos",
       "name": "istSOS",
       "manufacturer": "istsos",
@@ -42108,7 +43049,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "low-code-platform"
         ],
         "business": [
@@ -42503,7 +43444,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -42782,6 +43723,37 @@
       "vettedBy": []
     },
     {
+      "identifier": "jitsi",
+      "name": "Jitsi",
+      "manufacturer": "jitsi",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 2,
+      "vettedBy": [],
+      "applicationCategory": {
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ]
+      },
+      "tags": [
+        "video",
+        "webrtc",
+        "sfu",
+        "debian",
+        "deep-video",
+        "jitsi",
+        "jitsi-meet",
+        "scalable-video-conferences",
+        "video-communication",
+        "video-conferencing",
+        "apache-2"
+      ]
+    },
+    {
       "identifier": "jitsi-meet",
       "name": "Jitsi Meet",
       "manufacturer": "jitsi",
@@ -42855,7 +43827,7 @@
     {
       "identifier": "joan-mir",
       "name": "Joan Miró",
-      "manufacturer": "joan-mir",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -42982,7 +43954,7 @@
     {
       "identifier": "jquery",
       "name": "jQuery",
-      "manufacturer": "jquery",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -42992,7 +43964,7 @@
     {
       "identifier": "jquery-ui",
       "name": "jQuery UI",
-      "manufacturer": "jquery-ui",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -43086,7 +44058,7 @@
     {
       "identifier": "julia",
       "name": "Julia",
-      "manufacturer": "julia",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -43694,7 +44666,7 @@
     {
       "identifier": "kakoune",
       "name": "Kakoune",
-      "manufacturer": "kakoune",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -43739,7 +44711,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -43775,7 +44747,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -44276,7 +45248,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -44525,7 +45497,7 @@
     {
       "identifier": "keepassdroid",
       "name": "KeePassDroid",
-      "manufacturer": "keepassdroid",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -44555,7 +45527,7 @@
     {
       "identifier": "keepassx",
       "name": "KeePassX",
-      "manufacturer": "keepassx",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -45739,7 +46711,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ],
         "platforms": [
           "web"
@@ -45918,7 +46890,7 @@
     {
       "identifier": "kornshell",
       "name": "KornShell",
-      "manufacturer": "kornshell",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -45986,7 +46958,7 @@
     {
       "identifier": "koumoul",
       "name": "Koumoul",
-      "manufacturer": "koumoul",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -46282,6 +47254,26 @@
         ],
         "developer": [
           "container-runtime"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "kuasar-wasm",
+      "name": "Kuasar (Wasm)",
+      "manufacturer": "kuasar",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
         ],
         "business": [
           "operations"
@@ -46781,6 +47773,26 @@
         "Edge",
         "IoT Device"
       ]
+    },
+    {
+      "identifier": "kubeedge-wasm",
+      "name": "KubeEdge (Wasm)",
+      "manufacturer": "kubeedge",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
     },
     {
       "identifier": "kubefirst",
@@ -48172,6 +49184,9 @@
       "applicationCategory": {
         "platforms": [
           "web"
+        ],
+        "technical": [
+          "_needs-review"
         ]
       },
       "tags": [
@@ -48208,7 +49223,7 @@
     {
       "identifier": "labview",
       "name": "LabVIEW",
-      "manufacturer": "labview",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -48768,7 +49783,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -49229,7 +50244,7 @@
     {
       "identifier": "libreoffice-online",
       "name": "LibreOffice Online",
-      "manufacturer": "libreoffice-online",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -49584,7 +50599,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -49624,7 +50639,7 @@
     {
       "identifier": "linear-tape-file-system",
       "name": "Linear Tape File System",
-      "manufacturer": "linear-tape-file-system",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -49976,7 +50991,7 @@
     {
       "identifier": "linux-kodachi",
       "name": "Linux Kodachi",
-      "manufacturer": "linux-kodachi",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -50374,7 +51389,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "geospatial"
         ],
         "platforms": [
@@ -51701,7 +52716,7 @@
     {
       "identifier": "macos",
       "name": "macOS",
-      "manufacturer": "macos",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -52221,7 +53236,7 @@
     {
       "identifier": "manjaro",
       "name": "Manjaro",
-      "manufacturer": "manjaro",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -52319,7 +53334,7 @@
     {
       "identifier": "maple",
       "name": "Maple",
-      "manufacturer": "maple",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -52565,7 +53580,7 @@
     {
       "identifier": "markdown",
       "name": "Markdown",
-      "manufacturer": "markdown",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -52729,7 +53744,7 @@
     {
       "identifier": "matlab",
       "name": "MATLAB",
-      "manufacturer": "matlab",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -53087,7 +54102,7 @@
     {
       "identifier": "media-player",
       "name": "Media Player",
-      "manufacturer": "media-player",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -53665,7 +54680,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ],
         "platforms": [
           "web"
@@ -53724,6 +54739,26 @@
       ]
     },
     {
+      "identifier": "meshery-wasm",
+      "name": "Meshery (Wasm)",
+      "manufacturer": "meshery",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "messagebird",
       "name": "MessageBird",
       "manufacturer": "messagebird",
@@ -53736,7 +54771,7 @@
     {
       "identifier": "messenger",
       "name": "Messenger",
-      "manufacturer": "messenger",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54143,7 +55178,7 @@
       "vendorCountry": "ES",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -54160,7 +55195,27 @@
     {
       "identifier": "microsoft-access",
       "name": "Microsoft Access",
-      "manufacturer": "microsoft-access",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "microsoft-azure-active-directory",
+      "name": "Microsoft Azure Active Directory",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54240,6 +55295,16 @@
       "vettedBy": []
     },
     {
+      "identifier": "microsoft-dynamics-365",
+      "name": "Microsoft Dynamics 365",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "microsoft-dynamics-365-contact-center",
       "name": "Microsoft Dynamics 365 Contact Center",
       "manufacturer": "azure",
@@ -54255,7 +55320,7 @@
     {
       "identifier": "microsoft-dynamics-365-sales",
       "name": "Microsoft Dynamics 365 Sales",
-      "manufacturer": "microsoft-dynamics-365-sales",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54304,7 +55369,7 @@
     {
       "identifier": "microsoft-excel",
       "name": "Microsoft Excel",
-      "manufacturer": "microsoft-excel",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54335,6 +55400,16 @@
       "vettedBy": []
     },
     {
+      "identifier": "microsoft-onedrive",
+      "name": "Microsoft OneDrive",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "microsoft-onenote",
       "name": "Microsoft OneNote",
       "manufacturer": "microsoft-onenote",
@@ -54347,7 +55422,7 @@
     {
       "identifier": "microsoft-outlook",
       "name": "Microsoft Outlook",
-      "manufacturer": "microsoft-outlook",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54383,7 +55458,7 @@
     {
       "identifier": "microsoft-powerpoint",
       "name": "Microsoft PowerPoint",
-      "manufacturer": "microsoft-powerpoint",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54415,7 +55490,7 @@
     {
       "identifier": "microsoft-project",
       "name": "Microsoft Project",
-      "manufacturer": "microsoft-project",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54475,8 +55550,8 @@
       "name": "Microsoft Teams",
       "manufacturer": "ms-teams",
       "isOpenSource": false,
-      "riskLevel": 2,
-      "assessmentMethod": "manual",
+      "riskLevel": null,
+      "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
     },
@@ -54503,7 +55578,7 @@
     {
       "identifier": "microsoft-whiteboard",
       "name": "Microsoft Whiteboard",
-      "manufacturer": "microsoft-whiteboard",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54513,7 +55588,7 @@
     {
       "identifier": "microsoft-windows",
       "name": "Microsoft Windows",
-      "manufacturer": "microsoft-windows",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -54523,7 +55598,7 @@
     {
       "identifier": "microsoft-word",
       "name": "Microsoft Word",
-      "manufacturer": "microsoft-word",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -55157,13 +56232,17 @@
       ],
       "applicationCategory": {
         "technical": [
-          "social-media-management"
+          "social-media-management",
+          "marketing-automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "marketing"
         ]
       },
       "tags": [
@@ -55277,7 +56356,7 @@
     {
       "identifier": "mobaxterm",
       "name": "MobaXterm",
-      "manufacturer": "mobaxterm",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -55410,7 +56489,7 @@
     {
       "identifier": "modsecurity",
       "name": "ModSecurity",
-      "manufacturer": "modsecurity",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -55539,6 +56618,16 @@
       "identifier": "monday",
       "name": "Monday.com",
       "manufacturer": "monday",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "monday-com",
+      "name": "Monday.com",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -55914,6 +57003,16 @@
       }
     },
     {
+      "identifier": "mozilla-firefox",
+      "name": "Mozilla Firefox",
+      "manufacturer": "unknown",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
       "identifier": "mozilla-firefox-extended-support-release",
       "name": "Mozilla Firefox (Extended Support Release)",
       "manufacturer": "mozilla-firefox-extended-support-release",
@@ -55938,6 +57037,36 @@
         "navigateur",
         "browser",
         "web"
+      ]
+    },
+    {
+      "identifier": "mozilla-thunderbird",
+      "name": "Mozilla Thunderbird",
+      "manufacturer": "mozilla-thunderbird",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "sill-france"
+      ],
+      "applicationCategory": {
+        "technical": [],
+        "developer": [],
+        "business": [],
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "android"
+        ],
+        "publiccode": []
+      },
+      "tags": [
+        "desktop",
+        "email",
+        "client",
+        "messagerie"
       ]
     },
     {
@@ -55967,7 +57096,7 @@
     {
       "identifier": "mplayer",
       "name": "MPlayer",
-      "manufacturer": "mplayer",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -56455,7 +57584,7 @@
     {
       "identifier": "nagios-xi",
       "name": "Nagios XI",
-      "manufacturer": "nagios-xi",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -57792,7 +58921,7 @@
     {
       "identifier": "nix",
       "name": "Nix",
-      "manufacturer": "nix",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -57996,7 +59125,7 @@
     {
       "identifier": "node-red",
       "name": "Node-RED",
-      "manufacturer": "node-red",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -58336,7 +59465,7 @@
     {
       "identifier": "nothing",
       "name": "nothing",
-      "manufacturer": "nothing",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -58431,7 +59560,7 @@
     {
       "identifier": "nrpe",
       "name": "NRPE",
-      "manufacturer": "nrpe",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -58768,6 +59897,9 @@
       "applicationCategory": {
         "platforms": [
           "windows"
+        ],
+        "technical": [
+          "_needs-review"
         ]
       },
       "tags": [
@@ -58814,7 +59946,7 @@
     {
       "identifier": "nx",
       "name": "NX",
-      "manufacturer": "nx",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -58835,7 +59967,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -58986,7 +60118,7 @@
     {
       "identifier": "observium",
       "name": "Observium",
-      "manufacturer": "observium",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -59143,7 +60275,8 @@
       "applicationCategory": {
         "technical": [
           "remote-device-management",
-          "low-code-platform"
+          "low-code-platform",
+          "_needs-review"
         ],
         "platforms": [
           "web"
@@ -59167,7 +60300,8 @@
       ],
       "applicationCategory": {
         "technical": [
-          "network-management"
+          "network-management",
+          "_needs-review"
         ],
         "platforms": [
           "web"
@@ -59312,6 +60446,27 @@
         "odoo",
         "odoo-apps"
       ]
+    },
+    {
+      "identifier": "odoo-software",
+      "name": "Odoo Software",
+      "manufacturer": "odoo",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "vendorCountry": "BE",
+      "applicationCategory": {
+        "technical": [
+          "business-application"
+        ],
+        "business": [
+          "productivity"
+        ]
+      }
     },
     {
       "identifier": "ofbiz",
@@ -59509,7 +60664,7 @@
       "vendorCountry": "BG",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -59527,7 +60682,7 @@
       "vendorCountry": "BG",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -59683,7 +60838,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -60773,7 +61928,7 @@
       "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ],
         "platforms": [
           "windows",
@@ -61001,7 +62156,7 @@
     {
       "identifier": "opendatasoft",
       "name": "Opendatasoft",
-      "manufacturer": "opendatasoft",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -61182,7 +62337,7 @@
     {
       "identifier": "openframeworks",
       "name": "openFrameworks",
-      "manufacturer": "openframeworks",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -61594,7 +62749,7 @@
     {
       "identifier": "openmediavault",
       "name": "OpenMediaVault",
-      "manufacturer": "openmediavault",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -61759,7 +62914,7 @@
     {
       "identifier": "opennms",
       "name": "OpenNMS",
-      "manufacturer": "opennms",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -61900,6 +63055,31 @@
         "webanalytics",
         "productanalytics",
         "agpl-3",
+        "docker",
+        "hosting",
+        "control-panel",
+        "hosting-panel",
+        "panel"
+      ]
+    },
+    {
+      "identifier": "openpanel-co",
+      "name": "OpenPanel",
+      "manufacturer": "openpanel",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 2,
+      "vettedBy": [],
+      "applicationCategory": {
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ]
+      },
+      "tags": [
         "docker",
         "hosting",
         "control-panel",
@@ -62187,7 +63367,7 @@
     {
       "identifier": "opensense-an-open-source-toolbox-for-inertial-measurement-unit-based-measurement-of-lower-extremity-kinematics-over-long-durations",
       "name": "OpenSense: An open-source toolbox for inertial-measurement-unit-based measurement of lower extremity kinematics over long durations",
-      "manufacturer": "opensense-an-open-source-toolbox-for-inertial-measurement-unit-based-measurement-of-lower-extremity-kinematics-over-long-durations",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -62253,7 +63433,7 @@
     {
       "identifier": "openshot-video-editor",
       "name": "OpenShot Video Editor",
-      "manufacturer": "openshot-video-editor",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -63180,7 +64360,7 @@
     {
       "identifier": "oracle-grid-engine",
       "name": "Oracle Grid Engine",
-      "manufacturer": "oracle-grid-engine",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -63330,7 +64510,7 @@
     {
       "identifier": "org-mode",
       "name": "Org-mode",
-      "manufacturer": "org-mode",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -63590,6 +64770,17 @@
           "software-development-tool"
         ]
       }
+    },
+    {
+      "identifier": "osm-editors",
+      "name": "OSM Editors",
+      "manufacturer": "openstreetmap",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": [],
+      "applicationCategory": {}
     },
     {
       "identifier": "osticket",
@@ -63893,7 +65084,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -64387,7 +65578,7 @@
     {
       "identifier": "pacman",
       "name": "Pacman",
-      "manufacturer": "pacman",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -65273,7 +66464,7 @@
     {
       "identifier": "pdf-split-and-merge-enhanced",
       "name": "PDF Split and Merge Enhanced",
-      "manufacturer": "pdf-split-and-merge-enhanced",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -65305,7 +66496,7 @@
     {
       "identifier": "pdfcreator",
       "name": "PDFCreator",
-      "manufacturer": "pdfcreator",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -65621,7 +66812,7 @@
     {
       "identifier": "pentaho",
       "name": "Pentaho",
-      "manufacturer": "pentaho",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -65656,7 +66847,7 @@
     {
       "identifier": "pentoo",
       "name": "Pentoo",
-      "manufacturer": "pentoo",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -66013,7 +67204,7 @@
     {
       "identifier": "php",
       "name": "PHP",
-      "manufacturer": "php",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -66627,7 +67818,7 @@
     {
       "identifier": "pixinsight",
       "name": "PixInsight",
-      "manufacturer": "pixinsight",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -67245,6 +68436,26 @@
       }
     },
     {
+      "identifier": "podman-container-tools",
+      "name": "Podman Container Tools",
+      "manufacturer": "podman",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-runtime"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
+    },
+    {
       "identifier": "podman-desktop",
       "name": "Podman Desktop",
       "manufacturer": "podman-desktop",
@@ -67270,6 +68481,26 @@
         "desktop",
         "development"
       ]
+    },
+    {
+      "identifier": "podman-wasm",
+      "name": "podman (Wasm)",
+      "manufacturer": "podman",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
     },
     {
       "identifier": "poeticmetric",
@@ -67558,6 +68789,9 @@
       "applicationCategory": {
         "platforms": [
           "windows"
+        ],
+        "technical": [
+          "_needs-review"
         ]
       },
       "tags": [
@@ -67940,7 +69174,7 @@
     {
       "identifier": "powerarchiver",
       "name": "PowerArchiver",
-      "manufacturer": "powerarchiver",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -68266,6 +69500,29 @@
         "developer": [
           "secrets-management",
           "waf"
+        ],
+        "business": [
+          "security"
+        ]
+      }
+    },
+    {
+      "identifier": "prisma-cloud-by-palo-alto-networks",
+      "name": "Prisma Cloud by Palo Alto Networks",
+      "manufacturer": "paloaltonetworks",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "waf"
+        ],
+        "technical": [
+          "security"
         ],
         "business": [
           "security"
@@ -68832,9 +70089,36 @@
       ]
     },
     {
+      "identifier": "promotheus",
+      "name": "Promotheus",
+      "manufacturer": "prometheus",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "euro-stack",
+        "sill-france"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "monitoring"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
+        ],
+        "platforms": [
+          "linux"
+        ]
+      }
+    },
+    {
       "identifier": "pronote",
       "name": "Pronote",
-      "manufacturer": "pronote",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -69429,7 +70713,7 @@
     {
       "identifier": "pycharm",
       "name": "PyCharm",
-      "manufacturer": "pycharm",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -69439,7 +70723,7 @@
     {
       "identifier": "pycharm-community",
       "name": "PyCharm Community",
-      "manufacturer": "pycharm-community",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -70164,7 +71448,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -70522,6 +71806,29 @@
       }
     },
     {
+      "identifier": "rancher-kubernetes",
+      "name": "Rancher Kubernetes",
+      "manufacturer": "rancher",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "rancher-kubernetes-engine-rke",
       "name": "Rancher Kubernetes Engine (RKE)",
       "manufacturer": "rancher",
@@ -70548,7 +71855,7 @@
     {
       "identifier": "rancid",
       "name": "RANCID",
-      "manufacturer": "rancid",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -71051,7 +72358,7 @@
     {
       "identifier": "red-hat",
       "name": "Red Hat",
-      "manufacturer": "red-hat",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -71205,7 +72512,7 @@
     {
       "identifier": "redcap",
       "name": "REDCap",
-      "manufacturer": "redcap",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -71482,7 +72789,7 @@
     {
       "identifier": "remedy",
       "name": "Remedy",
-      "manufacturer": "remedy",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -71525,7 +72832,7 @@
     {
       "identifier": "remote-desktop-services",
       "name": "Remote Desktop Services",
-      "manufacturer": "remote-desktop-services",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -71884,7 +73191,7 @@
     {
       "identifier": "revo-uninstaller",
       "name": "Revo Uninstaller",
-      "manufacturer": "revo-uninstaller",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -72009,7 +73316,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -72027,7 +73334,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -72045,7 +73352,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -72063,7 +73370,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -72234,7 +73541,7 @@
     {
       "identifier": "robocopy",
       "name": "Robocopy",
-      "manufacturer": "robocopy",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -72289,6 +73596,32 @@
       ]
     },
     {
+      "identifier": "rocketchat",
+      "name": "Rocketchat",
+      "manufacturer": "rocket",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "euro-stack",
+        "sill-france"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "collaboration",
+          "project-management"
+        ],
+        "business": [
+          "collaboration",
+          "project-management"
+        ],
+        "platforms": [
+          "web"
+        ]
+      }
+    },
+    {
       "identifier": "rocky-linux",
       "name": "Rocky Linux",
       "manufacturer": "rockylinux",
@@ -72302,7 +73635,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ],
         "platforms": [
           "linux"
@@ -72498,7 +73831,7 @@
     {
       "identifier": "rpm-package-manager",
       "name": "RPM Package Manager",
-      "manufacturer": "rpm-package-manager",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -72519,6 +73852,26 @@
       "applicationCategory": {
         "technical": [
           "email-server"
+        ]
+      }
+    },
+    {
+      "identifier": "rspamd-web-ui",
+      "name": "Rspamd Web UI",
+      "manufacturer": "rspamd",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "email-server"
+        ],
+        "business": [
+          "communication"
         ]
       }
     },
@@ -72568,7 +73921,7 @@
     {
       "identifier": "rsync",
       "name": "rsync",
-      "manufacturer": "rsync",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -73000,6 +74353,31 @@
       }
     },
     {
+      "identifier": "saltstack",
+      "name": "SaltStack",
+      "manufacturer": "saltproject",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "euro-stack",
+        "sill-france"
+      ],
+      "selfHostable": true,
+      "applicationCategory": {
+        "technical": [
+          "devops"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
+        ]
+      }
+    },
+    {
       "identifier": "sama",
       "name": "SAMA",
       "manufacturer": "samacloud",
@@ -73331,7 +74709,7 @@
     {
       "identifier": "sas",
       "name": "SAS",
-      "manufacturer": "sas",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -73781,6 +75159,30 @@
       }
     },
     {
+      "identifier": "scenarichain-server",
+      "name": "SCENARIchain-server",
+      "manufacturer": "scenari",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "euro-stack",
+        "sill-france"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "content-management-system"
+        ],
+        "business": [
+          "content-management"
+        ],
+        "platforms": [
+          "web"
+        ]
+      }
+    },
+    {
       "identifier": "schemahero",
       "name": "SchemaHero",
       "manufacturer": "schemahero",
@@ -73955,7 +75357,7 @@
     {
       "identifier": "scratch",
       "name": "Scratch",
-      "manufacturer": "scratch",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -74538,7 +75940,7 @@
     {
       "identifier": "secure-copy-protocol",
       "name": "secure copy protocol",
-      "manufacturer": "secure-copy-protocol",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -74707,7 +76109,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -74977,7 +76379,7 @@
     {
       "identifier": "sencha-ext-js",
       "name": "Sencha Ext JS",
-      "manufacturer": "sencha-ext-js",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -75770,7 +77172,7 @@
     {
       "identifier": "shibboleth",
       "name": "Shibboleth",
-      "manufacturer": "shibboleth",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -75830,7 +77232,7 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "devops"
         ],
         "developer": [
@@ -76123,7 +77525,7 @@
     {
       "identifier": "sibelius",
       "name": "Sibelius",
-      "manufacturer": "sibelius",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -76321,7 +77723,7 @@
     {
       "identifier": "sigmaplot",
       "name": "SigmaPlot",
-      "manufacturer": "sigmaplot",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -76415,7 +77817,7 @@
     {
       "identifier": "signify",
       "name": "signify",
-      "manufacturer": "signify",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -76691,6 +78093,29 @@
       }
     },
     {
+      "identifier": "singlestore-wasm",
+      "name": "SingleStore (Wasm)",
+      "manufacturer": "singlestore",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "singularity",
       "name": "Singularity",
       "manufacturer": "sylabs",
@@ -76946,7 +78371,7 @@
     {
       "identifier": "skosmos",
       "name": "Skosmos",
-      "manufacturer": "skosmos",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -76984,7 +78409,7 @@
     {
       "identifier": "skype-for-business",
       "name": "Skype for Business",
-      "manufacturer": "skype-for-business",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -77276,7 +78701,7 @@
       "vendorCountry": "ES",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -77722,6 +79147,27 @@
       }
     },
     {
+      "identifier": "sogo-open-source",
+      "name": "SoGo Open Source",
+      "manufacturer": "sogo",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "vendorCountry": "FR",
+      "applicationCategory": {
+        "technical": [
+          "collaboration"
+        ],
+        "business": [
+          "collaboration"
+        ]
+      }
+    },
+    {
       "identifier": "sogomail",
       "name": "SoGoMail",
       "manufacturer": "alinto",
@@ -77883,7 +79329,7 @@
     {
       "identifier": "solidjs",
       "name": "SolidJS",
-      "manufacturer": "solidjs",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -77960,7 +79406,7 @@
     {
       "identifier": "solidworks",
       "name": "SolidWorks",
-      "manufacturer": "solidworks",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -78311,7 +79757,8 @@
         "technical": [
           "cloud-storage",
           "distributed-storage",
-          "file-management"
+          "file-management",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -78320,7 +79767,8 @@
           "web"
         ],
         "business": [
-          "storage"
+          "storage",
+          "content-management"
         ]
       },
       "tags": [
@@ -78808,6 +80256,24 @@
       ]
     },
     {
+      "identifier": "spliit-app",
+      "name": "spliit.app",
+      "manufacturer": "spliit",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": [],
+      "applicationCategory": {
+        "technical": [
+          "finance"
+        ],
+        "business": [
+          "finance"
+        ]
+      }
+    },
+    {
       "identifier": "split",
       "name": "Split",
       "manufacturer": "split",
@@ -79080,7 +80546,7 @@
     {
       "identifier": "spyder",
       "name": "Spyder",
-      "manufacturer": "spyder",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -79114,7 +80580,7 @@
     {
       "identifier": "sqlite",
       "name": "SQLite",
-      "manufacturer": "sqlite",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -79372,7 +80838,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "cdn"
+          "cdn",
+          "_needs-review"
         ]
       }
     },
@@ -79953,7 +81420,7 @@
     {
       "identifier": "stata",
       "name": "Stata",
-      "manufacturer": "stata",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -80367,7 +81834,7 @@
     {
       "identifier": "stormshield",
       "name": "Stormshield",
-      "manufacturer": "stormshield",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -80624,7 +82091,7 @@
     {
       "identifier": "styled-components",
       "name": "styled-components",
-      "manufacturer": "styled-components",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -80667,7 +82134,7 @@
     {
       "identifier": "sublime-text",
       "name": "Sublime Text",
-      "manufacturer": "sublime-text",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -80729,7 +82196,7 @@
     {
       "identifier": "sugarcrm",
       "name": "SugarCRM",
-      "manufacturer": "sugarcrm",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -80793,7 +82260,7 @@
     {
       "identifier": "sumatra-pdf",
       "name": "Sumatra PDF",
-      "manufacturer": "sumatra-pdf",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -81107,6 +82574,26 @@
       ]
     },
     {
+      "identifier": "supertokens-core",
+      "name": "SuperTokens Core",
+      "manufacturer": "supertokens",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 3,
+      "vettedBy": [
+        "euro-stack"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "identity-and-access-management"
+        ],
+        "business": [
+          "security"
+        ]
+      }
+    },
+    {
       "identifier": "superwhisper",
       "name": "Superwhisper",
       "manufacturer": "superwhisper",
@@ -81296,7 +82783,7 @@
     {
       "identifier": "swagger",
       "name": "Swagger",
-      "manufacturer": "swagger",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -81529,7 +83016,7 @@
     {
       "identifier": "swisstransfer",
       "name": "SwissTransfer",
-      "manufacturer": "swisstransfer",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -81792,7 +83279,7 @@
     {
       "identifier": "synology-inc",
       "name": "Synology Inc.",
-      "manufacturer": "synology-inc",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -81908,7 +83395,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "devops"
+          "devops",
+          "_needs-review"
         ]
       }
     },
@@ -81982,7 +83470,7 @@
     {
       "identifier": "tableau-software-inc",
       "name": "Tableau Software, Inc.",
-      "manufacturer": "tableau-software-inc",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -82059,6 +83547,29 @@
       ]
     },
     {
+      "identifier": "taikun",
+      "name": "Taikun",
+      "manufacturer": "taikun",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
       "identifier": "taikun-cloudworks",
       "name": "Taikun",
       "manufacturer": "taikun",
@@ -82078,6 +83589,52 @@
         "developer": [
           "container-orchestration",
           "serverless-functions"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "taikun-cloudworks-wasm",
+      "name": "Taikun CloudWorks (Wasm)",
+      "manufacturer": "taikun",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "serverless-functions"
+        ],
+        "technical": [
+          "paas"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
+    },
+    {
+      "identifier": "taikun-tks",
+      "name": "Taikun (TKS)",
+      "manufacturer": "taikun",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
         ],
         "business": [
           "operations"
@@ -82154,7 +83711,7 @@
     {
       "identifier": "tailwind-css",
       "name": "Tailwind CSS",
-      "manufacturer": "tailwind-css",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -82198,7 +83755,7 @@
     {
       "identifier": "talend-open-studio-for-data-integration",
       "name": "Talend Open Studio for Data Integration",
-      "manufacturer": "talend-open-studio-for-data-integration",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -82539,7 +84096,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "data-management-platform"
+          "data-management-platform",
+          "_needs-review"
         ]
       }
     },
@@ -82649,7 +84207,7 @@
     {
       "identifier": "teamviewer-remote",
       "name": "TeamViewer Remote",
-      "manufacturer": "teamviewer-remote",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -82872,7 +84430,7 @@
       "vendorCountry": "LT",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -82908,7 +84466,7 @@
       "vendorCountry": "LT",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -83464,7 +85022,7 @@
     {
       "identifier": "testng",
       "name": "TestNG",
-      "manufacturer": "testng",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -83595,7 +85153,7 @@
       "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -85013,7 +86571,7 @@
       "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -85031,7 +86589,7 @@
       "vendorCountry": "CH",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -85087,7 +86645,7 @@
     {
       "identifier": "torque",
       "name": "TORQUE",
-      "manufacturer": "torque",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -85120,7 +86678,7 @@
     {
       "identifier": "touchdesigner",
       "name": "TouchDesigner",
-      "manufacturer": "touchdesigner",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -85177,7 +86735,7 @@
     {
       "identifier": "trac",
       "name": "Trac",
-      "manufacturer": "trac",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -85197,7 +86755,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -85866,7 +87424,7 @@
     {
       "identifier": "truecrypt",
       "name": "TrueCrypt",
-      "manufacturer": "truecrypt",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -85940,6 +87498,30 @@
           "networking"
         ]
       }
+    },
+    {
+      "identifier": "trytrench",
+      "name": "Trench",
+      "manufacturer": "trytrench",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 2,
+      "vettedBy": [],
+      "applicationCategory": {
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ]
+      },
+      "tags": [
+        "typescript",
+        "fraud-prevention",
+        "rule-engine",
+        "agpl-3"
+      ]
     },
     {
       "identifier": "tss-react",
@@ -86799,7 +88381,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -86941,12 +88523,35 @@
     {
       "identifier": "unetbootin",
       "name": "UNetbootin",
-      "manufacturer": "unetbootin",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
       "maxSourceTrustLevel": null,
       "vettedBy": []
+    },
+    {
+      "identifier": "unicom-cloud-container-service-for-kubernetes-csk",
+      "name": "Unicom Cloud Container Service for Kubernetes (CSK)",
+      "manufacturer": "cucloud",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "developer": [
+          "container-orchestration"
+        ],
+        "technical": [
+          "container-management"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
     },
     {
       "identifier": "unikraft",
@@ -87016,7 +88621,7 @@
       ],
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "web-browser"
         ],
         "platforms": [
@@ -87076,7 +88681,7 @@
       "vendorCountry": "DE",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -87855,7 +89460,7 @@
     {
       "identifier": "uvicorn",
       "name": "uvicorn",
-      "manufacturer": "uvicorn",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -88444,7 +90049,7 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "_skip",
+          "_needs-review",
           "security"
         ],
         "platforms": [
@@ -88755,7 +90360,7 @@
     {
       "identifier": "viber",
       "name": "Viber",
-      "manufacturer": "viber",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89035,7 +90640,7 @@
     {
       "identifier": "virtual-printer",
       "name": "virtual printer",
-      "manufacturer": "virtual-printer",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89235,7 +90840,7 @@
     {
       "identifier": "visual-studio-code",
       "name": "Visual Studio Code",
-      "manufacturer": "visual-studio-code",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89286,7 +90891,7 @@
     {
       "identifier": "vitam-program",
       "name": "Vitam Program",
-      "manufacturer": "vitam-program",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89296,7 +90901,7 @@
     {
       "identifier": "vite",
       "name": "Vite",
-      "manufacturer": "vite",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89399,7 +91004,7 @@
     {
       "identifier": "vlc-media-player",
       "name": "VLC media player",
-      "manufacturer": "vlc-media-player",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -89523,7 +91128,7 @@
     {
       "identifier": "vmware-esxi",
       "name": "VMware ESXi",
-      "manufacturer": "vmware-esxi",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -90208,7 +91813,7 @@
     {
       "identifier": "vvvv",
       "name": "vvvv",
-      "manufacturer": "vvvv",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -90521,7 +92126,7 @@
     {
       "identifier": "wapt",
       "name": "WAPT",
-      "manufacturer": "wapt",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -90790,6 +92395,26 @@
       ]
     },
     {
+      "identifier": "wasmcloud-wasm",
+      "name": "wasmCloud (Wasm)",
+      "manufacturer": "wasmcloud",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 4,
+      "vettedBy": [
+        "cncf-landscape"
+      ],
+      "applicationCategory": {
+        "technical": [
+          "web-framework"
+        ],
+        "developer": [
+          "web-framework"
+        ]
+      }
+    },
+    {
       "identifier": "wasmedge-quickjs",
       "name": "WasmEdge-Quickjs",
       "manufacturer": "second-state",
@@ -90961,7 +92586,7 @@
     {
       "identifier": "watchguard",
       "name": "WatchGuard",
-      "manufacturer": "watchguard",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91190,7 +92815,7 @@
     {
       "identifier": "webex-by-cisco",
       "name": "Webex by Cisco",
-      "manufacturer": "webex-by-cisco",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91366,7 +92991,7 @@
     {
       "identifier": "webstorm",
       "name": "WebStorm",
-      "manufacturer": "webstorm",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91711,7 +93336,7 @@
     {
       "identifier": "wiki",
       "name": "wiki",
-      "manufacturer": "wiki",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91826,7 +93451,7 @@
     {
       "identifier": "windows-movie-maker",
       "name": "Windows Movie Maker",
-      "manufacturer": "windows-movie-maker",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91885,7 +93510,7 @@
     {
       "identifier": "winrar",
       "name": "WinRAR",
-      "manufacturer": "winrar",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -91936,7 +93561,7 @@
     {
       "identifier": "winzip",
       "name": "WinZip",
-      "manufacturer": "winzip",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -92223,7 +93848,7 @@
     {
       "identifier": "wordpad",
       "name": "WordPad",
-      "manufacturer": "wordpad",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -92668,7 +94293,7 @@
     {
       "identifier": "xam",
       "name": "XAM",
-      "manufacturer": "xam",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -92739,7 +94364,7 @@
     {
       "identifier": "xigmanas",
       "name": "XigmaNAS",
-      "manufacturer": "xigmanas",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -92865,7 +94490,7 @@
     {
       "identifier": "xnview",
       "name": "XnView",
-      "manufacturer": "xnview",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -93158,7 +94783,7 @@
       "vendorCountry": "RO",
       "applicationCategory": {
         "technical": [
-          "_skip"
+          "_needs-review"
         ]
       }
     },
@@ -93641,7 +95266,8 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "monitoring"
+          "monitoring",
+          "_needs-review"
         ],
         "developer": [
           "observability"
@@ -93756,7 +95382,7 @@
     {
       "identifier": "zed-encrypted-container",
       "name": "Zed! encrypted container",
-      "manufacturer": "zed-encrypted-container",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -94192,7 +95818,7 @@
     {
       "identifier": "zoho-corporation",
       "name": "Zoho Corporation",
-      "manufacturer": "zoho-corporation",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
@@ -94213,6 +95839,16 @@
       "identifier": "zoho-mail",
       "name": "Zoho Mail",
       "manufacturer": "zoho-mail",
+      "isOpenSource": false,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": null,
+      "vettedBy": []
+    },
+    {
+      "identifier": "zohocrm",
+      "name": "Zohocrm",
+      "manufacturer": "unknown",
       "isOpenSource": false,
       "riskLevel": null,
       "assessmentMethod": "none",
