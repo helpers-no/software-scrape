@@ -138,7 +138,8 @@
           "fetchedAt": "2025-12-31T10:55:09.261Z"
         }
       ],
-      "url": "https://1password.com"
+      "url": "https://1password.com",
+      "image": "https://images.ctfassets.net/2h488pz7kgfv/36K8vzztKT56Ci2LHvAzEK/f015044f6a373996bfa5d27df650cf70/homepage-open-graph-graphic-1200x630__1_.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -166,7 +167,8 @@
           "fetchedAt": "2025-12-31T10:55:09.507Z"
         }
       ],
-      "url": "https://3commas.com"
+      "url": "https://3commas.com",
+      "image": "https://cdn.3commas.io/!/80/3commas-website/_next/static/media/meta-default-img.3bd403ac.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -1343,7 +1345,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:55:09.735Z"
       },
-      "url": "https://activecampaign.com"
+      "url": "https://activecampaign.com",
+      "image": "https://active-campaign.transforms.svdcdn.com/production/general/AC_Opengraph-1.png?w=1200&h=630&q=82&auto=format&fit=clip&dm=1753306175&s=1b0f698fac52d45ef9b2f8a250d6f8f5"
     },
     {
       "@type": "SoftwareApplication",
@@ -1668,7 +1671,8 @@
           "fetchedAt": "2025-12-30T20:54:41.060Z"
         }
       ],
-      "url": "https://www.adobe.com/acrobat.html"
+      "url": "https://www.adobe.com/acrobat.html",
+      "image": "https://www.adobe.com/acrobat/media_14da7a4ea109e868041eecca664e1538d41f5beb4.png?width=1200&#x26;format=pjpg&#x26;optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1696,7 +1700,8 @@
           "fetchedAt": "2025-12-30T20:54:44.254Z"
         }
       ],
-      "url": "https://www.adobe.com/products/aftereffects"
+      "url": "https://www.adobe.com/products/aftereffects",
+      "image": "https://www.adobe.com/products/media_19762a181d8f7cdad7fa491acc9917bdedbcba01a.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1800,7 +1805,8 @@
           "fetchedAt": "2025-12-30T20:55:53.226Z"
         }
       ],
-      "url": "https://www.adobe.com/products/illustrator.html"
+      "url": "https://www.adobe.com/products/illustrator.html",
+      "image": "https://www.adobe.com/products/media_19762a181d8f7cdad7fa491acc9917bdedbcba01a.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1828,7 +1834,8 @@
           "fetchedAt": "2025-12-30T20:55:55.912Z"
         }
       ],
-      "url": "http://www.adobe.com/products/indesign/"
+      "url": "http://www.adobe.com/products/indesign/",
+      "image": "https://www.adobe.com/products/media_14a141cf8900a74105b7122f28472dce9fd8cf872.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1884,7 +1891,8 @@
           "fetchedAt": "2025-12-31T10:55:20.531Z"
         }
       ],
-      "url": "https://www.adobe.com/products/photoshop.html"
+      "url": "https://www.adobe.com/products/photoshop.html",
+      "image": "https://www.adobe.com/products/media_17f61e1224166630fb2e30723046881244c8812a9.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1932,7 +1940,8 @@
           "fetchedAt": "2025-12-30T20:58:05.298Z"
         }
       ],
-      "url": "http://adobe.com/products/premiere"
+      "url": "http://adobe.com/products/premiere",
+      "image": "https://www.adobe.com/products/media_14a141cf8900a74105b7122f28472dce9fd8cf872.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -1960,7 +1969,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T20:58:08.031Z"
       },
-      "url": "https://www.adobe.com/au/sign.html"
+      "url": "https://www.adobe.com/au/sign.html",
+      "image": "https://www.adobe.com/au/acrobat/business/media_11f9f56cfeb12e8481c6b5b2b22dd2f7a8c78dece.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -2208,7 +2218,8 @@
           "fetchedAt": "2025-12-30T20:58:09.507Z"
         }
       ],
-      "url": "https://affinity.serif.com/de/photo/"
+      "url": "https://affinity.serif.com/de/photo/",
+      "image": "https://static.canva.com/static/images/fb_cover-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -3064,7 +3075,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T20:58:13.970Z"
       },
-      "url": "https://airtable.com"
+      "url": "https://airtable.com",
+      "image": "https://www.airtable.com/images/airtable-seo.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -3277,7 +3289,8 @@
           "fetchedAt": "2025-12-30T20:58:48.887Z"
         }
       ],
-      "url": "http://www.akeneo.com"
+      "url": "http://www.akeneo.com",
+      "image": "https://www.akeneo.com/wp-content/uploads/2024/10/APC_featuredimage_1200x1200.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -3712,7 +3725,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T20:58:52.457Z"
       },
-      "url": "http://www.alfresco.com/"
+      "url": "http://www.alfresco.com/",
+      "image": "https://res.cloudinary.com/hyld/image/upload/f_auto,dpr_auto,w_auto,q_auto,c_scale/v1/h2/1080x1080-hyland-social-image"
     },
     {
       "@type": "SoftwareApplication",
@@ -3772,7 +3786,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:56:02.597Z"
       },
-      "url": "https://algolia.com"
+      "url": "https://algolia.com",
+      "image": "https://www.algolia.com/files/live/sites/algolia-assets/files/opengraph/algolia-opengraph-image.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -7534,7 +7549,8 @@
           "fetchedAt": "2025-12-31T10:56:40.793Z"
         }
       ],
-      "url": "https://anchorbrowser.com"
+      "url": "https://anchorbrowser.com",
+      "image": "https://cdn.prod.website-files.com/68e76a236cc487333075990b/68e76a236cc48733307599e6_og-image-main.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -7562,7 +7578,8 @@
           "fetchedAt": "2025-12-31T10:56:41.673Z"
         }
       ],
-      "url": "https://angellist.com"
+      "url": "https://angellist.com",
+      "image": "https://cdn.sanity.io/images/q8bht0jl/production/18d644421ea19ea522e026668cfaac2c97815c09-2400x1200.jpg?rect=52,0,2297,1200&w=1200&h=627&fit=crop&auto=format"
     },
     {
       "@type": "SoftwareApplication",
@@ -9648,7 +9665,8 @@
           "fetchedAt": "2025-12-31T10:56:44.280Z"
         }
       ],
-      "url": "https://apideck.com"
+      "url": "https://apideck.com",
+      "image": "https://www.apideck.com/apideck-og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -9676,7 +9694,8 @@
           "fetchedAt": "2025-12-31T10:56:44.740Z"
         }
       ],
-      "url": "https://apify.com"
+      "url": "https://apify.com",
+      "image": "https://apify.com/img/og/landing.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -10027,7 +10046,8 @@
           "fetchedAt": "2025-12-31T10:56:47.286Z"
         }
       ],
-      "url": "https://apollographql.com"
+      "url": "https://apollographql.com",
+      "image": "https://www.apollographql.com/og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -10261,7 +10281,8 @@
           "fetchedAt": "2025-12-31T10:57:09.923Z"
         }
       ],
-      "url": "https://appgate.com"
+      "url": "https://appgate.com",
+      "image": "https://d3aafpijpsak2t.cloudfront.net/images/opengraph/_1200x630_crop_center-center_82_none/open-graph-appgate.png?mtime=1757365486"
     },
     {
       "@type": "SoftwareApplication",
@@ -10569,7 +10590,8 @@
           "fetchedAt": "2025-12-31T10:57:19.455Z"
         }
       ],
-      "url": "https://applitools.com"
+      "url": "https://applitools.com",
+      "image": "https://applitools.com/wp-content/uploads/2024/02/hero.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -11146,7 +11168,8 @@
           "fetchedAt": "2025-12-31T10:57:20.900Z"
         }
       ],
-      "url": "https://aquavoice.com"
+      "url": "https://aquavoice.com",
+      "image": "https://framerusercontent.com/images/Trg2VjCuQRbTR2SZWCm3JrdsFc.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -11241,7 +11264,8 @@
           "fetchedAt": "2025-12-30T21:08:58.473Z"
         }
       ],
-      "url": "https://arc.net/"
+      "url": "https://arc.net/",
+      "image": "https://arc.net/og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -12356,7 +12380,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:09:04.521Z"
       },
-      "url": "https://asana.com"
+      "url": "https://asana.com",
+      "image": "https://assets.asana.biz/m/4aecf2c7c66aa51b/original/asana-meta-coral-1x.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -13069,7 +13094,8 @@
           "fetchedAt": "2025-12-31T10:57:33.671Z"
         }
       ],
-      "url": "https://attio.com"
+      "url": "https://attio.com",
+      "image": "https://a.storyblok.com/f/234930/1200x630/df480627b4/attio-og-image.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -13138,7 +13164,8 @@
           "fetchedAt": "2025-12-30T21:09:45.173Z"
         }
       ],
-      "url": "https://www.audible.com"
+      "url": "https://www.audible.com",
+      "image": "https://m.media-amazon.com/images/G/01/Audible/en_US/images/Facebook_Placement_v1_OG_Tag.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -13195,7 +13222,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:09:47.712Z"
       },
-      "url": "https://auth0.com/"
+      "url": "https://auth0.com/",
+      "image": "https://cdn.auth0.com/website/homepage/sharecard.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -17764,7 +17792,8 @@
           "fetchedAt": "2025-12-30T21:14:40.758Z"
         }
       ],
-      "url": "http://www.axiom-developer.org"
+      "url": "http://www.axiom-developer.org",
+      "image": "https://axiom.co/social-card-main.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -22358,7 +22387,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:57:58.566Z"
       },
-      "url": "https://backblazeb2.com"
+      "url": "https://backblazeb2.com",
+      "image": "https://cdn.prod.website-files.com/63d32de856f6323a43a277f2/64b1b1605e73b516e5712f82_Backblaze_Social-Card.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -22892,7 +22922,8 @@
           "fetchedAt": "2025-12-30T21:15:52.575Z"
         }
       ],
-      "url": "https://bandicam.com"
+      "url": "https://bandicam.com",
+      "image": "https://static.bandicam.com/img/1200x630-bandicam-icon.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -23091,7 +23122,8 @@
           "fetchedAt": "2025-12-31T10:57:59.213Z"
         }
       ],
-      "url": "https://base44.com"
+      "url": "https://base44.com",
+      "image": "https://static.wixstatic.com/media/343a2a_f4b4e128b1fb4ddf8b1b4ab22ba22453~mv2.jpg/v1/fill/w_1200,h_630,al_c/343a2a_f4b4e128b1fb4ddf8b1b4ab22ba22453~mv2.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -23442,7 +23474,8 @@
           "fetchedAt": "2025-12-31T10:58:00.063Z"
         }
       ],
-      "url": "https://beehiiv.com"
+      "url": "https://beehiiv.com",
+      "image": "https://media.beehiiv.com/www/og-image/og-beehiiv.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -23585,7 +23618,8 @@
           "fetchedAt": "2025-12-30T21:17:01.106Z"
         }
       ],
-      "url": "https://www.bench.com"
+      "url": "https://www.bench.com",
+      "image": "https://www.bench.com/hubfs/Benchmark-Featured-Image-Standard.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -23794,7 +23828,8 @@
           "fetchedAt": "2025-12-31T10:58:01.435Z"
         }
       ],
-      "url": "https://betterstack.com"
+      "url": "https://betterstack.com",
+      "image": "https://betterstack.com/assets/v2/og_homepage_v3-7fbac15d.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -24058,7 +24093,8 @@
           "fetchedAt": "2025-12-30T21:17:37.009Z"
         }
       ],
-      "url": "http://www.bigcommerce.com"
+      "url": "http://www.bigcommerce.com",
+      "image": "https://storage.googleapis.com/s.mkswft.com/RmlsZToyOTllMzFlYS00OGI4LTQ4ZTAtOTA0Ny1kNzIxNTBkODNhMjE=/BigCommerce-Social-Image-Generic-Facebook.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -24422,7 +24458,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:18:39.084Z"
       },
-      "url": "https://bitbucket.org/"
+      "url": "https://bitbucket.org/",
+      "image": "https://wac-cdn.atlassian.com/dam/jcr:f92b1a2a-10cd-4f82-bb2a-aa00400f4288/bitbucket-cloud-features-opengraph.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -24450,7 +24487,8 @@
           "fetchedAt": "2025-12-30T21:18:41.843Z"
         }
       ],
-      "url": "https://bitly.com/"
+      "url": "https://bitly.com/",
+      "image": "https://mkt-static.bitly.com/static/1766097697/pages/wp-content/uploads/2024/05/hero-img_desktop@2x.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -24668,7 +24706,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:18:43.781Z"
       },
-      "url": "https://www.blackboard.com"
+      "url": "https://www.blackboard.com",
+      "image": "https://backstage.anthology.com/sites/default/files/migrated/2024-07/anthology-meta-image.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -24993,7 +25032,8 @@
           "fetchedAt": "2025-12-30T21:18:45.780Z"
         }
       ],
-      "url": "https://www.bloomberg.com/professional/"
+      "url": "https://www.bloomberg.com/professional/",
+      "image": "https://assets.bbhub.io/image/v1/convert?type=auto&url=https%3A%2F%2Fassets.bbhub.io%2Fprofessional%2Fsites%2F41%2FBPS-og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -25362,7 +25402,8 @@
           "fetchedAt": "2025-12-31T10:58:20.515Z"
         }
       ],
-      "url": "https://boltai.com"
+      "url": "https://boltai.com",
+      "image": "https://boltai.com/assets/og-image-7.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -25936,7 +25977,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:19:22.729Z"
       },
-      "url": "https://box.com/"
+      "url": "https://box.com/",
+      "image": "https://assets.box.com/sites/default/files/box_default_og_sharing_image/box-social.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -26294,7 +26336,8 @@
           "fetchedAt": "2025-12-31T10:58:21.328Z"
         }
       ],
-      "url": "https://browserbase.com"
+      "url": "https://browserbase.com",
+      "image": "https://www.browserbase.com/assets/social_share.png?v=2"
     },
     {
       "@type": "SoftwareApplication",
@@ -26595,7 +26638,8 @@
           "fetchedAt": "2025-12-30T21:20:00.177Z"
         }
       ],
-      "url": "https://buffer.com/"
+      "url": "https://buffer.com/",
+      "image": "https://buffer.com/static/ogImages/homepage-og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -26623,7 +26667,8 @@
           "fetchedAt": "2025-12-31T10:58:24.865Z"
         }
       ],
-      "url": "https://bugbot.com"
+      "url": "https://bugbot.com",
+      "image": "https://cursor.com/public/opengraph-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -26683,7 +26728,8 @@
           "fetchedAt": "2025-12-31T10:58:25.031Z"
         }
       ],
-      "url": "https://bugherd.com"
+      "url": "https://bugherd.com",
+      "image": "https://cdn.prod.website-files.com/5f348cefc28f73bfbed5b00a/66700c30946e67e168d67745_img-bh-opengraph.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -26751,7 +26797,8 @@
           "fetchedAt": "2025-12-31T10:58:25.266Z"
         }
       ],
-      "url": "https://bugsnag.com"
+      "url": "https://bugsnag.com",
+      "image": "https://imagedelivery.net/PVooPtpJE-25QaNkbEuXvw/529d4c7d-de06-4c18-e8a8-1686376db600/public"
     },
     {
       "@type": "SoftwareApplication",
@@ -27939,7 +27986,8 @@
           "fetchedAt": "2025-12-31T10:58:25.629Z"
         }
       ],
-      "url": "https://calendesk.com"
+      "url": "https://calendesk.com",
+      "image": "https://media.calendesk.com/demo/og-en-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -27967,7 +28015,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:58:25.927Z"
       },
-      "url": "https://calendly.com"
+      "url": "https://calendly.com",
+      "image": "https://images.ctfassets.net/k0lk9kiuza3o/6sN1GkuaBoQ67Nhkqa8Hgn/bcefc60aa064f94237bac2524bad875c/homepage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -28113,7 +28162,8 @@
           "fetchedAt": "2025-12-30T21:23:22.045Z"
         }
       ],
-      "url": "https://canny.com"
+      "url": "https://canny.com",
+      "image": "https://www.atom.com/assets/imgs/domainwall.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -28276,7 +28326,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:58:32.914Z"
       },
-      "url": "https://usecanvas.com"
+      "url": "https://usecanvas.com",
+      "image": "https://www.instructure.com/sites/default/files/image/2025-07/2025-Meta-OG-thumb-ENG_0.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -28776,7 +28827,8 @@
           "fetchedAt": "2025-12-30T21:24:00.214Z"
         }
       ],
-      "url": "https://carrd.co"
+      "url": "https://carrd.co",
+      "image": "https://carrd.co/assets/images/etc/share.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -30270,7 +30322,8 @@
           "fetchedAt": "2025-12-30T21:24:36.695Z"
         }
       ],
-      "url": "https://www.change.org/?met=mg&lang=es-ES"
+      "url": "https://www.change.org/?met=mg&lang=es-ES",
+      "image": "https://static.change.org/favicon/favicon-400x400.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -30345,7 +30398,8 @@
           "fetchedAt": "2025-12-31T10:58:39.825Z"
         }
       ],
-      "url": "https://chanty.com"
+      "url": "https://chanty.com",
+      "image": "https://cdn.chanty.com/landing/202512171309/images/chanty-social.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -30590,7 +30644,8 @@
           "fetchedAt": "2025-12-31T10:58:40.379Z"
         }
       ],
-      "url": "https://chargebee.com"
+      "url": "https://chargebee.com",
+      "image": "https://www.chargebee.com/static/resources/og/rebrand/homepage/homepage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -30798,7 +30853,8 @@
           "fetchedAt": "2025-12-31T10:58:40.651Z"
         }
       ],
-      "url": "https://chatbase.com"
+      "url": "https://chatbase.com",
+      "image": "https://www.chatbase.co/og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -30826,7 +30882,8 @@
           "fetchedAt": "2025-12-30T21:27:20.466Z"
         }
       ],
-      "url": "https://chatbot.com"
+      "url": "https://chatbot.com",
+      "image": "https://www.chatbot.com/images/og-images/home.aa2c476e7cf553fd023c752da13cacd62d476d422f302e4a340f76e1d8e7101c.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -31823,7 +31880,8 @@
           "fetchedAt": "2025-12-30T21:27:55.204Z"
         }
       ],
-      "url": "https://chromatic.com"
+      "url": "https://chromatic.com",
+      "image": "https://www.chromatic.com/open-graph/og-home.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -32119,7 +32177,8 @@
           "fetchedAt": "2025-12-30T21:27:57.069Z"
         }
       ],
-      "url": "https://circle.com"
+      "url": "https://circle.com",
+      "image": "https://cdn.prod.website-files.com/67116d0daddc92483c812e88/694b1b36582ef1f997d3a92b_share-q42025-home.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -32184,7 +32243,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:27:59.421Z"
       },
-      "url": "https://cisco.com"
+      "url": "https://cisco.com",
+      "image": "https://www.cisco.com/web/fw/i/logo-open-graph.gif"
     },
     {
       "@type": "SoftwareApplication",
@@ -32795,7 +32855,8 @@
           "fetchedAt": "2025-12-31T10:59:16.037Z"
         }
       ],
-      "url": "https://cleanshot.com"
+      "url": "https://cleanshot.com",
+      "image": "https://cleanshot.com/img/ogimage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -32926,7 +32987,8 @@
           "fetchedAt": "2025-12-30T21:30:17.755Z"
         }
       ],
-      "url": "https://clerk.com"
+      "url": "https://clerk.com",
+      "image": "https://clerk.com/opengraph-image.jpg?fb7c924db79a0374"
     },
     {
       "@type": "SoftwareApplication",
@@ -33277,7 +33339,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:30:52.790Z"
       },
-      "url": "https://clockify.app"
+      "url": "https://clockify.app",
+      "image": "https://clockify.me/assets/images/tags-fb-tw/homepage-main.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -35418,7 +35481,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:59:21.760Z"
       },
-      "url": "https://www.cloudflare.com"
+      "url": "https://www.cloudflare.com",
+      "image": "https://cf-assets.www.cloudflare.com/dzlvafdwdttg/5hEMO0prBW3wDvchZU0iBZ/8e05bb4c55f8906e58d09dbc861c0f22/CF_logo_horizontal_singlecolor_wht.svg"
     },
     {
       "@type": "SoftwareApplication",
@@ -35474,7 +35538,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T10:59:25.212Z"
       },
-      "url": "https://cloudflare-dns.com"
+      "url": "https://cloudflare-dns.com",
+      "image": "https://1.1.1.1/media/card-v2.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -36644,7 +36709,8 @@
           "fetchedAt": "2025-12-30T21:34:16.625Z"
         }
       ],
-      "url": "http://www.panic.com/coda"
+      "url": "http://www.panic.com/coda",
+      "image": "https://sanity-images.imgix.net/production/6b46953798756d87bc1ad579a32d2af427ba6d3d-1200x628.png?w=&auto=format%2Ccompress"
     },
     {
       "@type": "SoftwareApplication",
@@ -36841,7 +36907,8 @@
           "fetchedAt": "2025-12-31T10:59:36.957Z"
         }
       ],
-      "url": "https://codegpt.io"
+      "url": "https://codegpt.io",
+      "image": "https://codegpt.io/imgs/icons/icon.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -37648,7 +37715,8 @@
           "fetchedAt": "2025-12-30T21:35:28.213Z"
         }
       ],
-      "url": "https://comet.perplexity.ai"
+      "url": "https://comet.perplexity.ai",
+      "image": "https://www.comet.com/site/wp-content/uploads/2025/10/Share-image-3.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -37792,7 +37860,8 @@
           "fetchedAt": "2025-12-31T10:59:39.980Z"
         }
       ],
-      "url": "https://commercetools.com"
+      "url": "https://commercetools.com",
+      "image": "https://commercetools.com/img/containers/assets/webiste-preview.png/bfd9aee38abc7ca67d6aa090ef795884/webiste-preview.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -39529,7 +39598,8 @@
           "fetchedAt": "2025-12-30T21:36:44.885Z"
         }
       ],
-      "url": "https://www.contentful.com"
+      "url": "https://www.contentful.com",
+      "image": "https://images-www.contentful.com/jtqsy5pye0zd/7lBI01K3NAF1S9JZvC4rkV/478c66f4f3db3ef6c500039d3672049d/image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -39881,7 +39951,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:00:09.663Z"
       },
-      "url": "https://convertkit.app"
+      "url": "https://convertkit.app",
+      "image": "https://convertkit.app/api/genOpenGraphImg?template=2&templateData=%7B%22title%22%3A%22All-in-One+Online+Free+Converter%3A+Secure%2C+fast%2C+and+free.%22%2C%22description%22%3A%22Supports+over+1000%2B+file+formats%2C+including+images%2C+videos%2C+audios%2C+documents%2C+ebooks%2C+foots%2C+archives%2C++presentations%2C+vectors%2C+cad+and+more.%22%7D"
     },
     {
       "@type": "SoftwareApplication",
@@ -39958,7 +40029,8 @@
           "fetchedAt": "2025-12-31T11:00:11.442Z"
         }
       ],
-      "url": "https://cookiecontrol.com"
+      "url": "https://cookiecontrol.com",
+      "image": "https://cookiecontrol.com/images/open-graph-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -40233,7 +40305,8 @@
           "fetchedAt": "2025-12-30T21:49:17.283Z"
         }
       ],
-      "url": "http://www.boltcity.com/copper/"
+      "url": "http://www.boltcity.com/copper/",
+      "image": "https://d2ydtwisqcxv72.cloudfront.net/copper-web-share.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -40261,7 +40334,8 @@
           "fetchedAt": "2025-12-30T21:49:19.400Z"
         }
       ],
-      "url": "https://cora.com"
+      "url": "https://cora.com",
+      "image": "https://cdn.shopify.com/s/files/1/0940/5060/files/Logo_33a7614e-134f-4af3-9075-b4ac69ca81a0.png?height=628&pad_color=fefaf8&v=1646873247&width=1200"
     },
     {
       "@type": "SoftwareApplication",
@@ -40289,7 +40363,8 @@
           "fetchedAt": "2025-12-31T11:00:20.648Z"
         }
       ],
-      "url": "https://coralogix.com"
+      "url": "https://coralogix.com",
+      "image": "https://coralogix.com/wp-content/uploads/2025/06/OG-Generic-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -41168,7 +41243,8 @@
           "fetchedAt": "2025-12-30T21:49:57.674Z"
         }
       ],
-      "url": "https://www.coursera.org"
+      "url": "https://www.coursera.org",
+      "image": "https://s3.amazonaws.com/coursera/media/Grid_Coursera_Partners_updated.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -41196,7 +41272,8 @@
           "fetchedAt": "2025-12-31T11:00:23.952Z"
         }
       ],
-      "url": "https://coveo.com"
+      "url": "https://coveo.com",
+      "image": "https://www.coveo.com/-/media/library/images/pages/homepage/og_homepage-up.png?sc_lang=en"
     },
     {
       "@type": "SoftwareApplication",
@@ -41397,7 +41474,8 @@
           "fetchedAt": "2025-12-30T21:51:06.822Z"
         }
       ],
-      "url": "http://www.michaelfogleman.com/craft/"
+      "url": "http://www.michaelfogleman.com/craft/",
+      "image": "https://craft.io/wp-content/uploads/2023/01/craft.io-Build-Great-Products-with-Confidence.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -42010,7 +42088,8 @@
           "fetchedAt": "2025-12-30T21:52:09.288Z"
         }
       ],
-      "url": "https://crowdin.com/"
+      "url": "https://crowdin.com/",
+      "image": "https://d2gma3rgtloi6d.cloudfront.net/121ffd2f/images/content/crowdin-share.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -42678,7 +42757,8 @@
           "fetchedAt": "2025-12-30T21:52:10.817Z"
         }
       ],
-      "url": "https://cursor.com"
+      "url": "https://cursor.com",
+      "image": "https://cursor.com/public/opengraph-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -42898,7 +42978,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:01:04.679Z"
       },
-      "url": "https://cyberark.com"
+      "url": "https://cyberark.com",
+      "image": "https://www.cyberark.com/wp-content/uploads/2022/09/CYBR-gradient-bg-og-120x627-01-1024x535.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -44280,7 +44361,8 @@
           "fetchedAt": "2025-12-31T11:01:05.462Z"
         }
       ],
-      "url": "https://datagrip.com"
+      "url": "https://datagrip.com",
+      "image": "https://static.hugedomains.com/images/hdv3-img/og_hugedomains.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -45158,7 +45240,8 @@
           "fetchedAt": "2025-12-30T21:55:00.841Z"
         }
       ],
-      "url": "https://deel.com"
+      "url": "https://deel.com",
+      "image": "https://website-media.deel.com/General_Purple_f6b2f3f9bd.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -45619,7 +45702,8 @@
           "fetchedAt": "2025-12-30T21:55:02.546Z"
         }
       ],
-      "url": "http://www.delvethegame.com"
+      "url": "http://www.delvethegame.com",
+      "image": "https://cms.delve.com/assets/images/_1200x630_crop_center-center_82_none/Delve_titlecard.png?mtime=1654035558"
     },
     {
       "@type": "SoftwareApplication",
@@ -46422,7 +46506,8 @@
         "business": [
           "productivity"
         ]
-      }
+      },
+      "image": "http://d2mufk0wtzg9ln.cloudfront.net/shared/fbshare.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -46638,7 +46723,8 @@
           "fetchedAt": "2025-12-30T21:55:09.437Z"
         }
       ],
-      "url": "https://digg.com/"
+      "url": "https://digg.com/",
+      "image": "https://www.digg.com/favicon/192x192.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -46919,7 +47005,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:01:30.385Z"
       },
-      "url": "https://digitalocean.com"
+      "url": "https://digitalocean.com",
+      "image": "https://www.digitalocean.com/_next/static/media/social-share-default.e8530e9e.jpeg"
     },
     {
       "@type": "SoftwareApplication",
@@ -47144,7 +47231,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:56:17.735Z"
       },
-      "url": "https://discord.gg"
+      "url": "https://discord.gg",
+      "image": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -47269,7 +47357,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T21:56:21.208Z"
       },
-      "url": "https://disqus.com"
+      "url": "https://disqus.com",
+      "image": "https://c.disquscdn.com/next/current/marketing/assets/img/brand/favicon-192x192.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -47726,7 +47815,8 @@
           "fetchedAt": "2025-12-31T11:01:32.271Z"
         }
       ],
-      "url": "https://dockerdesktop.com"
+      "url": "https://dockerdesktop.com",
+      "image": "https://dockerdesktop.com/og-image.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -48286,7 +48376,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:01:36.149Z"
       },
-      "url": "https://docusign.com"
+      "url": "https://docusign.com",
+      "image": "https://images.ctfassets.net/0jnmtsdzg6p5/4GSPcvcpIZpsXsZ7F0EXTW/e83c17556674508addba7639c46fa6dd/ds-iam-og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -48718,7 +48809,8 @@
           "fetchedAt": "2025-12-30T22:06:32.714Z"
         }
       ],
-      "url": "https://doodle.com"
+      "url": "https://doodle.com",
+      "image": "https://images.ctfassets.net/p24lh3qexxeo/7gU73ZYuyiVNnCJwnei3vc/342dc451ae6652582801fa1742d47999/doodle-favicon.svg"
     },
     {
       "@type": "SoftwareApplication",
@@ -48766,7 +48858,8 @@
           "fetchedAt": "2025-12-30T22:06:35.001Z"
         }
       ],
-      "url": "https://doppler.com"
+      "url": "https://doppler.com",
+      "image": "https://cdn.sanity.io/images/q3zajrd2/production/d19dd120622b42ec12c9dd5e4f1cd00b92c698e3-2400x1260.png?rect=80,0,2240,1260&w=1600&h=900&fit=max&auto=format"
     },
     {
       "@type": "SoftwareApplication",
@@ -52028,7 +52121,8 @@
           "fetchedAt": "2025-12-30T22:08:58.314Z"
         }
       ],
-      "url": "https://emby.media/"
+      "url": "https://emby.media/",
+      "image": "https://emby.media/resources/logowhite_1881.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -52345,7 +52439,8 @@
           "fetchedAt": "2025-12-30T22:09:01.049Z"
         }
       ],
-      "url": "https://endless.io"
+      "url": "https://endless.io",
+      "image": "https://dual.app/home/assets/cover.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -52373,7 +52468,8 @@
           "fetchedAt": "2025-12-30T22:09:04.831Z"
         }
       ],
-      "url": "https://endnote.com/"
+      "url": "https://endnote.com/",
+      "image": "https://endnote.com/wp-content/uploads/2024/01/endnote-logo-696-1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -53931,7 +54027,8 @@
           "fetchedAt": "2025-12-31T11:01:53.813Z"
         }
       ],
-      "url": "https://eventbrite.com"
+      "url": "https://eventbrite.com",
+      "image": "https://cdn.evbstatic.com/s3-build/perm_001/6ce389/django/images/logos/eb_orange_on_white_1200x630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -54921,7 +55018,8 @@
           "fetchedAt": "2025-12-30T22:10:53.088Z"
         }
       ],
-      "url": "https://www.facebook.com"
+      "url": "https://www.facebook.com",
+      "image": "https://www.facebook.com/images/fb_icon_325x325.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -55224,7 +55322,8 @@
           "fetchedAt": "2025-12-31T11:02:05.009Z"
         }
       ],
-      "url": "https://fastgen.com"
+      "url": "https://fastgen.com",
+      "image": "https://cdn.prod.website-files.com/63a478b78ec7275316525948/63f3c308eda67a3a66c4f147_OpenGraph.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -55311,7 +55410,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:02:05.301Z"
       },
-      "url": "https://fastly.com"
+      "url": "https://fastly.com",
+      "image": "https://www.fastly.com/cimages/ocb1q9kflo7k/1UfTfeN01lL2r1S0c4CTrF/7df8a14f92177c540a6f325be6cf5ef3/metadataImage-fastly-generic.png?auto=avif&canvas=1200:630&width=1200&height=630&fit=bounds&bg-color=FFFFFF"
     },
     {
       "@type": "SoftwareApplication",
@@ -55402,7 +55502,8 @@
           "fetchedAt": "2025-12-31T11:02:06.202Z"
         }
       ],
-      "url": "https://fastspring.com"
+      "url": "https://fastspring.com",
+      "image": "https://fastspring.com/wp-content/uploads/2019/07/fastspring-general-open-graph.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -55486,7 +55587,8 @@
           "fetchedAt": "2025-12-30T22:13:08.464Z"
         }
       ],
-      "url": "https://usefathom.com/"
+      "url": "https://usefathom.com/",
+      "image": "https://usefathom.com/assets/src/share-usefathom.com.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -55888,7 +55990,8 @@
           "fetchedAt": "2025-12-31T11:02:53.813Z"
         }
       ],
-      "url": "https://feedzai.com"
+      "url": "https://feedzai.com",
+      "image": "https://www.feedzai.com/wp-content/uploads/2024/11/Website_Socials_HomePage_Linkedin.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -56096,7 +56199,8 @@
           "fetchedAt": "2025-12-30T22:14:18.644Z"
         }
       ],
-      "url": "https://figma.com"
+      "url": "https://figma.com",
+      "image": "https://cdn.sanity.io/images/599r6htc/regionalized/1adfa5a99040c80af7b4b5e3e2cf845315ea2367-2400x1260.png?w=1200&q=70&fit=max&auto=format"
     },
     {
       "@type": "SoftwareApplication",
@@ -56389,7 +56493,8 @@
           "fetchedAt": "2025-12-30T22:14:21.770Z"
         }
       ],
-      "url": "https://fin.com"
+      "url": "https://fin.com",
+      "image": "https://framerusercontent.com/images/TEvIMORVEHaLAZUEr7gjo5fdQQ.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -56417,7 +56522,8 @@
           "fetchedAt": "2025-12-30T22:14:24.236Z"
         }
       ],
-      "url": "http://www.apple.com/finalcutpro/"
+      "url": "http://www.apple.com/finalcutpro/",
+      "image": "https://www.apple.com/v/final-cut-pro/home/v/images/overview/og__gjpfe1lrmkya_image.png?202411131403"
     },
     {
       "@type": "SoftwareApplication",
@@ -56568,7 +56674,8 @@
           "fetchedAt": "2025-12-30T22:14:26.950Z"
         }
       ],
-      "url": "https://firebase.google.com/"
+      "url": "https://firebase.google.com/",
+      "image": "https://firebase.google.com/images/social.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -57192,7 +57299,8 @@
           "fetchedAt": "2025-12-30T22:14:28.728Z"
         }
       ],
-      "url": "https://www.reddit.com/r/phanomgames"
+      "url": "https://www.reddit.com/r/phanomgames",
+      "image": "https://fireflies.ai/thumbnail.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -57424,7 +57532,8 @@
           "fetchedAt": "2025-12-31T11:03:09.645Z"
         }
       ],
-      "url": "https://fivetran.com"
+      "url": "https://fivetran.com",
+      "image": "https://cdn.prod.website-files.com/6130fa1501794ed4d11867ba/6267492360c41b79149c466a_fivetran_OGI.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -59931,7 +60040,8 @@
           "fetchedAt": "2025-12-31T11:03:12.141Z"
         }
       ],
-      "url": "https://framer.com"
+      "url": "https://framer.com",
+      "image": "https://framerusercontent.com/images/yyBL8MFizGZKUd27rQGHp30fyc.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -60727,7 +60837,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:15:42.600Z"
       },
-      "url": "https://www.freshbooks.com/"
+      "url": "https://www.freshbooks.com/",
+      "image": "https://www.freshbooks.com/media/2024/10/fb-logo-share-link.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -60755,7 +60866,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:03:12.547Z"
       },
-      "url": "https://freshdesk.com"
+      "url": "https://freshdesk.com",
+      "image": "https://dam.freshworks.com/m/541afb2fa140d046/original/OGImage_CX-Freshdesk.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -60816,7 +60928,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:16:17.362Z"
       },
-      "url": "https://freshservice.com"
+      "url": "https://freshservice.com",
+      "image": "https://dam.freshworks.com/m/2faf663d96b243d6/original/ex-lp-og-image.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -61464,7 +61577,8 @@
           "fetchedAt": "2025-12-31T11:03:13.308Z"
         }
       ],
-      "url": "https://fyxer.com"
+      "url": "https://fyxer.com",
+      "image": "https://cdn.prod.website-files.com/670df377193f5bd7cbb4bcb6/679cc54165a8797b064a0c1d_fyxer-opengraph-min.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -61832,7 +61946,8 @@
           "fetchedAt": "2025-12-30T22:16:52.147Z"
         }
       ],
-      "url": "https://www.gather.town/"
+      "url": "https://www.gather.town/",
+      "image": "https://framerusercontent.com/images/BoPR8s05qP2NrBnSi2z1fuO5w1U.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -62156,7 +62271,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:03:24.151Z"
       },
-      "url": "https://cloud.google.com/storage"
+      "url": "https://cloud.google.com/storage",
+      "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -62287,7 +62403,8 @@
           "fetchedAt": "2025-12-30T22:22:23.333Z"
         }
       ],
-      "url": "https://deepmind.google/technologies/gemini/"
+      "url": "https://deepmind.google/technologies/gemini/",
+      "image": "https://lh3.googleusercontent.com/e4sb6ltyhSTRR7nVLKDM-s0rACfPkHA7iB-wKTqL3tCL-Rg6I0p-LUCbgtGifmWAiPgdX3RXhc96nmoNClsZ1m4UOQoEzbIyVw1fEcP_tX7iaoLr-Q=w1200-h630-n-nu"
     },
     {
       "@type": "SoftwareApplication",
@@ -63353,7 +63470,8 @@
           "fetchedAt": "2025-12-31T11:03:28.082Z"
         }
       ],
-      "url": "https://gitbook.com"
+      "url": "https://gitbook.com",
+      "image": "https://framerusercontent.com/images/2QElhXaCZ6d3Q2pBNrT6tQL24qg.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -63552,7 +63670,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:23:38.451Z"
       },
-      "url": "https://github.com"
+      "url": "https://github.com",
+      "image": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -64318,7 +64437,8 @@
           "fetchedAt": "2025-12-30T22:24:47.151Z"
         }
       ],
-      "url": "https://glean.com"
+      "url": "https://glean.com",
+      "image": "https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/68d4e4b2f311b084a6eb9cef_Glean%5Bdot%5Dcom%20Cover%20Image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -65786,7 +65906,8 @@
           "fetchedAt": "2025-12-30T22:26:02.880Z"
         }
       ],
-      "url": "https://www.goodreads.com"
+      "url": "https://www.goodreads.com",
+      "image": "https://s.gr-assets.com/assets/facebook/goodreads_wide-5b93ced856c0da068d73467d3cb82a2c.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -65814,7 +65935,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:26:04.623Z"
       },
-      "url": "https://marketingplatform.google.com/about/analytics/"
+      "url": "https://marketingplatform.google.com/about/analytics/",
+      "image": "https://lh3.googleusercontent.com/oz5bCMIFGBqul5z56AbXXgjTcrJQmtYeXJRijeeobpk3qP9CMLrJtkh1LUKkj5fr2pfXxnRu10R0zeFiyCB5dYRWqqvhwSGfTJktKg"
     },
     {
       "@type": "SoftwareApplication",
@@ -65933,7 +66055,8 @@
           "fetchedAt": "2025-12-30T22:26:14.529Z"
         }
       ],
-      "url": "https://www.google.com/intl/en/chrome/android/"
+      "url": "https://www.google.com/intl/en/chrome/android/",
+      "image": "https://www.google.com/chrome/static/images/homepage/homepage-v2.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -65961,7 +66084,8 @@
           "fetchedAt": "2025-12-30T22:26:18.312Z"
         }
       ],
-      "url": "https://cloud.google.com/cloud-console/"
+      "url": "https://cloud.google.com/cloud-console/",
+      "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -66801,7 +66925,8 @@
           "fetchedAt": "2025-12-30T22:27:33.464Z"
         }
       ],
-      "url": "https://fonts.google.com/"
+      "url": "https://fonts.google.com/",
+      "image": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/opengraph_color.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -66965,7 +67090,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:28:13.760Z"
       },
-      "url": "https://maps.google.com"
+      "url": "https://maps.google.com",
+      "image": "https://maps.google.com/maps/api/staticmap?center=59.8114304%2C10.40384&zoom=14&size=900x900&language=en&sensor=false&client=google-maps-frontend&signature=9JsO3uiF4Z6dnLaxcADg-fs4ZcU"
     },
     {
       "@type": "SoftwareApplication",
@@ -67020,7 +67146,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:28:17.586Z"
       },
-      "url": "https://meet.google.com/"
+      "url": "https://meet.google.com/",
+      "image": "https://lh3.googleusercontent.com/y7QLXoHdD1ZX1NqtEi_0SJbd7XrcX_nyIrsYqIMM3i9I5LB5YkB8RoiBvnothJuXOLfpTb0yFn-Mp0ERz98FrUTY8TxYFD9KiBH5=w1600-rj-e365"
     },
     {
       "@type": "SoftwareApplication",
@@ -67068,7 +67195,8 @@
           "fetchedAt": "2025-12-30T22:29:20.676Z"
         }
       ],
-      "url": "https://news.google.com"
+      "url": "https://news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
       "@type": "SoftwareApplication",
@@ -67128,7 +67256,8 @@
           "fetchedAt": "2025-12-30T22:29:23.014Z"
         }
       ],
-      "url": "https://photos.google.com/"
+      "url": "https://photos.google.com/",
+      "image": "https://lh3.googleusercontent.com/Rh3tuvHk6EEPFvpsOPfFQ8P9s-1srhWR8mOpDPC72WvxvoA7CKJo3Cy_NV1YK26nUD1dkc3ok9Gj8qV0kB6jSLNbue21h6lBAezY=e365-pa-nu-w1200"
     },
     {
       "@type": "SoftwareApplication",
@@ -67212,7 +67341,8 @@
           "fetchedAt": "2025-12-30T22:30:34.983Z"
         }
       ],
-      "url": "https://search.google/"
+      "url": "https://search.google/",
+      "image": "https://search.google/static/images/meta/og.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -67300,7 +67430,8 @@
           "fetchedAt": "2025-12-30T22:30:36.856Z"
         }
       ],
-      "url": "https://www.google.com/sheets/about/"
+      "url": "https://www.google.com/sheets/about/",
+      "image": "https://lh3.googleusercontent.com/WOnvR9nZQBIPPKmiUdj53G6dfLuUpQAkXtnsvYwRDfr5Cn_ZpkACdeZFUMbXt3Wh4z0udpcBRk-7snLoa5xCSemBnMaeOK9B4wAT2A=w1600-rj-e365"
     },
     {
       "@type": "SoftwareApplication",
@@ -67410,7 +67541,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:31:42.905Z"
       },
-      "url": "https://workspace.google.com/"
+      "url": "https://workspace.google.com/",
+      "image": "https://lh3.googleusercontent.com/v2wmhfzCrX7Yq8U_73TOMf5gYA6CnF1m4BK5i7WaXlT7EPUU3ZOxO0FcfRpyYIdOZAWnCeAWiPYDPZaWvDwfB9A3HLuKY46oWX4=w1600-rj-e365"
     },
     {
       "@type": "SoftwareApplication",
@@ -67504,7 +67636,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:04:48.131Z"
       },
-      "url": "https://gotomeeting.com"
+      "url": "https://gotomeeting.com",
+      "image": "https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/shared/global/open-graph/og1.jpg?h=630&iar=0&w=1200"
     },
     {
       "@type": "SoftwareApplication",
@@ -68025,7 +68158,8 @@
           "fetchedAt": "2025-12-30T22:34:20.786Z"
         }
       ],
-      "url": "https://www.grammarly.com/"
+      "url": "https://www.grammarly.com/",
+      "image": "https://static-web.grammarly.com/cms/master/public/open-graph/social-24.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -68053,7 +68187,8 @@
           "fetchedAt": "2025-12-30T22:34:23.883Z"
         }
       ],
-      "url": "http://grano.la"
+      "url": "http://grano.la",
+      "image": "https://s0.wp.com/i/blank.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -68612,7 +68747,8 @@
           "fetchedAt": "2025-12-31T11:04:53.274Z"
         }
       ],
-      "url": "https://greptile.com"
+      "url": "https://greptile.com",
+      "image": "https://www.greptile.com/opengraph/opengraph-image.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -69626,7 +69762,8 @@
           "fetchedAt": "2025-12-31T11:05:11.996Z"
         }
       ],
-      "url": "https://hackernews.app"
+      "url": "https://hackernews.app",
+      "image": "https://www.hackernews.app/opengraph-image?2fb033a575edb657"
     },
     {
       "@type": "SoftwareApplication",
@@ -70366,7 +70503,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T22:35:36.687Z"
       },
-      "url": "https://www.getharvest.com/"
+      "url": "https://www.getharvest.com/",
+      "image": "https://www.getharvest.com/hubfs/featured-image-home%20(1).png"
     },
     {
       "@type": "SoftwareApplication",
@@ -70456,7 +70594,8 @@
           "fetchedAt": "2025-12-31T11:05:12.587Z"
         }
       ],
-      "url": "https://hasura.com"
+      "url": "https://hasura.com",
+      "image": "https://res.cloudinary.com/dh8fp23nd/image/upload/v1744818533/v4-homepage/hasura-og_v3twqt.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -71139,7 +71278,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:05:13.820Z"
       },
-      "url": "https://hellosign.com"
+      "url": "https://hellosign.com",
+      "image": "https://cdn.prod.website-files.com/64412cfef2e5476af2f044bd/648a230bf374dfde400bf582_Container2.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -71258,7 +71398,8 @@
           "fetchedAt": "2025-12-31T11:05:14.292Z"
         }
       ],
-      "url": "https://helpdesk.com"
+      "url": "https://helpdesk.com",
+      "image": "https://www.helpdesk.com/og-image.eda0aeab065e307ae7cfc039fe633630e98c5b54fe704a130de292e4a79d812e.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -71907,7 +72048,8 @@
           "fetchedAt": "2025-12-31T11:05:14.822Z"
         }
       ],
-      "url": "https://hightouch.com"
+      "url": "https://hightouch.com",
+      "image": "https://hightouch.com/assets/meta.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -72087,7 +72229,8 @@
           "fetchedAt": "2025-12-31T11:05:21.524Z"
         }
       ],
-      "url": "https://hiver.app"
+      "url": "https://hiver.app",
+      "image": "https://hiverhq.com/wp-content/uploads/2025/03/hiver_meta@2x-1024x537.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -72425,7 +72568,8 @@
           "fetchedAt": "2025-12-31T11:05:21.946Z"
         }
       ],
-      "url": "https://hootsuite.com"
+      "url": "https://hootsuite.com",
+      "image": "https://www.hootsuite.com/images/social-preview.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -72623,7 +72767,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:05:25.122Z"
       },
-      "url": "https://hostgator.co"
+      "url": "https://hostgator.co",
+      "image": "https://www.hostgator.co/assets/images/share/hostgator-default-es.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -72854,7 +72999,8 @@
           "fetchedAt": "2025-12-31T11:05:25.489Z"
         }
       ],
-      "url": "https://hotjar.com"
+      "url": "https://hotjar.com",
+      "image": "https://images.ctfassets.net/lh3zuq09vnm2/zsJe5ujXWMeNJScarO5jX/92ee747a96ef4a5998f9a1b10b2bb737/hotjar_og_image_Jul22.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -73235,7 +73381,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:05:26.673Z"
       },
-      "url": "https://www.hubspot.com"
+      "url": "https://www.hubspot.com",
+      "image": "https://www.hubspot.com/hubfs/assets/hubspot.com/homepage/hero-backgrounds-2025/HS_Full_Bleed_1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -73357,7 +73504,8 @@
           "fetchedAt": "2025-12-31T11:05:26.819Z"
         }
       ],
-      "url": "https://humanloop.com"
+      "url": "https://humanloop.com",
+      "image": "https://humanloop.com/assets/acquisition/humanloop-anthropic-green-white@3x.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -74149,7 +74297,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:05:29.031Z"
       },
-      "url": "https://ibmcloud.com"
+      "url": "https://ibmcloud.com",
+      "image": "https://www.ibm.com/content/dam/adobe-cms/default-images/Leadspace-bg-img-desktop.png/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg"
     },
     {
       "@type": "SoftwareApplication",
@@ -74843,7 +74992,8 @@
           "fetchedAt": "2025-12-31T11:05:29.156Z"
         }
       ],
-      "url": "https://ifttt.com"
+      "url": "https://ifttt.com",
+      "image": "https://web-assets.ifttt.com/builds/assets/ifttt-banner-BdwHPmXv.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -75134,7 +75284,8 @@
           "fetchedAt": "2025-12-30T23:04:20.201Z"
         }
       ],
-      "url": "https://imgur.com/"
+      "url": "https://imgur.com/",
+      "image": "https://s.imgur.com/images/logo-1200-630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -76271,7 +76422,8 @@
           "fetchedAt": "2025-12-31T11:05:48.171Z"
         }
       ],
-      "url": "https://insightly.co"
+      "url": "https://insightly.co",
+      "image": "https://storage.googleapis.com/insightly-ai-images/web/og_image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -76526,7 +76678,8 @@
           "fetchedAt": "2025-12-30T23:05:32.783Z"
         }
       ],
-      "url": "https://www.instagram.com/"
+      "url": "https://www.instagram.com/",
+      "image": "https://static.cdninstagram.com/rsrc.php/v4/yR/r/hexDR1NOpRC.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -76667,7 +76820,8 @@
           "fetchedAt": "2025-12-30T23:05:35.491Z"
         }
       ],
-      "url": "http://www.instapaper.com/"
+      "url": "http://www.instapaper.com/",
+      "image": "https://d2kfnvwohu0503.cloudfront.net/img/instapaper-logo.png?v=5c3bf48eaf20a3d4d6d37902cd63b9d5dae169da7875a79c17631990983d67dc63ea09a4c29281d16f4c3ab85f3e63027142dbdd73989757299068f5801f2934"
     },
     {
       "@type": "SoftwareApplication",
@@ -76809,7 +76963,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T23:05:37.196Z"
       },
-      "url": "http://www.intercom.com/"
+      "url": "http://www.intercom.com/",
+      "image": "https://www.intercom.com/intercom-marketing-site/img/social/default.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -77123,7 +77278,8 @@
           "fetchedAt": "2025-12-30T23:05:39.237Z"
         }
       ],
-      "url": "https://www.invisionapp.com"
+      "url": "https://www.invisionapp.com",
+      "image": "https://framerusercontent.com/images/WRMhOFGiojimg3DPidxq1WeU0RQ.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -78665,7 +78821,8 @@
           "fetchedAt": "2025-12-31T11:06:08.136Z"
         }
       ],
-      "url": "https://jamie-ai.com"
+      "url": "https://jamie-ai.com",
+      "image": "https://framerusercontent.com/images/mPqMTSk0kbw85D7Qnc2Jyt3OKg.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -79243,7 +79400,8 @@
           "fetchedAt": "2025-12-31T11:06:08.328Z"
         }
       ],
-      "url": "https://jetbrains.com"
+      "url": "https://jetbrains.com",
+      "image": "https://resources.jetbrains.com/storage/products/jetbrains/img/meta/preview.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -79271,7 +79429,8 @@
           "fetchedAt": "2025-12-31T11:06:08.902Z"
         }
       ],
-      "url": "https://jetpero.com"
+      "url": "https://jetpero.com",
+      "image": "https://www.jetpero.com/images/JetPero_OG_v1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -79369,7 +79528,8 @@
           "fetchedAt": "2025-12-30T23:07:24.128Z"
         }
       ],
-      "url": "https://jina.app"
+      "url": "https://jina.app",
+      "image": "https://img.atom.com/story_images/visual_images/d-logo-3947-94506-jina.app.jpg?class=show"
     },
     {
       "@type": "SoftwareApplication",
@@ -79638,7 +79798,8 @@
         "platforms": [
           "web"
         ]
-      }
+      },
+      "image": "https://cdn.joomla.org/images/sharing/joomla-org-og.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -79784,7 +79945,8 @@
           "fetchedAt": "2025-12-31T11:06:30.820Z"
         }
       ],
-      "url": "https://jotform.com"
+      "url": "https://jotform.com",
+      "image": "https://cdn.jotfor.ms/assets/img/landing/opengraph.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -81103,7 +81265,8 @@
           "fetchedAt": "2025-12-31T11:06:33.929Z"
         }
       ],
-      "url": "https://kajabi.com"
+      "url": "https://kajabi.com",
+      "image": "https://cdn.prod.website-files.com/66aebc00ad11d5f27673a187/670e896f33f7bbfa73ea5f00_Open%20Share.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -82238,7 +82401,8 @@
           "fetchedAt": "2025-12-31T11:06:42.359Z"
         }
       ],
-      "url": "https://kdb.com"
+      "url": "https://kdb.com",
+      "image": "https://images.ctfassets.net/8usdt07j8s00/1jx8YTcviUEUiZsiBfKWjC/94ef5ee0277aaa59832dc7aef7dec0e2/kusc_stream_art.webp?fit=crop&w=1200&h=600&q=75"
     },
     {
       "@type": "SoftwareApplication",
@@ -82685,7 +82849,8 @@
           "fetchedAt": "2025-12-30T23:10:49.716Z"
         }
       ],
-      "url": "https://keepersecurity.com/"
+      "url": "https://keepersecurity.com/",
+      "image": "https://www.keepersecurity.com/assets/images/opengraph/logo-with-tagline.wepb"
     },
     {
       "@type": "SoftwareApplication",
@@ -83036,7 +83201,8 @@
           "fetchedAt": "2025-12-30T23:10:51.399Z"
         }
       ],
-      "url": "https://ketch.com"
+      "url": "https://ketch.com",
+      "image": "https://cdn.prod.website-files.com/611a337a2fd33f1abb7d18d3/66990b64b8b4f2527f4584ba_Open%20Graph%20Image.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -84098,7 +84264,8 @@
           "fetchedAt": "2025-12-30T23:11:28.478Z"
         }
       ],
-      "url": "https://www.kissmetrics.io/"
+      "url": "https://www.kissmetrics.io/",
+      "image": "https://www.kissmetrics.io/wp-content/uploads/2025/09/km_social.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -84535,7 +84702,8 @@
           "fetchedAt": "2025-12-30T23:11:30.326Z"
         }
       ],
-      "url": "https://knock.com"
+      "url": "https://knock.com",
+      "image": "https://sb-assets.knock.com/f/1005183/1200x630/2acfb49289/fb_cover.jpg/m/"
     },
     {
       "@type": "SoftwareApplication",
@@ -85051,7 +85219,8 @@
           "fetchedAt": "2025-12-30T23:12:06.528Z"
         }
       ],
-      "url": "https://korbit.com"
+      "url": "https://korbit.com",
+      "image": "https://cdn.korbit.co.kr/images/korbit_og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -89632,7 +89801,8 @@
           "fetchedAt": "2025-12-31T11:07:06.596Z"
         }
       ],
-      "url": "https://landbot.io"
+      "url": "https://landbot.io",
+      "image": "https://cdn.prod.website-files.com/5e1c4fb5db4d5243c0021d34/6939b94ec838c897192361fa_Screenshot%202025-12-10%20at%2019.14.48%20(1).png"
     },
     {
       "@type": "SoftwareApplication",
@@ -89660,7 +89830,8 @@
           "fetchedAt": "2025-12-31T11:07:07.381Z"
         }
       ],
-      "url": "https://langchain.com"
+      "url": "https://langchain.com",
+      "image": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/65c69af1f3035ff97de2cc38_HomePage-metaImage.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -90004,7 +90175,8 @@
           "fetchedAt": "2025-12-31T11:07:11.319Z"
         }
       ],
-      "url": "https://www.lastpass.com"
+      "url": "https://www.lastpass.com",
+      "image": "https://www.lastpass.com/-/media/28cbf631b1954ed081a8979e2c46b6e4.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -90680,7 +90852,8 @@
           "fetchedAt": "2025-12-31T11:07:16.958Z"
         }
       ],
-      "url": "https://lemonsqueezy.com"
+      "url": "https://lemonsqueezy.com",
+      "image": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6358e59c97dcbfdc770e1ff8_og2.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -91837,7 +92010,8 @@
           "fetchedAt": "2025-12-30T23:15:27.969Z"
         }
       ],
-      "url": "https://linear.app"
+      "url": "https://linear.app",
+      "image": "https://linear.app/static/og/homepage-2024.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -92180,7 +92354,8 @@
           "fetchedAt": "2025-12-30T23:15:31.814Z"
         }
       ],
-      "url": "https://linktr.ee"
+      "url": "https://linktr.ee",
+      "image": "https://cdn.prod.website-files.com/666255f7f2126f4e8cec6f8f/66a8993e0e8d98b8822b7c50_Linktree-OpenGraphPreview.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -94070,7 +94245,8 @@
           "fetchedAt": "2025-12-31T11:07:56.371Z"
         }
       ],
-      "url": "https://logsnag.com"
+      "url": "https://logsnag.com",
+      "image": "https://logsnag.com/og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -94273,7 +94449,8 @@
           "fetchedAt": "2025-12-31T11:07:56.664Z"
         }
       ],
-      "url": "https://lokalise.com"
+      "url": "https://lokalise.com",
+      "image": "https://lokalise.com/uploads/Lokalise_main_OG_d3ddeabafa.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -94455,7 +94632,8 @@
           "fetchedAt": "2025-12-30T23:18:16.186Z"
         }
       ],
-      "url": "https://loom.com"
+      "url": "https://loom.com",
+      "image": "https://cdn.sanity.io/images/pvn35iyy/production/6f62a5ee8e9e6a4a980876e632eb1f58c3125591-2400x1254.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -95187,7 +95365,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T23:18:54.311Z"
       },
-      "url": "https://www.m-files.com/m-files-platform/"
+      "url": "https://www.m-files.com/m-files-platform/",
+      "image": "https://www.m-files.com/wp-content/uploads/2025/07/dms-across-devices.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -95439,7 +95618,8 @@
           "fetchedAt": "2025-12-30T23:18:57.771Z"
         }
       ],
-      "url": "https://www.apple.com/os/macos/"
+      "url": "https://www.apple.com/os/macos/",
+      "image": "https://www.apple.com/v/os/e/images/meta/macos__e7f87e9qekya_og.png?202511041156"
     },
     {
       "@type": "SoftwareApplication",
@@ -95467,7 +95647,8 @@
           "fetchedAt": "2025-12-31T11:08:02.663Z"
         }
       ],
-      "url": "https://mackeeper.com"
+      "url": "https://mackeeper.com",
+      "image": "https://static-cdn.mackeeper.com/mk-site/images/og/logo-mackeeper.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -95740,7 +95921,8 @@
           "fetchedAt": "2025-12-31T11:08:46.057Z"
         }
       ],
-      "url": "https://magicbell.com"
+      "url": "https://magicbell.com",
+      "image": "https://ondemand.bannerbear.com/signedurl/8Xw2O5yXA6vEvldrKL/image.jpg?modifications=W3sibmFtZSI6InRpdGxlIiwidGV4dCI6Ik11bHRpY2hhbm5lbCBOb3RpZmljYXRpb24gQVBJIFx1MDAyNiBVSSBDb21wb25lbnRzIHwgTWFnaWNCZWxsIn0seyJuYW1lIjoic3VidGl0bGUiLCJ0ZXh0IjoiIn1d&s=e48b46e645c25b01bf3a180767880a9904b61666a86d647a9707e585b4571125"
     },
     {
       "@type": "SoftwareApplication",
@@ -95923,7 +96105,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T23:21:10.597Z"
       },
-      "url": "https://mailchimp.com/de/"
+      "url": "https://mailchimp.com/de/",
+      "image": "https://mailchimp.com/ctf/images/yzco4xsimv0y/1SB1jCYU95Dh5YDdrucTh0/add18363e44ff00d54254592c7c0860c/Intuit_Mailchimp_-_Wordmark_2023_-_Recirculation_.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -96101,7 +96284,8 @@
           "fetchedAt": "2025-12-30T23:21:14.176Z"
         }
       ],
-      "url": "https://makezine.com/"
+      "url": "https://makezine.com/",
+      "image": "https://i0.wp.com/makezine.com/wp-content/uploads/2013/01/make_logo_rgb.jpg?fit=1024%2C768&ssl=1"
     },
     {
       "@type": "SoftwareApplication",
@@ -96282,7 +96466,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T23:21:16.207Z"
       },
-      "url": "http://www.manageengine.com"
+      "url": "http://www.manageengine.com",
+      "image": "https://cdn.manageengine.com/images/me-social-share.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -96623,7 +96808,8 @@
           "fetchedAt": "2025-12-30T23:22:23.258Z"
         }
       ],
-      "url": "https://manus.im/"
+      "url": "https://manus.im/",
+      "image": "https://files.manuscdn.com/webapp/media/ogBanner.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -96679,7 +96865,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:08:58.765Z"
       },
-      "url": "https://mapbox.com"
+      "url": "https://mapbox.com",
+      "image": "https://cdn.prod.website-files.com/5d9ebe34931ebc466df7557a/5edf3834596e9c56b813489c_Home%20page.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -97383,7 +97570,8 @@
           "fetchedAt": "2025-12-31T11:09:23.044Z"
         }
       ],
-      "url": "https://matillion.com"
+      "url": "https://matillion.com",
+      "image": "https://www.matillion.com/uploads/images/_1200x630_crop_center-center_82_none/SEO_Image.png?mtime=1687446491"
     },
     {
       "@type": "SoftwareApplication",
@@ -98066,7 +98254,8 @@
           "fetchedAt": "2025-12-30T23:24:08.065Z"
         }
       ],
-      "url": "https://medium.com"
+      "url": "https://medium.com",
+      "image": "https://img.atom.com/story_images/visual_images/logo-image-18733-medium.io.jpg?class=show"
     },
     {
       "@type": "SoftwareApplication",
@@ -98272,7 +98461,8 @@
           "fetchedAt": "2025-12-31T11:09:26.635Z"
         }
       ],
-      "url": "https://meetup.com"
+      "url": "https://meetup.com",
+      "image": "https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -98300,7 +98490,8 @@
           "fetchedAt": "2025-12-30T23:26:45.335Z"
         }
       ],
-      "url": "https://mega.io/"
+      "url": "https://mega.io/",
+      "image": "https://mega.io/wp-content/uploads/2023/02/Preview-logo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -99165,7 +99356,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:09:31.972Z"
       },
-      "url": "https://messagebird.com"
+      "url": "https://messagebird.com",
+      "image": "https://framerusercontent.com/assets/yPXPhGGNnbRRRU8TOhbv1QQUZBE.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -100900,7 +101092,8 @@
           "fetchedAt": "2025-12-31T11:10:07.625Z"
         }
       ],
-      "url": "https://microstrategy.co"
+      "url": "https://microstrategy.co",
+      "image": "https://microstrategy.co/img/1200x630.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -101717,7 +101910,8 @@
           "fetchedAt": "2025-12-31T11:10:55.552Z"
         }
       ],
-      "url": "https://mintlify.com"
+      "url": "https://mintlify.com",
+      "image": "https://www.mintlify.com/_next/static/media/og.28576e75.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -101979,7 +102173,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:10:56.574Z"
       },
-      "url": "https://mixpanel.com"
+      "url": "https://mixpanel.com",
+      "image": "https://framerusercontent.com/assets/KHyJwfBzTDm8CBtgWokK94nAuQ.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -102711,7 +102906,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T00:19:57.197Z"
       },
-      "url": "https://monday.com"
+      "url": "https://monday.com",
+      "image": "https://s3.amazonaws.com/general-assets/monday-1200x628.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -105417,7 +105613,8 @@
           "fetchedAt": "2025-12-31T11:11:19.328Z"
         }
       ],
-      "url": "https://www.netlify.com"
+      "url": "https://www.netlify.com",
+      "image": "https://www.netlify.com/images/og-image-default.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -107410,7 +107607,8 @@
           "fetchedAt": "2025-12-31T11:11:25.875Z"
         }
       ],
-      "url": "https://notebooklm.co"
+      "url": "https://notebooklm.co",
+      "image": "https://img.atom.com/story_images/visual_images/d-logo-3940-31129-notebooklm.co.jpg?class=show"
     },
     {
       "@type": "SoftwareApplication",
@@ -107559,7 +107757,8 @@
           "fetchedAt": "2025-12-31T11:11:26.071Z"
         }
       ],
-      "url": "https://notificationapi.com"
+      "url": "https://notificationapi.com",
+      "image": "https://framerusercontent.com/images/BQcWQ8gYaPJQCof7VuZ3EaNEVVw.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -107587,7 +107786,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T00:22:54.682Z"
       },
-      "url": "https://www.notion.com"
+      "url": "https://www.notion.com",
+      "image": "https://www.notion.com/front-static/meta/mwn-og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -108672,7 +108872,8 @@
           "ios",
           "android"
         ]
-      }
+      },
+      "image": "https://obsidian.md/images/banner.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -109026,7 +109227,8 @@
           "fetchedAt": "2025-12-31T11:11:29.013Z"
         }
       ],
-      "url": "https://octoparse.com"
+      "url": "https://octoparse.com",
+      "image": "https://static.octoparse.com/en/og/public.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -109465,7 +109667,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-30T20:52:27.078Z"
       },
-      "url": "https://www.okta.com"
+      "url": "https://www.okta.com",
+      "image": "https://www.okta.com/content/dam/okta---digital/en_us/images/graphics/okta-homepage-thumbnail.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -115407,7 +115610,8 @@
           "fetchedAt": "2025-12-31T00:25:22.130Z"
         }
       ],
-      "url": "https://www.opera.com"
+      "url": "https://www.opera.com",
+      "image": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/images/og/og-opera-lp-home.7e5e3f2570b5.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -115786,7 +115990,8 @@
           "fetchedAt": "2025-12-31T11:11:41.970Z"
         }
       ],
-      "url": "https://optimizely.com"
+      "url": "https://optimizely.com",
+      "image": "https://www.optimizely.com/contentassets/0330015f20764b8599cd91c60160034f/main-promo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -115849,7 +116054,8 @@
           "fetchedAt": "2025-12-31T11:11:42.497Z"
         }
       ],
-      "url": "https://optisigns.com"
+      "url": "https://optisigns.com",
+      "image": "https://cdn.prod.website-files.com/638d465c7903a622e8a1dbd1/64ac1166e382722c73d25f4a_Open%20Graphic%20seo.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -116239,7 +116445,8 @@
           "fetchedAt": "2025-12-31T00:59:48.403Z"
         }
       ],
-      "url": "http://www.orb.com/"
+      "url": "http://www.orb.com/",
+      "image": "https://cdn.shopify.com/s/files/1/2285/6143/files/Logo-460x102.png?height=628&pad_color=fff&v=1614323931&width=1200"
     },
     {
       "@type": "SoftwareApplication",
@@ -117120,7 +117327,8 @@
           "fetchedAt": "2025-12-31T11:11:51.598Z"
         }
       ],
-      "url": "https://outsystems.com"
+      "url": "https://outsystems.com",
+      "image": "https://www.outsystems.com/-/media/images/homepage/2025/cards/outsystems-homepage-social-en-v2.png?updated=20250929150037"
     },
     {
       "@type": "SoftwareApplication",
@@ -118175,7 +118383,8 @@
           "fetchedAt": "2025-12-31T01:00:29.170Z"
         }
       ],
-      "url": "https://paddle.com"
+      "url": "https://paddle.com",
+      "image": "https://images.prismic.io/paddle/Z9gwpziBA97GijeQ_paddle-merchant-of-record-og.png?auto=format,compress&rect=0,20,1200,591&w=1280&h=630"
     },
     {
       "@type": "SoftwareApplication",
@@ -118250,7 +118459,8 @@
           "fetchedAt": "2025-12-31T11:11:52.188Z"
         }
       ],
-      "url": "https://www.pagerduty.com"
+      "url": "https://www.pagerduty.com",
+      "image": "https://cdn.pagerduty.com/wp-content/uploads/2025/12/pagerduty-green-bg.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -118575,7 +118785,8 @@
           "fetchedAt": "2025-12-31T11:11:52.900Z"
         }
       ],
-      "url": "https://pandadoc.com"
+      "url": "https://pandadoc.com",
+      "image": "https://public-site.marketing.pandadoc-static.com/app/uploads/opengraph-pandadoc-1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -118731,7 +118942,8 @@
           "fetchedAt": "2025-12-31T01:04:28.498Z"
         }
       ],
-      "url": "https://paper.co"
+      "url": "https://paper.co",
+      "image": "https://paper.co/hubfs/BTS-feature.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -118957,7 +119169,8 @@
           "fetchedAt": "2025-12-31T11:11:56.343Z"
         }
       ],
-      "url": "https://paragraph.com"
+      "url": "https://paragraph.com",
+      "image": "https://paragraph.com/branding/v2/where_ideas_thrive.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -119242,7 +119455,8 @@
           "fetchedAt": "2025-12-31T11:11:56.516Z"
         }
       ],
-      "url": "https://partnerstack.com"
+      "url": "https://partnerstack.com",
+      "image": "https://cdn.prod.website-files.com/655381e691678a2583615d93/6827a0ca1ab621ba25669df8_PS-Home25-OG_meta_v1%40x2.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -119395,7 +119609,8 @@
           "fetchedAt": "2025-12-31T01:22:19.566Z"
         }
       ],
-      "url": "https://www.patreon.com/"
+      "url": "https://www.patreon.com/",
+      "image": "https://c14.patreon.com/OG_share_eaad746d69.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -119598,7 +119813,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T01:22:21.728Z"
       },
-      "url": "https://www.paypal.com/"
+      "url": "https://www.paypal.com/",
+      "image": "https://www.paypalobjects.com/marketing/web23/nl/ppe/homepage/meta-img.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -120701,7 +120917,8 @@
           "fetchedAt": "2025-12-31T01:23:00.757Z"
         }
       ],
-      "url": "https://www.perplexity.ai/"
+      "url": "https://www.perplexity.ai/",
+      "image": "https://img.atom.com/story_images/visual_images/d-logo-3937-57565-perplexity.app.jpg?class=show"
     },
     {
       "@type": "SoftwareApplication",
@@ -120982,7 +121199,8 @@
           "fetchedAt": "2025-12-31T01:23:05.673Z"
         }
       ],
-      "url": "https://photoshop.com"
+      "url": "https://photoshop.com",
+      "image": "https://www.adobe.com/products/media_17f61e1224166630fb2e30723046881244c8812a9.jpg?width=1200&format=pjpg&optimize=medium"
     },
     {
       "@type": "SoftwareApplication",
@@ -121386,7 +121604,8 @@
           "fetchedAt": "2025-12-31T11:12:45.444Z"
         }
       ],
-      "url": "https://phrase.com"
+      "url": "https://phrase.com",
+      "image": "https://phrase.com/wp-content/uploads/2022/09/phrase-logo.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -121471,7 +121690,8 @@
           "fetchedAt": "2025-12-31T11:12:49.717Z"
         }
       ],
-      "url": "https://pinecone.io"
+      "url": "https://pinecone.io",
+      "image": "https://www.pinecone.io/images/ogimage-general.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -121499,7 +121719,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:12:52.961Z"
       },
-      "url": "https://pingidentity.com"
+      "url": "https://pingidentity.com",
+      "image": "https://www.pingidentity.com/content/dam/picr/og/sp/Img-OG-HomePage-1200x630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -121821,7 +122042,8 @@
           "fetchedAt": "2025-12-31T11:13:02.191Z"
         }
       ],
-      "url": "https://pipedrive.com"
+      "url": "https://pipedrive.com",
+      "image": "https://www-cms.pipedriveassets.com/brand-half-page-illustrations/Pipedrive-product-view.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -122446,7 +122668,8 @@
           "fetchedAt": "2025-12-31T11:13:02.320Z"
         }
       ],
-      "url": "https://planetscale.com"
+      "url": "https://planetscale.com",
+      "image": "https://planetscale.com/assets/social-DtnN8vYG.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -122828,7 +123051,8 @@
           "fetchedAt": "2025-12-31T01:57:44.308Z"
         }
       ],
-      "url": "https://plex.tv/"
+      "url": "https://plex.tv/",
+      "image": "https://www.plex.tv/wp-content/uploads/2025/02/Social-Share-Image-Homepage-3.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -124027,7 +124251,8 @@
           "fetchedAt": "2025-12-31T11:13:12.490Z"
         }
       ],
-      "url": "https://post-bridge.com"
+      "url": "https://post-bridge.com",
+      "image": "https://www.post-bridge.com/opengraph-image.png?2523e67e0e14f1f8"
     },
     {
       "@type": "SoftwareApplication",
@@ -124557,7 +124782,8 @@
           "fetchedAt": "2025-12-31T11:13:28.581Z"
         }
       ],
-      "url": "https://postmark.com"
+      "url": "https://postmark.com",
+      "image": "https://postmarkapp.com/images/logo-stamp-social.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -124835,7 +125061,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:13:37.619Z"
       },
-      "url": "https://practitest.com"
+      "url": "https://practitest.com",
+      "image": "https://www.practitest.com/wp-content/uploads/2025/09/QA-Budget-Performance-Metrics.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -125780,7 +126007,8 @@
           "fetchedAt": "2025-12-31T11:13:42.491Z"
         }
       ],
-      "url": "https://productboard.com"
+      "url": "https://productboard.com",
+      "image": "https://cdn.builder.io/api/v1/image/assets%2F1d8ecee591ac4358befb8fe998100548%2Faaecf1897319423096a3d4d6507877d7"
     },
     {
       "@type": "SoftwareApplication",
@@ -126957,7 +127185,8 @@
           "fetchedAt": "2025-12-31T02:57:29.410Z"
         }
       ],
-      "url": "https://pulley.com"
+      "url": "https://pulley.com",
+      "image": "https://cdn.prod.website-files.com/68009f16fb924b0148b14053/689f4833e95a5c3bee7c29a9_Pulley.avif"
     },
     {
       "@type": "SoftwareApplication",
@@ -127906,7 +128135,8 @@
           "fetchedAt": "2025-12-31T11:13:46.920Z"
         }
       ],
-      "url": "https://qlik.com"
+      "url": "https://qlik.com",
+      "image": "https://assets.qlik.com/image/upload/f_auto/q_auto/v1737061158/qlik/homepage/qlik-logo-og_gkwezq.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -127934,7 +128164,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T02:58:08.820Z"
       },
-      "url": "https://www.qlik.com/us/products/qlik-sense"
+      "url": "https://www.qlik.com/us/products/qlik-sense",
+      "image": "https://www.qlik.com/qlik-og-default.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -127962,7 +128193,8 @@
           "fetchedAt": "2025-12-31T11:13:47.417Z"
         }
       ],
-      "url": "https://qoder.com"
+      "url": "https://qoder.com",
+      "image": "https://g.alicdn.com/qbase/qoder/0.0.65/opengraph-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -129056,7 +129288,8 @@
           "fetchedAt": "2025-12-31T11:13:52.240Z"
         }
       ],
-      "url": "https://raindrop.com"
+      "url": "https://raindrop.com",
+      "image": "https://raindrop.com/wp-content/uploads/2025/06/IDC_Flex_Reprint_Header.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -129438,7 +129671,8 @@
           "fetchedAt": "2025-12-31T03:06:56.724Z"
         }
       ],
-      "url": "https://rasa.com"
+      "url": "https://rasa.com",
+      "image": "https://cdn.prod.website-files.com/68e69c204ba0666edacc94b1/68e69f28c05f1c7d58e1f182_dfdba29734dcc5620b033cc47b2d7e10_og.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -129676,7 +129910,8 @@
           "fetchedAt": "2025-12-31T03:07:08.090Z"
         }
       ],
-      "url": "https://www.raycast.com/"
+      "url": "https://www.raycast.com/",
+      "image": "https://www.raycast.com/opengraph-image-pwu6ef.png?7385e23163a01717"
     },
     {
       "@type": "SoftwareApplication",
@@ -130012,7 +130247,8 @@
           "fetchedAt": "2025-12-31T11:13:53.403Z"
         }
       ],
-      "url": "https://rebrandly.com"
+      "url": "https://rebrandly.com",
+      "image": "https://cdn.prod.website-files.com/688a5cbe40e5592f8f57f7b5/68cbc980f92b8d7eb3b6e549_Rebrandly%20smarter%20links%20better%20results.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -130190,7 +130426,8 @@
           "fetchedAt": "2025-12-31T11:13:55.164Z"
         }
       ],
-      "url": "https://recurly.com"
+      "url": "https://recurly.com",
+      "image": "https://recurly.com/img2/social-share-images/img-2022-08-recurly-homepage-social-share-1200x630-2.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -130492,7 +130729,8 @@
           "fetchedAt": "2025-12-31T03:40:42.613Z"
         }
       ],
-      "url": "https://www.reddit.com/"
+      "url": "https://www.reddit.com/",
+      "image": "https://www.redditstatic.com/shreddit/assets/favicon/192x192.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -131022,7 +131260,8 @@
           "fetchedAt": "2025-12-31T03:40:55.074Z"
         }
       ],
-      "url": "https://remote.com"
+      "url": "https://remote.com",
+      "image": "https://remote.com/hubfs/Remote%20Website%20-%202025/Remote%20Logos/default-social-share.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -131225,7 +131464,8 @@
           "fetchedAt": "2025-12-31T03:40:58.913Z"
         }
       ],
-      "url": "https://replit.com/"
+      "url": "https://replit.com/",
+      "image": "https://replit.com/public/images/opengraph.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -131355,7 +131595,8 @@
           "fetchedAt": "2025-12-31T11:14:02.976Z"
         }
       ],
-      "url": "https://rescuetime.com"
+      "url": "https://rescuetime.com",
+      "image": "https://assets.rescuetime.com/images/sharing/main-og.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -131383,7 +131624,8 @@
           "fetchedAt": "2025-12-31T11:14:03.295Z"
         }
       ],
-      "url": "https://resend.com"
+      "url": "https://resend.com",
+      "image": "https://resend.com/static/cover.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -131772,7 +132014,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:14:04.556Z"
       },
-      "url": "https://ringcentral.com"
+      "url": "https://ringcentral.com",
+      "image": "https://www.ringcentral.com/content/dam/rc-www/en_us/images/content/ab-tests/homepages/home_b/og-img.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -132145,7 +132388,8 @@
           "fetchedAt": "2025-12-31T03:58:53.455Z"
         }
       ],
-      "url": "https://roamresearch.com"
+      "url": "https://roamresearch.com",
+      "image": "https://roamresearch.com/assets/astro.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -132595,7 +132839,8 @@
           "fetchedAt": "2025-12-31T03:58:56.051Z"
         }
       ],
-      "url": "https://rork.com"
+      "url": "https://rork.com",
+      "image": "https://rork.com/og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -133001,7 +133246,8 @@
           "fetchedAt": "2025-12-31T03:58:58.924Z"
         }
       ],
-      "url": "https://rube.com"
+      "url": "https://rube.com",
+      "image": "https://cdn.beacons.ai/user_content/EhXMGZXk5oYLmlfiHdskQ1sofLI2/profile_therube.png?q=1741022614.483141"
     },
     {
       "@type": "SoftwareApplication",
@@ -133643,7 +133889,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T03:59:01.688Z"
       },
-      "url": "https://www.salesforce.com/products/"
+      "url": "https://www.salesforce.com/products/",
+      "image": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2025/02/Frame-2055246275.jpg?w=1024"
     },
     {
       "@type": "SoftwareApplication",
@@ -134065,7 +134312,8 @@
           "fetchedAt": "2025-12-31T03:59:07.223Z"
         }
       ],
-      "url": "https://www.sanity.io/"
+      "url": "https://www.sanity.io/",
+      "image": "https://cdn.sanity.io/images/3do82whm/next/85765ad960a5a13761600d98d9e46e64da186087-1200x630.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -134093,7 +134341,8 @@
           "fetchedAt": "2025-12-31T11:14:06.433Z"
         }
       ],
-      "url": "https://sap.com"
+      "url": "https://sap.com",
+      "image": "http://www.sap.com/dam/application/shared/images/open-graph/sap-og-blue-nested-anvils-1200x630.jpg.adapt.jpg/1699378143649.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -135483,7 +135732,8 @@
           "fetchedAt": "2025-12-31T11:14:15.681Z"
         }
       ],
-      "url": "https://screenstudio.com"
+      "url": "https://screenstudio.com",
+      "image": "https://screen.studio/og-main-2.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -136625,7 +136875,8 @@
           "fetchedAt": "2025-12-31T11:14:29.936Z"
         }
       ],
-      "url": "https://secureframe.com"
+      "url": "https://secureframe.com",
+      "image": "https://images.prismic.io/secureframe-com/117475ee-fa7b-4205-a14b-53ed735b13c9_meta-img-1200x630.png?auto=compress,format"
     },
     {
       "@type": "SoftwareApplication",
@@ -136811,7 +137062,8 @@
           "fetchedAt": "2025-12-31T04:42:03.887Z"
         }
       ],
-      "url": "https://segment.com"
+      "url": "https://segment.com",
+      "image": "https://segment.com/content/dam/segment/global/en/Home-page/social-image/OgHome-470ccd9554a990c639ff23e47ef287e6.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -137071,7 +137323,8 @@
           "fetchedAt": "2025-12-31T11:14:31.627Z"
         }
       ],
-      "url": "https://sellfy.com"
+      "url": "https://sellfy.com",
+      "image": "https://cdn.prod.website-files.com/6811f03f14c47749be0f02d0/6849a70cf522bf852d943fa2_sellfy-og-min.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -137306,7 +137559,8 @@
           "fetchedAt": "2025-12-31T11:14:31.781Z"
         }
       ],
-      "url": "https://sendbird.com"
+      "url": "https://sendbird.com",
+      "image": "https://sendbird.imgix.net/cms/hero.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -137334,7 +137588,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:14:32.159Z"
       },
-      "url": "https://sendgrid.com"
+      "url": "https://sendgrid.com",
+      "image": "https://sendgrid.com/content/dam/sendgrid/core-assets/social/sendgrid-default-ogimage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -137780,7 +138035,8 @@
           "fetchedAt": "2025-12-31T04:59:57.909Z"
         }
       ],
-      "url": "https://serif.com"
+      "url": "https://serif.com",
+      "image": "https://static.canva.com/static/images/fb_cover-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -138263,7 +138519,8 @@
           "fetchedAt": "2025-12-31T05:08:31.679Z"
         }
       ],
-      "url": "https://sessions.com"
+      "url": "https://sessions.com",
+      "image": "https://api.placid.app/u/xzv5omfg4?&Background[background_color]=331109&Title[text]=Sessions&Title[text_color]=b33d18"
     },
     {
       "@type": "SoftwareApplication",
@@ -138291,7 +138548,8 @@
           "fetchedAt": "2025-12-31T11:14:48.612Z"
         }
       ],
-      "url": "https://sevalla.com"
+      "url": "https://sevalla.com",
+      "image": "https://sevalla.com/opengraph-image.jpg?914a331b391c10bb"
     },
     {
       "@type": "SoftwareApplication",
@@ -138941,7 +139199,8 @@
           "fetchedAt": "2025-12-31T11:15:20.738Z"
         }
       ],
-      "url": "https://shipsy.io"
+      "url": "https://shipsy.io",
+      "image": "https://shipsy.io/wp-content/uploads/2022/01/og-image-2022.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -139715,7 +139974,8 @@
           "fetchedAt": "2025-12-31T11:15:22.433Z"
         }
       ],
-      "url": "https://signagespace.com"
+      "url": "https://signagespace.com",
+      "image": "https://signagespace.com/wp-content/uploads/2021/12/cropped-signage_space_logo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -140444,7 +140704,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:15:23.455Z"
       },
-      "url": "https://siteground.com"
+      "url": "https://siteground.com",
+      "image": "https://eu.siteground.com/img/other/Meta_Image_1200x630_.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -140692,7 +140953,8 @@
           "fetchedAt": "2025-12-31T11:15:25.397Z"
         }
       ],
-      "url": "https://skool.io"
+      "url": "https://skool.io",
+      "image": "https://img.atom.com/story_images/visual_images/logo-image-22914-skool.io.jpg?class=show"
     },
     {
       "@type": "SoftwareApplication",
@@ -140769,7 +141031,8 @@
           "fetchedAt": "2025-12-31T05:49:40.107Z"
         }
       ],
-      "url": "https://www.skype.com/"
+      "url": "https://www.skype.com/",
+      "image": "https://statics.teams.cdn.live.net/evergreen-assets/gather/images/og-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -140914,7 +141177,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T05:49:44.636Z"
       },
-      "url": "https://slack.com"
+      "url": "https://slack.com",
+      "image": "https://a.slack-edge.com/737c9d1/marketing/img/homepage/revamped-24/unfurl/hp-revamp-unfurl.en-GB.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -141933,7 +142197,8 @@
           "fetchedAt": "2025-12-31T11:15:26.512Z"
         }
       ],
-      "url": "https://softr.com"
+      "url": "https://softr.com",
+      "image": "https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/689c7e96d328eeb2fe8ae462_ef6cd317734ff867e87e22b31d02d6b8_Home%20OG.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -142926,7 +143191,8 @@
           "fetchedAt": "2025-12-31T11:15:53.438Z"
         }
       ],
-      "url": "https://soundcloud.com"
+      "url": "https://soundcloud.com",
+      "image": "https://a-v2.sndcdn.com/assets/images/meta/soundcloud-unfurl-square.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -143481,7 +143747,8 @@
           "fetchedAt": "2025-12-31T06:05:22.617Z"
         }
       ],
-      "url": "https://www.speedtest.net/"
+      "url": "https://www.speedtest.net/",
+      "image": "https://www.speedtest.net/images/share-logo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -144038,7 +144305,8 @@
           "fetchedAt": "2025-12-31T06:05:27.013Z"
         }
       ],
-      "url": "https://splashtop.com"
+      "url": "https://splashtop.com",
+      "image": "https://images.ctfassets.net/5i1m3im8l2b5/7EFopXGvxPU7aZrmrrPePq/3eafb67274bff00a4d48f90e44521c2d/hero-static-a-b.png?w=1200&h=630&q=50&fm=png"
     },
     {
       "@type": "SoftwareApplication",
@@ -144243,7 +144511,8 @@
           "fetchedAt": "2025-12-31T06:05:29.814Z"
         }
       ],
-      "url": "https://www.splitwise.com"
+      "url": "https://www.splitwise.com",
+      "image": "https://assets.splitwise.com/assets/core/open-graph-preview-7156d5256fe3f2aa2c032c333f50336f298c88b288a92f2368c8c2011929461e.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -144342,7 +144611,8 @@
           "fetchedAt": "2025-12-31T06:05:33.138Z"
         }
       ],
-      "url": "https://www.spotify.com"
+      "url": "https://www.spotify.com",
+      "image": "https://open.spotifycdn.com/cdn/images/download-page-image-mac.fec937cc.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -144723,7 +144993,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T06:05:37.782Z"
       },
-      "url": "http://www.esat.kuleuven.ac.be/~rijmen/square/"
+      "url": "http://www.esat.kuleuven.ac.be/~rijmen/square/",
+      "image": "https://images.ctfassets.net/2d5q1td6cyxq/7g5Ho2t0G8K9dSpSmSAi66/bc45d5317cba7c8197f822e1cf530d26/PD07750_-_HP_3.0_social_share.png?w=1200&h=630&fit=thumb&fm=jpg&q=90"
     },
     {
       "@type": "SoftwareApplication",
@@ -144751,7 +145022,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T06:05:41.313Z"
       },
-      "url": "https://www.squarespace.com"
+      "url": "https://www.squarespace.com",
+      "image": "http://static1.squarespace.com/static/5134cbefe4b0c6fb04df8065/t/68dafcf54f66db7cfdaec884/1759182069207/2025-homepage-thumbnail.png?format=1500w"
     },
     {
       "@type": "SoftwareApplication",
@@ -146383,7 +146655,8 @@
           "fetchedAt": "2025-12-31T11:15:58.541Z"
         }
       ],
-      "url": "https://statsig.com"
+      "url": "https://statsig.com",
+      "image": "https://www.statsig.com/images/og_image_q1_2025_rev1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -146411,7 +146684,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:15:58.931Z"
       },
-      "url": "https://statuscake.com"
+      "url": "https://statuscake.com",
+      "image": "https://www.statuscake.com/wp-content/uploads/2024/07/cs-og-img.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -146580,7 +146854,8 @@
           "fetchedAt": "2025-12-31T06:26:01.547Z"
         }
       ],
-      "url": "https://store.steampowered.com/mobile"
+      "url": "https://store.steampowered.com/mobile",
+      "image": "https://store.fastly.steamstatic.com/public/images/mobile/localizedimages/web_hero/web_hero_english.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -147160,7 +147435,8 @@
           "fetchedAt": "2025-12-31T11:16:02.810Z"
         }
       ],
-      "url": "https://streamio.com"
+      "url": "https://streamio.com",
+      "image": "https://www.streamio.com/wp-content/uploads/2016/01/Streamio_logo-1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -147247,7 +147523,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T06:43:02.654Z"
       },
-      "url": "https://stripe.com"
+      "url": "https://stripe.com",
+      "image": "https://images.stripeassets.com/fzn2n1nzq965/3AGidihOJl4nH9D1vDjM84/9540155d584be52fc54c443b6efa4ae6/homepage.png?q=80"
     },
     {
       "@type": "SoftwareApplication",
@@ -147424,7 +147701,8 @@
           "fetchedAt": "2025-12-31T11:16:09.144Z"
         }
       ],
-      "url": "https://stytch.com"
+      "url": "https://stytch.com",
+      "image": "https://cdn.sanity.io/images/3jwyzebk/production/ec2290dd0d0880bcfcf705aeb056e6209808b0ef-2400x1260.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -147515,7 +147793,8 @@
           "fetchedAt": "2025-12-31T06:44:14.484Z"
         }
       ],
-      "url": "https://substack.com"
+      "url": "https://substack.com",
+      "image": "https://substackcdn.com/image/fetch/$s_!Xim-!,w_400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Ficons%2Fsubstack%2Ficon.svg"
     },
     {
       "@type": "SoftwareApplication",
@@ -147764,7 +148043,8 @@
           "fetchedAt": "2025-12-31T11:16:09.837Z"
         }
       ],
-      "url": "https://sumsub.com"
+      "url": "https://sumsub.com",
+      "image": "https://sumsub.com/wp/wp-content/uploads/2025/10/og-image-new-main.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -148059,7 +148339,8 @@
           "fetchedAt": "2025-12-31T11:16:10.639Z"
         }
       ],
-      "url": "https://supermetrics.com"
+      "url": "https://supermetrics.com",
+      "image": "https://cdn.sanity.io/images/8ly2m84z/production-2025/eee7774699fe786de151ef9785e5392dc2da9d5a-3840x2160.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -148224,7 +148505,8 @@
           "fetchedAt": "2025-12-31T11:16:10.732Z"
         }
       ],
-      "url": "https://superwhisper.com"
+      "url": "https://superwhisper.com",
+      "image": "https://superwhisper.com/image/og-image2x.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -148415,7 +148697,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T07:02:09.069Z"
       },
-      "url": "https://www.surveymonkey.com/"
+      "url": "https://www.surveymonkey.com/",
+      "image": "https://prod.smassets.net/assets/content/sm/default-og-share-card-2024.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -149613,7 +149896,8 @@
           "fetchedAt": "2025-12-31T11:16:15.814Z"
         }
       ],
-      "url": "https://t3chat.com"
+      "url": "https://t3chat.com",
+      "image": "https://s40vlb3kca.ufs.sh/f/7v4pu1gTNmoZsyZ4fYXtUbqn3AQHWiPTI2GYSfl71vd6trxk.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -149696,7 +149980,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T07:27:37.393Z"
       },
-      "url": "https://www.tableau.com"
+      "url": "https://www.tableau.com",
+      "image": "https://wp.sfdcdigital.com/tableau/en-us/wp-content/uploads/sites/47/2025/01/TableauListImage_1024x512-2.png?w=1024"
     },
     {
       "@type": "SoftwareApplication",
@@ -149776,7 +150061,8 @@
           "fetchedAt": "2025-12-31T11:16:16.255Z"
         }
       ],
-      "url": "https://tableplus.com"
+      "url": "https://tableplus.com",
+      "image": "https://tableplus.com/resources/images/thumbnail@2x.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -150276,7 +150562,8 @@
           "fetchedAt": "2025-12-31T07:28:16.217Z"
         }
       ],
-      "url": "https://tally.co"
+      "url": "https://tally.co",
+      "image": "https://cdn.prod.website-files.com/61b967cd68521a65b6741218/6216b2bb53a026dac8c3a31f_opengraph-img_home_v1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -150867,7 +151154,8 @@
           "fetchedAt": "2025-12-31T11:16:49.631Z"
         }
       ],
-      "url": "https://teachable.com"
+      "url": "https://teachable.com",
+      "image": "https://cdn.prod.website-files.com/687904fb2b26c434698c47e9/68f7dd90eed5bf0a9cb37cd1_teachable-og-main.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -151172,7 +151460,8 @@
           "fetchedAt": "2025-12-31T07:45:10.790Z"
         }
       ],
-      "url": "https://www.telegram.hr/"
+      "url": "https://www.telegram.hr/",
+      "image": "https://www.telegram.hr/wp-content/uploads/2024/10/tg-main-meta.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -152270,7 +152559,8 @@
           "fetchedAt": "2025-12-31T11:16:53.676Z"
         }
       ],
-      "url": "https://testfully.io"
+      "url": "https://testfully.io",
+      "image": "https://testfully.io/images/screenshot-dark.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -152940,7 +153230,8 @@
           "fetchedAt": "2025-12-31T08:10:51.816Z"
         }
       ],
-      "url": "https://www.threads.net/"
+      "url": "https://www.threads.net/",
+      "image": "https://static.cdninstagram.com/rsrc.php/v4/yK/r/-fFyD6YK6t6.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -153456,7 +153747,8 @@
           "fetchedAt": "2025-12-31T11:16:56.968Z"
         }
       ],
-      "url": "https://tigergraph.com"
+      "url": "https://tigergraph.com",
+      "image": "https://www.tigergraph.com/wp-content/uploads/2021/09/TigerGraph_logo_1200x640.png.webp"
     },
     {
       "@type": "SoftwareApplication",
@@ -153819,7 +154111,8 @@
           "fetchedAt": "2025-12-31T11:16:57.396Z"
         }
       ],
-      "url": "https://timecamp.com"
+      "url": "https://timecamp.com",
+      "image": "https://cdn-y.timecamp.com/img/timecamp-time-tracking-software.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -154751,7 +155044,8 @@
           "fetchedAt": "2025-12-31T08:28:46.166Z"
         }
       ],
-      "url": "https://todoist.com"
+      "url": "https://todoist.com",
+      "image": "https://www.todoist.com/static/ogimages/en/og-image-home.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -154779,7 +155073,8 @@
           "fetchedAt": "2025-12-31T11:17:28.327Z"
         }
       ],
-      "url": "https://toggl.com"
+      "url": "https://toggl.com",
+      "image": "https://public-assets.toggl.com/b/static/toggl-track-main-86a903eba7e603cda581878765469d51.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -156198,7 +156493,8 @@
           "fetchedAt": "2025-12-31T08:29:26.186Z"
         }
       ],
-      "url": "https://www.tricount.com/en/"
+      "url": "https://www.tricount.com/en/",
+      "image": "https://framerusercontent.com/images/ARhNuod65ZubRBm2xY26sIsuy0.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -157262,7 +157558,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:29:27.806Z"
       },
-      "url": "http://www.authy.com"
+      "url": "http://www.authy.com",
+      "image": "https://authy.com/content/dam/authy/global/en/legacy/authy-social-share-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -157377,7 +157674,8 @@
           "fetchedAt": "2025-12-31T11:17:29.501Z"
         }
       ],
-      "url": "https://twingate.com"
+      "url": "https://twingate.com",
+      "image": "https://framerusercontent.com/assets/5AsMG3Iz4DjPJbIKvEa72bay4.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -157405,7 +157703,8 @@
           "fetchedAt": "2025-12-31T08:30:02.664Z"
         }
       ],
-      "url": "http://www.thoughtworks-studios.com/agile-test-automation"
+      "url": "http://www.thoughtworks-studios.com/agile-test-automation",
+      "image": "https://twist.com/assets/ogimages/en/og-image-default.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -157604,7 +157903,8 @@
           "fetchedAt": "2025-12-31T11:17:36.742Z"
         }
       ],
-      "url": "https://typefully.com"
+      "url": "https://typefully.com",
+      "image": "https://typefully.com/cards/card.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -157808,7 +158108,8 @@
           "fetchedAt": "2025-12-31T11:17:40.051Z"
         }
       ],
-      "url": "https://typingmind.com"
+      "url": "https://typingmind.com",
+      "image": "https://image.social/get?url=typingmind.com"
     },
     {
       "@type": "SoftwareApplication",
@@ -158400,7 +158701,8 @@
           "fetchedAt": "2025-12-31T11:18:05.471Z"
         }
       ],
-      "url": "https://umbrel.com"
+      "url": "https://umbrel.com",
+      "image": "https://framerusercontent.com/assets/VtFM5q2FUl9bn7DnjXJwicUN3Y.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -159530,7 +159832,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:18:16.333Z"
       },
-      "url": "https://uptimerobot.com"
+      "url": "https://uptimerobot.com",
+      "image": "https://uptimerobot.com/assets/images/ogimage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -159647,7 +159950,8 @@
           "fetchedAt": "2025-12-31T11:18:16.569Z"
         }
       ],
-      "url": "https://upvoty.com"
+      "url": "https://upvoty.com",
+      "image": "https://framerusercontent.com/images/0jKrGULin9fxz7tlOSUsbG0.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -159818,7 +160122,8 @@
           "fetchedAt": "2025-12-31T11:18:16.798Z"
         }
       ],
-      "url": "https://userflow.com"
+      "url": "https://userflow.com",
+      "image": "https://cdn.prod.website-files.com/666bc9172254723eadc4af82/668e64023deb80beb0b106ad_userflow-opengragh.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -159846,7 +160151,8 @@
           "fetchedAt": "2025-12-31T11:18:16.900Z"
         }
       ],
-      "url": "https://userjot.com"
+      "url": "https://userjot.com",
+      "image": "https://img.userjot.com/og/template:blocks?title=UserJot%20-%20Feedback%2C%20Roadmaps%20%26%20Changelogs%20for%20SaaS&theme=light"
     },
     {
       "@type": "SoftwareApplication",
@@ -159903,7 +160209,8 @@
           "fetchedAt": "2025-12-31T11:18:17.263Z"
         }
       ],
-      "url": "https://usersnap.com"
+      "url": "https://usersnap.com",
+      "image": "https://cdn.prod.website-files.com/5ad15d8c3265e9c49b438f4e/64dcd339d90fcc2fc6c64ace_Usersnap%20User%20Feedback%20Platform%202023.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -160162,7 +160469,8 @@
           "fetchedAt": "2025-12-31T08:39:20.745Z"
         }
       ],
-      "url": "https://v0.app"
+      "url": "https://v0.app",
+      "image": "https://v0.app/chat/api/og"
     },
     {
       "@type": "SoftwareApplication",
@@ -160470,7 +160778,8 @@
           "fetchedAt": "2025-12-31T08:40:56.255Z"
         }
       ],
-      "url": "https://vanta.com"
+      "url": "https://vanta.com",
+      "image": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/693c66c494e0178e6fae41c8_OG_default.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -162297,7 +162606,8 @@
           "fetchedAt": "2025-12-31T11:18:31.185Z"
         }
       ],
-      "url": "https://virtuozzo.com"
+      "url": "https://virtuozzo.com",
+      "image": "http://www.virtuozzo.com/wp-content/uploads/2025/04/virtuozzo-logo-social.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -162970,7 +163280,8 @@
           "fetchedAt": "2025-12-31T11:18:32.174Z"
         }
       ],
-      "url": "https://vmware.com"
+      "url": "https://vmware.com",
+      "image": "https://www.vmware.com/media/blt8c9a8aaca0ffd4ac/blt610bb5c81df34a9c/690d80329e551d5a30b6f040/bc-vmw-banner-dark-2800x1000-3.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -163292,7 +163603,8 @@
           "fetchedAt": "2025-12-31T11:18:32.684Z"
         }
       ],
-      "url": "https://voiceflow.com"
+      "url": "https://voiceflow.com",
+      "image": "https://cdn.prod.website-files.com/656f60dc2d85b496beec7c35/682f2673633e6f8589d9be19_voiceflow_ogimage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -164058,7 +164370,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:18:34.549Z"
       },
-      "url": "https://vultr.com"
+      "url": "https://vultr.com",
+      "image": "https://www.vultr.com/_images/og/default.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -164553,7 +164866,8 @@
           "fetchedAt": "2025-12-31T11:18:35.465Z"
         }
       ],
-      "url": "https://wakatime.com"
+      "url": "https://wakatime.com",
+      "image": "https://wakatime.com/static/img/ScreenShots/editor-and-dashboard.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -166011,7 +166325,8 @@
           "fetchedAt": "2025-12-31T08:44:29.784Z"
         }
       ],
-      "url": "https://webflow.com"
+      "url": "https://webflow.com",
+      "image": "https://cdn.prod.website-files.com/66e88746834b80507cdf7933/6706ef3c7215a769229d7aad_features-OG.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -166721,7 +167036,8 @@
           "fetchedAt": "2025-12-31T11:18:54.140Z"
         }
       ],
-      "url": "https://www.whatsapp.com"
+      "url": "https://www.whatsapp.com",
+      "image": "https://static.whatsapp.net/rsrc.php/v4/yo/r/J5gK5AgJ_L5.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -166990,7 +167306,8 @@
           "fetchedAt": "2025-12-31T08:46:14.362Z"
         }
       ],
-      "url": "https://wlo.link/"
+      "url": "https://wlo.link/",
+      "image": "https://contenthub-cdn.streamlabs.com/static/imgs/card-twitch-dual-format-streamlabs-support.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -167117,7 +167434,8 @@
           "fetchedAt": "2025-12-31T08:46:18.093Z"
         }
       ],
-      "url": "https://windows.com"
+      "url": "https://windows.com",
+      "image": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/MSFT-Windows-11-Search-bar?scl=1"
     },
     {
       "@type": "SoftwareApplication",
@@ -167197,7 +167515,8 @@
           "fetchedAt": "2025-12-31T11:18:56.694Z"
         }
       ],
-      "url": "https://windsurf.com"
+      "url": "https://windsurf.com",
+      "image": "https://exafunction.github.io/public/images/website_thumbnails/home.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -167567,7 +167886,8 @@
           "fetchedAt": "2025-12-31T11:18:56.993Z"
         }
       ],
-      "url": "https://wisprflow.com"
+      "url": "https://wisprflow.com",
+      "image": "https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/683c611aba65ade013982bcd_wispr-og-min.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -167663,7 +167983,8 @@
           "fetchedAt": "2025-12-31T08:47:30.499Z"
         }
       ],
-      "url": "https://wix.com"
+      "url": "https://wix.com",
+      "image": "https://static.wixstatic.com/media/0784b1_31d34d128f8b424cb8cb53607fe77c95~mv2.jpg/v1/fill/w_1200,h_630,al_c/0784b1_31d34d128f8b424cb8cb53607fe77c95~mv2.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -168299,7 +168620,8 @@
           "fetchedAt": "2025-12-31T11:18:58.797Z"
         }
       ],
-      "url": "https://workos.com"
+      "url": "https://workos.com",
+      "image": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/627321b887917b110d342e2b_homepage.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -168327,7 +168649,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:49:40.154Z"
       },
-      "url": "https://wpengine.com"
+      "url": "https://wpengine.com",
+      "image": "https://wpmktgatlas.wpengine.com/wp-content/uploads/2024/05/WPE-IMG-Thumbnail-1200x630-1.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -168742,7 +169065,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:50:15.017Z"
       },
-      "url": "https://www.xero.com/"
+      "url": "https://www.xero.com/",
+      "image": "https://www.xero.com/content/dam/xero/pilot-images/opengraph/opengraph-xero.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -169729,7 +170053,8 @@
           "fetchedAt": "2025-12-31T11:19:09.037Z"
         }
       ],
-      "url": "https://ycode.com"
+      "url": "https://ycode.com",
+      "image": "https://assets.ycodeapp.com/assets/app13650/Images/zV4zdVbANFAtvS2f4KsJBl2WU7MumDXPNiZVHzPB-published.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -169897,7 +170222,8 @@
           "fetchedAt": "2025-12-31T11:19:09.444Z"
         }
       ],
-      "url": "https://ynab.com"
+      "url": "https://ynab.com",
+      "image": "https://www.ynabassets.com/assets/img_default_opengraph.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -169925,7 +170251,8 @@
           "fetchedAt": "2025-12-31T11:19:09.764Z"
         }
       ],
-      "url": "https://yodeck.com"
+      "url": "https://yodeck.com",
+      "image": "https://www.yodeck.com/wp-content/uploads/2023/09/Thumb-1.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -170025,7 +170352,8 @@
           "fetchedAt": "2025-12-31T11:19:09.906Z"
         }
       ],
-      "url": "https://youform.com"
+      "url": "https://youform.com",
+      "image": "https://youform.com/assets/images/youform-builder.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -170169,7 +170497,8 @@
           "fetchedAt": "2025-12-31T08:53:36.595Z"
         }
       ],
-      "url": "https://m.youtube.com"
+      "url": "https://m.youtube.com",
+      "image": "https://www.youtube.com/img/desktop/yt_1200.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -170528,7 +170857,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:53:40.782Z"
       },
-      "url": "http://zapier.com"
+      "url": "http://zapier.com",
+      "image": "https://res.cloudinary.com/zapier-media/image/upload/v1745941190/Homepage/og-homepage_zls2qi.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -170809,7 +171139,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:19:12.185Z"
       },
-      "url": "https://www.zendesk.com"
+      "url": "https://www.zendesk.com",
+      "image": "https://d1eipm3vz40hy0.cloudfront.net/images/logos/favicons/zendesk-image.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -170901,7 +171232,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:54:50.169Z"
       },
-      "url": "https://www.zephyrproject.org"
+      "url": "https://www.zephyrproject.org",
+      "image": "https://www.zephyrproject.org/wp-content/uploads/2021/11/zephyr-embeddedworld-2021-snackables-01.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -170982,7 +171314,8 @@
           "fetchedAt": "2025-12-31T11:19:13.819Z"
         }
       ],
-      "url": "https://zerotier.com"
+      "url": "https://zerotier.com",
+      "image": "https://www.zerotier.com/wp-content/uploads/2025/11/ZeroTier-OG-Image.jpg"
     },
     {
       "@type": "SoftwareApplication",
@@ -171351,7 +171684,8 @@
           "fetchedAt": "2025-12-31T08:55:28.583Z"
         }
       ],
-      "url": "https://zoho.com"
+      "url": "https://zoho.com",
+      "image": "https://www.zohowebstatic.com/sites/zweb/images/ogimage/zoho-logo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -171432,7 +171766,8 @@
         "license": "verify",
         "fetchedAt": "2025-12-31T11:19:16.156Z"
       },
-      "url": "https://www.zoho.com/"
+      "url": "https://www.zoho.com/",
+      "image": "https://www.zohowebstatic.com/sites/zweb/images/ogimage/zoho-logo.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -171576,7 +171911,8 @@
         "license": "CC0",
         "fetchedAt": "2025-12-31T08:55:36.845Z"
       },
-      "url": "https://www.zoom.com/"
+      "url": "https://www.zoom.com/",
+      "image": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA=="
     },
     {
       "@type": "SoftwareApplication",
@@ -171920,7 +172256,8 @@
           "fetchedAt": "2025-12-31T08:55:41.961Z"
         }
       ],
-      "url": "https://zuora.com/"
+      "url": "https://zuora.com/",
+      "image": "https://www.zuora.com/wp-content/uploads/2024/06/Social-Share-Zuora_Home.png"
     },
     {
       "@type": "SoftwareApplication",
@@ -171948,7 +172285,8 @@
           "fetchedAt": "2025-12-31T11:19:19.132Z"
         }
       ],
-      "url": "https://zuplo.com"
+      "url": "https://zuplo.com",
+      "image": "https://zuplo.com/og?text=The%20Programmable%20API%20Gateway"
     },
     {
       "@type": "SoftwareApplication",

@@ -410,6 +410,7 @@ interface CatalogProduct {
     fetchedAt?: string;
   };
   url?: string;
+  image?: string;                  // Product logo/image URL (from ogImage)
   manufacturer: string;            // was: vendor_id
   applicationCategory?: {          // was: taxonomies
     technical?: string[];
@@ -500,6 +501,7 @@ interface EnrichedProduct {
     fetchedAt?: string;
   };
   url?: string;
+  image?: string;                  // Product logo/image URL (from ogImage)
   applicationCategory?: string[];
   isOpenSource: boolean;
   maturity?: {
@@ -2021,6 +2023,7 @@ function buildCatalog() {
   let enrichedWithWebSearch = 0;
   let enrichedUrl = 0;
   let enrichedDescription = 0;
+  let enrichedImage = 0;
 
   for (const [identifier, product] of productMap) {
     const wikidata = wikidataLookup.get(identifier);
@@ -2048,6 +2051,13 @@ function buildCatalog() {
         wasEnriched = true;
         enrichmentSource = 'web-search';
       }
+    }
+
+    // Enrich image (from homepage-meta ogImage)
+    if (!product.image && homepage?.ogImage) {
+      product.image = homepage.ogImage;
+      enrichedImage++;
+      wasEnriched = true;
     }
 
     // Enrich description (only if product has placeholder/stub description)
@@ -2145,6 +2155,7 @@ function buildCatalog() {
   console.log(`  - Enriched with Web Search: ${enrichedWithWebSearch}`);
   console.log(`  - URLs added: ${enrichedUrl}`);
   console.log(`  - Descriptions added: ${enrichedDescription}`);
+  console.log(`  - Images added: ${enrichedImage}`);
 
   // === BUILD VENDOR MAP ===
   console.log('\nBuilding vendor catalog...');
