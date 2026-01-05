@@ -175,7 +175,8 @@
       "aliases": [
         "In-Memory",
         "caching",
-        "redis"
+        "redis",
+        "redis-alternatives"
       ]
     },
     "cdn": {
@@ -299,7 +300,8 @@
       },
       "aliases": [
         "container-orchestration",
-        "container-registry"
+        "container-registry",
+        "docker-alternatives"
       ]
     },
     "container-orchestration": {
@@ -326,7 +328,8 @@
         "kubernetes",
         "Container services",
         "Cluster management",
-        "Distributed cloud"
+        "Distributed cloud",
+        "kubernetes-alternatives"
       ]
     },
     "container-registry": {
@@ -425,7 +428,8 @@
         "etl-data-integration",
         "Data processing",
         "web-scraping-tools",
-        "data-pipeline-tools"
+        "data-pipeline-tools",
+        "analytics-alternatives"
       ]
     },
     "database": {
@@ -530,7 +534,8 @@
         "NoSQL",
         "nosql",
         "mongodb",
-        "nosql-document-databases"
+        "nosql-document-databases",
+        "mongodb-alternatives"
       ]
     },
     "document-management": {
@@ -734,7 +739,8 @@
       "aliases": [
         "iaas",
         "cloud-infrastructure",
-        "Cloud services"
+        "Cloud services",
+        "aws-alternatives"
       ]
     },
     "infrastructure-as-code": {
@@ -754,7 +760,8 @@
         "Automation & Configuration",
         "iac",
         "terraform",
-        "infrastructure-as-code-iac"
+        "infrastructure-as-code-iac",
+        "terraform-alternatives"
       ]
     },
     "infrastructure-management": {
@@ -1307,7 +1314,8 @@
         "elasticsearch",
         "search-servers",
         "ai-search-tools",
-        "Search assistance"
+        "Search assistance",
+        "elasticsearch-alternatives"
       ]
     },
     "secrets-management": {
