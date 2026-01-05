@@ -237,7 +237,8 @@
         "cloud-file-sync-share",
         "storage",
         "file-sync",
-        "self-hosted-cloud"
+        "self-hosted-cloud",
+        "dropbox-alternatives"
       ]
     },
     "collaboration": {
@@ -381,7 +382,8 @@
         "website-builder",
         "website-builders",
         "blogging-platforms",
-        "traditional-flat-file-cms"
+        "traditional-flat-file-cms",
+        "wordpress-alternatives"
       ]
     },
     "customer-relationship-management": {
@@ -404,7 +406,8 @@
         "customer-data-platforms",
         "customer-feedback-tools",
         "intercom-alternatives",
-        "hubspot-alternatives"
+        "hubspot-alternatives",
+        "zendesk-alternatives"
       ]
     },
     "data-analytics": {
@@ -1027,7 +1030,8 @@
         "encrypted-communication",
         "live-chat-messaging",
         "notification-infrastructure",
-        "slack-alternatives"
+        "slack-alternatives",
+        "twilio-alternatives"
       ]
     },
     "metrics-monitoring": {
@@ -1101,7 +1105,9 @@
         "uptime-monitoring",
         "Resource monitoring",
         "Workload Observability",
-        "session-replay"
+        "session-replay",
+        "grafana-alternatives",
+        "prometheus-alternatives"
       ]
     },
     "network-security": {
@@ -1277,7 +1283,8 @@
         "event-management",
         "project-management-tools",
         "trello-alternatives",
-        "jira-alternatives"
+        "jira-alternatives",
+        "asana-alternatives"
       ]
     },
     "relational-database": {
@@ -1684,7 +1691,8 @@
       "aliases": [
         "http-server",
         "Web Servers",
-        "reverse-proxy"
+        "reverse-proxy",
+        "nginx-alternatives"
       ]
     },
     "wiki-software": {
