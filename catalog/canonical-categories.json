@@ -76,7 +76,8 @@
         "voice-assistants",
         "speech-synthesis",
         "chatbot-platforms",
-        "browser-automation-for-ai"
+        "browser-automation-for-ai",
+        "google-translate"
       ]
     },
     "baas": {
@@ -386,7 +387,8 @@
         "blogging-platforms",
         "traditional-flat-file-cms",
         "wordpress-alternatives",
-        "medium"
+        "medium",
+        "substack"
       ]
     },
     "customer-relationship-management": {
@@ -590,7 +592,8 @@
         "stripe-alternatives",
         "shopify-alternatives",
         "full-stack-e-commerce",
-        "fintech-infrastructure"
+        "fintech-infrastructure",
+        "patreon"
       ]
     },
     "e-learning": {
@@ -979,7 +982,8 @@
         "design-prototyping",
         "ui-ux-design",
         "video-editors",
-        "adobe-premiere-pro"
+        "adobe-premiere-pro",
+        "adobe-after-effects"
       ]
     },
     "media-server": {
@@ -1051,7 +1055,8 @@
         "notification-infrastructure",
         "slack-alternatives",
         "twilio-alternatives",
-        "push-notification"
+        "push-notification",
+        "discord"
       ]
     },
     "metrics-monitoring": {
@@ -1455,7 +1460,10 @@
       "aliases": [
         "forum",
         "community-platform",
-        "decentralized-social-networks"
+        "decentralized-social-networks",
+        "reddit",
+        "facebook",
+        "twitter"
       ]
     },
     "software-development-tool": {
