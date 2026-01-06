@@ -595,7 +595,8 @@
         "shopify-alternatives",
         "full-stack-e-commerce",
         "fintech-infrastructure",
-        "patreon"
+        "patreon",
+        "google-play"
       ]
     },
     "e-learning": {
@@ -847,7 +848,9 @@
         "microsoft-onenote",
         "read-it-later-apps",
         "rss-readers",
-        "notion-alternatives"
+        "notion-alternatives",
+        "pocket",
+        "google-news"
       ]
     },
     "llm-inference": {
@@ -988,7 +991,8 @@
         "adobe-after-effects",
         "adobe-photoshop",
         "adobe-illustrator",
-        "adobe-lightroom"
+        "adobe-lightroom",
+        "adobe-indesign"
       ]
     },
     "media-server": {
@@ -1011,7 +1015,8 @@
         "youtube",
         "media-and-streaming",
         "audible",
-        "steam"
+        "steam",
+        "soundcloud"
       ]
     },
     "message-queue": {
@@ -1063,7 +1068,8 @@
         "slack-alternatives",
         "twilio-alternatives",
         "push-notification",
-        "discord"
+        "discord",
+        "slack"
       ]
     },
     "metrics-monitoring": {
@@ -1471,7 +1477,9 @@
         "reddit",
         "facebook",
         "twitter",
-        "meetup"
+        "meetup",
+        "instagram",
+        "linkedin"
       ]
     },
     "software-development-tool": {
