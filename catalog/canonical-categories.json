@@ -850,7 +850,8 @@
         "rss-readers",
         "notion-alternatives",
         "pocket",
-        "google-news"
+        "google-news",
+        "endnote"
       ]
     },
     "llm-inference": {
@@ -992,7 +993,10 @@
         "adobe-photoshop",
         "adobe-illustrator",
         "adobe-lightroom",
-        "adobe-indesign"
+        "adobe-indesign",
+        "imgur",
+        "photobucket",
+        "google-fonts"
       ]
     },
     "media-server": {
@@ -1016,7 +1020,8 @@
         "media-and-streaming",
         "audible",
         "steam",
-        "soundcloud"
+        "soundcloud",
+        "minecraft"
       ]
     },
     "message-queue": {
@@ -1146,7 +1151,8 @@
         "session-replay",
         "grafana-alternatives",
         "prometheus-alternatives",
-        "error-tracking"
+        "error-tracking",
+        "speedtest.net"
       ]
     },
     "network-security": {
@@ -1324,7 +1330,8 @@
         "trello-alternatives",
         "jira-alternatives",
         "asana-alternatives",
-        "project-work-management"
+        "project-work-management",
+        "easychair"
       ]
     },
     "relational-database": {
@@ -1415,7 +1422,8 @@
         "password-managers",
         "privacy-tools",
         "compliance-automation",
-        "captcha-bot-protection"
+        "captcha-bot-protection",
+        "keybase"
       ]
     },
     "serverless-functions": {
@@ -1479,7 +1487,8 @@
         "twitter",
         "meetup",
         "instagram",
-        "linkedin"
+        "linkedin",
+        "change.org"
       ]
     },
     "software-development-tool": {
