@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Software Products (Lite)",
   "description": "Minimal product data for PWA search, filtering, and selection",
-  "numberOfItems": 4639,
+  "numberOfItems": 4640,
   "itemListElement": [
     {
       "identifier": "0-finance",
@@ -44,7 +44,8 @@
       "applicationCategory": {
         "technical": [
           "control-panels",
-          "container-management"
+          "container-management",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
@@ -235,13 +236,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "control-panels"
+          "control-panels",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -324,13 +329,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "feature-flags"
+          "feature-flags",
+          "devops"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -692,7 +704,8 @@
       "applicationCategory": {
         "technical": [
           "automation",
-          "api-integration"
+          "api-integration",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -701,7 +714,8 @@
           "web"
         ],
         "developer": [
-          "automation"
+          "automation",
+          "api-gateway"
         ]
       },
       "tags": [
@@ -763,13 +777,22 @@
       "applicationCategory": {
         "technical": [
           "ai-data-platforms",
-          "vector-databases"
+          "vector-databases",
+          "automation",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ml-platform",
+          "vector-database"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -802,7 +825,8 @@
           "automation",
           "low-code-platform",
           "workflow-automation",
-          "api-integration"
+          "api-integration",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -813,6 +837,9 @@
         "business": [
           "development",
           "productivity"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -878,13 +905,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "budgeting-apps"
+          "budgeting-apps",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -1147,7 +1178,8 @@
         "technical": [
           "collaboration",
           "collaborative-notes-wikis",
-          "whiteboarding"
+          "whiteboarding",
+          "wiki-software"
         ],
         "platforms": [
           "windows",
@@ -1156,7 +1188,8 @@
           "web"
         ],
         "business": [
-          "collaboration"
+          "collaboration",
+          "content-management"
         ]
       },
       "tags": [
@@ -1529,13 +1562,20 @@
         "technical": [
           "application-security",
           "vulnerability-scanning",
-          "threat-intelligence"
+          "threat-intelligence",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -1774,7 +1814,8 @@
           "invoicing-payments",
           "accounting-software",
           "expense-management",
-          "e-commerce"
+          "e-commerce",
+          "finance"
         ],
         "platforms": [
           "windows",
@@ -2390,7 +2431,8 @@
           "frontend-developer",
           "headless-commerce",
           "frontend-e-commerce-solutions",
-          "software-development-tool"
+          "software-development-tool",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
@@ -2399,7 +2441,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "sales"
         ]
       },
       "tags": [
@@ -2474,6 +2517,12 @@
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -4417,13 +4466,17 @@
         "technical": [
           "knowledge-management",
           "internal-knowledge-bases",
-          "qa-platforms"
+          "qa-platforms",
+          "wiki-software"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -5150,7 +5203,17 @@
         "cncf-landscape"
       ],
       "vendorCountry": "US",
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "apache-zeppelin",
@@ -5437,7 +5500,8 @@
         "technical": [
           "low-code-platform",
           "workflow-automation",
-          "nosql-document-databases"
+          "nosql-document-databases",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -5448,6 +5512,9 @@
         "business": [
           "development",
           "productivity"
+        ],
+        "developer": [
+          "document-database"
         ]
       },
       "tags": [
@@ -5535,7 +5602,8 @@
       "applicationCategory": {
         "technical": [
           "software-development-tool",
-          "ai-app-website-builders"
+          "ai-app-website-builders",
+          "low-code-platform"
         ],
         "platforms": [
           "windows",
@@ -5617,7 +5685,8 @@
           "knowledge-management",
           "task-management",
           "collaborative-notes-wikis",
-          "project-management"
+          "project-management",
+          "wiki-software"
         ],
         "platforms": [
           "windows",
@@ -6985,13 +7054,19 @@
       "applicationCategory": {
         "technical": [
           "feedback-feature-request-management",
-          "community-feedback-platforms"
+          "community-feedback-platforms",
+          "project-management",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management",
+          "sales"
         ]
       },
       "tags": [
@@ -7449,7 +7524,8 @@
         "technical": [
           "low-code-platform",
           "workflow-automation",
-          "browser-automation"
+          "browser-automation",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -7460,6 +7536,9 @@
         "business": [
           "development",
           "productivity"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -7489,7 +7568,8 @@
       "applicationCategory": {
         "technical": [
           "workflow-automation",
-          "api-integration"
+          "api-integration",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -7499,6 +7579,9 @@
         ],
         "business": [
           "productivity"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -7526,7 +7609,8 @@
           "cloud-cost-optimization",
           "event-streaming-platforms",
           "message-queues",
-          "messaging"
+          "messaging",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
@@ -7538,7 +7622,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "operations"
         ]
       },
       "tags": [
@@ -7570,13 +7655,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "subscription-billing-management"
+          "subscription-billing-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -11983,13 +12072,17 @@
       "applicationCategory": {
         "technical": [
           "headless-commerce",
-          "full-stack-e-commerce"
+          "full-stack-e-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -12090,13 +12183,17 @@
       "applicationCategory": {
         "technical": [
           "fintech-infrastructure",
-          "financial-risk-management"
+          "financial-risk-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -12580,7 +12677,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "beremiz",
@@ -13037,7 +13144,8 @@
           "web"
         ],
         "developer": [
-          "waf"
+          "waf",
+          "secrets-management"
         ],
         "business": [
           "security"
@@ -13187,7 +13295,8 @@
         "technical": [
           "productivity-utilities",
           "application-security",
-          "business-application"
+          "business-application",
+          "security"
         ],
         "platforms": [
           "windows",
@@ -13196,7 +13305,11 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
         ]
       },
       "tags": [
@@ -13281,13 +13394,17 @@
       "applicationCategory": {
         "technical": [
           "browser-extensions",
-          "workspace-organizers"
+          "workspace-organizers",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -13439,13 +13556,17 @@
       "vendorCountry": "GB",
       "applicationCategory": {
         "technical": [
-          "decentralized-social-networks"
+          "decentralized-social-networks",
+          "social-networking"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "communication"
         ]
       }
     },
@@ -13527,7 +13648,9 @@
         "technical": [
           "paas",
           "development-environments",
-          "ai-app-website-builders"
+          "ai-app-website-builders",
+          "software-development-tool",
+          "low-code-platform"
         ],
         "platforms": [
           "windows",
@@ -13539,7 +13662,8 @@
           "serverless-functions"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -13645,13 +13769,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "media-and-streaming"
+          "media-and-streaming",
+          "media-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -13972,13 +14100,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "web-browsers"
+          "web-browsers",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -14021,13 +14153,21 @@
       "applicationCategory": {
         "technical": [
           "web-browsers",
-          "browser-automation-for-ai"
+          "browser-automation-for-ai",
+          "web-browser",
+          "automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -14055,13 +14195,17 @@
       "applicationCategory": {
         "technical": [
           "browser-automation-for-ai",
-          "browser-automation"
+          "browser-automation",
+          "automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -14124,13 +14268,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-clients"
+          "api-clients",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -14327,13 +14475,20 @@
       "applicationCategory": {
         "technical": [
           "monitoring-observability",
-          "error-tracking"
+          "error-tracking",
+          "monitoring"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
         ]
       }
     },
@@ -14792,13 +14947,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "compliance-automation"
+          "compliance-automation",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -14836,7 +14998,11 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "operations"
+        ],
+        "developer": [
+          "metrics-monitoring"
         ]
       },
       "tags": [
@@ -15230,13 +15396,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "screen-recording"
+          "screen-recording",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -16061,7 +16231,8 @@
           "block-storage",
           "distributed-storage",
           "database",
-          "storage"
+          "storage",
+          "object-storage"
         ],
         "platforms": [
           "windows",
@@ -16071,7 +16242,8 @@
         ],
         "developer": [
           "block-storage",
-          "relational-database"
+          "relational-database",
+          "object-storage"
         ],
         "business": [
           "operations"
@@ -16107,7 +16279,8 @@
           "secrets-management",
           "authorization-permissions",
           "application-security",
-          "security"
+          "security",
+          "identity-and-access-management"
         ],
         "platforms": [
           "windows",
@@ -16338,13 +16511,17 @@
       "applicationCategory": {
         "technical": [
           "technical-writing-platforms",
-          "changelog-generators"
+          "changelog-generators",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -16544,7 +16721,8 @@
         "technical": [
           "messaging",
           "helpdesk-software",
-          "live-chat-messaging"
+          "live-chat-messaging",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
@@ -16556,7 +16734,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "sales"
         ]
       },
       "tags": [
@@ -16728,7 +16907,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "sales"
         ]
       },
       "tags": [
@@ -17404,7 +17584,8 @@
           "team-chat-messaging",
           "encrypted-communication",
           "decentralized-social-networks",
-          "messaging"
+          "messaging",
+          "social-networking"
         ],
         "platforms": [
           "windows",
@@ -17734,13 +17915,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "course-creation-platforms"
+          "course-creation-platforms",
+          "e-learning"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "education"
         ]
       },
       "tags": [
@@ -17840,13 +18025,19 @@
       "applicationCategory": {
         "technical": [
           "feedback-feature-request-management",
-          "community-feedback-platforms"
+          "community-feedback-platforms",
+          "project-management",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management",
+          "sales"
         ]
       },
       "tags": [
@@ -18068,13 +18259,17 @@
       "applicationCategory": {
         "technical": [
           "ai-coding-agents",
-          "ai-assisted-coding"
+          "ai-assisted-coding",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -19370,7 +19565,8 @@
         "technical": [
           "bookmark-managers",
           "browser-extensions",
-          "knowledge-management"
+          "knowledge-management",
+          "web-browser"
         ],
         "platforms": [
           "windows",
@@ -19379,7 +19575,8 @@
           "web"
         ],
         "business": [
-          "content-management"
+          "content-management",
+          "development"
         ]
       },
       "tags": [
@@ -20065,6 +20262,9 @@
         ],
         "developer": [
           "container-registry"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -20618,13 +20818,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "compliance-automation"
+          "compliance-automation",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -21770,7 +21977,8 @@
         "technical": [
           "paas",
           "control-panels",
-          "cloud-infrastructure-management"
+          "cloud-infrastructure-management",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
@@ -22241,7 +22449,8 @@
         "technical": [
           "messaging",
           "helpdesk-software",
-          "live-chat-messaging"
+          "live-chat-messaging",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
@@ -22253,7 +22462,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "sales"
         ]
       },
       "tags": [
@@ -22394,13 +22604,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "course-creation-platforms"
+          "course-creation-platforms",
+          "e-learning"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "education"
         ]
       },
       "tags": [
@@ -22452,7 +22666,8 @@
         "technical": [
           "cloud-storage",
           "cloud-storage",
-          "security-privacy"
+          "security-privacy",
+          "security"
         ],
         "platforms": [
           "windows",
@@ -22461,7 +22676,11 @@
           "web"
         ],
         "business": [
-          "storage"
+          "storage",
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
         ]
       },
       "tags": [
@@ -22697,7 +22916,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
     },
     {
       "identifier": "crawl4ai",
@@ -24730,7 +24956,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "deepflow",
@@ -24745,10 +24981,12 @@
       ],
       "applicationCategory": {
         "developer": [
-          "observability"
+          "observability",
+          "ml-platform"
         ],
         "technical": [
-          "monitoring"
+          "monitoring",
+          "automation"
         ],
         "business": [
           "analytics"
@@ -24868,6 +25106,9 @@
         ],
         "business": [
           "security"
+        ],
+        "developer": [
+          "vpn"
         ]
       },
       "tags": [
@@ -25590,7 +25831,8 @@
           "development"
         ],
         "developer": [
-          "ci-cd"
+          "ci-cd",
+          "infrastructure-as-code"
         ]
       },
       "tags": [
@@ -26200,7 +26442,14 @@
         "cncf-landscape"
       ],
       "vendorCountry": "US",
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
     },
     {
       "identifier": "docker-socket-proxy",
@@ -26366,13 +26615,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "e-signature-platforms"
+          "e-signature-platforms",
+          "e-signature"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "productivity"
         ]
       },
       "tags": [
@@ -26489,6 +26742,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "productivity"
         ]
       },
       "tags": [
@@ -26639,7 +26895,8 @@
         "technical": [
           "devops",
           "paas",
-          "control-panels"
+          "control-panels",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
@@ -26871,13 +27128,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "email-platforms"
+          "email-platforms",
+          "email-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -27056,7 +27317,8 @@
       "applicationCategory": {
         "technical": [
           "data-analytics",
-          "design-prototyping"
+          "design-prototyping",
+          "media-management"
         ],
         "platforms": [
           "windows",
@@ -27065,7 +27327,8 @@
           "web"
         ],
         "business": [
-          "analytics"
+          "analytics",
+          "content-management"
         ]
       },
       "tags": [
@@ -28324,7 +28587,9 @@
         ],
         "developer": [
           "metrics-monitoring",
-          "relational-database"
+          "relational-database",
+          "search-engine",
+          "document-database"
         ],
         "business": [
           "operations"
@@ -28817,7 +29082,8 @@
           "paas",
           "baas",
           "development-environments",
-          "web-framework"
+          "web-framework",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -28830,7 +29096,8 @@
           "serverless-functions"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -30182,7 +30449,8 @@
         "technical": [
           "accounting-software",
           "expense-management",
-          "accounting-and-erp"
+          "accounting-and-erp",
+          "finance"
         ],
         "platforms": [
           "windows",
@@ -30764,13 +31032,20 @@
       "applicationCategory": {
         "technical": [
           "feature-flags",
-          "build-deployment"
+          "build-deployment",
+          "devops"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -30830,13 +31105,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "feature-flags"
+          "feature-flags",
+          "devops"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "ci-cd"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -30901,13 +31183,17 @@
       "applicationCategory": {
         "technical": [
           "nosql-document-databases",
-          "database-proxies"
+          "database-proxies",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "document-database"
         ]
       },
       "tags": [
@@ -30964,6 +31250,15 @@
           "windows",
           "macos",
           "linux"
+        ],
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
         ]
       }
     },
@@ -30983,13 +31278,18 @@
         "technical": [
           "project-management",
           "feedback-feature-request-management",
-          "community-feedback-platforms"
+          "community-feedback-platforms",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management",
+          "sales"
         ]
       },
       "tags": [
@@ -31214,13 +31514,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "budgeting-apps"
+          "budgeting-apps",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -31487,13 +31791,17 @@
       "applicationCategory": {
         "technical": [
           "api-clients",
-          "api-documentation-generators"
+          "api-documentation-generators",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -31679,6 +31987,9 @@
         ],
         "business": [
           "security"
+        ],
+        "developer": [
+          "vpn"
         ]
       },
       "tags": [
@@ -31777,13 +32088,17 @@
       "applicationCategory": {
         "technical": [
           "agile-project-management",
-          "project-work-management"
+          "project-work-management",
+          "project-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management"
         ]
       },
       "tags": [
@@ -32113,13 +32428,19 @@
       "applicationCategory": {
         "technical": [
           "subscription-billing-management",
-          "cloud-cost-optimization"
+          "cloud-cost-optimization",
+          "e-commerce",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales",
+          "operations"
         ]
       },
       "tags": [
@@ -32301,13 +32622,17 @@
       "applicationCategory": {
         "technical": [
           "software-development-tool",
-          "web-browsers"
+          "web-browsers",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -32857,13 +33182,17 @@
       "applicationCategory": {
         "technical": [
           "payment-infrastructure",
-          "fintech-infrastructure"
+          "fintech-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       }
     },
@@ -32884,13 +33213,21 @@
           "customer-relationship-management",
           "feedback-feature-request-management",
           "form-builders",
-          "survey-tools"
+          "survey-tools",
+          "project-management",
+          "low-code-platform",
+          "business-application"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management",
+          "development",
+          "productivity"
         ]
       },
       "tags": [
@@ -32917,13 +33254,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "form-builders"
+          "form-builders",
+          "low-code-platform"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -33234,7 +33575,8 @@
           "accounting-software",
           "expense-management",
           "accounting-and-erp",
-          "e-commerce"
+          "e-commerce",
+          "finance"
         ],
         "platforms": [
           "windows",
@@ -33349,7 +33691,8 @@
       "applicationCategory": {
         "technical": [
           "messaging",
-          "helpdesk-software"
+          "helpdesk-software",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
@@ -33361,7 +33704,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "sales"
         ]
       },
       "tags": [
@@ -33637,7 +33981,8 @@
           "customer-relationship-management",
           "messaging",
           "email-platforms",
-          "helpdesk-software"
+          "helpdesk-software",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -33649,7 +33994,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "sales"
         ]
       },
       "tags": [
@@ -33678,13 +34024,17 @@
       "applicationCategory": {
         "technical": [
           "project-work-management",
-          "workspace-organizers"
+          "workspace-organizers",
+          "project-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management"
         ]
       },
       "tags": [
@@ -34273,7 +34623,8 @@
       "applicationCategory": {
         "technical": [
           "cloud-storage",
-          "distributed-storage"
+          "distributed-storage",
+          "object-storage"
         ],
         "platforms": [
           "windows",
@@ -34283,6 +34634,9 @@
         ],
         "business": [
           "storage"
+        ],
+        "developer": [
+          "object-storage"
         ]
       },
       "tags": [
@@ -34920,13 +35274,17 @@
       "applicationCategory": {
         "technical": [
           "investment-tracking",
-          "finance-fintech"
+          "finance-fintech",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -35056,13 +35414,17 @@
       ],
       "applicationCategory": {
         "technical": [
-          "design-prototyping"
+          "design-prototyping",
+          "media-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       }
     },
@@ -35594,6 +35956,9 @@
         ],
         "developer": [
           "container-registry"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -37743,7 +38108,8 @@
         "technical": [
           "design-prototyping",
           "ui-ux-design",
-          "monitoring"
+          "monitoring",
+          "media-management"
         ],
         "platforms": [
           "windows",
@@ -37755,7 +38121,8 @@
           "observability"
         ],
         "business": [
-          "analytics"
+          "analytics",
+          "content-management"
         ]
       },
       "tags": [
@@ -38090,7 +38457,8 @@
         "technical": [
           "low-code-platform",
           "design-prototyping",
-          "ui-ux-design"
+          "ui-ux-design",
+          "media-management"
         ],
         "platforms": [
           "windows",
@@ -38099,7 +38467,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "content-management"
         ]
       },
       "tags": [
@@ -38289,7 +38658,8 @@
         "technical": [
           "product-analytics",
           "feature-flags",
-          "monitoring"
+          "monitoring",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -38298,10 +38668,12 @@
           "web"
         ],
         "developer": [
-          "metrics-monitoring"
+          "metrics-monitoring",
+          "ci-cd"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -38481,7 +38853,8 @@
           "invoicing-payments",
           "payment-infrastructure",
           "course-creation-platforms",
-          "e-commerce"
+          "e-commerce",
+          "e-learning"
         ],
         "platforms": [
           "windows",
@@ -38490,7 +38863,8 @@
           "web"
         ],
         "business": [
-          "sales"
+          "sales",
+          "education"
         ]
       }
     },
@@ -38879,7 +39253,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
     },
     {
       "identifier": "hardensysvol",
@@ -39019,7 +39400,8 @@
         "technical": [
           "productivity-utilities",
           "browser-extensions",
-          "business-application"
+          "business-application",
+          "web-browser"
         ],
         "platforms": [
           "windows",
@@ -39028,7 +39410,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
         ]
       },
       "tags": [
@@ -39151,7 +39534,8 @@
         ],
         "developer": [
           "serverless-functions",
-          "ci-cd"
+          "ci-cd",
+          "infrastructure-as-code"
         ],
         "business": [
           "operations",
@@ -39449,13 +39833,22 @@
       "applicationCategory": {
         "technical": [
           "security-privacy",
-          "web-browsers"
+          "web-browsers",
+          "security",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security",
+          "development"
         ]
       },
       "tags": [
@@ -39569,13 +39962,22 @@
       "applicationCategory": {
         "technical": [
           "helpdesk-software",
-          "live-chat-messaging"
+          "live-chat-messaging",
+          "customer-relationship-management",
+          "messaging"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales",
+          "communication"
+        ],
+        "developer": [
+          "message-queue"
         ]
       }
     },
@@ -39737,7 +40139,8 @@
       "applicationCategory": {
         "technical": [
           "low-code-platform",
-          "chatbot-platforms"
+          "chatbot-platforms",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -39747,6 +40150,9 @@
         ],
         "business": [
           "development"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -39775,13 +40181,17 @@
       "applicationCategory": {
         "technical": [
           "decentralized-social-networks",
-          "web3-platforms"
+          "web3-platforms",
+          "social-networking"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -39813,7 +40223,8 @@
         "technical": [
           "low-code-platform",
           "form-builders",
-          "survey-tools"
+          "survey-tools",
+          "business-application"
         ],
         "platforms": [
           "windows",
@@ -39822,7 +40233,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "productivity"
         ]
       },
       "tags": [
@@ -40241,6 +40653,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -40275,13 +40690,17 @@
       ],
       "applicationCategory": {
         "technical": [
-          "api-clients"
+          "api-clients",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -40608,13 +41027,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-clients"
+          "api-clients",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -40788,7 +41211,8 @@
         "technical": [
           "project-management",
           "collaboration",
-          "video-conferencing-virtual-office"
+          "video-conferencing-virtual-office",
+          "video-conferencing"
         ],
         "platforms": [
           "windows",
@@ -40892,13 +41316,17 @@
       "applicationCategory": {
         "technical": [
           "fintech-infrastructure",
-          "trading-bots"
+          "trading-bots",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -41112,13 +41540,17 @@
       "applicationCategory": {
         "technical": [
           "payment-infrastructure",
-          "fintech-infrastructure"
+          "fintech-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -41253,13 +41685,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "email-platforms"
+          "email-platforms",
+          "email-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -41984,7 +42420,8 @@
       "applicationCategory": {
         "technical": [
           "automation",
-          "email-clients"
+          "email-clients",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -41994,6 +42431,9 @@
         ],
         "developer": [
           "automation"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -42173,13 +42613,20 @@
       "applicationCategory": {
         "technical": [
           "application-security",
-          "secrets-platforms"
+          "secrets-platforms",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -42257,7 +42704,8 @@
           "observability",
           "serverless-functions",
           "automation",
-          "message-queue"
+          "message-queue",
+          "metrics-monitoring"
         ],
         "business": [
           "analytics",
@@ -42549,13 +42997,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-clients"
+          "api-clients",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -42718,7 +43170,8 @@
       "applicationCategory": {
         "technical": [
           "baas",
-          "nosql-document-databases"
+          "nosql-document-databases",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -42727,7 +43180,8 @@
           "web"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "document-database"
         ]
       },
       "tags": [
@@ -42954,13 +43408,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "media-and-streaming"
+          "media-and-streaming",
+          "media-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -43010,7 +43468,8 @@
           "invoicing-payments",
           "expense-management",
           "freelancer-tools",
-          "e-commerce"
+          "e-commerce",
+          "finance"
         ],
         "platforms": [
           "windows",
@@ -43019,7 +43478,8 @@
           "web"
         ],
         "business": [
-          "sales"
+          "sales",
+          "finance"
         ]
       },
       "tags": [
@@ -44313,6 +44773,12 @@
           "macos",
           "linux",
           "web"
+        ],
+        "technical": [
+          "video-conferencing"
+        ],
+        "business": [
+          "collaboration"
         ]
       },
       "tags": [
@@ -45386,13 +45852,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "project-work-management"
+          "project-work-management",
+          "project-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management"
         ]
       },
       "tags": [
@@ -45564,13 +46034,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "screen-recording"
+          "screen-recording",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -45957,7 +46431,11 @@
           "web"
         ],
         "technical": [
-          "video-editors"
+          "video-editors",
+          "media-management"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -46044,11 +46522,13 @@
           "web"
         ],
         "developer": [
-          "observability"
+          "observability",
+          "metrics-monitoring"
         ],
         "business": [
           "analytics",
-          "productivity"
+          "productivity",
+          "operations"
         ]
       },
       "tags": [
@@ -46142,7 +46622,8 @@
         "technical": [
           "secure-encrypted-notes",
           "password-managers",
-          "document-management"
+          "document-management",
+          "security"
         ],
         "platforms": [
           "windows",
@@ -46151,7 +46632,11 @@
           "web"
         ],
         "business": [
-          "content-management"
+          "content-management",
+          "security"
+        ],
+        "developer": [
+          "secrets-management"
         ]
       },
       "tags": [
@@ -46227,7 +46712,8 @@
           "web"
         ],
         "business": [
-          "marketing"
+          "marketing",
+          "communication"
         ]
       },
       "tags": [
@@ -46246,13 +46732,20 @@
       "applicationCategory": {
         "technical": [
           "status-pages",
-          "uptime-monitoring"
+          "uptime-monitoring",
+          "monitoring"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -46594,7 +47087,8 @@
       "applicationCategory": {
         "technical": [
           "content-management-system",
-          "web-frameworks"
+          "web-frameworks",
+          "web-framework"
         ],
         "platforms": [
           "windows",
@@ -46604,6 +47098,9 @@
         ],
         "business": [
           "content-management"
+        ],
+        "developer": [
+          "web-framework"
         ]
       },
       "tags": [
@@ -46679,7 +47176,8 @@
         "technical": [
           "automation",
           "knowledge-management",
-          "ai-search-tools"
+          "ai-search-tools",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -46688,7 +47186,8 @@
           "web"
         ],
         "developer": [
-          "automation"
+          "automation",
+          "search-engine"
         ],
         "business": [
           "content-management"
@@ -47343,13 +47842,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "cloud-cost-optimization"
+          "cloud-cost-optimization",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -47776,7 +48279,11 @@
           "web"
         ],
         "technical": [
-          "design-prototyping"
+          "design-prototyping",
+          "media-management"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -48586,7 +49093,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "kubeflow-spark-operator",
@@ -49897,13 +50414,17 @@
       "vendorCountry": "US",
       "applicationCategory": {
         "technical": [
-          "web-browsers"
+          "web-browsers",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -49923,13 +50444,17 @@
       "applicationCategory": {
         "technical": [
           "subscription-billing-management",
-          "payment-infrastructure"
+          "payment-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -49998,7 +50523,8 @@
         "technical": [
           "llm-application-frameworks",
           "ai-data-platforms",
-          "web-framework"
+          "web-framework",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -50007,7 +50533,11 @@
           "web"
         ],
         "developer": [
-          "web-framework"
+          "web-framework",
+          "ml-platform"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -50099,7 +50629,8 @@
         "technical": [
           "llm-application-frameworks",
           "ai-integration",
-          "web-framework"
+          "web-framework",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -50108,7 +50639,11 @@
           "web"
         ],
         "developer": [
-          "web-framework"
+          "web-framework",
+          "ml-platform"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -50145,7 +50680,8 @@
         "technical": [
           "productivity-utilities",
           "browser-extensions",
-          "business-application"
+          "business-application",
+          "web-browser"
         ],
         "platforms": [
           "windows",
@@ -50154,7 +50690,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
         ]
       },
       "tags": [
@@ -50506,13 +51043,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "course-creation-platforms"
+          "course-creation-platforms",
+          "e-learning"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "education"
         ]
       },
       "tags": [
@@ -50748,7 +51289,11 @@
           "web"
         ],
         "developer": [
-          "automation"
+          "automation",
+          "ml-platform"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -51127,13 +51672,17 @@
         "technical": [
           "browser-automation-for-ai",
           "browser-automation",
-          "scraping-platforms-sdks"
+          "scraping-platforms-sdks",
+          "automation"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -51241,7 +51790,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "productivity"
         ]
       },
       "tags": [
@@ -51360,7 +51910,8 @@
         "technical": [
           "productivity-utilities",
           "browser-extensions",
-          "business-application"
+          "business-application",
+          "web-browser"
         ],
         "platforms": [
           "windows",
@@ -51369,7 +51920,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
         ]
       },
       "tags": [
@@ -52092,7 +52644,17 @@
         "cncf-landscape"
       ],
       "vendorCountry": "US",
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "llm-gateway",
@@ -52327,13 +52889,19 @@
       "applicationCategory": {
         "technical": [
           "feedback-feature-request-management",
-          "community-feedback-platforms"
+          "community-feedback-platforms",
+          "project-management",
+          "customer-relationship-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management",
+          "sales"
         ]
       },
       "tags": [
@@ -52844,13 +53412,17 @@
       "vendorCountry": "NO",
       "applicationCategory": {
         "technical": [
-          "video-editors"
+          "video-editors",
+          "media-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -53951,13 +54523,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "search-servers"
+          "search-servers",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -54087,13 +54663,20 @@
       "applicationCategory": {
         "technical": [
           "security-privacy",
-          "financial-fraud-detection"
+          "financial-fraud-detection",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -54323,7 +54906,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "communication"
         ]
       },
       "tags": [
@@ -54740,13 +55324,17 @@
       "applicationCategory": {
         "technical": [
           "budgeting-apps",
-          "investment-tracking"
+          "investment-tracking",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -54884,13 +55472,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "headless-commerce"
+          "headless-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -55047,13 +55639,20 @@
         "technical": [
           "database",
           "search-servers",
-          "developer-tools"
+          "developer-tools",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -55088,6 +55687,31 @@
       }
     },
     {
+      "identifier": "mem-courrier",
+      "name": "MEM courrier",
+      "manufacturer": "mem-courrier",
+      "isOpenSource": true,
+      "riskLevel": null,
+      "assessmentMethod": "none",
+      "maxSourceTrustLevel": 5,
+      "vettedBy": [
+        "sill-france"
+      ],
+      "applicationCategory": {
+        "technical": [],
+        "developer": [],
+        "business": [],
+        "platforms": [
+          "web"
+        ],
+        "publiccode": []
+      },
+      "tags": [
+        "cloud",
+        "GEC"
+      ]
+    },
+    {
       "identifier": "mem0",
       "name": "Mem0",
       "manufacturer": "mem0",
@@ -55100,7 +55724,8 @@
         "technical": [
           "llm-application-frameworks",
           "ai-data-platforms",
-          "web-framework"
+          "web-framework",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -55109,7 +55734,11 @@
           "web"
         ],
         "developer": [
-          "web-framework"
+          "web-framework",
+          "ml-platform"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -55163,13 +55792,20 @@
       "applicationCategory": {
         "technical": [
           "graph-databases",
-          "in-memory-databases"
+          "in-memory-databases",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "relational-database"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -55665,13 +56301,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "subscription-billing-management"
+          "subscription-billing-management",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -56411,13 +57051,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "web-browsers"
+          "web-browsers",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -56603,7 +57247,8 @@
       "applicationCategory": {
         "technical": [
           "software-development-tool",
-          "vector-databases"
+          "vector-databases",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -56613,6 +57258,9 @@
         ],
         "business": [
           "development"
+        ],
+        "developer": [
+          "vector-database"
         ]
       },
       "tags": [
@@ -56765,7 +57413,8 @@
         ],
         "developer": [
           "block-storage",
-          "relational-database"
+          "relational-database",
+          "object-storage"
         ],
         "business": [
           "storage",
@@ -57023,7 +57672,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "mlmmj-web",
@@ -57079,7 +57738,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "mobaxterm",
@@ -57404,13 +58073,17 @@
       "vendorCountry": "FR",
       "applicationCategory": {
         "technical": [
-          "budgeting-apps"
+          "budgeting-apps",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -57665,7 +58338,8 @@
       "applicationCategory": {
         "technical": [
           "automation",
-          "ai-search-tools"
+          "ai-search-tools",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -57674,7 +58348,8 @@
           "web"
         ],
         "developer": [
-          "automation"
+          "automation",
+          "search-engine"
         ]
       },
       "tags": [
@@ -58382,7 +59057,8 @@
       "applicationCategory": {
         "technical": [
           "automation",
-          "api-integration"
+          "api-integration",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
@@ -58391,7 +59067,8 @@
           "web"
         ],
         "developer": [
-          "automation"
+          "automation",
+          "api-gateway"
         ]
       },
       "tags": [
@@ -58506,13 +59183,17 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "media-and-streaming"
+          "media-and-streaming",
+          "media-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -59646,7 +60327,8 @@
           "serverless-functions",
           "paas",
           "infrastructure-as-code-iac",
-          "web-framework"
+          "web-framework",
+          "devops"
         ],
         "platforms": [
           "windows",
@@ -59656,10 +60338,12 @@
         ],
         "developer": [
           "web-framework",
-          "serverless-functions"
+          "serverless-functions",
+          "infrastructure-as-code"
         ],
         "business": [
-          "operations"
+          "operations",
+          "development"
         ]
       },
       "tags": [
@@ -60364,13 +61048,20 @@
       "applicationCategory": {
         "technical": [
           "push-notification",
-          "messaging-event-streaming"
+          "messaging-event-streaming",
+          "messaging"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -60453,13 +61144,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "media-and-streaming"
+          "media-and-streaming",
+          "media-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -60872,13 +61567,17 @@
       ],
       "applicationCategory": {
         "technical": [
-          "screen-recording"
+          "screen-recording",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -61362,10 +62061,12 @@
       ],
       "applicationCategory": {
         "developer": [
-          "observability"
+          "observability",
+          "ml-platform"
         ],
         "technical": [
-          "monitoring"
+          "monitoring",
+          "automation"
         ],
         "business": [
           "analytics"
@@ -62129,13 +62830,17 @@
       "applicationCategory": {
         "technical": [
           "search-servers",
-          "ai-search-tools"
+          "ai-search-tools",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -62956,13 +63661,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "video-editors"
+          "video-editors",
+          "media-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -62982,7 +63691,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "opendatasoft",
@@ -63304,13 +64023,20 @@
         "technical": [
           "application-security",
           "vulnerability-scanning",
-          "static-analysis"
+          "static-analysis",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -63328,13 +64054,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "ai-coding-agents"
+          "ai-coding-agents",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -63446,13 +64176,20 @@
       "applicationCategory": {
         "technical": [
           "compliance-automation",
-          "financial-risk-management"
+          "financial-risk-management",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -63508,10 +64245,12 @@
       ],
       "applicationCategory": {
         "developer": [
-          "observability"
+          "observability",
+          "ml-platform"
         ],
         "technical": [
-          "monitoring"
+          "monitoring",
+          "automation"
         ],
         "business": [
           "analytics"
@@ -63533,7 +64272,8 @@
         "technical": [
           "software-development-tool",
           "monitoring-observability",
-          "monitoring"
+          "monitoring",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -63542,11 +64282,14 @@
           "web"
         ],
         "developer": [
-          "observability"
+          "observability",
+          "ml-platform",
+          "metrics-monitoring"
         ],
         "business": [
           "analytics",
-          "development"
+          "development",
+          "operations"
         ]
       },
       "tags": [
@@ -63634,13 +64377,19 @@
       "applicationCategory": {
         "technical": [
           "subscription-billing-management",
-          "cloud-cost-optimization"
+          "cloud-cost-optimization",
+          "e-commerce",
+          "infrastructure-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales",
+          "operations"
         ]
       },
       "tags": [
@@ -63920,6 +64669,12 @@
           "macos",
           "linux",
           "web"
+        ],
+        "technical": [
+          "infrastructure-management"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -64182,7 +64937,8 @@
         "technical": [
           "data-analytics",
           "search-servers",
-          "monitoring"
+          "monitoring",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -64191,7 +64947,8 @@
           "web"
         ],
         "developer": [
-          "observability"
+          "observability",
+          "search-engine"
         ],
         "business": [
           "analytics"
@@ -64294,13 +65051,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "e-signature-platforms"
+          "e-signature-platforms",
+          "e-signature"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "productivity"
         ]
       },
       "tags": [
@@ -64395,13 +65156,20 @@
       "applicationCategory": {
         "technical": [
           "status-pages",
-          "uptime-monitoring"
+          "uptime-monitoring",
+          "monitoring"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -64735,13 +65503,20 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "vpn-secure-access"
+          "vpn-secure-access",
+          "network-security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "vpn"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -64919,13 +65694,23 @@
         "technical": [
           "monitoring-observability",
           "event-streaming-platforms",
-          "webhook-platforms"
+          "webhook-platforms",
+          "monitoring",
+          "messaging"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "metrics-monitoring",
+          "message-queue"
+        ],
+        "business": [
+          "operations",
+          "communication"
         ]
       },
       "tags": [
@@ -65266,13 +66051,18 @@
       "applicationCategory": {
         "technical": [
           "ai-search-tools",
-          "vector-databases"
+          "vector-databases",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine",
+          "vector-database"
         ]
       },
       "tags": [
@@ -66810,7 +67600,8 @@
         "technical": [
           "cloud-storage",
           "document-management-systems",
-          "storage"
+          "storage",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -66822,7 +67613,8 @@
           "block-storage"
         ],
         "business": [
-          "operations"
+          "operations",
+          "content-management"
         ]
       },
       "tags": [
@@ -66861,6 +67653,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -66889,13 +67684,17 @@
       "applicationCategory": {
         "technical": [
           "document-management-systems",
-          "secure-document-sharing"
+          "secure-document-sharing",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -67102,6 +67901,12 @@
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -67236,13 +68041,17 @@
       "applicationCategory": {
         "technical": [
           "subscription-billing-management",
-          "payment-infrastructure"
+          "payment-infrastructure",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -67510,7 +68319,8 @@
         "technical": [
           "cloud-storage",
           "distributed-storage",
-          "encrypted-storage"
+          "encrypted-storage",
+          "object-storage"
         ],
         "platforms": [
           "windows",
@@ -67520,6 +68330,9 @@
         ],
         "business": [
           "storage"
+        ],
+        "developer": [
+          "object-storage"
         ]
       },
       "tags": [
@@ -67554,7 +68367,8 @@
           "content-management-system",
           "decentralized-social-networks",
           "video-platforms",
-          "low-code-platform"
+          "low-code-platform",
+          "social-networking"
         ],
         "platforms": [
           "windows",
@@ -67563,7 +68377,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "communication"
         ]
       },
       "tags": [
@@ -67657,7 +68472,8 @@
           "software-development-tool",
           "ui-ux-design",
           "online-design",
-          "low-code-platform"
+          "low-code-platform",
+          "media-management"
         ],
         "platforms": [
           "windows",
@@ -67666,7 +68482,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "content-management"
         ]
       },
       "tags": [
@@ -67855,7 +68672,8 @@
         "technical": [
           "secrets-management",
           "authorization-permissions",
-          "security"
+          "security",
+          "identity-and-access-management"
         ],
         "platforms": [
           "windows",
@@ -68013,13 +68831,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "secrets-platforms"
+          "secrets-platforms",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -68655,7 +69480,11 @@
           "linux"
         ],
         "technical": [
-          "decentralized-social-networks"
+          "decentralized-social-networks",
+          "social-networking"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -68719,7 +69548,9 @@
         "technical": [
           "software-development-tool",
           "ai-data-platforms",
-          "graph-databases"
+          "graph-databases",
+          "automation",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -68728,7 +69559,13 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "analytics",
+          "operations"
+        ],
+        "developer": [
+          "ml-platform",
+          "relational-database"
         ]
       },
       "tags": [
@@ -68753,13 +69590,20 @@
       "applicationCategory": {
         "technical": [
           "security-privacy",
-          "backup-recovery"
+          "backup-recovery",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -68779,13 +69623,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "ai-coding-agents"
+          "ai-coding-agents",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -68913,7 +69761,8 @@
           "low-code-platform",
           "frontend-developer",
           "ui-ux-design",
-          "software-development-tool"
+          "software-development-tool",
+          "media-management"
         ],
         "platforms": [
           "windows",
@@ -68922,7 +69771,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "content-management"
         ]
       },
       "tags": [
@@ -69141,7 +69991,8 @@
           "messaging",
           "email-marketing-newsletters",
           "email-platforms",
-          "marketing-automation"
+          "marketing-automation",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -69771,7 +70622,8 @@
           "web"
         ],
         "business": [
-          "marketing"
+          "marketing",
+          "communication"
         ]
       },
       "tags": [
@@ -70508,13 +71360,20 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "captcha-bot-protection"
+          "captcha-bot-protection",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -70576,13 +71435,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "compliance-automation"
+          "compliance-automation",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -70607,13 +71473,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "captcha-bot-protection"
+          "captcha-bot-protection",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -70695,13 +71568,20 @@
         "technical": [
           "content-management-system",
           "traditional-flat-file-cms",
-          "web-frameworks"
+          "web-frameworks",
+          "web-framework"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
+        ],
+        "developer": [
+          "web-framework"
         ]
       },
       "tags": [
@@ -70975,10 +71855,12 @@
           "linux"
         ],
         "developer": [
-          "observability"
+          "observability",
+          "metrics-monitoring"
         ],
         "business": [
-          "analytics"
+          "analytics",
+          "operations"
         ]
       },
       "tags": [
@@ -71539,13 +72421,22 @@
       "applicationCategory": {
         "technical": [
           "api-integration",
-          "push-notification"
+          "push-notification",
+          "api-gateway",
+          "messaging"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway",
+          "message-queue"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -71725,7 +72616,8 @@
         "technical": [
           "ai-coding-assistants",
           "ai-app-website-builders",
-          "software-development-tool"
+          "software-development-tool",
+          "low-code-platform"
         ],
         "platforms": [
           "windows",
@@ -71868,7 +72760,8 @@
           "web"
         ],
         "developer": [
-          "relational-database"
+          "relational-database",
+          "vector-database"
         ],
         "business": [
           "development"
@@ -72106,13 +72999,17 @@
       "applicationCategory": {
         "technical": [
           "ui-ux-design",
-          "testing-quality-assurance"
+          "testing-quality-assurance",
+          "media-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -72337,13 +73234,17 @@
       "applicationCategory": {
         "technical": [
           "data-analytics",
-          "search-servers"
+          "search-servers",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -72986,13 +73887,17 @@
       "applicationCategory": {
         "technical": [
           "developer-tools",
-          "code-snippet-stylers"
+          "code-snippet-stylers",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       }
     },
@@ -73616,7 +74521,9 @@
           "frontend-developer",
           "control-panels",
           "web-frameworks",
-          "software-development-tool"
+          "software-development-tool",
+          "infrastructure-management",
+          "web-framework"
         ],
         "platforms": [
           "windows",
@@ -73625,7 +74532,11 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "operations"
+        ],
+        "developer": [
+          "web-framework"
         ]
       },
       "tags": [
@@ -73654,7 +74565,8 @@
         "technical": [
           "low-code-platform",
           "development-environments",
-          "ai-app-website-builders"
+          "ai-app-website-builders",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -73808,7 +74720,8 @@
       "applicationCategory": {
         "technical": [
           "knowledge-management",
-          "ai-powered-editors"
+          "ai-powered-editors",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -73817,7 +74730,8 @@
           "web"
         ],
         "business": [
-          "content-management"
+          "content-management",
+          "development"
         ]
       },
       "tags": [
@@ -73925,13 +74839,17 @@
         "technical": [
           "software-development-tool",
           "api-clients",
-          "browser-extensions"
+          "browser-extensions",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -74088,13 +75006,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-integration"
+          "api-integration",
+          "api-gateway"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "api-gateway"
         ]
       },
       "tags": [
@@ -74507,7 +75429,8 @@
           "team-chat-messaging",
           "video-conferencing-virtual-office",
           "project-management",
-          "messaging"
+          "messaging",
+          "video-conferencing"
         ],
         "platforms": [
           "windows",
@@ -75241,13 +76164,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "headless-commerce"
+          "headless-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -75339,13 +76266,20 @@
         "technical": [
           "encrypted-communication",
           "live-chat-messaging",
-          "websockets-servers"
+          "websockets-servers",
+          "messaging"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -75690,13 +76624,17 @@
         "technical": [
           "technical-writing-platforms",
           "api-documentation-generators",
-          "api-development-testing"
+          "api-development-testing",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -76204,13 +77142,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "ai-search-tools"
+          "ai-search-tools",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -76367,13 +77309,19 @@
       "applicationCategory": {
         "technical": [
           "browser-extensions",
-          "screen-recording"
+          "screen-recording",
+          "web-browser",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development",
+          "content-management"
         ]
       },
       "tags": [
@@ -76434,13 +77382,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "screen-recording"
+          "screen-recording",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -76730,7 +77682,8 @@
       "applicationCategory": {
         "technical": [
           "cloud-storage",
-          "document-management-systems"
+          "document-management-systems",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -76739,7 +77692,8 @@
           "web"
         ],
         "business": [
-          "storage"
+          "storage",
+          "content-management"
         ]
       },
       "tags": [
@@ -77421,7 +78375,8 @@
         "technical": [
           "email-marketing-newsletters",
           "email-platforms",
-          "marketing-automation"
+          "marketing-automation",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -77430,7 +78385,8 @@
           "web"
         ],
         "business": [
-          "marketing"
+          "marketing",
+          "communication"
         ]
       },
       "tags": [
@@ -78006,13 +78962,17 @@
       "applicationCategory": {
         "technical": [
           "screen-recording",
-          "screenshot-utilities"
+          "screenshot-utilities",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -78108,7 +79068,8 @@
       "applicationCategory": {
         "technical": [
           "project-management",
-          "development-environments"
+          "development-environments",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -78117,7 +79078,8 @@
           "web"
         ],
         "business": [
-          "project-management"
+          "project-management",
+          "development"
         ]
       },
       "tags": [
@@ -78364,13 +79326,17 @@
       "applicationCategory": {
         "technical": [
           "headless-commerce",
-          "full-stack-e-commerce"
+          "full-stack-e-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -78405,7 +79371,11 @@
           "web"
         ],
         "technical": [
-          "video-editors"
+          "video-editors",
+          "media-management"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -79403,7 +80373,8 @@
       "applicationCategory": {
         "technical": [
           "workflow-automation",
-          "browser-automation-for-ai"
+          "browser-automation-for-ai",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -79413,6 +80384,9 @@
         ],
         "business": [
           "productivity"
+        ],
+        "developer": [
+          "automation"
         ]
       },
       "tags": [
@@ -79493,13 +80467,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "distributed-storage"
+          "distributed-storage",
+          "object-storage"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "object-storage"
         ]
       },
       "tags": [
@@ -79766,13 +80744,17 @@
       "vendorCountry": "IT",
       "applicationCategory": {
         "technical": [
-          "screen-recording"
+          "screen-recording",
+          "media"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -80332,7 +81314,8 @@
       "applicationCategory": {
         "technical": [
           "time-tracking",
-          "developer-tools"
+          "developer-tools",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
@@ -80341,7 +81324,8 @@
           "web"
         ],
         "business": [
-          "productivity"
+          "productivity",
+          "development"
         ]
       },
       "tags": [
@@ -80366,13 +81350,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "full-stack-e-commerce"
+          "full-stack-e-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -80746,7 +81734,8 @@
           "cloud-storage",
           "distributed-storage",
           "file-management",
-          "document-management"
+          "document-management",
+          "object-storage"
         ],
         "platforms": [
           "windows",
@@ -80757,6 +81746,9 @@
         "business": [
           "storage",
           "content-management"
+        ],
+        "developer": [
+          "object-storage"
         ]
       },
       "tags": [
@@ -81233,13 +82225,17 @@
       "applicationCategory": {
         "technical": [
           "expense-management",
-          "personal-finance-management"
+          "personal-finance-management",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -81305,13 +82301,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "budgeting-apps"
+          "budgeting-apps",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -81406,13 +82406,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "full-stack-e-commerce"
+          "full-stack-e-commerce",
+          "e-commerce"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -82469,13 +83473,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "traditional-flat-file-cms"
+          "traditional-flat-file-cms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -82608,13 +83616,20 @@
       "selfHostable": true,
       "applicationCategory": {
         "technical": [
-          "status-pages"
+          "status-pages",
+          "monitoring"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
         ]
       },
       "tags": [
@@ -82751,7 +83766,8 @@
       "applicationCategory": {
         "technical": [
           "cloud-storage",
-          "distributed-storage"
+          "distributed-storage",
+          "object-storage"
         ],
         "platforms": [
           "windows",
@@ -82761,6 +83777,9 @@
         ],
         "business": [
           "storage"
+        ],
+        "developer": [
+          "object-storage"
         ]
       },
       "tags": [
@@ -83507,7 +84526,8 @@
         "technical": [
           "llm-application-frameworks",
           "ai-data-platforms",
-          "web-framework"
+          "web-framework",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -83516,7 +84536,11 @@
           "web"
         ],
         "developer": [
-          "web-framework"
+          "web-framework",
+          "ml-platform"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -83868,13 +84892,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "ai-coding-agents"
+          "ai-coding-agents",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -84008,13 +85036,17 @@
       "applicationCategory": {
         "technical": [
           "search-servers",
-          "ai-search-tools"
+          "ai-search-tools",
+          "database"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -84741,13 +85773,20 @@
         "technical": [
           "networking",
           "vpn-secure-access",
-          "vpn-secure-tunnels"
+          "vpn-secure-tunnels",
+          "network-security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "vpn"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -85301,7 +86340,8 @@
         "technical": [
           "ai-coding-assistants",
           "course-creation-platforms",
-          "software-development-tool"
+          "software-development-tool",
+          "e-learning"
         ],
         "platforms": [
           "windows",
@@ -85310,7 +86350,8 @@
           "web"
         ],
         "business": [
-          "development"
+          "development",
+          "education"
         ]
       },
       "tags": [
@@ -85766,7 +86807,17 @@
         "cncf-landscape"
       ],
       "vendorCountry": "US",
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ci-cd"
+        ],
+        "technical": [
+          "devops"
+        ],
+        "business": [
+          "development"
+        ]
+      }
     },
     {
       "identifier": "tenxcloud",
@@ -85939,7 +86990,8 @@
           "development"
         ],
         "developer": [
-          "ci-cd"
+          "ci-cd",
+          "infrastructure-as-code"
         ]
       },
       "tags": [
@@ -86795,7 +87847,8 @@
         "technical": [
           "messaging",
           "live-chat-messaging",
-          "chatbot-platforms"
+          "chatbot-platforms",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -86804,7 +87857,8 @@
           "web"
         ],
         "developer": [
-          "message-queue"
+          "message-queue",
+          "automation"
         ],
         "business": [
           "communication"
@@ -86834,13 +87888,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "agile-project-management"
+          "agile-project-management",
+          "project-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "project-management"
         ]
       },
       "tags": [
@@ -86992,13 +88050,22 @@
         "technical": [
           "event-streaming-platforms",
           "stream-processing",
-          "data-engineering-integration"
+          "data-engineering-integration",
+          "messaging",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication",
+          "analytics"
         ]
       },
       "tags": [
@@ -87319,13 +88386,20 @@
         "technical": [
           "data-analytics",
           "captcha-bot-protection",
-          "fraud-prevention"
+          "fraud-prevention",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -87357,13 +88431,17 @@
       "applicationCategory": {
         "technical": [
           "authorization-permissions",
-          "data-warehouse-security"
+          "data-warehouse-security",
+          "identity-and-access-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -87524,13 +88602,17 @@
       "applicationCategory": {
         "technical": [
           "developer-tools",
-          "translation-management"
+          "translation-management",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -88188,7 +89270,9 @@
           "stream-processing",
           "financial-risk-management",
           "financial-fraud-detection",
-          "monitoring"
+          "monitoring",
+          "messaging",
+          "data-analytics"
         ],
         "platforms": [
           "windows",
@@ -88197,10 +89281,13 @@
           "web"
         ],
         "developer": [
-          "metrics-monitoring"
+          "metrics-monitoring",
+          "message-queue"
         ],
         "business": [
-          "operations"
+          "operations",
+          "communication",
+          "analytics"
         ]
       },
       "tags": [
@@ -88310,7 +89397,8 @@
           "api-infrastructure",
           "ai-search-tools",
           "web-framework",
-          "api-gateway"
+          "api-gateway",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -88320,7 +89408,8 @@
         ],
         "developer": [
           "web-framework",
-          "api-gateway"
+          "api-gateway",
+          "search-engine"
         ]
       },
       "tags": [
@@ -88575,7 +89664,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "trustcaptcha",
@@ -88777,7 +89876,14 @@
         ],
         "technical": [
           "encrypted-communication",
-          "secure-email-providers"
+          "secure-email-providers",
+          "messaging"
+        ],
+        "developer": [
+          "message-queue"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -88804,7 +89910,8 @@
         "technical": [
           "team-chat-messaging",
           "video-conferencing-virtual-office",
-          "messaging"
+          "messaging",
+          "video-conferencing"
         ],
         "platforms": [
           "windows",
@@ -88816,7 +89923,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "collaboration"
         ]
       },
       "tags": [
@@ -88873,13 +89981,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "email-clients"
+          "email-clients",
+          "email-server"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [
@@ -88976,13 +90088,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "traditional-flat-file-cms"
+          "traditional-flat-file-cms",
+          "content-management-system"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -89143,13 +90259,18 @@
       "applicationCategory": {
         "technical": [
           "traditional-flat-file-cms",
-          "technical-writing-platforms"
+          "technical-writing-platforms",
+          "content-management-system",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -89195,6 +90316,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "search-engine"
         ]
       },
       "tags": [
@@ -89616,7 +90740,8 @@
         "technical": [
           "low-code-platform",
           "baas",
-          "nosql-document-databases"
+          "nosql-document-databases",
+          "database"
         ],
         "platforms": [
           "windows",
@@ -89628,7 +90753,8 @@
           "development"
         ],
         "developer": [
-          "serverless-functions"
+          "serverless-functions",
+          "document-database"
         ]
       },
       "tags": [
@@ -89704,7 +90830,8 @@
         "technical": [
           "team-chat-messaging",
           "email-clients",
-          "messaging"
+          "messaging",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -89853,7 +90980,8 @@
         "technical": [
           "api-infrastructure",
           "secrets-platforms",
-          "api-gateway"
+          "api-gateway",
+          "security"
         ],
         "platforms": [
           "windows",
@@ -89862,7 +90990,11 @@
           "web"
         ],
         "developer": [
-          "api-gateway"
+          "api-gateway",
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -91123,13 +92255,21 @@
       "applicationCategory": {
         "technical": [
           "headless-commerce",
-          "web-frameworks"
+          "web-frameworks",
+          "e-commerce",
+          "web-framework"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
+        ],
+        "developer": [
+          "web-framework"
         ]
       },
       "tags": [
@@ -91287,13 +92427,20 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "compliance-automation"
+          "compliance-automation",
+          "security"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security"
         ]
       },
       "tags": [
@@ -92695,13 +93842,18 @@
       "applicationCategory": {
         "technical": [
           "collaborative-notes-wikis",
-          "technical-writing-platforms"
+          "technical-writing-platforms",
+          "wiki-software",
+          "document-management"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management"
         ]
       },
       "tags": [
@@ -93336,7 +94488,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
     },
     {
       "identifier": "warp",
@@ -93373,7 +94532,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "wasi-nn-for-pytorch",
@@ -93386,7 +94555,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "wasi-nn-for-tensorflow-lite",
@@ -93399,7 +94578,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "ml-platform"
+        ],
+        "technical": [
+          "automation"
+        ],
+        "business": [
+          "analytics"
+        ]
+      }
     },
     {
       "identifier": "wasix",
@@ -93699,7 +94888,14 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "developer": [
+          "container-registry"
+        ],
+        "technical": [
+          "container-management"
+        ]
+      }
     },
     {
       "identifier": "wasmex",
@@ -93873,13 +95069,17 @@
       "applicationCategory": {
         "technical": [
           "investment-tracking",
-          "finance-fintech"
+          "finance-fintech",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       },
       "tags": [
@@ -93905,7 +95105,8 @@
           "relational-database",
           "ai-data-platforms",
           "vector-databases",
-          "database"
+          "database",
+          "automation"
         ],
         "platforms": [
           "windows",
@@ -93914,7 +95115,12 @@
           "web"
         ],
         "developer": [
-          "relational-database"
+          "relational-database",
+          "ml-platform",
+          "vector-database"
+        ],
+        "business": [
+          "analytics"
         ]
       },
       "tags": [
@@ -94245,7 +95451,17 @@
       "vettedBy": [
         "cncf-landscape"
       ],
-      "applicationCategory": {}
+      "applicationCategory": {
+        "technical": [
+          "monitoring"
+        ],
+        "developer": [
+          "metrics-monitoring"
+        ],
+        "business": [
+          "operations"
+        ]
+      }
     },
     {
       "identifier": "weights-and-biases",
@@ -94774,7 +95990,8 @@
           "team-chat-messaging",
           "encrypted-communication",
           "video-conferencing-virtual-office",
-          "messaging"
+          "messaging",
+          "video-conferencing"
         ],
         "platforms": [
           "windows",
@@ -94786,7 +96003,8 @@
           "message-queue"
         ],
         "business": [
-          "communication"
+          "communication",
+          "collaboration"
         ]
       },
       "tags": [
@@ -94980,6 +96198,9 @@
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "sales"
         ]
       },
       "tags": [
@@ -95095,7 +96316,8 @@
       "applicationCategory": {
         "technical": [
           "collaboration",
-          "video-conferencing-virtual-office"
+          "video-conferencing-virtual-office",
+          "video-conferencing"
         ],
         "platforms": [
           "windows",
@@ -95345,13 +96567,19 @@
       "applicationCategory": {
         "technical": [
           "document-management-systems",
-          "e-signature-platforms"
+          "e-signature-platforms",
+          "document-management",
+          "e-signature"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "content-management",
+          "productivity"
         ]
       },
       "tags": [
@@ -95419,7 +96647,8 @@
           "api-infrastructure",
           "api-integration",
           "web-frameworks",
-          "api-gateway"
+          "api-gateway",
+          "web-framework"
         ],
         "platforms": [
           "windows",
@@ -95428,7 +96657,8 @@
           "web"
         ],
         "developer": [
-          "api-gateway"
+          "api-gateway",
+          "web-framework"
         ]
       },
       "tags": [
@@ -95897,13 +97127,17 @@
       "vettedBy": [],
       "applicationCategory": {
         "technical": [
-          "api-clients"
+          "api-clients",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -95931,13 +97165,17 @@
       "applicationCategory": {
         "technical": [
           "budgeting-apps",
-          "investment-tracking"
+          "investment-tracking",
+          "finance"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "finance"
         ]
       }
     },
@@ -96526,7 +97764,8 @@
         ],
         "business": [
           "communication",
-          "development"
+          "development",
+          "sales"
         ]
       },
       "tags": [
@@ -96566,13 +97805,17 @@
       "applicationCategory": {
         "technical": [
           "ai-powered-editors",
-          "general-purpose-editors"
+          "general-purpose-editors",
+          "software-development-tool"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "business": [
+          "development"
         ]
       },
       "tags": [
@@ -96636,13 +97879,22 @@
       "applicationCategory": {
         "technical": [
           "security-privacy",
-          "web-browsers"
+          "web-browsers",
+          "security",
+          "web-browser"
         ],
         "platforms": [
           "windows",
           "macos",
           "linux",
           "web"
+        ],
+        "developer": [
+          "secrets-management"
+        ],
+        "business": [
+          "security",
+          "development"
         ]
       },
       "tags": [
@@ -96666,7 +97918,8 @@
         "technical": [
           "blogging-platforms",
           "technical-writing-platforms",
-          "content-management-system"
+          "content-management-system",
+          "document-management"
         ],
         "platforms": [
           "windows",
@@ -96767,7 +98020,8 @@
       "applicationCategory": {
         "technical": [
           "automation",
-          "email-clients"
+          "email-clients",
+          "email-server"
         ],
         "platforms": [
           "windows",
@@ -96777,6 +98031,9 @@
         ],
         "developer": [
           "automation"
+        ],
+        "business": [
+          "communication"
         ]
       },
       "tags": [

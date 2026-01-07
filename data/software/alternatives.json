@@ -329,7 +329,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/activecampaign",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -439,7 +439,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/adobe-analytics",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -601,7 +601,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/adobe-sign",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -825,7 +825,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/airtable",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -862,7 +862,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/akamai",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -924,7 +924,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/alfresco",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -951,7 +951,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/algolia",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -1228,7 +1228,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-cloudfront",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "cloud-service-map",
@@ -2047,7 +2047,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-rds",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -2155,7 +2155,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-route-53",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "cloud-service-map",
@@ -2192,7 +2192,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-s3",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -2413,7 +2413,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amazon-web-services-aws",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -2457,7 +2457,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/amplitude",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -3166,7 +3166,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/arcgis-online",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -3277,7 +3277,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/asana",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -3430,7 +3430,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/auth0",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -3556,7 +3556,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/aws",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -4064,7 +4064,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/aws-cognito",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -4315,7 +4315,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/aws-elastic-beanstalk",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "cloud-service-map",
@@ -5379,7 +5379,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -5410,7 +5410,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure-active-directory",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -5637,7 +5637,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure-app-service",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -5794,7 +5794,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure-blob-storage",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "cloud-service-map",
@@ -6249,7 +6249,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/azure-devops",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "cloud-service-map",
@@ -7560,7 +7560,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/backblaze-b2",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -7990,7 +7990,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/bitbucket",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -8097,7 +8097,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/blackboard",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -8170,7 +8170,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/bluehost",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -8309,7 +8309,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/box",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -8693,7 +8693,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/calendly",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -8731,7 +8731,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/campaign-monitor",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -8783,7 +8783,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/canvas",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -9287,7 +9287,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/circleci",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -9311,7 +9311,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cisco",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -9346,7 +9346,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cisco-webex",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -9562,7 +9562,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/clockify",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -10330,7 +10330,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cloudflare",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -10374,7 +10374,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cloudflare-dns",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -10410,7 +10410,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cloudflare-turnstile",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -10859,7 +10859,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/confluence",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -10887,7 +10887,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/constant-contact",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -11039,7 +11039,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/convertkit",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -11524,7 +11524,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/cyberark",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -11719,7 +11719,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/datadog",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -12159,7 +12159,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/digitalocean",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -12193,7 +12193,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/discord",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -12222,7 +12222,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/disqus",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -12272,7 +12272,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/docker",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -12375,7 +12375,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/docusign",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -12599,7 +12599,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/dreamhost",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -12647,7 +12647,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/dropbox",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -12774,7 +12774,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/dynatrace",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -12967,7 +12967,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/elasticsearch",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -13459,7 +13459,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/fastly",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -14468,7 +14468,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/freshbooks",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -14491,7 +14491,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/freshdesk",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -14514,7 +14514,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/freshservice",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -14899,7 +14899,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/github",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -14928,7 +14928,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/github-actions",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -15029,7 +15029,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/gitlab",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15047,7 +15047,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/gitlab-ci",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15360,7 +15360,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/godaddy",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15462,7 +15462,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-analytics",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -15529,7 +15529,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-chat",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15650,7 +15650,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-dns",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15668,7 +15668,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-functions",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15706,7 +15706,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-identity",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15775,7 +15775,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-platform",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15823,7 +15823,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-platform-gcp",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15862,7 +15862,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-sql",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -15893,7 +15893,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-cloud-storage",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -15971,7 +15971,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-domains",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -16011,7 +16011,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-drive",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -16067,7 +16067,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-forms",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -16180,7 +16180,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-maps-platform",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -16217,7 +16217,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-meet",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -16307,7 +16307,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-recaptcha",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -16421,7 +16421,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-translate",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -16500,7 +16500,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/google-workspace",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -16546,7 +16546,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/gotomeeting",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -16568,7 +16568,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/grafana",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -16679,7 +16679,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/graylog",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -16998,7 +16998,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/harvest",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -17198,7 +17198,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/hellosign",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -17277,7 +17277,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/heroku",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -17413,7 +17413,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/hostgator",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -17508,7 +17508,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/hubspot",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -17662,7 +17662,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/ibm-cloud",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -17901,7 +17901,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/imperva",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -18173,7 +18173,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/intercom",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -18394,7 +18394,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/jenkins",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -18483,7 +18483,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/jira",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -18555,7 +18555,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/joomla",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20034,7 +20034,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/logstash",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20251,7 +20251,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/m-files",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20397,7 +20397,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mailchimp",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -20425,7 +20425,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mailgun",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -20523,7 +20523,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/manageengine",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20541,7 +20541,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/manageengine-opmanager",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20673,7 +20673,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mapbox",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -20757,7 +20757,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/marketo",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -21051,7 +21051,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/messagebird",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -21155,7 +21155,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-365",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -21233,7 +21233,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-azure",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -21256,7 +21256,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-azure-active-directory",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -21358,7 +21358,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-dynamics-365",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -21534,7 +21534,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-onedrive",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -21753,7 +21753,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-teams",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -21781,7 +21781,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/microsoft-translator",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -21972,7 +21972,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mimecast",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -22071,7 +22071,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/miro",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -22124,7 +22124,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/mixpanel",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -22284,7 +22284,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/monday-com",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -22499,7 +22499,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/nagios",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -22536,7 +22536,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/namecheap",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -22770,7 +22770,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/new-relic",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -23048,7 +23048,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/notion",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -23332,7 +23332,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/okta",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -24111,7 +24111,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/oracle-netsuite",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -24585,7 +24585,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/paypal",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -24889,7 +24889,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/phpbb",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -24978,7 +24978,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/ping-identity",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -25000,7 +25000,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/pingdom",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -25165,7 +25165,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/plausible-analytics",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -25429,7 +25429,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/power-bi",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -25466,7 +25466,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/practitest",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -25756,7 +25756,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/prometheus",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -25835,7 +25835,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/prtg-network-monitor",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -26108,7 +26108,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/qlik-sense",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -26163,7 +26163,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/qualtrics",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -26286,7 +26286,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/rancher",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -26937,7 +26937,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/ringcentral",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -27264,7 +27264,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/salesforce",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -27852,7 +27852,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/sendgrid",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -27875,7 +27875,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/sendinblue",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -27931,7 +27931,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/sentry",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -28031,7 +28031,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/servicenow",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -28086,7 +28086,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/sharepoint",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -28229,7 +28229,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/shopify",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -28406,7 +28406,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/siteground",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -28597,7 +28597,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/slack",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",
@@ -28772,7 +28772,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/solarwinds",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -28790,7 +28790,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/solarwinds-network-performance-monitor",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -29093,7 +29093,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/splunk",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -29180,7 +29180,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/square",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -29205,7 +29205,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/squarespace",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -29344,7 +29344,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/statuscake",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -29511,7 +29511,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/stripe",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -29804,7 +29804,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/surveymonkey",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -29971,7 +29971,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/tableau",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -30189,7 +30189,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/teamviewer",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -30385,7 +30385,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/testrail",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -30707,7 +30707,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/toggl-track",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -30847,7 +30847,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/travis-ci",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -30887,7 +30887,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/trello",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -31092,7 +31092,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/twilio",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -31199,7 +31199,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/typeform",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -31554,7 +31554,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/uptimerobot",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -32335,7 +32335,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/vmware-vsphere",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -32502,7 +32502,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/vultr",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -33086,7 +33086,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/wordpress",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -33283,7 +33283,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/wp-engine",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -33400,7 +33400,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/xero",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -33451,7 +33451,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/xray-test-management-for-jira",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -33620,7 +33620,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zabbix",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -33671,7 +33671,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zapier",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -33816,7 +33816,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zendesk",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "openalternative",
@@ -33839,7 +33839,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zephyr",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -33931,7 +33931,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoho-crm",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -33958,7 +33958,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoho-mail",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         }
       ],
       "dateModified": "2026-01-05"
@@ -34039,7 +34039,7 @@
         {
           "sourceName": "euro-stack",
           "sourceUrl": "https://euro-stack.com/alternatives/zoom",
-          "fetchedAt": "2026-01-05T16:53:54.395Z"
+          "fetchedAt": "2026-01-06T19:14:27.752Z"
         },
         {
           "sourceName": "switching.software",

@@ -12,6 +12,8 @@ import * as path from 'path';
 
 const CATALOG_DIR = path.join(__dirname, '../../catalog');
 const PRODUCTS_FILE = path.join(CATALOG_DIR, 'software-products.json');
+const CANONICAL_FILE = path.join(CATALOG_DIR, 'canonical-products.json');
+const REJECTED_FILE = path.join(CATALOG_DIR, 'canonical-rejected.json');
 
 interface Product {
   identifier: string;
@@ -23,6 +25,64 @@ interface Product {
 interface DuplicateGroup {
   products: Product[];
   reason: string;
+}
+
+interface RejectedEntry {
+  ids: string[];
+  reason: string;
+  rejectedAt: string;
+}
+
+interface RejectedRegistry {
+  $comment: string;
+  rejected: RejectedEntry[];
+}
+
+interface CanonicalEntry {
+  name: string;
+  aliases: string[];
+}
+
+interface CanonicalRegistry {
+  products: Record<string, CanonicalEntry>;
+}
+
+function loadRejected(): RejectedRegistry {
+  if (fs.existsSync(REJECTED_FILE)) {
+    return JSON.parse(fs.readFileSync(REJECTED_FILE, 'utf-8'));
+  }
+  return { $comment: '', rejected: [] };
+}
+
+function loadCanonical(): CanonicalRegistry {
+  if (fs.existsSync(CANONICAL_FILE)) {
+    return JSON.parse(fs.readFileSync(CANONICAL_FILE, 'utf-8'));
+  }
+  return { products: {} };
+}
+
+function isRejected(ids: string[], rejected: RejectedRegistry): boolean {
+  const idSet = new Set(ids.sort());
+  for (const entry of rejected.rejected) {
+    const entrySet = new Set(entry.ids.sort());
+    if (idSet.size === entrySet.size && [...idSet].every((id) => entrySet.has(id))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function isAlreadyMapped(ids: string[], canonical: CanonicalRegistry): boolean {
+  // Check if all IDs in this group are covered by a single canonical entry
+  for (const [canonicalId, entry] of Object.entries(canonical.products)) {
+    const allMapped = ids.every(
+      (id) => id === canonicalId || entry.aliases.includes(id)
+    );
+    if (allMapped) {
+      return true;
+    }
+  }
+  return false;
 }
 
 // Common name variations to normalize
@@ -190,7 +250,16 @@ function main(): void {
   const data = JSON.parse(fs.readFileSync(PRODUCTS_FILE, 'utf-8'));
   const products: Product[] = data.itemListElement || [];
 
-  console.log(`Total products in catalog: ${products.length}\n`);
+  // Load canonical and rejected registries
+  const canonical = loadCanonical();
+  const rejected = loadRejected();
+
+  console.log(`Total products in catalog: ${products.length}`);
+  console.log(`Canonical mappings: ${Object.keys(canonical.products).length}`);
+  if (rejected.rejected.length > 0) {
+    console.log(`Previously rejected pairs: ${rejected.rejected.length}`);
+  }
+  console.log('');
 
   // Find duplicates using different methods
   const byNormalizedId = findDuplicatesByNormalizedId(products);
@@ -207,7 +276,13 @@ function main(): void {
     }
   }
 
-  const duplicateGroups = Array.from(allDuplicates.values());
+  // Filter out already mapped and rejected pairs
+  const duplicateGroups = Array.from(allDuplicates.values()).filter(
+    (group) => {
+      const ids = group.products.map((p) => p.identifier);
+      return !isAlreadyMapped(ids, canonical) && !isRejected(ids, rejected);
+    }
+  );
 
   if (duplicateGroups.length === 0) {
     console.log('No potential duplicates found.');

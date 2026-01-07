@@ -13,6 +13,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { loadCanonicalLookup, CanonicalLookup } from '../domains/software/lib/canonical-lookup';
 import { LICENSE_TAGS } from '../domains/software/scrapers/openalternative/types';
+import { SourcesUpdater } from './sources-updater';
 
 // === PATHS ===
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -2914,6 +2915,44 @@ function buildCatalog() {
     JSON.stringify(buildStats, null, 2)
   );
   console.log(`\n  ✓ Build stats saved to scraped/reports/build-stats.json`);
+
+  // Update sources.json with per-source merge statistics
+  const sourcesPath = path.join(CATALOG_DIR, 'sources.json');
+  if (fs.existsSync(sourcesPath)) {
+    try {
+      const updater = new SourcesUpdater(sourcesPath);
+      updater.loadSources();
+
+      // Per-source merge stats
+      const sourceStats: Record<string, { new: number; merged: number; stubs?: number }> = {
+        'euro-stack': { new: addedFromEuroStack, merged: 0, stubs: addedNonEu },
+        'switching-software': { new: addedFromSwitching, merged: mergedFromSwitching, stubs: addedNonEuSwitching },
+        'cncf-landscape': { new: addedFromCNCF, merged: mergedFromCNCF },
+        'cloud-service-map': { new: addedFromCloudServiceMap, merged: mergedFromCloudServiceMap },
+        'openalternative': { new: addedFromOpenAlternative, merged: mergedFromOpenAlternative, stubs: addedProprietaryFromOpenAlternative },
+        'sill-france': { new: addedFromSillFrance, merged: mergedFromSillFrance, stubs: addedProprietaryFromSillFrance },
+      };
+
+      for (const [sourceId, stats] of Object.entries(sourceStats)) {
+        updater.setOperationSuccess(sourceId, 'merge', {
+          productsNew: stats.new,
+          productsMerged: stats.merged,
+        });
+
+        if (stats.stubs && stats.stubs > 0) {
+          updater.setOperationSuccess(sourceId, 'referencedProducts', {
+            created: stats.stubs,
+            extracted: stats.stubs,
+          });
+        }
+      }
+
+      updater.saveSources();
+      console.log(`  ✓ Updated sources.json with per-source merge statistics`);
+    } catch (err) {
+      console.warn(`  Warning: Could not update sources.json: ${err}`);
+    }
+  }
 }
 
 // Run

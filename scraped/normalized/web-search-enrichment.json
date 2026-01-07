@@ -3,7 +3,7 @@
   "@type": "ItemList",
   "name": "Web Search Enrichment",
   "description": "Product data enriched from web search (fallback for products not in Wikidata)",
-  "generatedAt": "2026-01-05T16:11:19.266Z",
+  "generatedAt": "2026-01-06T19:19:33.131Z",
   "numberOfItems": 38,
   "stats": {
     "total": 38,
@@ -17,7 +17,7 @@
       "url": "https://business.adobe.com/products/adobe-analytics.html",
       "description": "Digital analytics solution for marketing insights and customer behavior analysis",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "adobe-commerce",
@@ -25,7 +25,7 @@
       "url": "https://business.adobe.com/products/magento/magento-commerce.html",
       "description": "E-commerce platform (formerly Magento) for online stores",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "amazon-codecatalyst",
@@ -33,7 +33,7 @@
       "url": "https://aws.amazon.com/codecatalyst/",
       "description": "AWS unified software development service for teams",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "appflow",
@@ -41,7 +41,7 @@
       "url": "https://ionic.io/appflow",
       "description": "Mobile CI/CD platform by Ionic for app builds and deployments",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "azure-app-service",
@@ -49,7 +49,7 @@
       "url": "https://azure.microsoft.com/en-us/products/app-service",
       "description": "Azure PaaS for hosting web apps, APIs, and mobile backends",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "cisco-secure-access",
@@ -57,7 +57,7 @@
       "url": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html",
       "description": "Zero trust network access and VPN solution",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "claude-code",
@@ -65,7 +65,7 @@
       "url": "https://docs.anthropic.com/en/docs/claude-code",
       "description": "Anthropic CLI tool for AI-assisted coding",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "cloudflare-analytics",
@@ -73,7 +73,7 @@
       "url": "https://www.cloudflare.com/web-analytics/",
       "description": "Privacy-first web analytics by Cloudflare",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "cloudflare-turnstile",
@@ -81,7 +81,7 @@
       "url": "https://www.cloudflare.com/products/turnstile/",
       "description": "CAPTCHA alternative for bot detection without user friction",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "constant-contact",
@@ -89,7 +89,7 @@
       "url": "https://www.constantcontact.com/",
       "description": "Email marketing and automation platform for small businesses",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "decagon",
@@ -97,7 +97,7 @@
       "url": "https://decagon.ai/",
       "description": "AI-powered customer support automation platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "docsend",
@@ -105,7 +105,7 @@
       "url": "https://www.docsend.com/",
       "description": "Secure document sharing and tracking platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "drata",
@@ -113,7 +113,7 @@
       "url": "https://drata.com/",
       "description": "Security and compliance automation platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "eden-ai",
@@ -121,7 +121,7 @@
       "url": "https://www.edenai.co/",
       "description": "AI API aggregator providing unified access to multiple AI providers",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "featurebase",
@@ -129,7 +129,7 @@
       "url": "https://www.featurebase.app/",
       "description": "Product feedback and feature request management tool",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "getscreen-me",
@@ -137,7 +137,7 @@
       "url": "https://getscreen.me/",
       "description": "Remote desktop and screen sharing software",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "gitlab-ci",
@@ -145,7 +145,7 @@
       "url": "https://docs.gitlab.com/ee/ci/",
       "description": "GitLab built-in CI/CD for automated testing and deployment",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "google-domains",
@@ -153,7 +153,7 @@
       "url": "https://domains.google/",
       "description": "Domain registration service (transitioning to Squarespace)",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "kajabi-communities",
@@ -161,7 +161,7 @@
       "url": "https://kajabi.com/features/community",
       "description": "Community platform for online course creators",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "manychat",
@@ -169,7 +169,7 @@
       "url": "https://manychat.com/",
       "description": "Chatbot platform for Instagram, WhatsApp, and Messenger",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "microsoft-dev-box",
@@ -177,7 +177,7 @@
       "url": "https://azure.microsoft.com/en-us/products/dev-box",
       "description": "Cloud-based developer workstations on Azure",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "namecheap",
@@ -185,7 +185,7 @@
       "url": "https://www.namecheap.com/",
       "description": "Domain registrar and web hosting provider",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "openshift-dev-spaces",
@@ -193,7 +193,7 @@
       "url": "https://developers.redhat.com/products/openshift-dev-spaces",
       "description": "Red Hat cloud-based IDE for Kubernetes development",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "oracle-netsuite",
@@ -201,7 +201,7 @@
       "url": "https://www.netsuite.com/",
       "description": "Cloud ERP software for business management",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "paypal-braintree",
@@ -209,7 +209,7 @@
       "url": "https://www.braintreepayments.com/",
       "description": "Payment processing platform owned by PayPal",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "qualtrics",
@@ -217,7 +217,7 @@
       "url": "https://www.qualtrics.com/",
       "description": "Experience management and survey platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "savvycal",
@@ -225,7 +225,7 @@
       "url": "https://savvycal.com/",
       "description": "Scheduling tool with collaborative availability",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "servicenow",
@@ -233,7 +233,7 @@
       "url": "https://www.servicenow.com/",
       "description": "IT service management and workflow automation platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "shareworks",
@@ -241,7 +241,7 @@
       "url": "https://www.shareworks.com/",
       "description": "Equity compensation management by Morgan Stanley",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "solarwinds",
@@ -249,7 +249,7 @@
       "url": "https://www.solarwinds.com/",
       "description": "IT infrastructure monitoring and management software",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "stepzen",
@@ -257,7 +257,7 @@
       "url": "https://stepzen.com/",
       "description": "GraphQL API builder (acquired by IBM)",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "stripe-billing",
@@ -265,7 +265,7 @@
       "url": "https://stripe.com/billing",
       "description": "Subscription and recurring billing by Stripe",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "tl-dv",
@@ -273,7 +273,7 @@
       "url": "https://tldv.io/",
       "description": "AI meeting recorder and note-taker",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "upsource",
@@ -281,7 +281,7 @@
       "url": "https://www.jetbrains.com/upsource/",
       "description": "JetBrains code review tool (discontinued)",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "valentina-studio",
@@ -289,7 +289,7 @@
       "url": "https://valentina-db.com/en/valentina-studio-overview",
       "description": "Database management and reporting tool",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "vercel-ai-gateway",
@@ -297,7 +297,7 @@
       "url": "https://vercel.com/docs/ai",
       "description": "Vercel AI SDK for building AI-powered applications",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "weglot",
@@ -305,7 +305,7 @@
       "url": "https://weglot.com/",
       "description": "Website translation and localization service",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     },
     {
       "identifier": "weights-and-biases",
@@ -313,7 +313,7 @@
       "url": "https://wandb.ai/",
       "description": "ML experiment tracking and model management platform",
       "source": "web-search",
-      "fetchedAt": "2026-01-05T16:11:19.263Z"
+      "fetchedAt": "2026-01-06T19:19:33.129Z"
     }
   ]
 }

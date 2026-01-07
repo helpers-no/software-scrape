@@ -1,0 +1,10 @@
+{
+  "$comment": "Source categories that were reviewed and rejected (not valid categories).",
+  "rejected": [
+    {
+      "category": "Kubernetes and Cloud Native Training Partner",
+      "source": "cncf-landscape",
+      "rejectedAt": "2026-01-06T23:29:43.222Z"
+    }
+  ]
+}

@@ -1,0 +1,999 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Software Data Sources",
+  "description": "Registry of data sources with trust levels and publisher information for the software catalog",
+  "numberOfItems": 21,
+  "itemListElement": [
+    {
+      "@type": "DataCatalog",
+      "identifier": "euro-stack",
+      "name": "Euro Stack",
+      "url": "https://euro-stack.com",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:14:13.716Z",
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Corporation",
+        "name": "Abilian SAS",
+        "addressCountry": "FR",
+        "url": "https://abilian.com",
+        "parentOrganization": "EuroStack Industry Initiative"
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "expert-curated",
+        "jurisdiction": "FR"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "euro-stack",
+        "descriptionUsable": false
+      },
+      "description": "European-made and European-supported digital solutions directory with 1,100+ solutions",
+      "license": "verify",
+      "audience": [
+        "business",
+        "sovereignty",
+        "enterprise"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:14:13.716Z",
+        "nextRunAt": "2026-01-13T19:14:13.716Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 1100
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 14103,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "switching-software",
+      "name": "switching.software",
+      "url": "https://switching.software",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:14:27.883Z",
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "Datenpunks",
+        "addressCountry": "DE",
+        "url": "https://switching.software/about/"
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "expert-curated",
+        "jurisdiction": "DE"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "switching-software",
+        "descriptionUsable": true
+      },
+      "description": "Privacy-focused ethical alternatives to mainstream software",
+      "license": "CC-BY-SA-4.0",
+      "audience": [
+        "privacy-conscious",
+        "end-user",
+        "self-hoster"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:14:27.883Z",
+        "nextRunAt": "2026-01-13T19:14:27.883Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 200
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 1813,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "cncf-landscape",
+      "name": "CNCF Cloud Native Landscape",
+      "url": "https://landscape.cncf.io",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:14:29.730Z",
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "NGO",
+        "name": "CNCF",
+        "addressCountry": "US",
+        "legalName": "Cloud Native Computing Foundation",
+        "url": "https://www.cncf.io",
+        "parentOrganization": "Linux Foundation"
+      },
+      "trustInfo": {
+        "trustLevel": 4,
+        "trustLabel": "foundation-backed",
+        "jurisdiction": "US"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/x-yaml",
+        "dataAccess": "file-download",
+        "folder": "cncf-landscape",
+        "descriptionUsable": true
+      },
+      "description": "Cloud Native Computing Foundation landscape of 1,354 cloud-native tools and projects",
+      "license": "CC-BY-4.0",
+      "audience": [
+        "developer",
+        "technical"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:14:29.730Z",
+        "nextRunAt": "2026-01-13T19:14:29.730Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 1354
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 1294,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "cloud-service-map",
+      "name": "Cloud Service Map",
+      "url": "https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping",
+        "cloud-comparison"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:14:31.078Z",
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Corporation",
+        "name": "Google Cloud",
+        "addressCountry": "US",
+        "url": "https://cloud.google.com"
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "expert-curated",
+        "jurisdiction": "US"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "cloud-service-map",
+        "descriptionUsable": false
+      },
+      "description": "AWS/Azure/GCP service equivalents mapping with 582 services",
+      "license": "public-docs",
+      "audience": [
+        "developer",
+        "technical",
+        "cost-conscious"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:14:31.078Z",
+        "nextRunAt": "2026-01-13T19:14:31.078Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 582
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 1226,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "openalternative",
+      "name": "OpenAlternative",
+      "url": "https://openalternative.co",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:14:32.382Z",
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "OpenAlternative",
+        "addressCountry": "US",
+        "url": "https://openalternative.co"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "community-curated",
+        "jurisdiction": "US"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "openalternative",
+        "descriptionUsable": false
+      },
+      "description": "Open source alternatives to proprietary software with GitHub stats",
+      "license": "verify",
+      "audience": [
+        "developer",
+        "cost-conscious"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:14:32.382Z",
+        "nextRunAt": "2026-01-13T19:14:32.382Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 649
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 175366,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "sill-france",
+      "name": "SILL - Socle Interministériel de Logiciels Libres",
+      "url": "https://code.gouv.fr/sill",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:17:27.816Z",
+      "dateModified": "2026-01-01",
+      "publisher": {
+        "@type": "GovernmentOrganization",
+        "name": "DINUM",
+        "addressCountry": "FR",
+        "legalName": "Direction interministérielle du numérique",
+        "url": "https://www.numerique.gouv.fr"
+      },
+      "trustInfo": {
+        "trustLevel": 5,
+        "trustLabel": "government-vetted",
+        "jurisdiction": "FR"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "sill-france",
+        "descriptionUsable": true
+      },
+      "description": "Official French government catalog of 625 recommended free software for public administration",
+      "license": "Etalab-2.0",
+      "audience": [
+        "enterprise",
+        "sovereignty"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:17:27.816Z",
+        "nextRunAt": "2026-01-13T19:17:27.816Z"
+      },
+      "domainInfo": {
+        "software-catalog": {
+          "productCount": 625
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 5706,
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "opencode-de",
+      "name": "openCode / ZenDiS",
+      "url": "https://opencode.de",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "GovernmentOrganization",
+        "name": "ZenDiS",
+        "addressCountry": "DE",
+        "legalName": "Zentrum für Digitale Souveränität der Öffentlichen Verwaltung",
+        "url": "https://zendis.de"
+      },
+      "trustInfo": {
+        "trustLevel": 5,
+        "trustLabel": "government-vetted",
+        "jurisdiction": "DE"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "opencode-de",
+        "descriptionUsable": true
+      },
+      "description": "German public administration platform focused on Sovereign Workplace",
+      "license": "public-sector",
+      "audience": [
+        "enterprise",
+        "sovereignty"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "developers-italia",
+      "name": "Developers Italia",
+      "url": "https://developers.italia.it",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "GovernmentOrganization",
+        "name": "Dipartimento per la Trasformazione Digitale",
+        "addressCountry": "IT",
+        "url": "https://innovazione.gov.it"
+      },
+      "trustInfo": {
+        "trustLevel": 5,
+        "trustLabel": "government-vetted",
+        "jurisdiction": "IT"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "developers-italia",
+        "descriptionUsable": true
+      },
+      "description": "Italian public software catalog enforcing publiccode.yml standard",
+      "license": "AGPL-3.0",
+      "audience": [
+        "sovereignty",
+        "government"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "eu-oss-catalogue",
+      "name": "EU OSS Catalogue",
+      "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "GovernmentOrganization",
+        "name": "European Commission",
+        "addressCountry": "EU",
+        "url": "https://ec.europa.eu"
+      },
+      "trustInfo": {
+        "trustLevel": 5,
+        "trustLabel": "government-vetted",
+        "jurisdiction": "EU"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "eu-oss-cat",
+        "descriptionUsable": true
+      },
+      "description": "Interoperable Europe aggregator of national open source catalogs",
+      "license": "verify",
+      "audience": [
+        "sovereignty",
+        "enterprise"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "euroalternative",
+      "name": "EuroAlternative",
+      "url": "https://euroalternative.co",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "EuroAlternative",
+        "addressCountry": "EU",
+        "url": "https://euroalternative.co"
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "expert-curated",
+        "jurisdiction": "EU"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "euroalternative",
+        "descriptionUsable": false
+      },
+      "description": "265 European SaaS alternatives to US tech with GDPR focus",
+      "license": "verify",
+      "audience": [
+        "sovereignty",
+        "business",
+        "enterprise"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "awesome-selfhosted",
+      "name": "awesome-selfhosted",
+      "url": "https://awesome-selfhosted.net",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "awesome-selfhosted community",
+        "addressCountry": "XX",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "community-curated"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/markdown",
+        "dataAccess": "web-scraping",
+        "folder": "awesome-selfhosted",
+        "descriptionUsable": true,
+        "filterStrategy": "Category whitelist: Business/Infrastructure only"
+      },
+      "description": "Community-curated list of self-hosted software (filtered to business categories)",
+      "license": "CC-BY-SA-3.0",
+      "audience": [
+        "self-hoster",
+        "business"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "privacyguides",
+      "name": "Privacy Guides",
+      "url": "https://privacyguides.org",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "NGO",
+        "name": "Privacy Guides",
+        "addressCountry": "US",
+        "url": "https://privacyguides.org"
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "expert-curated",
+        "jurisdiction": "US"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/markdown",
+        "dataAccess": "web-scraping",
+        "folder": "privacyguides",
+        "descriptionUsable": true
+      },
+      "description": "Vetted privacy tools with detailed evaluation criteria",
+      "license": "CC-BY-SA-4.0",
+      "audience": [
+        "privacy-conscious",
+        "end-user"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "cloudcomparer",
+      "name": "CloudComparer",
+      "url": "https://github.com/ilyas-it83/CloudComparer",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping",
+        "cloud-comparison"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "CloudComparer",
+        "addressCountry": "XX",
+        "url": "https://github.com/ilyas-it83/CloudComparer"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "community-curated"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/x-yaml",
+        "dataAccess": "file-download",
+        "folder": "cloud-comparer",
+        "descriptionUsable": true
+      },
+      "description": "Interactive cloud service comparison with YAML data",
+      "license": "MIT",
+      "audience": [
+        "developer",
+        "technical"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "alternativeto",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "blocked",
+      "lastFetchedAt": null,
+      "dateModified": "2026-01-01",
+      "publisher": {
+        "@type": "Corporation",
+        "name": "AlternativeTo",
+        "addressCountry": "SE",
+        "url": "https://alternativeto.net"
+      },
+      "trustInfo": {
+        "trustLevel": 1,
+        "trustLabel": "aggregator",
+        "jurisdiction": "SE"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "folder": "alternativeto",
+        "descriptionUsable": false,
+        "filterStrategy": "Only items with >500 likes"
+      },
+      "description": "Massive alternatives database (filtered to >500 likes)",
+      "license": "proprietary",
+      "audience": [
+        "end-user"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "prism-break",
+      "name": "PRISM Break",
+      "url": "https://prism-break.org",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog",
+        "alternatives-mapping"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "PRISM Break",
+        "addressCountry": "XX",
+        "url": "https://github.com/prism-break/prism-break"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "community-curated"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "prism-break",
+        "descriptionUsable": true,
+        "filterStrategy": "Only Enterprise Security section"
+      },
+      "description": "Anti-surveillance privacy tools (filtered to enterprise security)",
+      "license": "CC0-1.0",
+      "audience": [
+        "privacy-conscious"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "awesome-lists",
+      "name": "Hacker News Awesome Lists",
+      "url": "https://github.com/topics/awesome",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Project",
+        "name": "GitHub Community",
+        "addressCountry": "XX",
+        "url": "https://github.com"
+      },
+      "trustInfo": {
+        "trustLevel": 1,
+        "trustLabel": "aggregator"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/markdown",
+        "dataAccess": "web-scraping",
+        "folder": "awesome-hn",
+        "descriptionUsable": false,
+        "filterStrategy": "Whitelist specific dev-tool categories only"
+      },
+      "description": "Developer tool collections from GitHub awesome lists",
+      "license": "various",
+      "audience": [
+        "developer"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "flathub",
+      "name": "Flathub",
+      "url": "https://flathub.org",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "NGO",
+        "name": "Flathub",
+        "addressCountry": "XX",
+        "url": "https://flathub.org"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "community-curated"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "flathub",
+        "descriptionUsable": true,
+        "filterStrategy": "Filter to productivity/business apps only"
+      },
+      "description": "Open-source desktop apps via Flatpak",
+      "license": "public-api",
+      "audience": [
+        "end-user",
+        "self-hoster"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "npm-registry",
+      "name": "NPM Registry",
+      "url": "https://npmjs.com",
+      "purpose": "catalog",
+      "domains": [
+        "software-catalog"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": null,
+      "dateModified": "2025-12-30",
+      "publisher": {
+        "@type": "Corporation",
+        "name": "npm Inc",
+        "addressCountry": "US",
+        "url": "https://npmjs.com",
+        "parentOrganization": "GitHub / Microsoft"
+      },
+      "trustInfo": {
+        "trustLevel": 1,
+        "trustLabel": "aggregator",
+        "jurisdiction": "US"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "folder": "npm",
+        "descriptionUsable": true
+      },
+      "description": "JavaScript packages (developer tools focus)",
+      "license": "public-api",
+      "audience": [
+        "developer"
+      ],
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": null,
+        "nextRunAt": null
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "wikidata",
+      "name": "Wikidata",
+      "description": "Free and open knowledge base providing structured data for enrichment",
+      "url": "https://www.wikidata.org",
+      "purpose": "enrichment",
+      "domains": [
+        "knowledge-base"
+      ],
+      "audience": [
+        "developer",
+        "technical"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:17:35.546Z",
+      "dateModified": "2026-01-06",
+      "license": "CC0-1.0",
+      "schedule": {
+        "frequency": "daily",
+        "lastRunAt": "2026-01-06T19:17:35.546Z",
+        "nextRunAt": "2026-01-07T16:34:45.528Z"
+      },
+      "publisher": {
+        "@type": "NGO",
+        "name": "Wikimedia Foundation",
+        "addressCountry": "US",
+        "url": "https://wikimediafoundation.org"
+      },
+      "trustInfo": {
+        "trustLevel": 4,
+        "trustLabel": "foundation-backed",
+        "jurisdiction": "global"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/sparql-results+json",
+        "dataAccess": "api",
+        "descriptionUsable": true,
+        "folder": "wikidata"
+      },
+      "domainInfo": {
+        "knowledge-base": {
+          "fieldsAdded": [
+            "addressCountry",
+            "url",
+            "description",
+            "foundingDate"
+          ]
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 866,
+          "actionStatus": "failed",
+          "error": "Error: Scraper \"wikidata\" not found in registry"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "web-search",
+      "name": "Web Search",
+      "description": "Search engine lookups to fill missing product descriptions and URLs",
+      "url": null,
+      "purpose": "enrichment",
+      "domains": [
+        "knowledge-base"
+      ],
+      "audience": [
+        "developer",
+        "technical"
+      ],
+      "creativeWorkStatus": "implemented",
+      "lastFetchedAt": "2026-01-06T19:17:36.357Z",
+      "dateModified": "2026-01-06",
+      "license": "api-terms",
+      "schedule": {
+        "frequency": "daily",
+        "lastRunAt": "2026-01-06T19:17:36.357Z",
+        "nextRunAt": "2026-01-07T16:34:46.407Z"
+      },
+      "publisher": {
+        "@type": "Service",
+        "name": "Search API",
+        "addressCountry": "US"
+      },
+      "trustInfo": {
+        "trustLevel": 2,
+        "trustLabel": "automated",
+        "jurisdiction": "global"
+      },
+      "technicalInfo": {
+        "encodingFormat": "application/json",
+        "dataAccess": "api",
+        "descriptionUsable": true,
+        "folder": "web-search"
+      },
+      "domainInfo": {
+        "knowledge-base": {
+          "fieldsAdded": [
+            "description",
+            "url"
+          ]
+        }
+      },
+      "operations": {
+        "scrape": {
+          "duration": 694,
+          "actionStatus": "failed",
+          "error": "Error: Scraper \"web-search\" not found in registry"
+        },
+        "enrich": {
+          "productsEnriched": 38,
+          "consumes": [
+            "products missing description"
+          ],
+          "actionStatus": "success"
+        }
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "identifier": "homepage-meta",
+      "name": "Homepage Meta",
+      "description": "Extracts metadata from product homepages (logo, tagline, features)",
+      "url": null,
+      "purpose": "enrichment",
+      "domains": [
+        "knowledge-base"
+      ],
+      "audience": [
+        "developer",
+        "technical"
+      ],
+      "creativeWorkStatus": "planned",
+      "lastFetchedAt": "2026-01-06T19:19:33.156Z",
+      "dateModified": "2026-01-06",
+      "license": "varies",
+      "schedule": {
+        "frequency": "weekly",
+        "lastRunAt": "2026-01-06T19:19:33.156Z",
+        "nextRunAt": null
+      },
+      "publisher": {
+        "@type": "Service",
+        "name": "Internal Scraper",
+        "addressCountry": null
+      },
+      "trustInfo": {
+        "trustLevel": 3,
+        "trustLabel": "primary-source",
+        "jurisdiction": "global"
+      },
+      "technicalInfo": {
+        "encodingFormat": "text/html",
+        "dataAccess": "web-scraping",
+        "descriptionUsable": true,
+        "folder": "homepage-meta"
+      },
+      "domainInfo": {
+        "knowledge-base": {
+          "fieldsAdded": [
+            "logo",
+            "tagline",
+            "features"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -23,7 +23,8 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { execSync, spawn } from 'child_process';
-import { generateReport, saveReport, printReport } from '../commands/scraper-report';
+import { generateReport, saveReport, printReport, updateSourcesFromReport } from '../commands/scraper-report';
+import { SourcesUpdater, Source } from './sources-updater';
 
 // Directories
 const ROOT_DIR = path.join(__dirname, '../..');
@@ -89,9 +90,23 @@ interface PipelineReport {
 }
 
 /**
- * Get implemented sources from software-sources.json
+ * Get implemented CATALOG sources from sources.json using SourcesUpdater
+ * Only returns sources with purpose='catalog', not enrichment sources
+ * Falls back to software-sources.json if sources.json doesn't exist
  */
-function getImplementedSources(): SourceConfig[] {
+function getCatalogSources(updater?: SourcesUpdater): SourceConfig[] {
+  // Try new sources.json first
+  const newSourcesPath = path.join(CATALOG_DIR, 'sources.json');
+  if (fs.existsSync(newSourcesPath) && updater) {
+    // Only get catalog sources, not enrichment sources
+    return updater.getCatalogSources().map((s) => ({
+      identifier: s.identifier,
+      name: s.name,
+      status: s.creativeWorkStatus,
+    }));
+  }
+
+  // Fallback to old software-sources.json
   const sourcesPath = path.join(CATALOG_DIR, 'software-sources.json');
   const data = JSON.parse(fs.readFileSync(sourcesPath, 'utf-8'));
 
@@ -115,46 +130,29 @@ async function runScraper(source: string): Promise<ScraperResult> {
 
     const child = spawn('npm', ['run', 'scrape', source], {
       cwd: ROOT_DIR,
-      stdio: ['ignore', 'pipe', 'pipe'],
+      stdio: 'inherit',  // Show full scraper output
       shell: true,
-    });
-
-    let stdout = '';
-    let stderr = '';
-
-    child.stdout?.on('data', (data) => {
-      stdout += data.toString();
-    });
-
-    child.stderr?.on('data', (data) => {
-      stderr += data.toString();
     });
 
     child.on('close', (code) => {
       const duration = Date.now() - startTime;
 
       if (code === 0) {
-        // Try to get product count from output
-        const match = stdout.match(/Saved (\d+) records/);
-        const products = match ? parseInt(match[1], 10) : undefined;
-
-        console.log(`  [${source}] Done (${(duration / 1000).toFixed(1)}s)${products ? ` - ${products} products` : ''}`);
+        console.log(`  [${source}] Done (${(duration / 1000).toFixed(1)}s)`);
 
         resolve({
           source,
           status: 'success',
-          products,
           duration,
         });
       } else {
-        const error = stderr.trim() || `Exit code ${code}`;
-        console.log(`  [${source}] FAILED: ${error.split('\n')[0]}`);
+        console.log(`  [${source}] FAILED (exit code ${code})`);
 
         resolve({
           source,
           status: 'failed',
           duration,
-          error,
+          error: `Exit code ${code}`,
         });
       }
     });
@@ -328,14 +326,28 @@ async function runPipeline(singleSource?: string, quickMode: boolean = false): P
   console.log(` PIPELINE START - ${timestamp} [${quickMode ? 'QUICK' : 'FULL'}]`);
   console.log('═'.repeat(79));
 
-  // Get sources to run
+  // Initialize SourcesUpdater (if sources.json exists)
+  let sourcesUpdater: SourcesUpdater | undefined;
+  const sourcesPath = path.join(CATALOG_DIR, 'sources.json');
+  if (fs.existsSync(sourcesPath)) {
+    sourcesUpdater = new SourcesUpdater(sourcesPath);
+    try {
+      sourcesUpdater.loadSources();
+      console.log('\n  Using sources.json for tracking');
+    } catch (err) {
+      console.warn('  Warning: Could not load sources.json, stats will not be updated');
+      sourcesUpdater = undefined;
+    }
+  }
+
+  // Get catalog sources to run (not enrichment sources)
   let sources: SourceConfig[];
   if (singleSource) {
     sources = [{ identifier: singleSource, name: singleSource, status: 'implemented' }];
     console.log(`\nRunning single source: ${singleSource}`);
   } else {
-    sources = getImplementedSources();
-    console.log(`\nFound ${sources.length} implemented sources`);
+    sources = getCatalogSources(sourcesUpdater);
+    console.log(`\nFound ${sources.length} catalog sources`);
   }
 
   // Run scrapers
@@ -343,16 +355,38 @@ async function runPipeline(singleSource?: string, quickMode: boolean = false): P
   const scraperResults: ScraperResult[] = [];
 
   for (const source of sources) {
+    // Update lastRunAt before running scraper
+    if (sourcesUpdater) {
+      sourcesUpdater.updateLastRunAt(source.identifier);
+    }
+
     const result = await runScraper(source.identifier);
     scraperResults.push(result);
 
-    // Generate per-scraper report
+    // Update sources.json with scraper operation result
+    if (sourcesUpdater) {
+      if (result.status === 'success') {
+        sourcesUpdater.setOperationSuccess(source.identifier, 'scrape', {
+          duration: result.duration,
+          productsExtracted: result.products,
+        });
+      } else {
+        sourcesUpdater.setOperationFailed(source.identifier, 'scrape', result.error || 'Unknown error', {
+          duration: result.duration,
+        });
+      }
+      // Calculate next run time
+      sourcesUpdater.calculateNextRunAt(source.identifier);
+    }
+
+    // Generate per-scraper report and update sources.json
     if (result.status === 'success') {
       const report = generateReport(source.identifier, {
         duration: result.duration,
         status: 'success',
       });
       saveReport(report);
+      updateSourcesFromReport(report);
     } else {
       const report = generateReport(source.identifier, {
         duration: result.duration,
@@ -360,6 +394,7 @@ async function runPipeline(singleSource?: string, quickMode: boolean = false): P
         error: result.error,
       });
       saveReport(report);
+      updateSourcesFromReport(report);
     }
   }
 
@@ -389,30 +424,63 @@ async function runPipeline(singleSource?: string, quickMode: boolean = false): P
     runCommand('npm run catalog:export-stubs', '  Exporting stubs');
 
     // Wikidata enrichment
+    if (sourcesUpdater) {
+      sourcesUpdater.updateLastRunAt('wikidata');
+    }
     const wikidataResult = runCommand('npm run scrape:wikidata', '  Enriching from Wikidata');
     if (wikidataResult.success) {
       const match = wikidataResult.output.match(/Enriched: (\d+)\/(\d+)/);
       if (match) {
         enrichmentStats.wikidata = { enriched: parseInt(match[1]), total: parseInt(match[2]) };
+        if (sourcesUpdater) {
+          sourcesUpdater.setOperationSuccess('wikidata', 'enrich', {
+            productsEnriched: parseInt(match[1]),
+            consumes: ['*.products', '*.referencedProducts'],
+          });
+        }
       }
+    } else if (sourcesUpdater) {
+      sourcesUpdater.setOperationFailed('wikidata', 'enrich', wikidataResult.output.split('\n')[0] || 'Unknown error');
     }
 
     // Web search enrichment (for products not found in Wikidata)
+    if (sourcesUpdater) {
+      sourcesUpdater.updateLastRunAt('web-search');
+    }
     const webSearchResult = runCommand('npm run scrape:wikidata:web-search', '  Web search enrichment (fallback)');
     if (webSearchResult.success) {
       const match = webSearchResult.output.match(/Pass 2 web search enrichment: (\d+)/);
       if (match) {
         enrichmentStats.webSearch = { enriched: parseInt(match[1]), total: parseInt(match[1]) };
+        if (sourcesUpdater) {
+          sourcesUpdater.setOperationSuccess('web-search', 'enrich', {
+            productsEnriched: parseInt(match[1]),
+            consumes: ['products missing description'],
+          });
+        }
       }
+    } else if (sourcesUpdater) {
+      sourcesUpdater.setOperationFailed('web-search', 'enrich', webSearchResult.output.split('\n')[0] || 'Unknown error');
     }
 
     // Homepage meta enrichment
+    if (sourcesUpdater) {
+      sourcesUpdater.updateLastRunAt('homepage-meta');
+    }
     const homepageResult = runCommand('npm run scrape:homepage-meta', '  Enriching from homepage meta');
     if (homepageResult.success) {
       const match = homepageResult.output.match(/Enriched: (\d+)\/(\d+)/);
       if (match) {
         enrichmentStats.homepageMeta = { enriched: parseInt(match[1]), total: parseInt(match[2]) };
+        if (sourcesUpdater) {
+          sourcesUpdater.setOperationSuccess('homepage-meta', 'enrich', {
+            productsEnriched: parseInt(match[1]),
+            consumes: ['products with url'],
+          });
+        }
       }
+    } else if (sourcesUpdater) {
+      sourcesUpdater.setOperationFailed('homepage-meta', 'enrich', homepageResult.output.split('\n')[0] || 'Unknown error');
     }
 
     // Rebuild catalog with enrichments
@@ -494,6 +562,16 @@ async function runPipeline(singleSource?: string, quickMode: boolean = false): P
     },
     exitCode: hasIssues ? 1 : 0,
   };
+
+  // Save sources.json with updated statistics
+  if (sourcesUpdater) {
+    try {
+      sourcesUpdater.saveSources();
+      console.log('\n  ✓ Updated sources.json with pipeline statistics');
+    } catch (err) {
+      console.warn('  Warning: Could not save sources.json');
+    }
+  }
 
   // Save and print report
   const reportPath = savePipelineReport(pipelineReport);

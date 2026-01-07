@@ -19,6 +19,8 @@
     "catalog:check-duplicates": "ts-node src/commands/check-duplicates.ts",
     "catalog:export-canonical": "ts-node src/commands/export-canonical.ts",
     "catalog:suggest-canonical": "ts-node src/commands/suggest-canonical.ts",
+    "catalog:map-canonical": "ts-node src/commands/map-canonical.ts",
+    "catalog:map-categories": "ts-node src/commands/map-categories.ts",
     "catalog:export-stubs": "ts-node src/commands/export-stubs.ts",
     "scrape:wikidata": "ts-node src/domains/software/scrapers/wikidata/index.ts",
     "scrape:wikidata:web-search": "ts-node src/domains/software/scrapers/web-search/index.ts",
@@ -28,7 +30,9 @@
     "catalog:generate-vendors": "ts-node src/commands/generate-vendors.ts",
     "pipeline": "ts-node src/catalog/pipeline.ts",
     "catalog:gaps": "ts-node src/commands/show-gaps.ts",
-    "catalog:report": "ts-node src/commands/generate-health-report.ts"
+    "catalog:report": "ts-node src/commands/generate-health-report.ts",
+    "help": "ts-node src/commands/help.ts",
+    "sources:validate": "node -e \"const Ajv = require('ajv'); const addFormats = require('ajv-formats'); const schema = require('./catalog/schemas/sources.schema.json'); const data = require('./catalog/sources.json'); const ajv = new Ajv({ allErrors: true }); addFormats(ajv); const valid = ajv.validate(schema, data); if (valid) { console.log('✓ sources.json is valid'); } else { console.log('✗ Validation errors:', ajv.errors); process.exit(1); }\""
   },
   "keywords": [],
   "author": "",

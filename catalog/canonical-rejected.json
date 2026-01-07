@@ -1,0 +1,80 @@
+{
+  "$comment": "Product pairs that were reviewed and rejected as not being duplicates.",
+  "rejected": [
+    {
+      "ids": [
+        "automa",
+        "pearcleaner"
+      ],
+      "reason": "Same URL: dirstarter.com",
+      "rejectedAt": "2026-01-06T20:40:37.012Z"
+    },
+    {
+      "ids": [
+        "flyve-mdm",
+        "limpid"
+      ],
+      "reason": "Same URL: flyve-mdm.com",
+      "rejectedAt": "2026-01-06T20:40:47.416Z"
+    },
+    {
+      "ids": [
+        "goldilocks",
+        "pluto",
+        "rbac-lookup",
+        "rbac-manager"
+      ],
+      "reason": "Same URL: fairwinds.com/open-source-software",
+      "rejectedAt": "2026-01-06T20:40:51.497Z"
+    },
+    {
+      "ids": [
+        "huawei-cloud-container-engine-cce",
+        "huawei-functionstage",
+        "huawei-kcntp"
+      ],
+      "reason": "Same URL: huaweicloud.com/intl/en-us",
+      "rejectedAt": "2026-01-06T20:40:54.327Z"
+    },
+    {
+      "ids": [
+        "ory",
+        "ory-hydra"
+      ],
+      "reason": "Same URL: ory.sh",
+      "rejectedAt": "2026-01-06T20:40:59.153Z"
+    },
+    {
+      "ids": [
+        "rss-really-simple-syndication",
+        "thunderbird"
+      ],
+      "reason": "Same URL: thunderbird.net (extend existing)",
+      "rejectedAt": "2026-01-06T20:48:28.955Z"
+    },
+    {
+      "ids": [
+        "traas-bos",
+        "traas-has"
+      ],
+      "reason": "Same URL: antchain.antgroup.com/products/biosp",
+      "rejectedAt": "2026-01-06T20:50:37.815Z"
+    },
+    {
+      "ids": [
+        "zoho",
+        "zoho-mail"
+      ],
+      "reason": "Same URL: zoho.com",
+      "rejectedAt": "2026-01-06T20:51:41.462Z"
+    },
+    {
+      "ids": [
+        "dash",
+        "dashdot"
+      ],
+      "reason": "Same normalized name",
+      "rejectedAt": "2026-01-06T20:52:08.866Z"
+    }
+  ]
+}

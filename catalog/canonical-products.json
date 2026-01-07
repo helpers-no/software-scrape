@@ -2,15 +2,49 @@
   "$schema": "./schemas/canonical-products.schema.json",
   "$comment": "Canonical product IDs and their aliases. Single source of truth for product ID mappings.",
   "products": {
+    "adobe-commerce": {
+      "name": "Adobe Commerce",
+      "aliases": [
+        "magento"
+      ]
+    },
+    "adobe-premiere-pro": {
+      "name": "Adobe Premiere Pro",
+      "aliases": [
+        "premiere-pro"
+      ]
+    },
+    "alfresco": {
+      "name": "Alfresco",
+      "aliases": [
+        "alfresco-content-app"
+      ]
+    },
+    "ansible": {
+      "name": "Ansible",
+      "aliases": [
+        "red-hat-ansible"
+      ]
+    },
     "apache-druid": {
       "name": "Apache Druid",
-      "aliases": ["druid"],
+      "aliases": [
+        "druid"
+      ],
       "note": "Apache prefix is official name"
     },
     "apache-flink": {
       "name": "Apache Flink",
-      "aliases": ["flink"],
+      "aliases": [
+        "flink"
+      ],
       "note": "Apache prefix is official name"
+    },
+    "apache-hadoop": {
+      "name": "Apache Hadoop",
+      "aliases": [
+        "hadoop-hdfs"
+      ]
     },
     "audacity": {
       "name": "Audacity",
@@ -18,37 +52,59 @@
     },
     "aws": {
       "name": "Amazon Web Services",
-      "aliases": ["amazon-web-services-aws", "amazon-web-services"],
+      "aliases": [
+        "amazon-web-services-aws",
+        "amazon-web-services"
+      ],
       "note": "AWS is the common abbreviation"
     },
     "aws-appflow": {
       "name": "AWS AppFlow",
-      "aliases": ["amazon-appflow"],
+      "aliases": [
+        "amazon-appflow"
+      ],
+      "note": "AWS naming convention"
+    },
+    "aws-aurora": {
+      "name": "AWS Aurora",
+      "aliases": [
+        "amazon-aurora"
+      ],
       "note": "AWS naming convention"
     },
     "aws-cloudfront": {
       "name": "AWS CloudFront",
-      "aliases": ["amazon-cloudfront"],
+      "aliases": [
+        "amazon-cloudfront"
+      ],
       "note": "AWS naming convention"
     },
     "aws-codecommit": {
       "name": "AWS CodeCommit",
-      "aliases": ["aws-code-commit"],
+      "aliases": [
+        "aws-code-commit"
+      ],
       "note": "AWS naming convention"
     },
     "aws-cognito": {
       "name": "AWS Cognito",
-      "aliases": ["amazon-cognito"],
+      "aliases": [
+        "amazon-cognito"
+      ],
       "note": "AWS naming convention"
     },
     "aws-connect": {
       "name": "AWS Connect",
-      "aliases": ["amazon-connect"],
+      "aliases": [
+        "amazon-connect"
+      ],
       "note": "AWS naming convention"
     },
     "aws-ec2-instance-connect": {
       "name": "AWS EC2 Instance Connect",
-      "aliases": ["amazon-ec2-instance-connect"],
+      "aliases": [
+        "amazon-ec2-instance-connect"
+      ],
       "note": "AWS naming convention"
     },
     "aws-elastic-beanstalk": {
@@ -58,42 +114,51 @@
     },
     "aws-eventbridge": {
       "name": "AWS EventBridge",
-      "aliases": ["amazon-eventbridge"],
+      "aliases": [
+        "amazon-eventbridge"
+      ],
       "note": "AWS naming convention"
     },
     "aws-identity": {
       "name": "AWS Identity",
-      "aliases": ["amazon-identity"],
-      "note": "AWS naming convention"
-    },
-    "aws-rds": {
-      "name": "AWS RDS",
-      "aliases": ["amazon-rds"],
-      "note": "AWS naming convention"
-    },
-    "aws-route53": {
-      "name": "AWS Route 53",
-      "aliases": ["amazon-route-53"],
-      "note": "AWS naming convention"
-    },
-    "aws-s3": {
-      "name": "AWS S3",
-      "aliases": ["amazon-s3"],
-      "note": "AWS naming convention"
-    },
-    "aws-aurora": {
-      "name": "AWS Aurora",
-      "aliases": ["amazon-aurora"],
+      "aliases": [
+        "amazon-identity"
+      ],
       "note": "AWS naming convention"
     },
     "aws-kendra": {
       "name": "AWS Kendra",
-      "aliases": ["amazon-kendra"],
+      "aliases": [
+        "amazon-kendra"
+      ],
+      "note": "AWS naming convention"
+    },
+    "aws-rds": {
+      "name": "AWS RDS",
+      "aliases": [
+        "amazon-rds"
+      ],
+      "note": "AWS naming convention"
+    },
+    "aws-route53": {
+      "name": "AWS Route 53",
+      "aliases": [
+        "amazon-route-53"
+      ],
+      "note": "AWS naming convention"
+    },
+    "aws-s3": {
+      "name": "AWS S3",
+      "aliases": [
+        "amazon-s3"
+      ],
       "note": "AWS naming convention"
     },
     "azure": {
       "name": "Microsoft Azure",
-      "aliases": ["microsoft-azure"],
+      "aliases": [
+        "microsoft-azure"
+      ],
       "note": "Azure is the common name"
     },
     "azure-app-service": {
@@ -112,33 +177,73 @@
       "name": "Bitwarden",
       "aliases": []
     },
+    "canonical-charmed-kubernetes": {
+      "name": "Canonical Charmed Kubernetes",
+      "aliases": [
+        "canonical-kubernetes"
+      ]
+    },
+    "check-point": {
+      "name": "Check Point",
+      "aliases": [
+        "protego"
+      ]
+    },
+    "china-mobile-panji-paas-platform": {
+      "name": "China Mobile Panji PaaS Platform",
+      "aliases": [
+        "china-mobile-cmit-paas"
+      ]
+    },
     "cloudflare-workers": {
       "name": "Cloudflare Workers",
-      "aliases": ["cloudflare-workers-wasm"],
+      "aliases": [
+        "cloudflare-workers-wasm"
+      ],
       "note": "Wasm variant is same product"
+    },
+    "cocktail-cloud": {
+      "name": "Cocktail Cloud",
+      "aliases": [
+        "acornsoft-kcntp"
+      ]
     },
     "coder": {
       "name": "Coder",
-      "aliases": ["code-server"],
+      "aliases": [
+        "code-server"
+      ],
       "note": "code-server is the OSS component of Coder"
     },
     "collabora-online": {
       "name": "Collabora Online",
       "aliases": []
     },
+    "compose-virtualisation": {
+      "name": "Compose Virtualisation",
+      "aliases": [
+        "compose-oneos6"
+      ]
+    },
     "containerd": {
       "name": "containerd",
-      "aliases": ["containerd-wasm"],
+      "aliases": [
+        "containerd-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "cosmonic": {
       "name": "Cosmonic",
-      "aliases": ["cosmonic-wasm"],
+      "aliases": [
+        "cosmonic-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "cri-o": {
       "name": "CRI-O",
-      "aliases": ["cri-o-wasm"],
+      "aliases": [
+        "cri-o-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "cryptpad": {
@@ -149,19 +254,23 @@
       "name": "diaspora*",
       "aliases": []
     },
-    "dolibarr": {
-      "name": "Dolibarr",
-      "aliases": ["dolibarr-erp-crm"],
-      "note": "ERP/CRM suffix is same product"
-    },
     "disroot": {
       "name": "Disroot",
       "aliases": []
     },
     "docker": {
       "name": "Docker",
-      "aliases": ["docker-wasm"],
+      "aliases": [
+        "docker-wasm"
+      ],
       "note": "Wasm variant is same product"
+    },
+    "dolibarr": {
+      "name": "Dolibarr",
+      "aliases": [
+        "dolibarr-erp-crm"
+      ],
+      "note": "ERP/CRM suffix is same product"
     },
     "duckduckgo": {
       "name": "DuckDuckGo",
@@ -169,40 +278,63 @@
     },
     "dynamics-365": {
       "name": "Microsoft Dynamics 365",
-      "aliases": ["microsoft-dynamics-365"]
+      "aliases": [
+        "microsoft-dynamics-365"
+      ]
     },
     "elasticsearch": {
       "name": "Elasticsearch",
-      "aliases": ["elasticsearch-7", "elasticsearch-8"],
+      "aliases": [
+        "elasticsearch-7",
+        "elasticsearch-8"
+      ],
       "note": "Version numbers are same product"
+    },
+    "elastisys-welkin-based-on-cluster-api": {
+      "name": "Elastisys Welkin® based on Cluster API",
+      "aliases": [
+        "elastisys-welkin-based-on-kubespray"
+      ]
     },
     "element": {
       "name": "Element",
-      "aliases": ["matrix", "element-matrix"],
+      "aliases": [
+        "matrix",
+        "element-matrix"
+      ],
       "note": "Element is the main Matrix client"
     },
     "entra-id": {
       "name": "Microsoft Entra ID",
-      "aliases": ["microsoft-azure-active-directory", "azure-active-directory"],
+      "aliases": [
+        "microsoft-azure-active-directory",
+        "azure-active-directory"
+      ],
       "note": "Formerly Azure Active Directory"
+    },
+    "envoy": {
+      "name": "Envoy",
+      "aliases": [
+        "envoy-wasm"
+      ],
+      "note": "Wasm variant is same product"
     },
     "etherpad": {
       "name": "Etherpad",
       "aliases": []
     },
-    "envoy": {
-      "name": "Envoy",
-      "aliases": ["envoy-wasm"],
-      "note": "Wasm variant is same product"
-    },
     "firefox": {
       "name": "Firefox",
-      "aliases": ["mozilla-firefox"],
+      "aliases": [
+        "mozilla-firefox"
+      ],
       "note": "Firefox is the common name"
     },
     "fluvio": {
       "name": "Fluvio",
-      "aliases": ["infinyon"],
+      "aliases": [
+        "infinyon"
+      ],
       "note": "Infinyon is company, Fluvio is product"
     },
     "framasoft": {
@@ -213,40 +345,66 @@
       "name": "Funkwhale",
       "aliases": []
     },
+    "fusiondirectory-orchestrator": {
+      "name": "FusionDirectory Orchestrator",
+      "aliases": [
+        "fusiondirectory"
+      ]
+    },
+    "galene": {
+      "name": "Galène",
+      "aliases": [
+        "gal-ne"
+      ]
+    },
     "gcp": {
       "name": "Google Cloud Platform",
-      "aliases": ["google-cloud-platform-gcp", "google-cloud-platform"],
+      "aliases": [
+        "google-cloud-platform-gcp",
+        "google-cloud-platform"
+      ],
       "note": "GCP is the common abbreviation"
     },
     "gcp-dns": {
       "name": "Google Cloud DNS",
-      "aliases": ["google-cloud-dns"]
+      "aliases": [
+        "google-cloud-dns"
+      ]
     },
     "gcp-functions": {
       "name": "Google Cloud Functions",
-      "aliases": ["google-cloud-functions"]
+      "aliases": [
+        "google-cloud-functions"
+      ]
     },
     "gcp-sql": {
       "name": "Google Cloud SQL",
-      "aliases": ["google-cloud-sql"]
+      "aliases": [
+        "google-cloud-sql"
+      ]
     },
     "gcp-storage": {
       "name": "Google Cloud Storage",
-      "aliases": ["google-cloud-storage"]
+      "aliases": [
+        "google-cloud-storage"
+      ]
     },
     "gimp": {
       "name": "GIMP",
-      "aliases": ["gnu-image-manipulation-program-gimp"],
+      "aliases": [
+        "gnu-image-manipulation-program-gimp"
+      ],
       "note": "GIMP is the common abbreviation"
-    },
-    "gravitee": {
-      "name": "Gravitee",
-      "aliases": ["gravitee-io"],
-      "note": "gravitee is simpler canonical ID"
     },
     "gitlab-ci": {
       "name": "GitLab CI",
       "aliases": []
+    },
+    "goodreads": {
+      "name": "Goodreads",
+      "aliases": [
+        "amazon-goodreads"
+      ]
     },
     "google-analytics": {
       "name": "Google Analytics",
@@ -270,12 +428,16 @@
     },
     "google-forms": {
       "name": "Google Forms",
-      "aliases": ["googleforms"],
+      "aliases": [
+        "googleforms"
+      ],
       "note": "google-forms follows Google naming pattern"
     },
     "google-maps": {
       "name": "Google Maps",
-      "aliases": ["google-maps-platform"]
+      "aliases": [
+        "google-maps-platform"
+      ]
     },
     "google-meet": {
       "name": "Google Meet",
@@ -293,42 +455,73 @@
       "name": "Google Workspace",
       "aliases": []
     },
+    "gravitee": {
+      "name": "Gravitee",
+      "aliases": [
+        "gravitee-io"
+      ],
+      "note": "gravitee is simpler canonical ID"
+    },
     "harbor": {
       "name": "Harbor",
-      "aliases": ["harbor-wasm"],
+      "aliases": [
+        "harbor-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "harmonycloud": {
       "name": "HarmonyCloud",
-      "aliases": ["harmonycloud-kcntp"],
+      "aliases": [
+        "harmonycloud-kcntp"
+      ],
       "note": "KCNTP is certification suffix"
     },
     "identity-platform": {
       "name": "Identity Platform",
-      "aliases": ["identity"],
+      "aliases": [
+        "identity"
+      ],
       "note": "GCP Identity Platform vs generic identity"
     },
     "influxdb": {
       "name": "InfluxDB",
-      "aliases": ["influxdata"],
+      "aliases": [
+        "influxdata"
+      ],
       "note": "InfluxDB is the main product, InfluxData is the company"
     },
     "inkscape": {
       "name": "Inkscape",
       "aliases": []
     },
+    "inspur-storage": {
+      "name": "Inspur Storage",
+      "aliases": [
+        "inspur-kcntp"
+      ]
+    },
     "istio": {
       "name": "Istio",
-      "aliases": ["istio-wasm"],
+      "aliases": [
+        "istio-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "jellyfin": {
       "name": "Jellyfin",
       "aliases": []
     },
+    "jira": {
+      "name": "Jira",
+      "aliases": [
+        "xray-test-management-for-jira"
+      ]
+    },
     "jitsi-meet": {
       "name": "Jitsi Meet",
-      "aliases": ["jitsi"],
+      "aliases": [
+        "jitsi"
+      ],
       "note": "Jitsi Meet is the full product name"
     },
     "joplin": {
@@ -345,26 +538,44 @@
     },
     "kuasar": {
       "name": "Kuasar",
-      "aliases": ["kuasar-wasm"],
+      "aliases": [
+        "kuasar-wasm"
+      ],
       "note": "Wasm variant is same product"
     },
     "kubeedge": {
       "name": "KubeEdge",
-      "aliases": ["kubeedge-wasm"],
+      "aliases": [
+        "kubeedge-wasm"
+      ],
       "note": "Wasm variant is same product"
+    },
+    "kubermatic-kubernetes-platform": {
+      "name": "Kubermatic Kubernetes Platform",
+      "aliases": [
+        "kubermatic-kubeone"
+      ]
     },
     "lemmy": {
       "name": "Lemmy",
       "aliases": []
     },
-    "linky": {
-      "name": "Linky",
-      "aliases": ["glow"],
-      "note": "glow was incorrectly named, actual product is Linky"
-    },
     "libreoffice": {
       "name": "LibreOffice",
       "aliases": []
+    },
+    "linky": {
+      "name": "Linky",
+      "aliases": [
+        "glow"
+      ],
+      "note": "glow was incorrectly named, actual product is Linky"
+    },
+    "mac-os": {
+      "name": "macOS",
+      "aliases": [
+        "macos"
+      ]
     },
     "mastodon": {
       "name": "Mastodon",
@@ -372,53 +583,100 @@
     },
     "meshery": {
       "name": "Meshery",
-      "aliases": ["meshery-wasm"],
+      "aliases": [
+        "meshery-wasm"
+      ],
       "note": "Wasm variant is same product"
+    },
+    "mia-platform": {
+      "name": "Mia-Platform",
+      "aliases": [
+        "magellano"
+      ]
     },
     "microsoft-365": {
       "name": "Microsoft 365",
       "aliases": []
     },
+    "microsoft-onenote": {
+      "name": "Microsoft OneNote",
+      "aliases": [
+        "onenote"
+      ]
+    },
     "microsoft-teams": {
       "name": "Microsoft Teams",
-      "aliases": ["ms-teams"],
+      "aliases": [
+        "ms-teams"
+      ],
       "note": "Full product name preferred"
     },
     "monday": {
       "name": "Monday.com",
-      "aliases": ["monday-com"]
+      "aliases": [
+        "monday-com"
+      ]
     },
     "nextcloud": {
       "name": "Nextcloud",
       "aliases": []
     },
+    "nirmata-managed-kubernetes": {
+      "name": "Nirmata Managed Kubernetes",
+      "aliases": [
+        "nirmata-cloud-native-policy-manager"
+      ]
+    },
+    "nucelo": {
+      "name": "Comma",
+      "aliases": [
+        "comma"
+      ]
+    },
     "ocs-inventory": {
       "name": "OCS Inventory",
-      "aliases": ["agent-ocs"],
+      "aliases": [
+        "agent-ocs"
+      ],
       "note": "Agent OCS is same product"
+    },
+    "odoo": {
+      "name": "Odoo",
+      "aliases": [
+        "odoo-software"
+      ],
+      "note": "odoo is simpler canonical ID"
     },
     "onedrive": {
       "name": "Microsoft OneDrive",
-      "aliases": ["microsoft-onedrive"]
+      "aliases": [
+        "microsoft-onedrive"
+      ]
     },
     "onlyoffice": {
       "name": "ONLYOFFICE",
       "aliases": []
     },
-    "openstreetmap": {
-      "name": "OpenStreetMap",
-      "aliases": ["osm", "osm-editors"],
-      "note": "OSM is the common abbreviation"
+    "opa-gatekeeper": {
+      "name": "OPA/Gatekeeper",
+      "aliases": [
+        "open-policy-agent-opa"
+      ]
     },
     "openpanel": {
       "name": "OpenPanel",
-      "aliases": ["openpanel-co"],
+      "aliases": [
+        "openpanel-co"
+      ],
       "note": "openpanel is simpler canonical ID"
     },
-    "odoo": {
-      "name": "Odoo",
-      "aliases": ["odoo-software"],
-      "note": "odoo is simpler canonical ID"
+    "openstreetmap": {
+      "name": "OpenStreetMap",
+      "aliases": [
+        "osm",
+        "osm-editors"
+      ],
+      "note": "OSM is the common abbreviation"
     },
     "owncloud": {
       "name": "ownCloud",
@@ -428,9 +686,21 @@
       "name": "PeerTube",
       "aliases": []
     },
+    "phpbb": {
+      "name": "phpBB",
+      "aliases": [
+        "phpbb3"
+      ]
+    },
     "pixelfed": {
       "name": "Pixelfed",
       "aliases": []
+    },
+    "pluggable-olt-abstraction-polta": {
+      "name": "Pluggable OLT Abstraction (pOLTA)",
+      "aliases": [
+        "vbng-gateway"
+      ]
     },
     "plume": {
       "name": "Plume",
@@ -438,48 +708,85 @@
     },
     "podman": {
       "name": "Podman",
-      "aliases": ["podman-wasm", "podman-container-tools"],
+      "aliases": [
+        "podman-wasm",
+        "podman-container-tools"
+      ],
       "note": "Wasm variant is same product"
     },
     "prisma-cloud": {
       "name": "Prisma Cloud",
-      "aliases": ["prisma-cloud-by-palo-alto-networks"],
+      "aliases": [
+        "prisma-cloud-by-palo-alto-networks"
+      ],
       "note": "Verbose name is same product"
     },
     "prometheus": {
       "name": "Prometheus",
-      "aliases": ["promotheus"],
+      "aliases": [
+        "promotheus"
+      ],
       "note": "Promotheus is typo variant"
     },
     "protonmail": {
       "name": "Proton Mail",
-      "aliases": ["proton-mail"],
+      "aliases": [
+        "proton-mail"
+      ],
       "note": "Protonmail is the common spelling"
     },
     "rancher": {
       "name": "Rancher",
-      "aliases": ["rancher-kubernetes"],
+      "aliases": [
+        "rancher-kubernetes"
+      ],
       "note": "Rancher Kubernetes is the same product"
+    },
+    "robin-systems": {
+      "name": "Robin Systems",
+      "aliases": [
+        "robin-cnp"
+      ]
     },
     "rocket-chat": {
       "name": "Rocket.Chat",
-      "aliases": ["rocketchat"],
+      "aliases": [
+        "rocketchat"
+      ],
       "note": "Rocketchat is alternate spelling"
     },
     "rspamd": {
       "name": "Rspamd",
-      "aliases": ["rspamd-web-ui"],
+      "aliases": [
+        "rspamd-web-ui"
+      ],
       "note": "Web UI is part of rspamd"
     },
     "salt-project": {
       "name": "Salt Project",
-      "aliases": ["saltstack"],
+      "aliases": [
+        "saltstack"
+      ],
       "note": "SaltStack rebranded to Salt Project"
+    },
+    "sambaedu": {
+      "name": "SambaÉdu",
+      "aliases": [
+        "samba-du"
+      ]
     },
     "scenarichain": {
       "name": "SCENARIchain",
-      "aliases": ["scenarichain-server"],
+      "aliases": [
+        "scenarichain-server"
+      ],
       "note": "scenarichain is simpler canonical ID"
+    },
+    "sdk-geoportail": {
+      "name": "SDK Géoportail",
+      "aliases": [
+        "sdk-g-oportail"
+      ]
     },
     "searx": {
       "name": "searx",
@@ -493,61 +800,132 @@
       "name": "Signal",
       "aliases": []
     },
+    "simplenote": {
+      "name": "Simplenote",
+      "aliases": []
+    },
+    "singlestore": {
+      "name": "SingleStore",
+      "aliases": [
+        "singlestore-wasm"
+      ],
+      "note": "Wasm variant is same product"
+    },
+    "sofatracer": {
+      "name": "SOFATracer",
+      "aliases": [
+        "sofarpc"
+      ]
+    },
     "sogo": {
       "name": "SOGo",
-      "aliases": ["sogo-open-source"],
+      "aliases": [
+        "sogo-open-source"
+      ],
       "note": "Open Source suffix is same product"
     },
     "spliit": {
       "name": "Spliit",
-      "aliases": ["spliit-app"],
+      "aliases": [
+        "spliit-app"
+      ],
       "note": "spliit is simpler canonical ID"
     },
-    "supertokens": {
-      "name": "SuperTokens",
-      "aliases": ["supertokens-core"],
-      "note": "supertokens is simpler canonical ID"
-    },
-    "simplenote": {
-      "name": "Simplenote",
-      "aliases": []
+    "squash-tm": {
+      "name": "Squash TM",
+      "aliases": [
+        "squash-autom",
+        "squash-keywordframework",
+        "squash-tf",
+        "squash-tf-cucumber-java-runner",
+        "squash-tf-execution-server",
+        "squash-tf-java-junit-runner"
+      ]
     },
     "standard-notes": {
       "name": "Standard Notes",
       "aliases": []
     },
+    "sumatra-pdf": {
+      "name": "Sumatra PDF",
+      "aliases": [
+        "sumatrapdf"
+      ]
+    },
+    "supertokens": {
+      "name": "SuperTokens",
+      "aliases": [
+        "supertokens-core"
+      ],
+      "note": "supertokens is simpler canonical ID"
+    },
+    "survey-questionnaire": {
+      "name": "Survey (questionnaire)",
+      "aliases": [
+        "glpi"
+      ]
+    },
+    "sygefor-systeme-de-gestion-des-formations": {
+      "name": "SYGEFOR (SYstème de GEstion des FORmations)",
+      "aliases": [
+        "sygefor-syst-me-de-gestion-des-formations"
+      ]
+    },
     "syncthing": {
       "name": "Syncthing",
       "aliases": []
     },
+    "taikun-cloudworks": {
+      "name": "Taikun CloudWorks",
+      "aliases": [
+        "taikun-cloudworks-wasm",
+        "taikun",
+        "taikun-tks"
+      ],
+      "note": "Wasm variant and short names are same product"
+    },
     "thunderbird": {
       "name": "Thunderbird",
-      "aliases": ["mozilla-thunderbird"],
+      "aliases": [
+        "mozilla-thunderbird"
+      ],
       "note": "Thunderbird is the common name"
     },
     "trench": {
       "name": "Trench",
-      "aliases": ["trytrench"],
+      "aliases": [
+        "trytrench"
+      ],
       "note": "trench is the product name"
     },
     "tutanota": {
       "name": "Tutanota",
       "aliases": []
     },
-    "singlestore": {
-      "name": "SingleStore",
-      "aliases": ["singlestore-wasm"],
-      "note": "Wasm variant is same product"
+    "twitter": {
+      "name": "Twitter",
+      "aliases": [
+        "x-twitter"
+      ]
     },
-    "taikun-cloudworks": {
-      "name": "Taikun CloudWorks",
-      "aliases": ["taikun-cloudworks-wasm", "taikun", "taikun-tks"],
-      "note": "Wasm variant and short names are same product"
+    "vereign-seal": {
+      "name": "Vereign SEAL",
+      "aliases": [
+        "ocm-organizational-credential-manager"
+      ]
     },
     "wasmcloud": {
       "name": "wasmCloud",
-      "aliases": ["wasmcloud-wasm"],
+      "aliases": [
+        "wasmcloud-wasm"
+      ],
       "note": "Wasm variant is same product"
+    },
+    "weights-and-biases": {
+      "name": "Weights And Biases",
+      "aliases": [
+        "weight-and-biases-wandb"
+      ]
     },
     "writefreely": {
       "name": "WriteFreely",
@@ -555,7 +933,9 @@
     },
     "zoho-crm": {
       "name": "Zoho CRM",
-      "aliases": ["zohocrm"],
+      "aliases": [
+        "zohocrm"
+      ],
       "note": "zoho-crm follows Zoho naming pattern"
     }
   }

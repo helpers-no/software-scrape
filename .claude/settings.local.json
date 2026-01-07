@@ -61,7 +61,9 @@
       "WebFetch(domain:www.wikidata.org)",
       "Bash(timeout 60 npm run scrape:wikidata:*)",
       "Bash(npm run scrape:wikidata:web-search:*)",
-      "Bash(npm run scrape:wikidata:vendors:*)"
+      "Bash(npm run scrape:wikidata:vendors:*)",
+      "Bash(wc:*)",
+      "Bash(npm run)"
     ]
   }
 }

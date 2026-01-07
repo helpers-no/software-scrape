@@ -11,6 +11,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
+import { SourcesUpdater } from '../catalog/sources-updater';
 
 // Directories
 const NORMALIZED_DIR = path.join(__dirname, '../../scraped/normalized');
@@ -207,6 +208,83 @@ export function generateReport(
   }
 
   return report;
+}
+
+/**
+ * Update sources.json with report statistics
+ * Called after scraper completes to track operation stats
+ */
+export function updateSourcesFromReport(report: ScraperReport): boolean {
+  const sourcesPath = path.join(CATALOG_DIR, 'sources.json');
+
+  // Only update if sources.json exists
+  if (!fs.existsSync(sourcesPath)) {
+    return false;
+  }
+
+  try {
+    const updater = new SourcesUpdater(sourcesPath);
+    updater.loadSources();
+
+    const source = report.source;
+
+    // Update normalize operation with product stats
+    if (report.status === 'success') {
+      updater.setOperationSuccess(source, 'normalize', {
+        productsValid: report.products.scraped,
+        result: `${source}.json`,
+      });
+
+      // Update merge operation if we have merge stats
+      if (report.products.new !== undefined || report.products.merged !== undefined) {
+        updater.setOperationSuccess(source, 'merge', {
+          productsNew: report.products.new || 0,
+          productsMerged: report.products.merged || 0,
+        });
+      }
+
+      // Update referencedProducts operation if we have stubs
+      if (report.products.stubs !== undefined && report.products.stubs > 0) {
+        updater.setOperationSuccess(source, 'referencedProducts', {
+          extracted: report.products.stubs,
+          created: report.products.stubs, // All stubs are new by definition
+        });
+      }
+
+      // Update mapCategories operation if we have category data
+      const unmappedCount = report.gaps.unmappedCategories.length;
+      if (unmappedCount > 0) {
+        // We know unmapped count, estimate total from normalized file
+        const categoriesPath = path.join(NORMALIZED_DIR, `${source}-categories.json`);
+        let totalCategories = unmappedCount;
+        if (fs.existsSync(categoriesPath)) {
+          const categories = JSON.parse(fs.readFileSync(categoriesPath, 'utf-8'));
+          totalCategories = Array.isArray(categories) ? categories.length : unmappedCount;
+        }
+
+        updater.setOperationSuccess(source, 'mapCategories', {
+          categoriesTotal: totalCategories,
+          categoriesMapped: totalCategories - unmappedCount,
+          categoriesUnmapped: unmappedCount,
+          result: `${source}-categories.json`,
+        });
+      }
+
+      // Update domain info with product count
+      updater.updateSoftwareCatalogInfo(source, {
+        productCount: report.products.scraped,
+      });
+    } else {
+      // Report failed status
+      updater.setOperationFailed(source, 'normalize', report.error || 'Unknown error');
+    }
+
+    updater.saveSources();
+    return true;
+  } catch (err) {
+    console.warn(`Warning: Could not update sources.json: ${err}`);
+    return false;
+  }
 }
 
 /**
