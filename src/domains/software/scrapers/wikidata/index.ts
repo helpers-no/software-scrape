@@ -45,7 +45,7 @@ import {
 // ─────────────────────────────────────────────────────────────────────────────
 
 const WIKIDATA_ENDPOINT = 'https://query.wikidata.org/sparql';
-const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/terchris/software-scrape; terchris@sovereignsky.eu)';
+const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/helpers-no/software-scrape; terje@helpers.no)';
 const SOURCE_NAME = 'wikidata';
 
 // Rate limiting: 3 seconds between requests to avoid 504/429 errors

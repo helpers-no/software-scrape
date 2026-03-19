@@ -21,7 +21,7 @@ import axios from 'axios';
 
 const WIKIDATA_SEARCH_API = 'https://www.wikidata.org/w/api.php';
 const WIKIDATA_SPARQL = 'https://query.wikidata.org/sparql';
-const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/terchris/software-scrape)';
+const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/helpers-no/software-scrape)';
 
 const NORMALIZED_DIR = path.join(__dirname, '../../../../../scraped/normalized');
 const WIKIDATA_FILE = path.join(NORMALIZED_DIR, 'wikidata-enrichment.json');

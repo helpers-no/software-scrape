@@ -24,7 +24,7 @@ import * as cheerio from 'cheerio';
 // Configuration
 // ─────────────────────────────────────────────────────────────────────────────
 
-const USER_AGENT = 'Mozilla/5.0 (compatible; SoftwareScrape/1.0; +https://github.com/terchris/software-scrape)';
+const USER_AGENT = 'Mozilla/5.0 (compatible; SoftwareScrape/1.0; +https://github.com/helpers-no/software-scrape)';
 const SOURCE_NAME = 'homepage-meta';
 
 // Rate limiting: 500ms between requests

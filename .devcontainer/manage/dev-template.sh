@@ -65,8 +65,8 @@ function detect_github_info() {
 # Clone templates repository
 #------------------------------------------------------------------------------
 function clone_template_repo() {
-  TEMPLATE_OWNER="terchris"
-  TEMPLATE_REPO_NAME="urbalurba-dev-templates"
+  TEMPLATE_OWNER="helpers-no"
+  TEMPLATE_REPO_NAME="dev-templates"
   TEMPLATE_REPO_URL="https://github.com/$TEMPLATE_OWNER/$TEMPLATE_REPO_NAME"
 
   TEMP_DIR=$(mktemp -d)

@@ -24,7 +24,7 @@ import axios from 'axios';
 
 const WIKIDATA_SPARQL = 'https://query.wikidata.org/sparql';
 const WIKIDATA_SEARCH_API = 'https://www.wikidata.org/w/api.php';
-const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/terchris/software-scrape; terchris@sovereignsky.eu)';
+const USER_AGENT = 'SoftwareScrape/1.0 (https://github.com/helpers-no/software-scrape; terje@helpers.no)';
 
 const RATE_LIMIT_MS = 2000;
 const MAX_RETRIES = 3;

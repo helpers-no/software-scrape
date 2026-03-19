@@ -1,5 +1,14 @@
 # Claude Code Instructions
 
+## Current Work
+
+**Check `terchris/CURRENT-WORK.md` for ongoing work status and next steps.**
+
+This file is updated at the end of each session with:
+- What was just completed
+- Current state (branch, remaining tasks)
+- Next steps to continue
+
 ## Understanding the System
 
 Before making changes, read these files to understand the architecture:
